@@ -14,12 +14,11 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: datos
-
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    concurrency:
+      group: datos
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
@@ -39,3 +38,59 @@ jobs:
             git add publicados.json catalogo.json
             git diff --cached --quiet || { git commit -m "Anotar publicacion"; git pull --rebase; git push; }
           fi
+
+  # 13/12/2026: 3 reels al dia (11, 14 y 19 h) en Facebook, Instagram y TikTok. Lo dispara la misma tarea de cada 30 min.
+  reels:
+    if: github.event_name == 'workflow_dispatch' && !inputs.prueba
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency:
+      group: reels
+    env:
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      TIKTOK_CANAL: voltio
+      GUARDAR_GIT: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Identidad
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+      - name: Toca generar los reels de hoy
+        id: dia
+        run: python3 reels.py --toca
+      - name: Generar los 3 reels
+        if: steps.dia.outputs.toca == 'si'
+        continue-on-error: true
+        env:
+          CREATORS_API_CREDENTIAL_ID: ${{ secrets.CREATORS_API_CREDENTIAL_ID }}
+          CREATORS_API_CREDENTIAL_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
+          AMAZON_TAG: ${{ vars.AMAZON_TAG || secrets.AMAZON_TAG }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-montserrat
+          pip install --quiet pillow numpy edge-tts imageio-ffmpeg
+          python3 reels.py --medios "$RUNNER_TEMP/medios"
+          URL="$(git remote get-url origin)"
+          AUTH="$(git config --get http.https://github.com/.extraheader)"
+          (cd "$RUNNER_TEMP/medios" && git init -q -b medios && git add -A &&
+           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Reels del dia" &&
+           git -c http.https://github.com/.extraheader="$AUTH" push -qf "$URL" medios)
+          git checkout -q -- catalogo.json
+          git add reels/cola.json
+          git commit -qm "Reels: cola del dia"
+          git pull -q --rebase
+          git push -q
+      - name: Comprobar que las cuentas son de Chollo Voltio
+        run: |
+          git pull -q --rebase
+          python3 reels.py --cuentas
+      - name: Publicar en Facebook e Instagram
+        run: python3 publicar_reels.py
+      - name: Publicar en TikTok
+        if: ${{ !cancelled() }}
+        run: |
+          python3 reels.py --cuentas && python3 publicar_tiktok.py

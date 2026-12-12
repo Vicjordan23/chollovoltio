@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Rehace catalogo.json con lo que hoy vende Amazon.es (Creators API). Se lanza una vez al dia.
+
+Variables de entorno (secretos de GitHub, nunca en archivos):
+  CREATORS_API_CREDENTIAL_ID, CREATORS_API_CREDENTIAL_SECRET
+  AMAZON_TAG  etiqueta de afiliado de Chollo Voltio
+"""
+import datetime
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+MARKET = "www.amazon.es"
+TOKEN_URLS = ["https://api.amazon.co.uk/auth/o2/token", "https://api.amazon.com/auth/o2/token"]
+API = "https://creatorsapi.amazon/catalog/v1/searchItems"
+RECURSOS = ["itemInfo.title", "images.primary.large", "offersV2.listings.price", "offersV2.listings.availability"]
+
+# modelo: (lo que tiene que decir el titulo, nombre para buscar)
+MODELOS = {
+    "Kia EV3": (r"\bkia\b.*\bev\s?3\b|\bev\s?3\b.*\bkia\b", "kia ev3"),
+    "BYD Dolphin Surf": (r"dolphin\s*surf", "byd dolphin surf"),
+    "BYD Atto 2": (r"\batto\s?2\b", "byd atto 2"),
+    "Leapmotor B10": (r"leapmotor.*\bb10\b|\bb10\b.*leapmotor", "leapmotor b10"),
+    "BYD Seal": (r"\bbyd\b.*\bseal\b(?!\s*(u\b|06))", "byd seal"),
+    "Renault 5 E-Tech": (r"renault\s*(5|r5)\b.*(e-?tech|el[eé]ctric|202[4-7])", "renault 5 e-tech"),
+}
+CONSULTAS_MODELO = ["alfombrillas", "alfombrilla maletero", "accesorios"]
+
+# chollos que valen para cualquier electrico: tema: (lo que tiene que decir el titulo, consulta)
+GENERALES = {
+    "Inflador": (r"inflador|compresor.{0,30}(aire|neum)", "inflador neumaticos coche portatil"),
+    "Aspirador": (r"aspirador", "aspirador coche sin cable"),
+    "Carga": (r"(cable|cargador).{0,60}(tipo ?2|coche el[eé]ctrico)", "cable carga coche electrico tipo 2"),
+    "Cámara": (r"dash ?cam|c[aá]mara.{0,20}coche", "dashcam coche"),
+    "Soporte móvil": (r"soporte.{0,30}(m[oó]vil|tel[eé]fono|magsafe)", "soporte movil coche"),
+    "Cargador USB": (r"cargador.{0,40}(mechero|usb.?c)", "cargador usb c mechero coche"),
+    "Parasol": (r"parasol", "parasol parabrisas coche plegable"),
+    "Maletero": (r"organizador.{0,30}maletero", "organizador maletero coche"),
+    "Emergencia": (r"baliza v16|luz v16", "baliza v16 conectada dgt"),
+}
+EXCLUIR = re.compile(r"juguete|miniatura|1[:/]\d{2}\b|lego|peluche|camiseta|llavero para ni|volante a la derecha|\bRHD\b", re.I)
+
+
+def modelo_vale(modelo, titulo):
+    patron = MODELOS[modelo][0]
+    if EXCLUIR.search(titulo) or not re.search(patron, titulo, re.I):
+        return False
+    # el Atto 2 DM-i es el hibrido: solo vale si el anuncio nombra tambien el electrico
+    if modelo == "BYD Atto 2" and re.search(r"DM-?i\b", titulo, re.I):
+        return bool(re.search(r"\bEV\b|el[eé]ctric", titulo, re.I))
+    return True
+
+
+def general_vale(tema, titulo):
+    return not EXCLUIR.search(titulo) and bool(re.search(GENERALES[tema][0], titulo, re.I))
+
+
+def oferta_de(item):
+    """(precio, precio anterior o None) en centimos; None si no hay oferta en stock en euros."""
+    ofertas = item.get("offersV2") or {}
+    for o in (ofertas.get("listings", []) if isinstance(ofertas, dict) else ofertas):
+        if not isinstance(o, dict) or (o.get("availability") or {}).get("type") != "IN_STOCK":
+            continue
+        precio = o.get("price") or {}
+        money = precio.get("money") or {}
+        cuanto = money.get("amount")
+        if not isinstance(cuanto, (int, float)) or cuanto <= 0 or money.get("currency", "EUR") != "EUR":
+            continue
+        antes = ((precio.get("savingBasis") or {}).get("money") or {}).get("amount")
+        antes = round(antes * 100) if isinstance(antes, (int, float)) and antes > cuanto else None
+        return round(cuanto * 100), antes
+    return None
+
+
+def producto_de(item, grupo, general, hoy):
+    titulo = ((item.get("itemInfo") or {}).get("title") or {}).get("displayValue", "")
+    foto = (((item.get("images") or {}).get("primary") or {}).get("large") or {}).get("url", "")
+    asin, oferta = item.get("asin", ""), oferta_de(item)
+    vale = general_vale if general else modelo_vale
+    if not re.fullmatch(r"[A-Z0-9]{10}", asin) or not foto or not oferta or not vale(grupo, titulo):
+        return None
+    return {"asin": asin, "titulo": titulo, "grupo": grupo, "general": general,
+            "p": oferta[0], "antes": oferta[1], "foto": foto, "f": hoy}
+
+
+def hoy_madrid():
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
+    except ImportError:  # Python antiguo en el PC: la hora del equipo
+        return datetime.date.today().isoformat()
+
+
+def post_json(url, cuerpo, cabeceras):
+    req = urllib.request.Request(url, data=json.dumps(cuerpo).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", **cabeceras})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode())
+
+
+def obtener_token():
+    cid = os.environ.get("CREATORS_API_CREDENTIAL_ID")
+    sec = os.environ.get("CREATORS_API_CREDENTIAL_SECRET")
+    if not cid or not sec:
+        sys.exit("Faltan los secretos CREATORS_API_CREDENTIAL_ID / CREATORS_API_CREDENTIAL_SECRET")
+    for url in TOKEN_URLS:
+        try:
+            r = post_json(url, {"grant_type": "client_credentials", "client_id": cid,
+                                "client_secret": sec, "scope": "creatorsapi::default"}, {})
+            if r.get("access_token"):
+                return r["access_token"]
+        except urllib.error.HTTPError as e:
+            print(f"Token: HTTP {e.code} en {url}")
+    sys.exit("No se pudo obtener el token de la Creators API")
+
+
+def buscar(token, tag, consulta, general):
+    cuerpo = {"partnerTag": tag, "marketplace": MARKET, "keywords": consulta, "searchIndex": "All",
+              "itemCount": 10, "languagesOfPreference": ["es_ES"], "resources": RECURSOS}
+    if general:
+        cuerpo["minReviewsRating"] = 4  # los accesorios de modelos nuevos aun no tienen opiniones
+    for intento in range(3):
+        try:
+            r = post_json(API, cuerpo, {"Authorization": f"Bearer {token}", "x-marketplace": MARKET})
+            time.sleep(1.2)
+            return (r.get("searchResult") or {}).get("items") or []
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                sys.exit(f"Sin acceso a la API (HTTP {e.code})")
+            print(f"  {consulta}: HTTP {e.code}")
+            time.sleep(5 * (intento + 1))
+    return []
+
+
+def main():
+    tag = os.environ.get("AMAZON_TAG")
+    if not tag:
+        sys.exit("Falta AMAZON_TAG (etiqueta de afiliado de Chollo Voltio)")
+    hoy = hoy_madrid()
+    token = obtener_token()
+    catalogo = {}
+    consultas = [(m, False, f"{q} {nombre}") for m, (_, nombre) in MODELOS.items() for q in CONSULTAS_MODELO]
+    consultas += [(t, True, q) for t, (_, q) in GENERALES.items()]
+    for grupo, general, consulta in consultas:
+        for item in buscar(token, tag, consulta, general):
+            p = producto_de(item, grupo, general, hoy)
+            if p:
+                catalogo.setdefault(p["asin"], p)
+    for grupo in [*MODELOS, *GENERALES]:
+        print(f"{grupo}: {sum(p['grupo'] == grupo for p in catalogo.values())}")
+    if not catalogo:
+        sys.exit("La busqueda no ha devuelto nada: se conserva el catalogo anterior")
+    (AQUI / "catalogo.json").write_text(json.dumps(list(catalogo.values()), ensure_ascii=False, indent=1),
+                                        encoding="utf-8", newline="\n")
+
+
+if __name__ == "__main__":
+    main()

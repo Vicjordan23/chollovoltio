@@ -1,0 +1,59 @@
+"""Pruebas sin red, con productos INVENTADOS: py -m unittest"""
+import unittest
+
+import buscar
+import publicar
+
+HOY = "2026-12-12"
+
+
+def item(asin, titulo, precio=29.99, antes=None, stock="IN_STOCK"):
+    oferta = {"availability": {"type": stock}, "price": {"money": {"amount": precio, "currency": "EUR"}}}
+    if antes:
+        oferta["price"]["savingBasis"] = {"money": {"amount": antes}}
+    return {"asin": asin, "itemInfo": {"title": {"displayValue": titulo}},
+            "images": {"primary": {"large": {"url": "https://example.test/f.jpg"}}},
+            "offersV2": {"listings": [oferta]}}
+
+
+class Filtros(unittest.TestCase):
+    def test_no_mezcla_modelos_parecidos(self):
+        self.assertFalse(buscar.modelo_vale("BYD Dolphin Surf", "Alfombrillas para BYD Dolphin 2023"))
+        self.assertFalse(buscar.modelo_vale("BYD Seal", "Alfombrillas BYD Seal U 2025"))
+        self.assertFalse(buscar.modelo_vale("BYD Atto 2", "Alfombrillas BYD Atto 2 DM-i 2025"))
+        self.assertTrue(buscar.modelo_vale("BYD Atto 2", "Alfombrilla BYD Atto 2 (EV)/Atto 2 DM-i"))
+        self.assertFalse(buscar.modelo_vale("Renault 5 E-Tech", "Alfombrillas Renault 5 GT Turbo 1985"))
+        self.assertTrue(buscar.modelo_vale("Kia EV3", "Alfombrillas de goma para Kia EV3 2025"))
+
+    def test_sin_stock_no_entra(self):
+        sin = item("B000000001", "Alfombrillas Kia EV3", stock="OUT_OF_STOCK")
+        self.assertIsNone(buscar.producto_de(sin, "Kia EV3", False, HOY))
+
+
+class Publicacion(unittest.TestCase):
+    def setUp(self):
+        general = buscar.producto_de(item("B000000001", "Inflador de aire portátil", 20, 40), "Inflador", True, HOY)
+        ev3 = [buscar.producto_de(item(f"B00000001{i}", f"Alfombrillas Kia EV3 {i}"), "Kia EV3", False, HOY)
+               for i in range(6)]
+        self.catalogo = [general, *ev3]
+
+    def test_alterna_y_no_publica_precios_viejos(self):
+        primero = publicar.elegir(self.catalogo, [], HOY)
+        self.assertTrue(primero["general"])
+        segundo = publicar.elegir(self.catalogo, [{"asin": primero["asin"], "grupo": "Inflador"}], HOY)
+        self.assertEqual(segundo["grupo"], "Kia EV3")
+        self.assertIsNone(publicar.elegir(self.catalogo, [], "2026-12-13"))
+
+    def test_modelo_con_pocos_productos_no_sale(self):
+        elegido = publicar.elegir(self.catalogo[:4], [{"asin": "x", "grupo": "x"}], HOY)
+        self.assertTrue(elegido["general"])
+
+    def test_mensaje_lleva_etiqueta_aviso_y_descuento(self):
+        texto, url = publicar.mensaje(self.catalogo[0], "prueba-21")
+        self.assertEqual(url, "https://www.amazon.es/dp/B000000001?tag=prueba-21")
+        self.assertIn("(-50 %)", texto)
+        self.assertIn("Afiliado de Amazon", texto)
+
+
+if __name__ == "__main__":
+    unittest.main()

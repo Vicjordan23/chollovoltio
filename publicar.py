@@ -8,17 +8,36 @@ import html
 import json
 import os
 import sys
+import time
 import urllib.error
 from collections import Counter
 
+import buscar
 from buscar import AQUI, hoy_madrid, post_json
 
 MINIMO_POR_MODELO = 6  # un modelo solo entra con 6 productos (plan de la prueba)
+REBAJA_MAXIMA = 60  # por encima, el precio anterior que da Amazon no es creible y no se ensena
+HORAS = range(8, 24)  # hora de Madrid, para las publicaciones programadas
 
 
 def leer(nombre, vacio):
     f = AQUI / nombre
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else vacio
+
+
+def rebaja(p):
+    """Descuento en %, o 0 si no hay o es exagerado."""
+    pct = (p["antes"] - p["p"]) * 100 / p["antes"] if p["antes"] else 0
+    return pct if pct <= REBAJA_MAXIMA else 0
+
+
+def hora_madrid():
+    try:
+        import datetime
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.now(ZoneInfo("Europe/Madrid")).hour
+    except ImportError:
+        return time.localtime().tm_hour
 
 
 def elegir(catalogo, historial, hoy):
@@ -34,8 +53,7 @@ def elegir(catalogo, historial, hoy):
     ultima_asin = {h["asin"]: i for i, h in enumerate(historial)}
 
     def orden(p):
-        rebaja = (p["antes"] - p["p"]) / p["antes"] if p["antes"] else 0
-        return (ultima_asin.get(p["asin"], -1), ultima_grupo.get(p["grupo"], -1), -rebaja, p["asin"])
+        return (ultima_asin.get(p["asin"], -1), ultima_grupo.get(p["grupo"], -1), -rebaja(p), p["asin"])
 
     return min(bolsa, key=orden)
 
@@ -50,12 +68,12 @@ def mensaje(p, tag):
     if not p["general"]:
         lineas.append(f"🚗 Para: <b>{p['grupo']}</b> (según el anuncio)")
     precio = f"💶 <b>{euros(p['p'])}</b>"
-    if p["antes"]:
-        precio += f"  <s>{euros(p['antes'])}</s>  (-{round((p['antes'] - p['p']) * 100 / p['antes'])} %)"
+    if rebaja(p):
+        precio += f"  <s>{euros(p['antes'])}</s>  (-{round(rebaja(p))} %)"
     lineas += [precio, "Precio de hoy en Amazon.es; puede cambiar."]
     if not p["general"]:
         lineas.append("Comprueba que encaja con tu versión y año antes de pedirlo.")
-    lineas += ["", "<i>Publicidad · Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.</i>"]
+    lineas += ["", "#publi"]
     return "\n".join(lineas), f"https://www.amazon.es/dp/{p['asin']}?tag={tag}"
 
 
@@ -69,7 +87,16 @@ def main():
     if not tag:
         sys.exit("Falta AMAZON_TAG: sin etiqueta de afiliado no se publica")
     historial = leer("publicados.json", [])
+    if os.environ.get("PROGRAMADO"):
+        if hora_madrid() not in HORAS:
+            print("No toca a esta hora.")
+            return
+        if historial and time.time() - historial[-1].get("t", 0) < 20 * 60:
+            print("Ya se ha publicado hace menos de 20 minutos.")
+            return
     hoy = hoy_madrid()
+    if not prueba and not any(p["f"] == hoy for p in leer("catalogo.json", [])):
+        buscar.main()  # primera publicacion del dia: precios nuevos
     p = elegir(leer("catalogo.json", []), historial, hoy)
     if not p:
         sys.exit("No hay productos con precio de hoy")
@@ -87,7 +114,7 @@ def main():
         post_json(f"https://api.telegram.org/bot{token}/sendPhoto", cuerpo, {})
     except urllib.error.HTTPError as e:  # el mensaje de Telegram no lleva el token
         sys.exit(f"Telegram no publicó (HTTP {e.code}): {e.read().decode('utf-8', 'replace')[:300]}")
-    historial.append({"asin": p["asin"], "grupo": p["grupo"], "f": hoy})
+    historial.append({"asin": p["asin"], "grupo": p["grupo"], "f": hoy, "t": int(time.time())})
     (AQUI / "publicados.json").write_text(json.dumps(historial[-600:], ensure_ascii=False), encoding="utf-8", newline="\n")
     print("Publicado", p["asin"], p["grupo"])
 

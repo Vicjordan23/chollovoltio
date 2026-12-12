@@ -53,7 +53,12 @@ class Publicacion(unittest.TestCase):
         texto, url = publicar.mensaje(self.catalogo[0], "prueba-21")
         self.assertEqual(url, "https://www.amazon.es/dp/B000000001?tag=prueba-21")
         self.assertIn("(-50 %)", texto)
-        self.assertIn("Afiliado de Amazon", texto)
+        self.assertTrue(texto.endswith("#publi"))
+        self.assertNotIn("Afiliado", texto)
+
+    def test_descuento_exagerado_no_se_ensena(self):
+        caro = dict(self.catalogo[0], p=2699, antes=9900)
+        self.assertNotIn("<s>", publicar.mensaje(caro, "prueba-21")[0])
 
 
 if __name__ == "__main__":

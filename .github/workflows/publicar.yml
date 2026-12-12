@@ -1,12 +1,17 @@
 name: Publicar en Telegram
 
 on:
-  workflow_dispatch:      # sin horario hasta que Vic apruebe los primeros mensajes
+  schedule:
+    - cron: "7,37 6-22 * * *"   # GitHub retrasa o salta horarios: cron-job.org puede lanzarlo ademas
+  push:
+    branches: [main]
+    paths: [publicar.txt]       # cambiar este archivo publica uno
+  workflow_dispatch:
     inputs:
       prueba:
         description: "Solo ensenar el mensaje, sin publicar"
         type: boolean
-        default: true
+        default: false
 
 permissions:
   contents: write
@@ -24,12 +29,15 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           AMAZON_TAG: ${{ vars.AMAZON_TAG || secrets.AMAZON_TAG }}
+          CREATORS_API_CREDENTIAL_ID: ${{ secrets.CREATORS_API_CREDENTIAL_ID }}
+          CREATORS_API_CREDENTIAL_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
+          PROGRAMADO: ${{ github.event_name == 'schedule' && '1' || '' }}
         run: python3 publicar.py ${{ inputs.prueba && '--prueba' || '' }}
       - name: Guardar historial
         run: |
           if [ -f publicados.json ]; then
             git config user.name "github-actions"
             git config user.email "github-actions@users.noreply.github.com"
-            git add publicados.json
+            git add publicados.json catalogo.json
             git diff --cached --quiet || { git commit -m "Anotar publicacion"; git pull --rebase; git push; }
           fi

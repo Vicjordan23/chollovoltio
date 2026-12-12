@@ -49,12 +49,11 @@ class Publicacion(unittest.TestCase):
         elegido = publicar.elegir(self.catalogo[:4], [{"asin": "x", "grupo": "x"}], HOY)
         self.assertTrue(elegido["general"])
 
-    def test_mensaje_lleva_etiqueta_aviso_y_descuento(self):
+    def test_mensaje_lleva_etiqueta_y_descuento(self):
         texto, url = publicar.mensaje(self.catalogo[0], "prueba-21")
         self.assertEqual(url, "https://www.amazon.es/dp/B000000001?tag=prueba-21")
         self.assertIn("(-50 %)", texto)
-        self.assertTrue(texto.endswith("#publi"))
-        self.assertNotIn("Afiliado", texto)
+        self.assertTrue(texto.endswith("(-50 %)"))
 
     def test_descuento_exagerado_no_se_ensena(self):
         caro = dict(self.catalogo[0], p=2699, antes=9900)

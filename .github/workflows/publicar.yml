@@ -31,7 +31,7 @@ jobs:
           AMAZON_TAG: ${{ vars.AMAZON_TAG || secrets.AMAZON_TAG }}
           CREATORS_API_CREDENTIAL_ID: ${{ secrets.CREATORS_API_CREDENTIAL_ID }}
           CREATORS_API_CREDENTIAL_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
-          PROGRAMADO: ${{ github.event_name == 'schedule' && '1' || '' }}
+          PROGRAMADO: ${{ github.event_name != 'push' && '1' || '' }}   # horario y 25 min entre mensajes
         run: python3 publicar.py ${{ inputs.prueba && '--prueba' || '' }}
       - name: Guardar historial
         run: |

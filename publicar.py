@@ -70,10 +70,9 @@ def mensaje(p, tag):
     precio = f"💶 <b>{euros(p['p'])}</b>"
     if rebaja(p):
         precio += f"  <s>{euros(p['antes'])}</s>  (-{round(rebaja(p))} %)"
-    lineas += [precio, "Precio de hoy en Amazon.es; puede cambiar."]
+    lineas.append(precio)
     if not p["general"]:
         lineas.append("Comprueba que encaja con tu versión y año antes de pedirlo.")
-    lineas += ["", "#publi"]
     return "\n".join(lineas), f"https://www.amazon.es/dp/{p['asin']}?tag={tag}"
 
 
@@ -91,8 +90,8 @@ def main():
         if hora_madrid() not in HORAS:
             print("No toca a esta hora.")
             return
-        if historial and time.time() - historial[-1].get("t", 0) < 20 * 60:
-            print("Ya se ha publicado hace menos de 20 minutos.")
+        if historial and time.time() - historial[-1].get("t", 0) < 25 * 60:
+            print("Ya se ha publicado hace menos de 25 minutos.")
             return
     hoy = hoy_madrid()
     if not prueba and not any(p["f"] == hoy for p in leer("catalogo.json", [])):

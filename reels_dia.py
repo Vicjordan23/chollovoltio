@@ -1,0 +1,438 @@
+#!/usr/bin/env python3
+"""Reels diarios de chollos: los 6 mayores descuentos del día, de 10:00 a 15:00, uno por hora.
+
+12/12/2026 (Vic): vuelven al formato de los vídeos «reales», el que trae visitas (logo arriba, rótulo, fotos del
+producto, subtítulos de 2 palabras, precio y cierre). Se montan con el mismo motor (fabrica/reales/montar.py) y cada
+vídeo lleva su propia campaña (real-<producto> / video-<producto>) para saber en el panel cuál funciona.
+
+Sirve para los dos repos (mismo archivo): `--sitio tesla` (tesla-telegram) o `--sitio recetas` (recetas-telegram).
+Solo genera y apunta en la cola `reels/cola.json`; publican publicar_reels.py (FB e IG) y publicar_tiktok.py.
+
+    python3 reels_dia.py --sitio tesla --toca        dice si toca generar hoy (para el workflow)
+    python3 reels_dia.py --sitio tesla --medios DIR  genera los vídeos en DIR y añade las entradas a la cola
+    python3 reels_dia.py --sitio tesla --prueba DIR  genera 1 vídeo en DIR sin tocar la cola
+"""
+import argparse
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+import urllib.request
+from datetime import datetime
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+FABRICA = AQUI / "fabrica"
+RAW = "https://raw.githubusercontent.com/Vicjordan23/tesla-telegram/main/"
+OFICIALES = "https://raw.githubusercontent.com/Vicjordan23/teslachollos/main/apps/web/src/datos/oficiales.json"
+CUANTOS = 6
+PRIMERA_HORA = 10
+MODELOS_TEXTO = ("gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest")
+
+SITIOS = {
+    "tesla": {
+        "marca": "tesla", "url": "https://chollesla.es", "campana": "real-", "canal": "t.me/teslaaccesorios",
+        "tag_telegram": "teslaaccesorios-21", "color": "#E31937",
+        "voces": ["Fenrir", "Orus", "Charon", "Puck", "Algenib", "Iapetus"], "edge": ["es-ES-AlvaroNeural"],
+        "locutor": "Creador joven de vídeos de coches eléctricos hablando a cámara a un amigo",
+        "ganchos": [("¿Aún no lo llevas en tu Tesla?", "PARA TU TESLA"), ("¿Tienes un Tesla? Mira esto.", "MIRA ESTO"),
+                    ("¿Has visto lo que ha bajado hoy?", "HA BAJADO"), ("¿Le falta esto a tu Tesla?", "¿TE FALTA?"),
+                    ("¿Este accesorio merece la pena?", "¿MERECE LA PENA?"), ("¿Buscas un capricho para tu Tesla?", "CAPRICHO TESLA")],
+    },
+    "recetas": {
+        "marca": "recetas", "url": "https://recetasdeairfryer.com", "campana": "video-", "canal": "t.me/recetasdeairfryer_es",
+        "tag_telegram": "freidorastelegram-21", "color": "#B5451B",
+        "voces": ["Kore", "Aoede", "Leda", "Zephyr", "Despina", "Callirrhoe"], "edge": ["es-ES-ElviraNeural", "es-ES-XimenaNeural"],
+        "locutor": "Presentadora de cocina cercana y alegre, hablando a cámara a una amiga",
+        "ganchos": [("¿Cocinas con freidora de aire? Mira esto.", "MIRA ESTO"), ("¿Has visto lo que ha bajado hoy?", "HA BAJADO"),
+                    ("¿Te falta esto en la cocina?", "¿TE FALTA?"), ("¿Esto merece la pena?", "¿MERECE LA PENA?"),
+                    ("¿Buscas un capricho para tu cocina?", "CAPRICHO DE COCINA"), ("¿Quieres cocinar más fácil?", "MÁS FÁCIL")],
+    },
+}
+
+
+def ahora_madrid():
+    try:
+        from zoneinfo import ZoneInfo
+    except ImportError:  # Python 3.7 del PC: el reloj ya está en hora de España
+        return datetime.now()
+    return datetime.now(ZoneInfo("Europe/Madrid")).replace(tzinfo=None)
+
+
+def bajar(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=60) as r:
+        return r.read()
+
+
+def datos(nombre):
+    """El archivo del propio repo si está; si no, el público de tesla-telegram."""
+    local = AQUI / nombre
+    return json.loads(local.read_bytes() if local.exists() else bajar(RAW + nombre))
+
+
+def nombre_corto(titulo, tope=42):
+    t = re.split(r"\s[-–|:]\s|,|\(|\[", titulo)[0].strip()
+    palabras, corto = t.split(), ""
+    for p in palabras:
+        if len(corto) + len(p) + 1 > tope:
+            break
+        corto = (corto + " " + p).strip()
+    return re.sub(r"\s(de|para|con|y|en|del|la|el)$", "", corto or t[:tope])
+
+
+def ofertas(sitio, hoy):
+    """Lista de {asin, nombre, ahora, antes, pct, ref, img} ordenada por descuento. Vacía si los datos no son de hoy."""
+    if sitio == "tesla":
+        d = datos("ofertas_dia.json")
+        if d["f"] != hoy:
+            return []
+        fichas = {p["asin"]: p for p in datos("productos.json")}
+        fotos = datos("imagenes_ig.json")
+        lista = [{"asin": i["asin"], "nombre": nombre_corto(fichas[i["asin"]]["titulo"]), "ahora": i["ahora"],
+                  "antes": i["antes"], "pct": i["pct"], "ref": "PVPR" if i.get("ref") == "pvpr" else "Antes",
+                  "img": fotos[i["asin"]]}
+                 for i in d["items"] if i["asin"] in fichas and i["asin"] in fotos and i["pct"] > 0]
+    else:
+        d = datos("ofertas_recetas.json")
+        if d["f"] != hoy:
+            return []
+        lista = [{"asin": p["a"], "nombre": nombre_corto(p["t"]), "ahora": p["p"], "antes": p["antes"], "pct": p["d"],
+                  "ref": "Antes", "img": p["img"]}
+                 for p in d["productos"] if p["c"] not in ("otro", "libro") and 0 < p["d"] <= 70 and p.get("img")]
+    lista.sort(key=lambda o: -o["pct"])
+    vistos, sin_repetir = set(), []
+    for o in lista:  # sin variantes del mismo producto
+        clave = o["nombre"][:14].lower()
+        if clave not in vistos:
+            vistos.add(clave)
+            sin_repetir.append(o)
+    return sin_repetir
+
+
+def euros(c):
+    return (f"{c / 100:.2f}".replace(".", ",")).replace(",00", "") + " €"
+
+
+# ---------------------------------------------------------------- guion
+def letras(n):
+    """Número en palabras (0 a 9999), para que la voz lea bien los precios."""
+    u = ("cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete "
+         "dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete "
+         "veintiocho veintinueve").split()
+    if n < 30:
+        return u[n]
+    if n < 100:
+        d = "treinta cuarenta cincuenta sesenta setenta ochenta noventa".split()[n // 10 - 3]
+        return d + (" y " + u[n % 10] if n % 10 else "")
+    if n == 100:
+        return "cien"
+    if n < 1000:
+        c = ("ciento doscientos trescientos cuatrocientos quinientos seiscientos setecientos ochocientos novecientos").split()
+        return c[n // 100 - 1] + (" " + letras(n % 100) if n % 100 else "")
+    miles = "mil" if n < 2000 else letras(n // 1000) + " mil"
+    return miles + (" " + letras(n % 1000) if n % 1000 else "")
+
+
+def precio_texto(c):
+    return f"{c // 100},{c % 100:02d} €"
+
+
+def precio_dicho(c):
+    e, resto = divmod(c, 100)
+    t = re.sub("uno$", "un", letras(e)).replace("veintiun", "veintiún")
+    return t + (" euros con " + letras(resto) if resto else " euros")
+
+
+def slug(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:40].strip("-")
+
+
+def limpiar(s):
+    """Frase apta para leer en voz alta: sin corchetes raros, emojis ni llaves."""
+    s = re.sub(r"【[^】]*】|\[[^\]]*\]|[{}|★✔✅➤►●]", " ", s)
+    s = "".join(c for c in s if ord(c) < 0x2190 or c == "€")
+    return re.sub(r"\s+", " ", s).strip(" .,;:-–")
+
+
+def recortar(s, palabras=18):
+    s = re.split(r"(?<=[.!?])\s", limpiar(s))[0]
+    trozos = s.split()
+    if len(trozos) > palabras:
+        corto = " ".join(trozos[:palabras])
+        s = corto.rsplit(",", 1)[0] if "," in corto[len(corto) // 2:] else corto
+        s = re.sub(r"(\s(de|para|con|y|e|o|en|del|la|el|los|las|un|una|que|su|al|a))+$", "", s)
+    return s.strip(" .,;:") + "."
+
+
+def guion_por_reglas(puntos):
+    """Sin IA: cada característica se convierte en una frase; si trae encabezado («Título: texto»), es el rótulo."""
+    frases = []
+    for p in puntos:
+        m = re.match(r"^\s*(?:【([^】]{3,24})】|([^:.【]{3,24}):)\s*(.+)$", p)
+        rotulo, cuerpo = ((m.group(1) or m.group(2)), m.group(3)) if m else ("", p)
+        texto = recortar(cuerpo)
+        if len(texto.split()) >= 4:
+            frases.append({"texto": texto, "rotulo": limpiar(rotulo)})
+        if len(frases) == 3:
+            break
+    return frases
+
+
+def guion_con_ia(nombre, puntos, sitio):
+    """Frases escritas por Gemini SOLO con datos de la ficha. None si no hay clave o no cumple las comprobaciones."""
+    clave = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not clave or not puntos:
+        return None
+    fuente = nombre + "\n" + "\n".join(puntos)
+    pedido = ("Escribe en español de España el cuerpo de un vídeo corto de 20 segundos sobre este producto. Usa SOLO datos "
+              "de la ficha: no inventes nada, no digas que lo has probado, sin precios ni ofertas. Devuelve JSON: "
+              '{"frases":[{"texto":"frase hablada de 8 a 14 palabras, como a un amigo","rotulo":"2 o 3 palabras"}]} '
+              "con 3 frases (qué es, cómo se usa, qué ventaja tiene); si hay un aviso de compatibilidad, añade una cuarta "
+              'que empiece por "Ojo".\n\nFICHA:\n' + fuente)
+    cuerpo = json.dumps({"contents": [{"parts": [{"text": pedido}]}],
+                         "generationConfig": {"responseMimeType": "application/json"}}).encode()
+    for modelo in MODELOS_TEXTO:
+        try:
+            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                                         cuerpo, {"Content-Type": "application/json", "x-goog-api-key": clave})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                d = json.loads(json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"])
+            frases = [{"texto": recortar(f["texto"]), "rotulo": limpiar(f.get("rotulo", ""))[:24]} for f in d["frases"][:4]]
+            numeros = set(re.findall(r"\d+", fuente))
+            if len(frases) >= 3 and all(set(re.findall(r"\d+", f["texto"] + f["rotulo"])) <= numeros for f in frases):
+                print("guion: Gemini", modelo)
+                return frases
+            print(f"guion: {modelo} no pasa la comprobación de datos")
+        except Exception as e:
+            print(f"guion: {modelo} no ha podido ({type(e).__name__} {getattr(e, 'code', '')})")
+    return None
+
+
+def plano(carpeta, n, mov, **extra):
+    from PIL import Image
+    ancho, alto = Image.open(carpeta / "fotos" / f"a{n:02d}.jpg").size
+    return dict({"foto": f"a{n:02d}", "caja": [0, 0, ancho, alto], "aspecto": round(min(max(ancho / alto, 1.0), 1.5), 2),
+                 "mov": mov}, **extra)
+
+
+def segundo_plano(texto, carpeta, n, mov):
+    """Segundo plano a mitad de una frase larga, anclado a una palabra normal (sin cifras ni llaves)."""
+    palabras = re.sub(r"\{[^}]*\}", "¤", texto).split()
+    if len(palabras) < 7:
+        return []
+    for i in range(len(palabras) // 2, len(palabras)):
+        limpia = re.sub(r"[¿?¡!.,:;…«»\"()]", "", palabras[i])
+        if limpia.isalpha():
+            veces = sum(re.sub(r"[¿?¡!.,:;…«»\"()]", "", w).lower() == limpia.lower() for w in palabras[:i + 1])
+            return [plano(carpeta, n, mov, desde=f"{limpia}#{veces}")]
+    return []
+
+
+def fichas_de_hoy(hoy):
+    try:
+        d = datos("fichas_video.json")
+        return d["fichas"] if d["f"] == hoy else {}
+    except Exception as e:
+        print("sin fichas_video.json:", type(e).__name__)
+        return {}
+
+
+def web_tesla():
+    try:
+        return {p["id"]: p for p in json.loads(bajar(OFICIALES))}
+    except Exception as e:
+        print("sin datos de chollesla.es:", type(e).__name__)
+        return {}
+
+
+def montar_video(sitio, o, i, hoy, ficha, web, destino):
+    """Prepara el guion y las fotos, monta con fabrica/reales/montar.py y devuelve los textos por red."""
+    cfg = SITIOS[sitio]
+    raf = sitio == "recetas"
+    nombre = slug(o["nombre"]) or o["asin"].lower()
+    carpeta = FABRICA / "reales" / nombre
+    shutil.rmtree(carpeta, ignore_errors=True)
+    (carpeta / "fotos").mkdir(parents=True)
+    n = 0
+    for url in (ficha.get("fotos") or [o["img"]])[:6]:
+        try:
+            foto = bajar(re.sub(r"\._[^./]*_\.", "._SL1500_.", url))
+        except Exception:
+            continue
+        n += 1
+        (carpeta / "fotos" / f"a{n:02d}.jpg").write_bytes(foto)
+    if not n:
+        raise RuntimeError("sin fotos")
+    foto = lambda k: k % n + 1
+    propia = web.get(o["asin"], {})
+    puntos = ficha.get("puntos") or [x for x in re.split(r"(?<=\.)\s+", propia.get("descripcion", "")) if x]
+    frases = guion_con_ia(o["nombre"], puntos, sitio) or guion_por_reglas(puntos)
+    if not raf and propia.get("modelos") and not any(f["texto"].startswith("Ojo") for f in frases):
+        frases = frases[:3] + [{"texto": f"Ojo: vale para {limpiar(propia['modelos'])}.", "rotulo": "OJO: TU MODELO"}]
+    gancho, rotulo_gancho = cfg["ganchos"][i % len(cfg["ganchos"])]
+    movs = ["acerca", "izq", "der", "acerca", "sube", "aleja"]
+    primero = plano(carpeta, 1, "acerca", rotulo={"txt": rotulo_gancho, "estilo": "beneficio", "fijo": True})
+    lineas = [{"id": "gancho", "voz": "narra", "pausa": 0.15, "texto": gancho,
+               "planos": [primero]},
+              {"id": "que", "voz": "narra", "texto": f"Mira: {o['nombre']}.", "planos": [plano(carpeta, foto(1), "izq", efecto="destello", sonido="golpe")]}]
+    for j, f in enumerate(frases):
+        ojo = f["texto"].startswith("Ojo")
+        uno = plano(carpeta, foto(j + 2), movs[j % 6])
+        if f["rotulo"]:
+            uno["rotulo"] = {"txt": f["rotulo"][:1].upper() + f["rotulo"][1:], "estilo": "etiqueta" if ojo else "beneficio"}
+            if ojo:
+                uno["rotulo"]["color"] = cfg["color"]
+        lineas.append({"id": f"l{j}", "voz": "narra", "texto": f["texto"],
+                       "planos": [uno] + segundo_plano(f["texto"], carpeta, foto(j + 3), movs[(j + 3) % 6])})
+    precio = precio_texto(o["ahora"])
+    lineas.append({"id": "precio", "voz": "narra", "texto": "Hoy cuesta {%s|%s}… en Amazon." % (precio, precio_dicho(o["ahora"])),
+                   "planos": [plano(carpeta, 1, "aleja", rotulo={"txt": precio, "estilo": "precio", "y": 0.22}, sonido="caja_registradora")]})
+    cierre = ("Tienes el enlace en la descripción, y más recetas en {recetasdeairfryer.com|recetas de airfryer punto com}. Y en nuestro Telegram."
+              if raf else "Tienes el enlace en {chollesla.es|chollesla punto es}. Y más chollos en nuestro canal de Telegram.")
+    lineas.append({"id": "cierre", "voz": "narra", "texto": cierre, "planos": [plano(carpeta, foto(1), "aleja", modo="cierre")]})
+
+    ficha_web = f"{cfg['url']}/chollo/{propia['slug']}" if propia.get("slug") else (
+        f"{cfg['url']}/producto/{o['asin'].lower()}/" if raf else cfg["url"] + "/")
+    resumen = f"{o['nombre']}, rebajado hoy un {o['pct']} %." if o["pct"] else o["nombre"]
+    fecha = f"{hoy[8:10]}/{hoy[5:7]}/{hoy[:4]}"
+    g = {"titulo": f"{o['nombre']} | {precio}", "estilo": "viral", "marca": cfg["marca"], "fecha": hoy,
+         "producto": {"asin": o["asin"], "nombre": o["nombre"], "corto": o["nombre"], "precio": precio, "fecha_precio": fecha,
+                      "ficha_web": ficha_web, "campana": cfg["campana"] + nombre,
+                      "etiqueta_extra": "#Airfryer" if raf else "#Model3", "frase": resumen},
+         "resumen": resumen, "fotos_origen": f"Fotos de la ficha de Amazon.es {o['asin']} (autorizado por Vic el 05/12/2026).",
+         "datos": [{"dato": f"Precio {precio} en Amazon.es", "fuentes": [f"https://www.amazon.es/dp/{o['asin']} ({fecha})"]}],
+         "voces": {"narra": {"gemini": cfg["voces"][i % len(cfg["voces"])], "ritmo": 1.0, "rate": "+12%",
+                             "edge": cfg["edge"][i % len(cfg["edge"])],
+                             "estilo": cfg["locutor"] + ": con energía y curiosidad; vocaliza bien cifras, precios y direcciones web. Nada de teletienda."}},
+         "musica": [{"estilo": ["electronica", "alegre", "aventura", "intriga", "comica"][i % 5]},
+                    {"linea": "precio", "desde": "Hoy", "estilo": "epica"}],
+         "cola": 0.6, "lineas": lineas}
+    (carpeta / "guion.json").write_text(json.dumps(g, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    final = ("raf-" if raf else "real-") + nombre
+    for ext in ("mp4", "txt"):
+        (FABRICA / "PUBLICAR" / f"{final}.{ext}").unlink() if (FABRICA / "PUBLICAR" / f"{final}.{ext}").exists() else None
+    video = FABRICA / "PUBLICAR" / f"{final}.mp4"
+    for voz in ("auto", "edge"):  # si el montador rechaza la voz de Gemini, se repite con la de Edge
+        subprocess.run([sys.executable, str(FABRICA / "reales" / "montar.py"), "video", nombre],
+                       env=dict(os.environ, VOZ_PROVEEDOR=voz))
+        if video.exists():
+            break
+    if not video.exists():
+        raise RuntimeError("el montador no ha dado un vídeo publicable")
+    shutil.move(str(video), str(destino))
+    texto = (FABRICA / "PUBLICAR" / f"{final}.txt").read_text(encoding="utf-8")
+
+    from publicar_reels import seccion
+    out = {red: seccion(texto, red) for red in ("facebook", "instagram", "tiktok")}
+    botones = [[x.strip() for x in l[len("BOTON:"):].split("|", 1)] for l in texto.splitlines() if l.startswith("BOTON:")]
+    enlace = f"{ficha_web}?utm_source=telegram&utm_medium=social&utm_campaign={cfg['campana']}{nombre}"
+    out["telegram"] = {"texto": seccion(texto, "telegram") or f"🔥 {o['nombre']} a {precio} (precio del {fecha[:5]}).\n"
+                       "En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.",
+                       "botones": botones or [["🛒 Ver en Amazon", f"https://www.amazon.es/dp/{o['asin']}?tag={cfg['tag_telegram']}"],
+                                              ["🔥 Ficha y más chollos", enlace]]}
+    return out
+
+
+def subir_youtube(cfg, o, hoy, video, desde, red):
+    """Short programado a la misma hora. Solo si el canal está autorizado (secretos en ~/.chollesla)."""
+    if not (Path.home() / ".chollesla" / "youtube_token.json").exists() or not (AQUI / "youtube_api.py").exists():
+        return
+    local = datetime.strptime(desde, "%Y-%m-%d %H:%M")
+    try:
+        from zoneinfo import ZoneInfo
+        cuando = local.replace(tzinfo=ZoneInfo("Europe/Madrid")).isoformat()
+    except ImportError:
+        cuando = local.astimezone().isoformat()
+    desc = video.with_suffix(".txt")
+    desc.write_text(red["tiktok"] + f"\nhttps://www.amazon.es/dp/{o['asin']}?tag={cfg['tag_telegram']}\n",
+                    encoding="utf-8")
+    titulo = f"{o['nombre']} a {euros(o['ahora'])} solo hoy {hoy[8:10]}/{hoy[5:7]} #Shorts"[:99]
+    r = subprocess.run([sys.executable, str(AQUI / "youtube_api.py"), "subir", str(video), "--titulo", titulo,
+                        "--descripcion", str(desc), "--publicar-en", cuando, "--promocion", "--ia"])
+    if r.returncode:
+        print("youtube: no se ha podido subir", video.name)
+
+
+def leer_cola():
+    ruta = AQUI / "reels" / "cola.json"
+    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
+
+
+def toca(sitio):
+    """True si son las 9:20 o más, hoy aún no se han generado y los precios de hoy ya están."""
+    ahora = ahora_madrid()
+    hoy = ahora.strftime("%Y-%m-%d")
+    if hoy < "2026-12-13" or (ahora.hour, ahora.minute) < (9, 20) or ahora.hour >= PRIMERA_HORA + CUANTOS:
+        return False
+    if any(e["id"].startswith(f"dia-{hoy}") for e in leer_cola()):
+        return False
+    if not fichas_de_hoy(hoy) and (ahora.hour, ahora.minute) < (9, 50):  # espera las fotos y características
+        return False
+    return bool(ofertas(sitio, hoy))
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--sitio", required=True, choices=SITIOS)
+    p.add_argument("--toca", action="store_true")
+    p.add_argument("--medios", help="carpeta donde dejar los vídeos; añade las entradas a la cola")
+    p.add_argument("--prueba", help="carpeta para generar un solo vídeo sin tocar la cola")
+    a = p.parse_args()
+    cfg = SITIOS[a.sitio]
+    if a.toca:
+        si = toca(a.sitio)
+        print("si" if si else "no")
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write(f"toca={'si' if si else 'no'}\n")
+        return
+    ahora = ahora_madrid()
+    hoy = ahora.strftime("%Y-%m-%d")
+    lista = ofertas(a.sitio, hoy)
+    if not lista:
+        raise SystemExit("No hay ofertas con fecha de hoy")
+    carpeta = Path(a.prueba or a.medios)
+    carpeta.mkdir(parents=True, exist_ok=True)
+    fichas, web = fichas_de_hoy(hoy), web_tesla() if a.sitio == "tesla" else {}
+    clave = os.environ.get("GEMINI_API_KEY", "").strip()
+    if clave:  # el motor de voz lee la clave de este archivo
+        ruta = Path.home() / ".fabrica" / "gemini.txt"
+        if not ruta.exists():
+            ruta.parent.mkdir(exist_ok=True)
+            ruta.write_text(clave, encoding="utf-8")
+    cupo = 1 if a.prueba else CUANTOS
+    nuevas = []
+    for o in lista[:CUANTOS + 4]:  # de reserva, por si algún producto falla
+        if len(nuevas) == cupo:
+            break
+        i = len(nuevas)
+        id_ = f"dia-{hoy}-{i + 1}-{o['asin']}"
+        video = carpeta / f"{id_}.mp4"
+        try:
+            red = montar_video(a.sitio, o, i, hoy, fichas.get(o["asin"], {}), web, video)
+        except Exception as e:  # un producto que falle no deja el día sin los demás
+            print(f"ERROR con {o['asin']}: {type(e).__name__}: {e}")
+            continue
+        url = f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', '')}/medios/{video.name}"
+        hora = max(PRIMERA_HORA, ahora.hour + 1 if ahora.hour >= PRIMERA_HORA else PRIMERA_HORA) + i
+        nuevas.append(dict({"id": id_, "desde": f"{hoy} {hora:02d}:00", "video": url}, **red))
+        if a.medios:
+            subir_youtube(cfg, o, hoy, video, nuevas[-1]["desde"], red)
+        print("hecho:", video.name, nuevas[-1]["desde"], o["nombre"], f"-{o['pct']} %")
+    if not nuevas:
+        raise SystemExit("No se ha podido generar ningún vídeo")
+    if a.medios:
+        (AQUI / "reels").mkdir(exist_ok=True)
+        (AQUI / "reels" / "cola.json").write_text(json.dumps(leer_cola() + nuevas, ensure_ascii=False, indent=2) + "\n",
+                                                  encoding="utf-8")
+
+
+if __name__ == "__main__":
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    main()

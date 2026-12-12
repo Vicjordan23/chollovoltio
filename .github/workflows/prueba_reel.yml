@@ -1,0 +1,45 @@
+name: Probar reel
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [prueba_reel.txt]   # genera un video de prueba en la rama "prueba"; no publica nada
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CREATORS_API_CREDENTIAL_ID: ${{ secrets.CREATORS_API_CREDENTIAL_ID }}
+      CREATORS_API_CREDENTIAL_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
+      AMAZON_TAG: ${{ vars.AMAZON_TAG || secrets.AMAZON_TAG }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-montserrat
+          pip install --quiet pillow numpy edge-tts imageio-ffmpeg
+          python3 -m unittest
+      - name: Generar un video
+        run: |
+          mkdir -p "$RUNNER_TEMP/prueba"
+          python3 reels.py --cuentas 2>&1 | tee "$RUNNER_TEMP/prueba/cuentas.txt" || true
+          python3 reels.py --prueba "$RUNNER_TEMP/prueba" 2>&1 | tee "$RUNNER_TEMP/prueba/registro.txt"
+      - name: Dejarlo en la rama prueba
+        if: always()
+        run: |
+          URL="$(git remote get-url origin)"
+          AUTH="$(git config --get http.https://github.com/.extraheader)"
+          cd "$RUNNER_TEMP/prueba"
+          git init -q -b prueba
+          git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Prueba de reel"
+          git -c http.https://github.com/.extraheader="$AUTH" push -qf "$URL" prueba

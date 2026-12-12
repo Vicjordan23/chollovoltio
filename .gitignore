@@ -1,2 +1,5 @@
 __pycache__/
 .env
+fabrica/reales/*/
+!fabrica/reales/marca/
+fabrica/PUBLICAR/

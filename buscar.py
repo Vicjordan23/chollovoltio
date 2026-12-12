@@ -19,7 +19,7 @@ AQUI = Path(__file__).resolve().parent
 MARKET = "www.amazon.es"
 TOKEN_URLS = ["https://api.amazon.co.uk/auth/o2/token", "https://api.amazon.com/auth/o2/token"]
 API = "https://creatorsapi.amazon/catalog/v1/searchItems"
-RECURSOS = ["itemInfo.title", "images.primary.large", "offersV2.listings.price", "offersV2.listings.availability"]
+RECURSOS = ["itemInfo.title", "itemInfo.features", "images.primary.large", "images.variants.large", "offersV2.listings.price", "offersV2.listings.availability"]
 
 # modelo: (lo que tiene que decir el titulo, nombre para buscar)
 MODELOS = {
@@ -78,6 +78,18 @@ def oferta_de(item):
     return None
 
 
+def puntos_de(item, maximo=4):
+    """Las ventajas que anuncia el vendedor, sin adornos."""
+    textos = ((item.get("itemInfo") or {}).get("features") or {}).get("displayValues") or []
+    limpios = [re.sub(r"\s+", " ", str(t)).strip(" -•·✅✔★🚗🔥⭐") for t in textos]
+    return [t[:300] for t in limpios if len(t) >= 8][:maximo]
+
+
+def fotos_de(item, primera):
+    otras = [((v.get("large") or {}).get("url", "")) for v in (item.get("images") or {}).get("variants") or []]
+    return [primera] + [u for u in otras if u and u != primera][:5]
+
+
 def producto_de(item, grupo, general, hoy):
     titulo = ((item.get("itemInfo") or {}).get("title") or {}).get("displayValue", "")
     foto = (((item.get("images") or {}).get("primary") or {}).get("large") or {}).get("url", "")
@@ -86,7 +98,7 @@ def producto_de(item, grupo, general, hoy):
     if not re.fullmatch(r"[A-Z0-9]{10}", asin) or not foto or not oferta or not vale(grupo, titulo):
         return None
     return {"asin": asin, "titulo": titulo, "grupo": grupo, "general": general,
-            "p": oferta[0], "antes": oferta[1], "foto": foto, "f": hoy}
+            "p": oferta[0], "antes": oferta[1], "foto": foto, "f": hoy, "fotos": fotos_de(item, foto), "puntos": puntos_de(item)}
 
 
 def hoy_madrid():

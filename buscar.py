@@ -27,7 +27,7 @@ MODELOS = {
     "BYD Dolphin Surf": (r"dolphin\s*surf", "byd dolphin surf"),
     "BYD Atto 2": (r"\batto\s?2\b", "byd atto 2"),
     "Leapmotor B10": (r"leapmotor.*\bb10\b|\bb10\b.*leapmotor", "leapmotor b10"),
-    "BYD Seal": (r"\bbyd\b.*\bseal\b(?!\s*(u\b|06))", "byd seal"),
+    "BYD Seal": (r"\bbyd\b.*\bseal\b(?!\s*(u\b|0?6\b))", "byd seal"),
     "Renault 5 E-Tech": (r"renault\s*(5|r5)\b.*(e-?tech|el[eé]ctric|202[4-7])", "renault 5 e-tech"),
 }
 CONSULTAS_MODELO = ["alfombrillas", "alfombrilla maletero", "accesorios"]

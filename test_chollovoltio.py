@@ -20,6 +20,7 @@ class Filtros(unittest.TestCase):
     def test_no_mezcla_modelos_parecidos(self):
         self.assertFalse(buscar.modelo_vale("BYD Dolphin Surf", "Alfombrillas para BYD Dolphin 2023"))
         self.assertFalse(buscar.modelo_vale("BYD Seal", "Alfombrillas BYD Seal U 2025"))
+        self.assertFalse(buscar.modelo_vale("BYD Seal", "Alfombra Maletero BYD Seal 6 DM-i 2025"))
         self.assertFalse(buscar.modelo_vale("BYD Atto 2", "Alfombrillas BYD Atto 2 DM-i 2025"))
         self.assertTrue(buscar.modelo_vale("BYD Atto 2", "Alfombrilla BYD Atto 2 (EV)/Atto 2 DM-i"))
         self.assertFalse(buscar.modelo_vale("Renault 5 E-Tech", "Alfombrillas Renault 5 GT Turbo 1985"))

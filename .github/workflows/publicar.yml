@@ -23,7 +23,7 @@ jobs:
       - name: Publicar
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          AMAZON_TAG: ${{ vars.AMAZON_TAG }}
+          AMAZON_TAG: ${{ vars.AMAZON_TAG || secrets.AMAZON_TAG }}
         run: python3 publicar.py ${{ inputs.prueba && '--prueba' || '' }}
       - name: Guardar historial
         run: |

@@ -23,7 +23,7 @@ jobs:
         env:
           CREATORS_API_CREDENTIAL_ID: ${{ secrets.CREATORS_API_CREDENTIAL_ID }}
           CREATORS_API_CREDENTIAL_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
-          AMAZON_TAG: ${{ vars.AMAZON_TAG }}
+          AMAZON_TAG: ${{ vars.AMAZON_TAG || secrets.AMAZON_TAG }}
         run: python3 buscar.py
       - name: Guardar
         run: |

@@ -184,7 +184,14 @@ def pedir_gemini(texto, voz, estilo):
               "response_format": {"type": "audio"},
               "generation_config": {"speech_config": [{"voice": voz}]}}
     datos, ultimo = None, None
-    for k, clave in enumerate(claves):  # varias claves gratuitas, una por línea: pasa a la siguiente si una se agota
+    # varias claves gratuitas: pasa a la siguiente si una se agota. 14/12: el 429 suele ser el límite por minuto,
+    # así que cada clave se reintenta una vez tras esperar un minuto
+    for k, clave in [(k, c) for k, c in enumerate(claves) for _ in range(2)]:
+        if datos is not None:
+            break
+        if ultimo is not None and "(429)" in str(ultimo):
+            import time
+            time.sleep(65)
         pet = urllib.request.Request(URL, json.dumps(cuerpo).encode("utf-8"), {
             "Content-Type": "application/json", "x-goog-api-key": clave})
         try:

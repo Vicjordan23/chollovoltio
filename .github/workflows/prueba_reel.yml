@@ -22,6 +22,7 @@ jobs:
       AMAZON_TAG: ${{ vars.AMAZON_TAG || secrets.AMAZON_TAG }}
       FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - run: |

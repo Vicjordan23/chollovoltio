@@ -165,15 +165,24 @@ def estimar(m, texto):
     return sale
 
 
+def claves_gemini():
+    """Claves de Gemini: la variable GEMINI_API_KEY (secreto de GitHub; varias separadas por comas o saltos de línea)
+    o, en el PC, el archivo CLAVE (una por línea)."""
+    texto = os.environ.get("GEMINI_API_KEY", "")
+    if not texto.strip() and CLAVE.exists():
+        texto = CLAVE.read_text(encoding="utf-8-sig")
+    return [c.strip() for c in texto.replace(",", "\n").splitlines() if c.strip()]
+
+
 def pedir_gemini(texto, voz, estilo):
-    if not CLAVE.exists():
-        raise ErrorVoz("falta la clave de Gemini en %s" % CLAVE)
+    claves = claves_gemini()
+    if not claves:
+        raise ErrorVoz("falta la clave de Gemini (GEMINI_API_KEY o %s)" % CLAVE)
     cuerpo = {"model": MODELO,
               "input": [{"type": "user_input", "content": [{"type": "text", "text": texto, "annotations": [
                   {"type": "speech_metadata", "style": ACENTO + estilo}]}]}],
               "response_format": {"type": "audio"},
               "generation_config": {"speech_config": [{"voice": voz}]}}
-    claves = [l.strip() for l in CLAVE.read_text(encoding="utf-8-sig").splitlines() if l.strip()]
     datos, ultimo = None, None
     for k, clave in enumerate(claves):  # varias claves gratuitas, una por línea: pasa a la siguiente si una se agota
         pet = urllib.request.Request(URL, json.dumps(cuerpo).encode("utf-8"), {

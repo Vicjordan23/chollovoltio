@@ -114,8 +114,15 @@ def montar(p, i, hoy, destino):
     final = "voltio-" + nombre
     video = FABRICA / "PUBLICAR" / f"{final}.mp4"
     video.unlink() if video.exists() else None
-    subprocess.run([sys.executable, str(FABRICA / "reales" / "montar.py"), "video", nombre],
-                   env=dict(os.environ, VOZ_PROVEEDOR="edge"))
+    # 14/12: voz de Gemini si hay clave (secreto GEMINI_API_KEY); si Gemini falla o el video no pasa la revision,
+    # se repite con la voz de Edge de antes para no quedarse sin video
+    voces = ["auto", "edge"] if os.environ.get("GEMINI_API_KEY", "").strip() else ["edge"]
+    for voz in voces:
+        subprocess.run([sys.executable, str(FABRICA / "reales" / "montar.py"), "video", nombre],
+                       env=dict(os.environ, VOZ_PROVEEDOR=voz))
+        if video.exists():
+            break
+        print(f"  sin video publicable con la voz {voz}")
     if not video.exists():
         raise RuntimeError("el montador no ha dado un video publicable")
     shutil.move(str(video), str(destino))

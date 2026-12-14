@@ -76,6 +76,47 @@ def mensaje(p, tag):
     return "\n".join(lineas), f"https://www.amazon.es/dp/{p['asin']}?tag={tag}"
 
 
+def descargar(url):
+    """Foto de Amazon descargada aquí (14/12: Telegram a veces no puede bajarla él y respondía
+    «failed to get HTTP URL content», y el canal se quedaba atascado en el mismo producto)."""
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
+
+
+def multipart(campos, archivo):
+    limite = "----voltio%d" % int(time.time() * 1000)
+    partes = []
+    for k, v in campos.items():
+        partes.append(f'--{limite}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode("utf-8"))
+    partes.append(f'--{limite}\r\nContent-Disposition: form-data; name="photo"; filename="foto.jpg"\r\n'
+                  f'Content-Type: image/jpeg\r\n\r\n'.encode("utf-8") + archivo + b"\r\n")
+    partes.append(f"--{limite}--\r\n".encode("utf-8"))
+    return b"".join(partes), f"multipart/form-data; boundary={limite}"
+
+
+def enviar(token, chat, p, texto, boton):
+    """Sube la foto (la primera que se pueda descargar); si ninguna, prueba con la URL y, al final, solo texto."""
+    api = f"https://api.telegram.org/bot{token}/"
+    campos = {"chat_id": chat, "caption": texto, "parse_mode": "HTML", "reply_markup": json.dumps(boton)}
+    for foto in [p["foto"]] + [f for f in p.get("fotos", []) if f != p["foto"]]:
+        try:
+            datos = descargar(foto)
+        except OSError as e:
+            print("No se pudo bajar la foto", foto, type(e).__name__)
+            continue
+        cuerpo, tipo = multipart(campos, datos)
+        req = urllib.request.Request(api + "sendPhoto", data=cuerpo, method="POST", headers={"Content-Type": tipo})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode())
+    try:
+        return post_json(api + "sendPhoto", dict(campos, photo=p["foto"], reply_markup=boton), {})
+    except urllib.error.HTTPError as e:
+        print("Telegram no pudo con la foto:", e.read().decode("utf-8", "replace")[:200], "-> se manda sin foto")
+    return post_json(api + "sendMessage", {"chat_id": chat, "text": texto, "parse_mode": "HTML", "reply_markup": boton,
+                                           "link_preview_options": {"is_disabled": True}}, {})
+
+
 def main():
     try:
         sys.stdout.reconfigure(encoding="utf-8")
@@ -106,11 +147,10 @@ def main():
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     if not token:
         sys.exit("Falta TELEGRAM_BOT_TOKEN")
-    cuerpo = {"chat_id": os.environ.get("TELEGRAM_CHAT") or "@CholloVoltio", "photo": p["foto"],
-              "caption": texto, "parse_mode": "HTML",
-              "reply_markup": {"inline_keyboard": [[{"text": "🛒 Ver en Amazon", "url": url}]]}}
+    chat = os.environ.get("TELEGRAM_CHAT") or "@CholloVoltio"
+    boton = {"inline_keyboard": [[{"text": "🛒 Ver en Amazon", "url": url}]]}
     try:
-        post_json(f"https://api.telegram.org/bot{token}/sendPhoto", cuerpo, {})
+        enviar(token, chat, p, texto, boton)
     except urllib.error.HTTPError as e:  # el mensaje de Telegram no lleva el token
         sys.exit(f"Telegram no publicó (HTTP {e.code}): {e.read().decode('utf-8', 'replace')[:300]}")
     historial.append({"asin": p["asin"], "grupo": p["grupo"], "f": hoy, "t": int(time.time())})

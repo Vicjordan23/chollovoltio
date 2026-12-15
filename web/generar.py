@@ -52,6 +52,16 @@ TEMAS = {  # grupo del catálogo -> (nombre en la web, frase para el título)
     "Parasol": ("Parasoles", "parasoles de parabrisas"),
     "Maletero": ("Organizadores de maletero", "organizadores de maletero"),
     "Emergencia": ("Balizas V16", "balizas V16 conectadas"),
+    "Nevera": ("Neveras para coche", "neveras portátiles para el coche"),
+    "Funda asiento": ("Fundas de asiento", "fundas de asiento universales"),
+    "Mascotas": ("Para viajar con perro", "fundas y protectores para viajar con perro"),
+    "Organizador asiento": ("Organizadores de asiento", "organizadores para el respaldo del asiento"),
+    "Accesorios de carga": ("Accesorios de carga", "bolsas, soportes y adaptadores para el cable de carga"),
+    "Arrancador": ("Arrancadores de batería", "arrancadores de batería portátiles"),
+    "Limpieza": ("Limpieza del coche", "productos de limpieza para el coche"),
+    "Invierno": ("Antihielo e invierno", "fundas antihielo y accesorios de invierno"),
+    "Martillo": ("Martillos de emergencia", "martillos rompecristales y cortacinturones"),
+    "Luces interior": ("Luces de interior", "luces LED de interior para el coche"),
 }
 VISTA = False
 

@@ -43,6 +43,17 @@ GENERALES = {
     "Parasol": (r"parasol", "parasol parabrisas coche plegable"),
     "Maletero": (r"organizador.{0,30}maletero", "organizador maletero coche"),
     "Emergencia": (r"baliza v16|luz v16", "baliza v16 conectada dgt"),
+    # 15/12/2026: más temas para tener más artículos en la web (decisión de vic)
+    "Nevera": (r"nevera|frigor[ií]fico|refrigerador", "nevera portatil coche 12v"),
+    "Funda asiento": (r"funda.{0,30}asiento|cubre ?asiento", "fundas asientos coche universales"),
+    "Mascotas": (r"(perro|mascota).{0,60}(coche|asiento|maletero)|(coche|asiento|maletero).{0,60}(perro|mascota)", "funda asiento coche perro"),
+    "Organizador asiento": (r"organizador.{0,40}(asiento|respaldo)", "organizador asiento trasero coche"),
+    "Accesorios de carga": (r"(bolsa|organizador|soporte|colgador).{0,40}cable.{0,40}(carga|tipo ?2|el[eé]ctric)|adaptador.{0,40}(tipo ?2|schuko|cee)", "bolsa cable carga coche electrico"),
+    "Arrancador": (r"arrancador", "arrancador bateria coche portatil"),
+    "Limpieza": (r"limpieza|microfibra|cera\b|champ[uú]|ambientador", "kit limpieza coche interior"),
+    "Invierno": (r"anti.?hielo|antiescarcha|funda.{0,30}parabrisas|cubre ?parabrisas|rasqueta", "funda parabrisas antihielo coche"),
+    "Martillo": (r"martillo|rompe ?cristales|corta ?cinturones", "martillo emergencia coche"),
+    "Luces interior": (r"(luz|luces|led).{0,40}(interior|ambiente|ambiental)", "luces led interior coche"),
 }
 EXCLUIR = re.compile(r"juguete|miniatura|1[:/]\d{2}\b|lego|peluche|camiseta|llavero para ni|volante a la derecha|\bRHD\b", re.I)
 

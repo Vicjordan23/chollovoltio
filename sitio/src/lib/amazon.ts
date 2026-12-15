@@ -3,7 +3,10 @@
  * Es un enlace directo a amazon.es (sin ocultar), como exige el acuerdo de afiliados. Añadir a la cesta desde aquí
  * guarda la atribución de esos productos aunque la compra se haga días después.
  */
-export const TAG_AMAZON = "teslaweb-21"; // 09/12/2026: un ID de seguimiento por red; la web usa teslaweb-21
+import { AFILIADO } from "@/core";
+
+/** 15/12/2026: sale del único punto de configuración (core/afiliado.ts). Antes estaba fija la etiqueta de Chollesla. */
+export const TAG_AMAZON = AFILIADO.amazonTag;
 
 export function urlCestaAmazon(asins: string[]): string {
   const p = new URLSearchParams({ AssociateTag: TAG_AMAZON });

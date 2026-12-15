@@ -6,7 +6,7 @@ Uso:
   python3 web/generar.py --vista    -> enlaces con index.html, para verla abriendo los archivos
 
 Variables de entorno (en Cloudflare Pages > Settings > Variables; ninguna es secreta):
-  SITIO              dominio con https y sin barra final (por defecto https://chollovoltio.pages.dev)
+  SITIO              dominio con https y sin barra final (por defecto https://chollovoltio.es)
   AMAZON_TAG         etiqueta de afiliado (por defecto chollovoltio-21)
   TITULAR_NOMBRE, TITULAR_NIF, TITULAR_DIRECCION, TITULAR_EMAIL   datos del aviso legal
   CF_PAGES_BRANCH    lo pone Cloudflare; si no es main, la web sale con noindex (previews)
@@ -26,7 +26,7 @@ RAIZ = AQUI.parent
 SALIDA = AQUI / "dist"
 
 NOMBRE = "Chollo Voltio"
-SITIO = os.environ.get("SITIO", "https://chollovoltio.pages.dev").strip().rstrip("/")
+SITIO = os.environ.get("SITIO", "https://chollovoltio.es").strip().rstrip("/")
 TAG = os.environ.get("AMAZON_TAG", "").strip() or "chollovoltio-21"
 RAMA = os.environ.get("CF_PAGES_BRANCH", "main")
 INDEXAR = RAMA in ("main", "")

@@ -3,3 +3,4 @@ __pycache__/
 fabrica/reales/*/
 !fabrica/reales/marca/
 fabrica/PUBLICAR/
+web/dist/

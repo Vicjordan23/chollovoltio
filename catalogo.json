@@ -7,7 +7,7 @@
   "p": 17999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41v9Owv0-9L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41v9Owv0-9L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41q2YLH4EiL._SL500_.jpg",
@@ -31,7 +31,7 @@
   "p": 6495,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51cJ5yd6drL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51cJ5yd6drL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/61pa+J7yHsL._SL500_.jpg",
@@ -55,7 +55,7 @@
   "p": 4799,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51bt396mQsL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51bt396mQsL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41SWHnfH7oL._SL500_.jpg",
@@ -79,7 +79,7 @@
   "p": 8995,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41JHvzbH8JL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41JHvzbH8JL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51KoPYnq6uL._SL500_.jpg",
@@ -103,7 +103,7 @@
   "p": 16999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41sJwsvm7WL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41sJwsvm7WL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/413agbkqz0L._SL500_.jpg",
@@ -120,30 +120,6 @@
   ]
  },
  {
-  "asin": "B0GHRH4PCZ",
-  "titulo": "3W Alfombrilla para Maletero para Kia EV3 2024-2026, Alfombrilla Protectora | ThorexTM Alfombrilla Antideslizante para Perros, Color Negro",
-  "grupo": "Kia EV3",
-  "general": false,
-  "p": 9999,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41y8964hTsL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41y8964hTsL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41VkrSq8AfL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51bsAvCAS7L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51SvaM12hkL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/517FLmO8xEL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51Ekn8+0BSL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Alfombrilla de maletero de coche de ajuste perfecto para KIA EV3 2024 2025 2026: Diseño perfecto para una máxima cobertura y protección con material Thorex (elastómero termoplástico), alfombrillas maletero coche compatible con Kia EV3 2024-2026",
-   "Durabilidad e inocuidad: Esta alfombra de maletero para KIA EV3 está fabricada con material Thorex de alta resistencia. Es cómoda, ecológica, no tóxica, inodora y gruesa. Garantiza la máxima protección y durabilidad de tu vehículo",
-   "Apta para todo tipo de clima: Nuestra Alfombra de maletero está diseñada para todo tipo de clima, protegiendo tu coche contra la lluvia, el aguanieve, los zapatos sucios, la sal, la nieve, el barro, etc. Son antideslizantes, por lo que podrás conducir en cualquier momento, incluso en condiciones cli",
-   "Fácil de limpiar: Nuestra alfombra es fácil de limpiar. No importa si hay polvo, barro o hielo: solo toma unos minutos lavarla con una manguera o una toalla húmeda, y mantendrá el maletero de tu coche siempre como nuevo"
-  ]
- },
- {
   "asin": "B0FQTS337Y",
   "titulo": "MOTOS Alfombrillas Coche de Goma para Kia EV3 Desde 2024 | 4 Piezas, Forma a Medida, Piezas extraíbles y fáciles de Limpiar, protección de la moqueta Frente a la Suciedad",
   "grupo": "Kia EV3",
@@ -151,7 +127,7 @@
   "p": 4999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/5168JyFggIL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/5168JyFggIL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51WdypFeU7L._SL500_.jpg",
@@ -168,6 +144,30 @@
   ]
  },
  {
+  "asin": "B0GHRH4PCZ",
+  "titulo": "3W Alfombrilla para Maletero para Kia EV3 2024-2026, Alfombrilla Protectora | ThorexTM Alfombrilla Antideslizante para Perros, Color Negro",
+  "grupo": "Kia EV3",
+  "general": false,
+  "p": 9999,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41y8964hTsL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41y8964hTsL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41VkrSq8AfL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51bsAvCAS7L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51SvaM12hkL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/517FLmO8xEL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51Ekn8+0BSL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Alfombrilla de maletero de coche de ajuste perfecto para KIA EV3 2024 2025 2026: Diseño perfecto para una máxima cobertura y protección con material Thorex (elastómero termoplástico), alfombrillas maletero coche compatible con Kia EV3 2024-2026",
+   "Durabilidad e inocuidad: Esta alfombra de maletero para KIA EV3 está fabricada con material Thorex de alta resistencia. Es cómoda, ecológica, no tóxica, inodora y gruesa. Garantiza la máxima protección y durabilidad de tu vehículo",
+   "Apta para todo tipo de clima: Nuestra Alfombra de maletero está diseñada para todo tipo de clima, protegiendo tu coche contra la lluvia, el aguanieve, los zapatos sucios, la sal, la nieve, el barro, etc. Son antideslizantes, por lo que podrás conducir en cualquier momento, incluso en condiciones cli",
+   "Fácil de limpiar: Nuestra alfombra es fácil de limpiar. No importa si hay polvo, barro o hielo: solo toma unos minutos lavarla con una manguera o una toalla húmeda, y mantendrá el maletero de tu coche siempre como nuevo"
+  ]
+ },
+ {
   "asin": "B0FQTWXB26",
   "titulo": "MOTOS Alfombrillas Coche y Maletero para Kia EV3 Desde 2024 | 5 Piezas, Forma a Medida, Piezas extraíbles por Separado, Limpieza Sencilla del habitáculo y de la Zona de Carga",
   "grupo": "Kia EV3",
@@ -175,7 +175,7 @@
   "p": 8299,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/31RZbGnlOnL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/31RZbGnlOnL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51D-mjDlMKL._SL500_.jpg",
@@ -192,6 +192,30 @@
   ]
  },
  {
+  "asin": "B0FQTNQ5GK",
+  "titulo": "MOTOS Alfombrillas Coche de TPE para Kia EV3 Desde 2024 | 3 Piezas, Forma a Medida, Piezas extraíbles y fáciles de Limpiar, protección de la moqueta Frente a la Suciedad",
+  "grupo": "Kia EV3",
+  "general": false,
+  "p": 5999,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41Xkk3qjrJL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41Xkk3qjrJL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41BC1KGQ-+L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41t4Kq8x2XL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51g+1ObtgTL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/5173rIR-ZOL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41puYseM0yL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Compatibilidad: Kia EV3 desde 2024; Versión: crossover",
+   "Gracias a la innovadora tecnología de escaneado 3D, nuestros especialistas escanean con precisión el interior de los coches para garantizar un ajuste perfecto de los accesorios de su vehículo.",
+   "Material resistente - Conserva su elasticidad y resistencia desde -50 grados C hasta +110 grados C. Las alfombras de coche también son resistentes a los productos químicos, a los rayos UV y a la abrasión.",
+   "Máxima protección: los bordes tridimensionales invertidos de 4 cm de altura del rascador de coche están reforzados para que no se deformen incluso después de años de uso."
+  ]
+ },
+ {
   "asin": "B0GKNG5RYT",
   "titulo": "FROGUM DryZone Alfombrilla de Goma cubeta Maletero para Kia EV3 Desde 2024 | Borde Alto | para Todo el año | Al tamaño",
   "grupo": "Kia EV3",
@@ -199,7 +223,7 @@
   "p": 4299,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41Ldb7x-duL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41Ldb7x-duL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41A2MLS-poL._SL500_.jpg",
@@ -223,7 +247,7 @@
   "p": 22999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/418a12kx2-L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/418a12kx2-L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41q2YLH4EiL._SL500_.jpg",
@@ -240,6 +264,26 @@
   ]
  },
  {
+  "asin": "B0FX5BVP98",
+  "titulo": "Mossa Alfombrilla Maletero Adecuada para Kia EV3 SUV (2024- ) G | Maletero Superior; con y sin subwoofer",
+  "grupo": "Kia EV3",
+  "general": false,
+  "p": 5260,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41ZamNfL3rL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41ZamNfL3rL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41Mh80BjdhL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Alfombrilla para maletero adecuada para: Kia EV3 SUV (11.2024-....) - maletero superior; con y sin subwoofer",
+   "Composición: adaptación perfecta con base en un escaneo láser del maletero. Elastómero termoplástico de alta calidad con propiedades de caucho. Producto antideslizante en toda su superficie. Diseno moderno con acabado mate.",
+   "Características: ajuste perfecto basado en medidas del maletero realizadas con láser. Termoplástico de alta calidad TPE con resistencia y elasticidad excepcionales. El producto posee propiedades antideslizantes en toda su superficie.",
+   "Diseño moderno con acabado mate. Funcionalidad: la alfombrilla es impermeable y, además, resistente a altas y bajas temperaturas, así como a los aceites y productos químicos. Los bordes altos retienen el agua y la suciedad dentro de la alfombrilla, protegiendo la tapicería del coche."
+  ]
+ },
+ {
   "asin": "B0G2Y737VP",
   "titulo": "GAFAT Compatible con Kia EV3 GT Line Earth 2025 2026 caja de almacenamiento de consola central, doble capa con estante superior, de goma blanda TPE, organizador multifuncional bajo la consola central",
   "grupo": "Kia EV3",
@@ -247,7 +291,7 @@
   "p": 3930,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41-SRAO7+zL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41-SRAO7+zL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41yCIB7Mm-L._SL500_.jpg",
@@ -271,7 +315,7 @@
   "p": 2430,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41LGO483wsL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41LGO483wsL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51WDaJkg8HL._SL500_.jpg",
@@ -288,30 +332,6 @@
   ]
  },
  {
-  "asin": "B0HBYJVT2V",
-  "titulo": "Soptrise Organizador Bajo Asiento para Kia EV2 EV3 EV4 EV5 EV6 EV9 | Material TPE Flexible: Construcción impermeable y duradera que soporta el uso diario sin deformarse ni desprender olores",
-  "grupo": "Kia EV3",
-  "general": false,
-  "p": 2199,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41rrCfeKmVL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41rrCfeKmVL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41OhQL4GQuL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/31F+KpjEymL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41zhezYcDsL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/21qkBPMglqL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/31cU3HnGj+L._SL500_.jpg"
-  ],
-  "puntos": [
-   "Ajuste Preciso a Medida:Para Kia EV2 EV3 EV4 EV5 EV6 EV9, asegurando una integración perfecta que no interfiere con los raíles del asiento ni con el espacio para los pies",
-   "Fabricación en TPE de Alta Calidad:Elaborado con elastómero termoplástico ecológico, inodoro, resistente al agua y a los arañazos. Su fondo estriado amortigua los impactos y evita el movimiento de los objetos mientras conduce",
-   "Espacio de Almacenaje Oculto:Convierte el espacio desaprovechado debajo del asiento en un compartimento discreto y práctico, ideal para guardar chalecos reflectantes, paraguas, herramientas, agua o pertenencias personales",
-   "Colocación Directa Sin Herramientas:No requiere tornillos, adhesivos ni modificaciones. Basta con deslizar la bandeja bajo el asiento delantero o trasero para que quede fijada de forma estable y lista para usarse al instante"
-  ]
- },
- {
   "asin": "B0F998CHDD",
   "titulo": "CDEFG Compatible con Kia EV3 2025 2026 consola central, caja de almacenamiento de doble piso debajo del reposabrazos central, organizador de consola central para coche, bandeja EV3 GT Line Accesorios",
   "grupo": "Kia EV3",
@@ -319,7 +339,7 @@
   "p": 3926,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41O82o5BNuL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41O82o5BNuL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41kRSvlKBPL._SL500_.jpg",
@@ -340,10 +360,10 @@
   "titulo": "[2 pzs] GAFAT Compatible con Kia EV3 GT Line 2025 2026 12,3\" Navigation + Cluster Protector de Pantalla, Nano Protector para AVN Display Touchscreen, Accesorios EV3, Antigolpes, 6H Antiarañazos",
   "grupo": "Kia EV3",
   "general": false,
-  "p": 5499,
-  "antes": null,
+  "p": 4992,
+  "antes": 5255,
   "foto": "https://m.media-amazon.com/images/I/41T2FzaASLL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41T2FzaASLL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/4113HIAbORL._SL500_.jpg",
@@ -360,6 +380,30 @@
   ]
  },
  {
+  "asin": "B0HBYJVT2V",
+  "titulo": "Soptrise Organizador Bajo Asiento para Kia EV2 EV3 EV4 EV5 EV6 EV9 | Material TPE Flexible: Construcción impermeable y duradera que soporta el uso diario sin deformarse ni desprender olores",
+  "grupo": "Kia EV3",
+  "general": false,
+  "p": 2199,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41rrCfeKmVL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41rrCfeKmVL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41OhQL4GQuL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/31F+KpjEymL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41zhezYcDsL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/21qkBPMglqL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/31cU3HnGj+L._SL500_.jpg"
+  ],
+  "puntos": [
+   "Ajuste Preciso a Medida:Para Kia EV2 EV3 EV4 EV5 EV6 EV9, asegurando una integración perfecta que no interfiere con los raíles del asiento ni con el espacio para los pies",
+   "Fabricación en TPE de Alta Calidad:Elaborado con elastómero termoplástico ecológico, inodoro, resistente al agua y a los arañazos. Su fondo estriado amortigua los impactos y evita el movimiento de los objetos mientras conduce",
+   "Espacio de Almacenaje Oculto:Convierte el espacio desaprovechado debajo del asiento en un compartimento discreto y práctico, ideal para guardar chalecos reflectantes, paraguas, herramientas, agua o pertenencias personales",
+   "Colocación Directa Sin Herramientas:No requiere tornillos, adhesivos ni modificaciones. Basta con deslizar la bandeja bajo el asiento delantero o trasero para que quede fijada de forma estable y lista para usarse al instante"
+  ]
+ },
+ {
   "asin": "B0DZNLJVDZ",
   "titulo": "[2 unidades] CDEFG compatible con Kia EV3 2025-2026 consola central organizador + reposabrazos caja de almacenamiento GT Line accesorios",
   "grupo": "Kia EV3",
@@ -367,7 +411,7 @@
   "p": 3798,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41ZQSSzhhuL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41ZQSSzhhuL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41Wno3d7FyL._SL500_.jpg",
@@ -391,7 +435,7 @@
   "p": 5999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/4109z+QJ24L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/4109z+QJ24L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41BC1KGQ-+L._SL500_.jpg",
@@ -415,7 +459,7 @@
   "p": 8999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41PnCUFtzJL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41PnCUFtzJL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51VamxHldsL._SL500_.jpg",
@@ -439,7 +483,7 @@
   "p": 5224,
   "antes": 5499,
   "foto": "https://m.media-amazon.com/images/I/51HuDm2JYwL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51HuDm2JYwL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41S43CqIMXL._SL500_.jpg",
@@ -456,6 +500,30 @@
   ]
  },
  {
+  "asin": "B0G1HDQKJW",
+  "titulo": "YBERLAOBAN Alfombrilla para Maletero de Coche para BYD Dolphin Surf 2025, Alfombrilla Protectora para Maletero, Protector de Maletero, Accesorio Interior,B",
+  "grupo": "BYD Dolphin Surf",
+  "general": false,
+  "p": 2500,
+  "antes": 2580,
+  "foto": "https://m.media-amazon.com/images/I/51SPvPoIMcL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/51SPvPoIMcL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51eXJi23dXL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/61LYnubzKxL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/61BKlrSxQIL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/611eLCxIhbL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/61grkprg1TL._SL500_.jpg"
+  ],
+  "puntos": [
+   "1. MODELOS COMPATIBLES: Alfombrillas protectoras para maletero para BYD Dolphin Surf 2025",
+   "2. Materiales de alta calidad: Fabricadas con cuero ecológico de alta calidad, resistente a la abrasión y a los arañazos, impermeables, antideslizantes, resistentes al polvo y a los arañazos, inodoras y protegen el maletero de su vehículo",
+   "3. Protección eficaz: La alfombrilla es apta para todo tipo de clima y evita que los objetos se muevan durante la conducción. Protege el suelo del maletero de arañazos y evita que el barro, la nieve, la arena, la grasa, el pelo de mascotas y otros elementos dañen permanentemente su coche",
+   "4. Fácil de limpiar: La alfombrilla protectora se coloca fácilmente en el maletero. Si se ensucia, se puede lavar fácilmente con una manguera"
+  ]
+ },
+ {
   "asin": "B0HHT6886L",
   "titulo": "Wielganizator Alfombrillas 3D TPE compatibles con BYD Dolphin Surf, NO77 | Compatible con: BYD Dolphin Surf (2025-)",
   "grupo": "BYD Dolphin Surf",
@@ -463,7 +531,7 @@
   "p": 6799,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41DFYn0fnSL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41DFYn0fnSL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/416X69OrHgL._SL500_.jpg",
@@ -480,6 +548,30 @@
   ]
  },
  {
+  "asin": "B0GKNLJWDC",
+  "titulo": "FROGUM ProLine 3D Tapis de Sol Voiture exclusifs en Caoutchouc pour BYD Dolphin Surf Desde 2025 | Les bords Les Plus hauts",
+  "grupo": "BYD Dolphin Surf",
+  "general": false,
+  "p": 8700,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41UezqEvlVL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41UezqEvlVL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/416dXZ+Ge0L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51s7Q3oRn0L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51xnrYZ325L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51CY57fEVgL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51K6AObl22L._SL500_.jpg"
+  ],
+  "puntos": [
+   "Alfombrillas 3D ProLine de tamaño perfecto - hecho a medida para BYD Dolphin Surf (desde 2025, berlina)",
+   "Alfombras 3D de la más alta calidad – Las alformbras están fabricadas en la UE con un material TPE UltraFlex Dual Polymer especial, moderno, duradero y resistente; Se caracterizan por una resistencia sin precedentes al daño, sin dejar de ser ligeros y flexibles como el caucho",
+   "Diseño moderno y un acabado exclusivo y prestigioso - Las lujosas alfombras para automóviles ProLine también son excepcionales debido al diseño y la estructura únicos y ultramodernos del material PowerHalt Unique Surface Technology, que agrega un efecto elegante",
+   "Refuerzo innovador - Los bordes más altos del mercado tienen una forma especial y están reforzados para que nunca se deformen, y el diseño único de la tecnología MaxEdge garantiza que las alfombras se ajusten perfectamente a las paredes"
+  ]
+ },
+ {
   "asin": "B0HPJ2N9M3",
   "titulo": "Coche Alfombrillas Maletero Para BYD Dolphin Surf 2025 2026 | Impermeable Antideslizante Cuero Funda Maletero Protector Accesorios",
   "grupo": "BYD Dolphin Surf",
@@ -487,9 +579,33 @@
   "p": 5599,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51G3FcH1atL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51G3FcH1atL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41JJgVKCJ8L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51owcZAk1kL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51vykDIfGQL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51HUo6LdxFL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/510XYigUb2L._SL500_.jpg"
+  ],
+  "puntos": [
+   "【Modelos compatibles】: Para BYD Dolphin Surf 2025 2026.",
+   "【Materiales de primera calidad】: Este protector de maletero está fabricado con materiales duraderos y de alta calidad. Es ecológico, inodoro, resistente a los arañazos y al desgaste, protegiendo su coche en cualquier condición climática.",
+   "【Protección perfecta】: Las alfombrillas para maletero protegen su vehículo y el maletero del polvo, la suciedad, la fricción, la lluvia y otros agentes externos, evitando que la carga ensucie o dañe la alfombrilla original. ¡Reduce el desgaste de la alfombrilla original!",
+   "【Instalación y limpieza】: Simplemente abra el maletero y coloque la alfombrilla dentro. La instalación es rápida y sencilla, y solo le llevará un minuto. Si se ensucia, simplemente límpiela con una toalla de papel o un paño húmedo para restaurar su aspecto original."
+  ]
+ },
+ {
+  "asin": "B0HPJ1RM4K",
+  "titulo": "Coche Alfombrillas Maletero para BYD Dolphin Surf 2025 2026 | Impermeable Antideslizante Cuero Funda Maletero Protector Accesorios",
+  "grupo": "BYD Dolphin Surf",
+  "general": false,
+  "p": 5599,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/51+sSu-S2RL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/51+sSu-S2RL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41JJgVKCJ8L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51owcZAk1kL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51vykDIfGQL._SL500_.jpg",
@@ -511,7 +627,7 @@
   "p": 2095,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41rw31yIK7L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41rw31yIK7L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41DN28L4JUL._SL500_.jpg",
@@ -535,7 +651,7 @@
   "p": 1798,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51hAAjDYE3L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51hAAjDYE3L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41ePLKRMoaS._SL500_.jpg",
@@ -552,51 +668,70 @@
   ]
  },
  {
-  "asin": "B0HC1Q6QQR",
-  "titulo": "SHAOHAO Navi Protector de pantalla compatible con BYD Dolphin Surf 2025 2026 2027 2027 10.1\" Protector de pantalla de vidrio templado 9H antihuellas HD BYD Dolphin Surf Accesorios",
+  "asin": "B0HJ5DWPZT",
+  "titulo": "ECOZEN Caja de consola central para BYD Dolphin Surf/Seagull 2025 2026, caja inferior de consola central, accesorios BYD Dolphin Surf/Seagull bandeja de consola central",
   "grupo": "BYD Dolphin Surf",
   "general": false,
-  "p": 1798,
+  "p": 2099,
   "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41DMlm4+upL._SL500_.jpg",
-  "f": "2026-12-14",
+  "foto": "https://m.media-amazon.com/images/I/41FYgEgxJ4L._SL500_.jpg",
+  "f": "2026-12-15",
   "fotos": [
-   "https://m.media-amazon.com/images/I/41DMlm4+upL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41j7Xtq1-aL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41QcE6duROL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51WBlydV2LL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41lW2wHSZuL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41BDKhdR5xL._SL500_.jpg"
+   "https://m.media-amazon.com/images/I/41FYgEgxJ4L._SL500_.jpg"
   ],
   "puntos": [
-   "【Compatibilidad Precisa】Compatible con BYD Dolphin Surf 2025 2026 2027",
-   "【Protección 9H Resistente a los Arañazos】 Fabricada con vidrio templado de dureza 9H, ayuda a proteger la pantalla de navegación frente a arañazos, roces y el desgaste del uso diario. Una protección eficaz para mantener la pantalla en buen estado durante más tiempo.",
-   "【Alta Transparencia de 0,23 mm】 Con un grosor de solo 0,23 mm y un diseño de alta transparencia, conserva la claridad y la nitidez de la pantalla original sin afectar a la visualización de mapas, información de conducción ni otros contenidos.",
-   "【Revestimiento Antihuellas】 La superficie cuenta con un recubrimiento oleofóbico que ayuda a reducir las huellas dactilares, manchas de grasa y suciedad. Facilita la limpieza diaria y mantiene la pantalla más limpia y clara durante el uso."
+   "Ajuste perfecto para BYD Dolphin Surf/Seagull: especialmente diseñado para los modelos 2025 y 2026.",
+   "Caja inferior de la consola central: solución de almacenamiento práctica directamente en la consola central de su vehículo.",
+   "Uso óptimo del espacio: la bandeja de la consola central ayuda a mantener el interior limpio y organizado.",
+   "Fácil instalación: los accesorios se pueden insertar fácilmente en la consola central existente."
   ]
  },
  {
-  "asin": "B0GRW3BWT4",
-  "titulo": "GAFAT Compatible con BYD Dolphin Surf 2025 2026 2027 2027 10,1 pulgadas Protector de pantalla de vidrio templado para Dolphin Surf 10,1 pulgadas Rotating Touch Screen, 9H anti-arañazos",
+  "asin": "B0GH4P69L6",
+  "titulo": "JVTMMY Cargador Inalámbrico para BYD Dolphin EV Dolphin Surf EV, 20W Carga Rápida para Coche y Casa, Pad de Carga Estable y Compacto para Teléfonos, Estación sin Cables,A Type-C 30cm",
   "grupo": "BYD Dolphin Surf",
   "general": false,
-  "p": 2088,
-  "antes": 2198,
-  "foto": "https://m.media-amazon.com/images/I/41pwFuVfsFL._SL500_.jpg",
-  "f": "2026-12-14",
+  "p": 2514,
+  "antes": 2999,
+  "foto": "https://m.media-amazon.com/images/I/41iOpPJBKpL._SL500_.jpg",
+  "f": "2026-12-15",
   "fotos": [
-   "https://m.media-amazon.com/images/I/41pwFuVfsFL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41rbqOibYuL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41vkNNxXDJL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41nc1jiCfBL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41gcOUpcNKL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41MR6XNKykL._SL500_.jpg"
+   "https://m.media-amazon.com/images/I/41iOpPJBKpL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41rvrgdrEuL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51v2ICwSTKL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/61cDVQbp7CL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41sQAMliUUL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41v5wZLG7XL._SL500_.jpg"
   ],
   "puntos": [
-   "【Modelos aplicables】 [Pantalla táctil giratoria de 10,1 pulgadas] Compatible con BYD Dolphin Surf / Seagull 2025 2026 2027",
-   "Características: alta sensibilidad, antiarañazos, alta transparencia, tecnología antibacteriana, reduce las huellas dactilares, impermeable, resistente al aceite, a prueba de roturas, absorción automática.",
-   "Ultrafino y ultraligero: el grosor es de solo 0,23 mm, lo que proporciona una sensación más suave y te da la misma sensación que la pantalla original.",
-   "Contenido del envío: 1 protector de pantalla de vidrio templado, 1 herramienta auxiliar (1 toallita con alcohol, 1 pegatina de ubicación, 1 paño de limpieza de microfibra, 1 pegatina de eliminación de polvo, 1 instrucciones de instalación)."
+   "【Modelos Compatibles】Pad de carga inalámbrica para BYD Dolphin EV Dolphin Surf EV. Diseñado para salpicaderos de coche, consolas centrales o escritorios en casa o en la oficina. Compatible solo con teléfonos que admitan carga inalámbrica, ayudando a los usuarios a confirmar la idoneidad antes de des",
+   "⚡ 【Potencia de Carga Inalámbrica】Admite carga inalámbrica con hasta 20 W de salida para dispositivos compatibles. Diseñado para ofrecer apoyo de energía fiable durante viajes cortos, trayectos largos o uso en escritorio, reduciendo la necesidad de conexiones por cable frecuentes",
+   "📱 【Diseño en Escalera para Ajuste del Teléfono】El diseño en escalera del pad permite una mejor colocación de teléfonos con módulos de cámara más grandes, siendo adecuado también para modelos estándar. Ayuda a mantener el alineamiento correcto y un contacto estable durante la carga",
+   "🔋 【Experiencia de Carga Estable】Diseñado para respaldar una carga inalámbrica constante durante la conducción diaria o el uso en escritorio. Ayuda a mantener los teléfonos con energía para navegación, llamadas o reproducción de música, reduciendo interrupciones por movimiento o reposicionamiento"
+  ]
+ },
+ {
+  "asin": "B0GVNTQKW5",
+  "titulo": "MOTOS Alfombrillas Coche de TPE para BYD Atto2 Desde 2024 | 3 Piezas, Forma a Medida, Piezas extraíbles y fáciles de Limpiar, protección de la moqueta Frente a la Suciedad",
+  "grupo": "BYD Atto 2",
+  "general": false,
+  "p": 5999,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41CDvl-7M-L._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41CDvl-7M-L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41BC1KGQ-+L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41t4Kq8x2XL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51g+1ObtgTL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/5173rIR-ZOL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41puYseM0yL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Compatibilidad: BYD Atto2 desde 2024; Versión: SUV",
+   "Gracias a la innovadora tecnología de escaneado 3D, nuestros especialistas escanean con precisión el interior de los coches para garantizar un ajuste perfecto de los accesorios de su vehículo.",
+   "Material resistente - Conserva su elasticidad y resistencia desde -50 grados C hasta +110 grados C. Las alfombras de coche también son resistentes a los productos químicos, a los rayos UV y a la abrasión.",
+   "Máxima protección: los bordes tridimensionales invertidos de 4 cm de altura del rascador de coche están reforzados para que no se deformen incluso después de años de uso."
   ]
  },
  {
@@ -607,7 +742,7 @@
   "p": 4999,
   "antes": 5199,
   "foto": "https://m.media-amazon.com/images/I/51D+1Sr9YaL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51D+1Sr9YaL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51D-mjDlMKL._SL500_.jpg",
@@ -624,73 +759,6 @@
   ]
  },
  {
-  "asin": "B0H2WBBKBH",
-  "titulo": "MTM SP-13561 Alfombrillas a Medida en Velour para BYD Atto 2 Electric 2025-",
-  "grupo": "BYD Atto 2",
-  "general": false,
-  "p": 3105,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/31-bFhZ3KRL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/31-bFhZ3KRL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41fYahM+nDL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41YYu1vjmBL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51rbsudEzgL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41QwXHR33VL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Alfombrillas a medida para BYD Atto 2 Electric 2025-; no para DM-i",
-   "Set: 2 alfombrillas delanteras y 1 alfombrilla trasera; sistemas de fijación: 2 fijaciones",
-   "Moqueta negra, bordes de algodón negro provistos de velcro antideslizante en todo el perímetro de las alfombrillas - 100% Made in Italy, Certificado Automotive",
-   "Refuerzo de goma en la alfombra del conductor para reforzar las zonas más sujetas a desgaste"
-  ]
- },
- {
-  "asin": "B0GCYSPTY3",
-  "titulo": "Alfombrillas Coche para BYD para Atto 2 2024 2025 2026 LHD Alfombrillas Y Revestimiento Carga TPE Revestimientos Todo Tipo Clima Alfombrilla Maletero(3PCS Floor Mats)",
-  "grupo": "BYD Atto 2",
-  "general": false,
-  "p": 16082,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/31LcsVdv6LL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/31LcsVdv6LL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/31CtWNXqMPL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/418ysPzHIIL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51EzdZrAodL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51vhn7d-RUL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41ZbbfWDS0L._SL500_.jpg"
-  ],
-  "puntos": [
-   "Para BYD Para Atto 2 2024 2025 2026.",
-   "La superficie impermeable impide que el barro, la nieve y los líquidos la filtren. Simplemente retírela y enjuáguela o límpiela con un paño para mantener el interior impecable con el mínimo esfuerzo.",
-   "Su construcción de goma resistente al uso no se rompe fácilmente ni con el uso repetido. Este juego de alfombrillas para coche está probado para condiciones de uso extremas y no se agrieta ni se agrieta.",
-   "Las alfombrillas tienen una capa impermeable que evita que los líquidos se filtren en la esponja subyacente, lo que puede generar bacterias y moho, evitando así olores desagradables en el automóvil y garantizando una calidad del aire saludable."
-  ]
- },
- {
-  "asin": "B0FX55JDCD",
-  "titulo": "Mossa Alfombrilla Maletero Adecuada para BYD Atto 2 SUV (2025- ) G | Maletero Superior",
-  "grupo": "BYD Atto 2",
-  "general": false,
-  "p": 5260,
-  "antes": 6460,
-  "foto": "https://m.media-amazon.com/images/I/41Dzx96OKoL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41Dzx96OKoL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41jLSHQPgxL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Alfombrilla para maletero adecuada para: BYD Atto 2 SUV (02.2025-....) - maletero superior",
-   "Composición: adaptación perfecta con base en un escaneo láser del maletero. Elastómero termoplástico de alta calidad con propiedades de caucho. Producto antideslizante en toda su superficie. Diseno moderno con acabado mate.",
-   "Características: ajuste perfecto basado en medidas del maletero realizadas con láser. Termoplástico de alta calidad TPE con resistencia y elasticidad excepcionales. El producto posee propiedades antideslizantes en toda su superficie.",
-   "Diseño moderno con acabado mate. Funcionalidad: la alfombrilla es impermeable y, además, resistente a altas y bajas temperaturas, así como a los aceites y productos químicos. Los bordes altos retienen el agua y la suciedad dentro de la alfombrilla, protegiendo la tapicería del coche."
-  ]
- },
- {
   "asin": "B0FQJ9DS2Q",
   "titulo": "GAFAT 12,8\" Protector Pantalla para BYD Atto 2 2025-2027 / Dolphin 23-2026 | Navegación Protector de Vidrio para Atto 2 DMi EV & Dolphin 12,8\" Rotating Touchscreen Accesorios, 9H Antiarañazos",
   "grupo": "BYD Atto 2",
@@ -698,7 +766,7 @@
   "p": 2299,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41NY7jWllUL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41NY7jWllUL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41ePLKRMoaS._SL500_.jpg",
@@ -715,30 +783,6 @@
   ]
  },
  {
-  "asin": "B0GYN5CYX5",
-  "titulo": "YEE PIN Compatible con BYD Atto 2 EV DM-i 2026 (no para Atto 2 EV 2025), soporte para bebidas de coche, soporte insertable de TPE para taza de agua, soporte para botellas",
-  "grupo": "BYD Atto 2",
-  "general": false,
-  "p": 1695,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41g-vOjQOSL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41g-vOjQOSL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41A75etFfkL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41XOOl6M6YL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/414aX0yJZmL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41Gythd1NAL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41ktz-q6WzL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Adecuado para: compatible con BYD Atto 2 EV DM-i 2026 (¡solo para 2026!!!) No para 2025 Atto 2 EV!!!) （Nota: No compatible con BYD Seal EV 2023-2025 o Seal U o Sealion 07 o Atto 3 Yuan Plus o BYD Dolphin!!） Comprueba el modelo de tu vehículo antes de realizar el pedido",
-   "Gran estabilidad: la parte inferior adopta un diseño de patrón multipunto para aumentar la fricción de la parte inferior de la taza",
-   "Material de silicona mejorado: este contenedor para la consola central está hecho de silicona de alta calidad, impermeable, suave, antideslizante, con reducción de ruido y duradero",
-   "【Compatible con varios tipos de tazas】: El portavasos sostiene diferentes tipos de tazas, como latas de refresco normales, tazas de café, botellas de agua, vasos y otros recipientes de bebidas, y mantiene las botellas estables y en posición vertical."
-  ]
- },
- {
   "asin": "B0H1H98DCN",
   "titulo": "YEE PIN - Juego de 5 cajas de almacenamiento para consola central BYD Atto 2 EV DM-i 2026 (no para Atto 2 EV 2025), caja de consola central, alfombrilla de carga inalámbrica y portavasos",
   "grupo": "BYD Atto 2",
@@ -746,7 +790,7 @@
   "p": 6995,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/31ps6uaiXaL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/31ps6uaiXaL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41ZMflbzDfL._SL500_.jpg",
@@ -763,27 +807,27 @@
   ]
  },
  {
-  "asin": "B0GFHSR9P6",
-  "titulo": "YEE PIN Protector de pantalla de 12,8 pulgadas para BYD Seal U EV DM-i | Dolphin | Atto 2 EV DM-i | Seal 6 DM-i Touring | Atto 3 Navigation, protector de pantalla de vidrio templado 9H resistente a",
+  "asin": "B0GYN5CYX5",
+  "titulo": "YEE PIN Compatible con BYD Atto 2 EV DM-i 2026 (no para Atto 2 EV 2025), soporte para bebidas de coche, soporte insertable de TPE para taza de agua, soporte para botellas",
   "grupo": "BYD Atto 2",
   "general": false,
-  "p": 2299,
+  "p": 1695,
   "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/511b1b1akbL._SL500_.jpg",
-  "f": "2026-12-14",
+  "foto": "https://m.media-amazon.com/images/I/41g-vOjQOSL._SL500_.jpg",
+  "f": "2026-12-15",
   "fotos": [
-   "https://m.media-amazon.com/images/I/511b1b1akbL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51mgrx6A3aL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51xEr1nWeZL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51bZuoFj4YL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/419FnLeV+EL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41yzCt8I9wL._SL500_.jpg"
+   "https://m.media-amazon.com/images/I/41g-vOjQOSL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41A75etFfkL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41XOOl6M6YL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/414aX0yJZmL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41Gythd1NAL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41ktz-q6WzL._SL500_.jpg"
   ],
   "puntos": [
-   "Compatibilidad: Compatible con BYD Seal U EV / Seal U DM-i Híbrido 2024 2025 2026, Compatible con BYD Dolphin EV 2023-2025 2026, Compatible con BYD Atto 3 Yuan Plus 2022-2025 2026, Compatible con BYD Atto 2 / Atto 2 DM-i 2025 2026 2027, compatible con BYD Seal 6 DM-i / Seal 6 DM-i Touring 2025 2026 ",
-   "Dureza 9H para una máxima protección: hecho de vidrio templado de alta calidad, que protege eficazmente tu pantalla de arañazos por llaves, cuchillos u otros objetos duros y garantiza la longevidad de tu cabina",
-   "[Vista cristalina HD]: El 99,9% de transmisión de luz conserva la saturación de color original y el brillo de tu pantalla Disfruta de una experiencia de visualización absolutamente clara sin sacrificar la óptica",
-   "[Antihuella e hidrofóbico]: El revestimiento oleofóbico galvanizado repele el aceite, el agua y las huellas dactilares. Una simple limpieza es suficiente para mantener la pantalla limpia y como nueva"
+   "Adecuado para: compatible con BYD Atto 2 EV DM-i 2026 (¡solo para 2026!!!) No para 2025 Atto 2 EV!!!) （Nota: No compatible con BYD Seal EV 2023-2025 o Seal U o Sealion 07 o Atto 3 Yuan Plus o BYD Dolphin!!） Comprueba el modelo de tu vehículo antes de realizar el pedido",
+   "Gran estabilidad: la parte inferior adopta un diseño de patrón multipunto para aumentar la fricción de la parte inferior de la taza",
+   "Material de silicona mejorado: este contenedor para la consola central está hecho de silicona de alta calidad, impermeable, suave, antideslizante, con reducción de ruido y duradero",
+   "【Compatible con varios tipos de tazas】: El portavasos sostiene diferentes tipos de tazas, como latas de refresco normales, tazas de café, botellas de agua, vasos y otros recipientes de bebidas, y mantiene las botellas estables y en posición vertical."
   ]
  },
  {
@@ -794,7 +838,7 @@
   "p": 1766,
   "antes": 1899,
   "foto": "https://m.media-amazon.com/images/I/311aHkQ-khL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/311aHkQ-khL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41yL7g0djHL._SL500_.jpg",
@@ -811,6 +855,30 @@
   ]
  },
  {
+  "asin": "B0GFHSR9P6",
+  "titulo": "YEE PIN Protector de pantalla de 12,8 pulgadas para BYD Seal U EV DM-i | Dolphin | Atto 2 EV DM-i | Seal 6 DM-i Touring | Atto 3 Navigation, protector de pantalla de vidrio templado 9H resistente a",
+  "grupo": "BYD Atto 2",
+  "general": false,
+  "p": 2299,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/511b1b1akbL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/511b1b1akbL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51mgrx6A3aL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51xEr1nWeZL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51bZuoFj4YL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/419FnLeV+EL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41yzCt8I9wL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Compatibilidad: Compatible con BYD Seal U EV / Seal U DM-i Híbrido 2024 2025 2026, Compatible con BYD Dolphin EV 2023-2025 2026, Compatible con BYD Atto 3 Yuan Plus 2022-2025 2026, Compatible con BYD Atto 2 / Atto 2 DM-i 2025 2026 2027, compatible con BYD Seal 6 DM-i / Seal 6 DM-i Touring 2025 2026 ",
+   "Dureza 9H para una máxima protección: hecho de vidrio templado de alta calidad, que protege eficazmente tu pantalla de arañazos por llaves, cuchillos u otros objetos duros y garantiza la longevidad de tu cabina",
+   "[Vista cristalina HD]: El 99,9% de transmisión de luz conserva la saturación de color original y el brillo de tu pantalla Disfruta de una experiencia de visualización absolutamente clara sin sacrificar la óptica",
+   "[Antihuella e hidrofóbico]: El revestimiento oleofóbico galvanizado repele el aceite, el agua y las huellas dactilares. Una simple limpieza es suficiente para mantener la pantalla limpia y como nueva"
+  ]
+ },
+ {
   "asin": "B0HHRTLGYW",
   "titulo": "Spigen Llavero Coche BYD, Protector de Llave TPU con Mosquetón y Correa | Protector de Llave para BYD Seal U, Atto 2, Atto 3, Dolphin, Seal U, Antigolpes y Antiarañazos, Accesorios BYD - Negro",
   "grupo": "BYD Atto 2",
@@ -818,7 +886,7 @@
   "p": 2499,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41QoRXIDOoL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41QoRXIDOoL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41NswRntdfL._SL500_.jpg",
@@ -842,7 +910,7 @@
   "p": 5999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41+1qd1ZqRL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41+1qd1ZqRL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41BC1KGQ-+L._SL500_.jpg",
@@ -859,54 +927,6 @@
   ]
  },
  {
-  "asin": "B0GV4TDSBQ",
-  "titulo": "Alfombrillas de goma para Leapmotor B10 Eléctrico desde 2025 Alfombrillas R_O-3",
-  "grupo": "Leapmotor B10",
-  "general": false,
-  "p": 3240,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41G7Fb9WZjL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41G7Fb9WZjL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41mYxPysswL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41SG88wkO8L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41NeMGOuW0L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41bMA2dVqDL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41VjB5DVPIL._SL500_.jpg"
-  ],
-  "puntos": [
-   "► Alfombrillas de goma para Leapmotor B10 Eléctrico a partir del año de fabricación 2025 en negro.",
-   "►100 % ajuste perfecto",
-   "► Material: goma dura, antideslizante, resistente al clima",
-   "► Borde de protección 1,5 cm – 2 cm"
-  ]
- },
- {
-  "asin": "B0GDJ41XSR",
-  "titulo": "Alfombrillas Coche para Leapmotor para B10 2025 LHD Alfombrillas Coche Incluyen Protectores Maletero Impermeables Y Antideslizantes Respaldo Asiento(4pcs)",
-  "grupo": "Leapmotor B10",
-  "general": false,
-  "p": 18300,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/31h-VWHrspL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/31h-VWHrspL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41nRcG2yU7L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41zX0MusgYL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41sxzd1fo4L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51oZ7HYKcTL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41A7QS67R+L._SL500_.jpg"
-  ],
-  "puntos": [
-   "Para Leapmotor para B10 2025.",
-   "Su superficie impermeable evita que el barro, la nieve y los líquidos penetren. Simplemente retírela y enjuáguela o límpiela con un paño para mantener el interior impecable con el mínimo esfuerzo.",
-   "Su construcción de goma resistente al desgaste no se desgarra fácilmente a pesar del uso repetido. Este juego de alfombrillas para coche ha sido probado en condiciones de uso extremas y no se agrieta ni se parte.",
-   "Las alfombrillas tienen una capa impermeable que evita que los líquidos se filtren en la esponja subyacente, lo que puede generar bacterias y moho, evitando así olores desagradables en el automóvil y garantizando una calidad del aire saludable."
-  ]
- },
- {
   "asin": "B0H7HFDV1T",
   "titulo": "LUWU para Leapmotor B10 (2025 2026 2027) Almohadilla Protectora para la Zona de Carga Inalámbrica Alfombrilla Antideslizante de Silicona para la Consola Central Leap Motor Accesorios",
   "grupo": "Leapmotor B10",
@@ -914,7 +934,7 @@
   "p": 1999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41rNAVCcXfL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41rNAVCcXfL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41jJijGD3sL._SL500_.jpg",
@@ -931,6 +951,30 @@
   ]
  },
  {
+  "asin": "B0GDJ41XSR",
+  "titulo": "Alfombrillas Coche para Leapmotor para B10 2025 LHD Alfombrillas Coche Incluyen Protectores Maletero Impermeables Y Antideslizantes Respaldo Asiento(4pcs)",
+  "grupo": "Leapmotor B10",
+  "general": false,
+  "p": 18300,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/31h-VWHrspL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/31h-VWHrspL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41nRcG2yU7L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41zX0MusgYL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41sxzd1fo4L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51oZ7HYKcTL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41A7QS67R+L._SL500_.jpg"
+  ],
+  "puntos": [
+   "Para Leapmotor para B10 2025.",
+   "Su superficie impermeable evita que el barro, la nieve y los líquidos penetren. Simplemente retírela y enjuáguela o límpiela con un paño para mantener el interior impecable con el mínimo esfuerzo.",
+   "Su construcción de goma resistente al desgaste no se desgarra fácilmente a pesar del uso repetido. Este juego de alfombrillas para coche ha sido probado en condiciones de uso extremas y no se agrieta ni se parte.",
+   "Las alfombrillas tienen una capa impermeable que evita que los líquidos se filtren en la esponja subyacente, lo que puede generar bacterias y moho, evitando así olores desagradables en el automóvil y garantizando una calidad del aire saludable."
+  ]
+ },
+ {
   "asin": "B0H4J2WYGX",
   "titulo": "Velour Alfombrillas para Leapmotor B10 2025 2026 Tapetes Revestimientos Carga Tapetes Respaldo para Todo Clima Tapete para Maletero(6PCS Set)",
   "grupo": "Leapmotor B10",
@@ -938,7 +982,7 @@
   "p": 20000,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41kShPwy+9L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41kShPwy+9L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41Ag4reTqDL._SL500_.jpg",
@@ -955,30 +999,6 @@
   ]
  },
  {
-  "asin": "B0GDJBBKN3",
-  "titulo": "Alfombrillas Coche para Leapmotor para B10 2025 LHD Alfombrillas Coche Incluyen Protectores Maletero Impermeables Y Antideslizantes Respaldo Asiento(6pcs)",
-  "grupo": "Leapmotor B10",
-  "general": false,
-  "p": 19650,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/31QDIMZiFNL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/31QDIMZiFNL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41LRJHxIqdL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41zX0MusgYL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41sxzd1fo4L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51oZ7HYKcTL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41A7QS67R+L._SL500_.jpg"
-  ],
-  "puntos": [
-   "Para Leapmotor para B10 2025.",
-   "Su superficie impermeable evita que el barro, la nieve y los líquidos penetren. Simplemente retírela y enjuáguela o límpiela con un paño para mantener el interior impecable con el mínimo esfuerzo.",
-   "Su construcción de goma resistente al desgaste no se desgarra fácilmente a pesar del uso repetido. Este juego de alfombrillas para coche ha sido probado en condiciones de uso extremas y no se agrieta ni se parte.",
-   "Las alfombrillas tienen una capa impermeable que evita que los líquidos se filtren en la esponja subyacente, lo que puede generar bacterias y moho, evitando así olores desagradables en el automóvil y garantizando una calidad del aire saludable."
-  ]
- },
- {
   "asin": "B0H2HVTP2Z",
   "titulo": "Mossa Alfombrilla Maletero Adecuada para Leapmotor B10 SUV (2025- ) G | Maletero Superior",
   "grupo": "Leapmotor B10",
@@ -986,7 +1006,7 @@
   "p": 5260,
   "antes": 6460,
   "foto": "https://m.media-amazon.com/images/I/416QgSN74pL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/416QgSN74pL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41Qr7sMFdbL._SL500_.jpg"
@@ -1006,7 +1026,7 @@
   "p": 14900,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41eDixkrx5L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41eDixkrx5L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51KYrLqd0oL._SL500_.jpg",
@@ -1024,13 +1044,13 @@
  },
  {
   "asin": "B0HKH414QW",
-  "titulo": "Alfombrilla Maletero para Leapmotor B10 SUV 2025- | protector maletero impermeable alfombra antideslizante accesorio coche facil limpiar resistente capas proteccion",
+  "titulo": "Alfombrilla Maletero para Leapmotor B10 SUV 2025- | Protector Maletero Impermeable Alfombra Antideslizante Accesorio Coche facil Limpiar Resistente Capas Proteccion",
   "grupo": "Leapmotor B10",
   "general": false,
   "p": 4488,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51dnTMKlwyL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51dnTMKlwyL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41Tj461u8FL._SL500_.jpg",
@@ -1054,7 +1074,7 @@
   "p": 1899,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41ntbHBZPXL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41ntbHBZPXL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41Lad-oda0L._SL500_.jpg",
@@ -1071,30 +1091,6 @@
   ]
  },
  {
-  "asin": "B0HDN5D8QK",
-  "titulo": "CDEFG Compatible con Leapmotor b10 2026 consola central organizador | 2025 Hybrid EV 2027 Caja de almacenamiento lateral para pasajero bandeja de almacenamiento accesorios grises",
-  "grupo": "Leapmotor B10",
-  "general": false,
-  "p": 3927,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41j9Ev7oWLL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41j9Ev7oWLL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41ucE69tY4L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/411WRZO35vL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41sum3utvwL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41jTkrTyPDL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41uEvEsCIpL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Compatible con: Leapmotor B10 EV 2025 2026 2027 / Hybrid EV / Lafa 5 2026 2027",
-   "Optimización del espacio: se trata de un inserto para el salpicadero B10 del lado del pasajero. Nuestro organizador B10 no solo llena los huecos en el lado del pasajero del salpicadero, sino que también proporciona tres compartimentos para guardar objetos pequeños como llaves, monedas, tarjetas, rec",
-   "De alta calidad: el organizador de consola central para el B10 está hecho de plástico ABS duradero y es extremadamente resistente. Cada compartimento tiene una superficie antideslizante que reduce eficazmente el ruido. Silencioso, respetuoso con el medio ambiente, fácil de limpiar: este organizador ",
-   "Fácil de instalar: fácil de instalar y quitar. Solo tienes que insertarlo y quitarlo. Duplica el espacio de almacenamiento para tu consola central B10."
-  ]
- },
- {
   "asin": "B0GKM7BLT2",
   "titulo": "YEE PIN - Caja de almacenamiento para consola central para Leapmotor B10 EV SUV 2025 2026 2027 detrás de la pantalla del tablero de instrumentos, para B10 EV SUV de 5 puertas, accesorio",
   "grupo": "Leapmotor B10",
@@ -1102,7 +1098,7 @@
   "p": 2099,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41rx5FJ9zNL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41rx5FJ9zNL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41+B7HTpygL._SL500_.jpg",
@@ -1126,7 +1122,7 @@
   "p": 1820,
   "antes": 1899,
   "foto": "https://m.media-amazon.com/images/I/41dV-sA1--L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41dV-sA1--L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41L-RzZfmyL._SL500_.jpg",
@@ -1150,7 +1146,7 @@
   "p": 2099,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41-1Q4GxwNL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41-1Q4GxwNL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41TJDjJCEYL._SL500_.jpg",
@@ -1167,54 +1163,6 @@
   ]
  },
  {
-  "asin": "B0H4GH8KCP",
-  "titulo": "3 piezas de cubierta de agujero para tablero de instrumentos Leapmotor para B10 de silicona Co-Piloto, accesorios interiores impermeables a prueba de arañazos (morado)",
-  "grupo": "Leapmotor B10",
-  "general": false,
-  "p": 633,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/31nYsee49yL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/31nYsee49yL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41BdG4Dnl+L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41dwInypXyL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/31LHhZgq-tL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/212jJw-0YxL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/31joyNPsbjL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Contenido del paquete: el paquete contiene 3 cubiertas de silicona para panel de instrumentos diseñadas para agujeros de salpicadero copiloto; disponible en gris y morado; tamaño 2.5 x 1.15 x 1.1 pulgadas. Comprueba la tabla de tallas.",
-   "Ajuste preciso: la forma a medida se adapta a las aberturas del salpicadero para llenar huecos y reducir los sonajeros, restaurando una apariencia similar a la de fábrica para un acabado interior limpio.",
-   "Construcción de silicona de larga duración: hecha de silicona resistente que resiste los arañazos y mantiene su forma después de un uso repetido para una fiabilidad a largo plazo.",
-   "INSTALACIÓN SIN HERRAMIENTAS: El diseño a presión permite una configuración y extracción rápida y sin herramientas para que pueda actualizar o acceder a los paneles en segundos sin daños en el recorte."
-  ]
- },
- {
-  "asin": "B0G7VHX92K",
-  "titulo": "YEE PIN Para BYD Seal EV 2023 2024 2025 Organizer-Tabletbox Abajo la Consola Central Consola Central Caja inferior Silicona Coche Control Central Organizador Organizador Accesorios",
-  "grupo": "BYD Seal",
-  "general": false,
-  "p": 2095,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41WuW0nq9lL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41WuW0nq9lL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41praCf2DqL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41ad8VVbNwL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41UMK4uwpsL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/4139wCAXGnL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41M1XobAhBL._SL500_.jpg"
-  ],
-  "puntos": [
-   "[Modelos aplicables]: compatible con BYD Seal EV 2023 2024 2025 2026 (Nota: ¡no para Seal U o Sealion 07 / Seal 07!)",
-   "[Duradero]: hecho de TPE suave antideslizante que evita el deslizamiento de los objetos y reduce el ruido de traqueteo durante la conducción",
-   "[Espacio de almacenamiento extra]: al optimizar el espacio debajo del reposabrazos de la consola central, puedes guardar el teléfono, las tarjetas, las llaves y las monedas por separado y tener siempre a mano. Mantenga sus cosas ordenadas",
-   "[Fácil de instalar]: no se necesitan herramientas. Simplemente colóquelo en el espacio debajo del reposabrazos"
-  ]
- },
- {
   "asin": "B0FRMBQTB5",
   "titulo": "kwmobile Carcasa para Mando Compatible con BYD Atto 3 / Sealion / Han / Tang / Dolphin/Seal - Funda para Llaves de Coche con Botones de TPU - Azul Brillante",
   "grupo": "BYD Seal",
@@ -1222,7 +1170,7 @@
   "p": 1029,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41e2QDeUHBL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41e2QDeUHBL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/31M41k-+SML._SL500_.jpg",
@@ -1239,6 +1187,30 @@
   ]
  },
  {
+  "asin": "B0G7VHX92K",
+  "titulo": "YEE PIN Para BYD Seal EV 2023 2024 2025 Organizer-Tabletbox Abajo la Consola Central Consola Central Caja inferior Silicona Coche Control Central Organizador Organizador Accesorios",
+  "grupo": "BYD Seal",
+  "general": false,
+  "p": 2095,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41WuW0nq9lL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41WuW0nq9lL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41praCf2DqL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41ad8VVbNwL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41UMK4uwpsL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/4139wCAXGnL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41M1XobAhBL._SL500_.jpg"
+  ],
+  "puntos": [
+   "[Modelos aplicables]: compatible con BYD Seal EV 2023 2024 2025 2026 (Nota: ¡no para Seal U o Sealion 07 / Seal 07!)",
+   "[Duradero]: hecho de TPE suave antideslizante que evita el deslizamiento de los objetos y reduce el ruido de traqueteo durante la conducción",
+   "[Espacio de almacenamiento extra]: al optimizar el espacio debajo del reposabrazos de la consola central, puedes guardar el teléfono, las tarjetas, las llaves y las monedas por separado y tener siempre a mano. Mantenga sus cosas ordenadas",
+   "[Fácil de instalar]: no se necesitan herramientas. Simplemente colóquelo en el espacio debajo del reposabrazos"
+  ]
+ },
+ {
   "asin": "B0GVNFSJ2W",
   "titulo": "MOTOS Alfombrillas Coche 3D para Renault 5 E-Tech Electric Desde 2024 | 3 Piezas, Forma a Medida, Piezas extraíbles y fáciles de Limpiar, protección de la moqueta Frente a la Suciedad",
   "grupo": "Renault 5 E-Tech",
@@ -1246,7 +1218,7 @@
   "p": 8999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/419azRlJcKL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/419azRlJcKL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51VamxHldsL._SL500_.jpg",
@@ -1270,7 +1242,7 @@
   "p": 5999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41GhCMJpcmL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41GhCMJpcmL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41BC1KGQ-+L._SL500_.jpg",
@@ -1294,7 +1266,7 @@
   "p": 5995,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51UDbIg2vBL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51UDbIg2vBL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/61pa+J7yHsL._SL500_.jpg",
@@ -1318,7 +1290,7 @@
   "p": 6799,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41kCA28FxHL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41kCA28FxHL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/416X69OrHgL._SL500_.jpg",
@@ -1342,7 +1314,7 @@
   "p": 4495,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/61tktNJXA9L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/61tktNJXA9L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41zcPYjMpIL._SL500_.jpg",
@@ -1366,7 +1338,7 @@
   "p": 5260,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41WZLFpSmBL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41WZLFpSmBL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41HUXg-mO5L._SL500_.jpg"
@@ -1386,7 +1358,7 @@
   "p": 2130,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41b0wmXIc3L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41b0wmXIc3L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41X87CAarCL._SL500_.jpg",
@@ -1403,30 +1375,6 @@
   ]
  },
  {
-  "asin": "B0HCYDL75X",
-  "titulo": "Coleya Caja de Almacenamiento para Reposabrazos Central Compatible con Renault 5 E-Tech 2025 2026/Renault 4 E-Tech 2025 2026, Bandeja Consola Central, Organizador Portavasos Coche",
-  "grupo": "Renault 5 E-Tech",
-  "general": false,
-  "p": 2283,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41gFOGkzScL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41gFOGkzScL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51AQY0rJIwL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41GnoIkaCPL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51m09k9sQ4L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51tR3elok9L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41OzR72OLvL._SL500_.jpg"
-  ],
-  "puntos": [
-   "【Modelo aplicable】Compatible con Renault 5 E-Tech R5 EV 2025 2026/ Renault 4 E-Tech R4 EV 2025 2026. Revise cuidadosamente el modelo y las imágenes antes de hacer el pedido. Ofrecemos asesoramiento previo a la venta y servicio post-venta de alta calidad.",
-   "【Optimizar el espacio de almacenamiento】La bandeja de almacenamiento optimiza el espacio de almacenamiento y resuelve perfectamente el problema del almacenamiento desordenado, haciendo que su automóvil esté más limpio, ordenado y cómodo.",
-   "【Ajuste perfecto】Nuestra caja de almacenamiento para reposabrazos central coincide perfectamente con las piezas de automóviles originales. Fácil de instalar y no afectará su conducción diaria. Accesorios para Renault 5 E-Tech/Renault 4 E-Tech ideales.",
-   "【Excelente material】El caja de almacenamiento de reposabrazos central está hecha de plástico ABS y es resistente y duradera. Las almohadillas de Goma antideslizantes pueden reducir el ruido causado por la colisión y son gruesas y resistentes a los arañazos."
-  ]
- },
- {
   "asin": "B0F9W7C74M",
   "titulo": "GAFAT Compatible con Renault 5 E-Tech Electrico 4 E-Tech EV 2025 2026 10,1\" Protectora de Pantalla para Navegación, Nano Protectora para R5 E-Tech R4 OpenR Link Touchscreen, 6H Anti-arañazos (2 pzs)",
   "grupo": "Renault 5 E-Tech",
@@ -1434,7 +1382,7 @@
   "p": 1830,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41DDvGX6y7L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41DDvGX6y7L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/415aRAOAywL._SL500_.jpg",
@@ -1458,7 +1406,7 @@
   "p": 1950,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41EZEBKQkAL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41EZEBKQkAL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51uCLn47vwL._SL500_.jpg",
@@ -1482,7 +1430,7 @@
   "p": 1999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51ZM0hCWOUL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51ZM0hCWOUL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/512InSJApLL._SL500_.jpg",
@@ -1506,7 +1454,7 @@
   "p": 2130,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41eoQyYuYVL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41eoQyYuYVL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41X87CAarCL._SL500_.jpg",
@@ -1523,30 +1471,6 @@
   ]
  },
  {
-  "asin": "B0DGH2GWDK",
-  "titulo": "HOVVIDA Compresor Aire Portatil, Inflador Ruedas Coche 150 PSI (10,3 Bar), Compresor Aire Coche Bicicleta, Batería Recargable, con LED, para Coche, Moto, Bicicleta, Pelota",
-  "grupo": "Inflador",
-  "general": true,
-  "p": 2999,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41PM27vpFAL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41PM27vpFAL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51MCYPkD3cL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51KidfUmI6L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51A6KpOfMJL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51Ro6MRi2ZL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51m3Xqkt8iL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Inflado Rápido y Eficaz: Mejora tu experiencia de inflado con nuestro inflador de alto rendimiento. Construido con un cilindro de aleación de 17 mm de precisión y un potente motor de cobre puro de 54W, ofrece un fuerte flujo de aire de 25 L/M – ¡3 veces más rápido! Pasa de 2,1 bar a 2,4 bar en menos",
-   "Preselección y Apagado Automático: ¡Configúralo y Olvídate! Logra un inflado perfecto cada vez con nuestro botón de preselección de presión (hasta 10,3 bar). La bomba se apaga automáticamente cuando se alcanza el objetivo, para una experiencia verdaderamente manos libres. Con precisión profesional d",
-   "Compacto y Portátil: Potencia Compacta, Siempre Lista para Emergencias. Diseñado para la vida en movimiento, nuestro inflador está construido para que lo lleves fácilmente. Con unas medidas de sólo 15,2 x 6,1 x 4,6 cm y un peso de sólo 0,68 kg, cabe fácilmente en la consola central, la guantera o el",
-   "5 Modos de Inflado: Inflado Inteligente para Todo tu Equipo. El inflador HOVVIDA ofrece 5 modos preestablecidos (Coche, Moto, Bici, Balón y Personalizado) y 4 opciones de unidades (bar, PSI, kPa, kg/cm²) para la máxima versatilidad. Simplemente selecciona y listo – ¡es así de fácil! Por favor, ten e"
-  ]
- },
- {
   "asin": "B0FPF54XKL",
   "titulo": "SFGSUP Compresor Aire Portátil 150 PSI Inflador Ruedas Inalámbrico | Bomba de Aire Portátil con Manómetro Digital de Doble y Pantalla LED, Recargable, para Coches, Motos, Bicicletas, Balones",
   "grupo": "Inflador",
@@ -1554,7 +1478,7 @@
   "p": 1709,
   "antes": 1999,
   "foto": "https://m.media-amazon.com/images/I/51V5k7Lk3ML._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51V5k7Lk3ML._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51XDbydhKiL._SL500_.jpg",
@@ -1571,6 +1495,30 @@
   ]
  },
  {
+  "asin": "B0DGH2GWDK",
+  "titulo": "HOVVIDA Compresor Aire Portatil, Inflador Ruedas Coche 150 PSI (10,3 Bar), Compresor Aire Coche Bicicleta, Batería Recargable, con LED, para Coche, Moto, Bicicleta, Pelota",
+  "grupo": "Inflador",
+  "general": true,
+  "p": 2999,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41PM27vpFAL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41PM27vpFAL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51MCYPkD3cL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51KidfUmI6L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51A6KpOfMJL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51Ro6MRi2ZL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51m3Xqkt8iL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Inflado Rápido y Eficaz: Mejora tu experiencia de inflado con nuestro inflador de alto rendimiento. Construido con un cilindro de aleación de 17 mm de precisión y un potente motor de cobre puro de 54W, ofrece un fuerte flujo de aire de 25 L/M – ¡3 veces más rápido! Pasa de 2,1 bar a 2,4 bar en menos",
+   "Preselección y Apagado Automático: ¡Configúralo y Olvídate! Logra un inflado perfecto cada vez con nuestro botón de preselección de presión (hasta 10,3 bar). La bomba se apaga automáticamente cuando se alcanza el objetivo, para una experiencia verdaderamente manos libres. Con precisión profesional d",
+   "Compacto y Portátil: Potencia Compacta, Siempre Lista para Emergencias. Diseñado para la vida en movimiento, nuestro inflador está construido para que lo lleves fácilmente. Con unas medidas de sólo 15,2 x 6,1 x 4,6 cm y un peso de sólo 0,68 kg, cabe fácilmente en la consola central, la guantera o el",
+   "5 Modos de Inflado: Inflado Inteligente para Todo tu Equipo. El inflador HOVVIDA ofrece 5 modos preestablecidos (Coche, Moto, Bici, Balón y Personalizado) y 4 opciones de unidades (bar, PSI, kPa, kg/cm²) para la máxima versatilidad. Simplemente selecciona y listo – ¡es así de fácil! Por favor, ten e"
+  ]
+ },
+ {
   "asin": "B0CS3B7MD8",
   "titulo": "AstroAI Compresor Aire Portátil Multiuso 150 PSI Apagado Automático | Inflador Ruedas Inalámbrico con Batería Recargable y Luz LED, Hinchador para Coche Eléctricos, Bici, Moto y Etc. (Naranja)",
   "grupo": "Inflador",
@@ -1578,7 +1526,7 @@
   "p": 2308,
   "antes": 2999,
   "foto": "https://m.media-amazon.com/images/I/41WNj3FB7BL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41WNj3FB7BL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41lOhXomXHL._SL500_.jpg",
@@ -1595,30 +1543,6 @@
   ]
  },
  {
-  "asin": "B0CBBP8BQX",
-  "titulo": "Xiaomi Portable Electric Air Compressor 2 inflador ruedas coche | 150 PSI, 6 modos preconfigurados, accesorios coche, accesorios moto, bomba bicicleta, scooters y balones",
-  "grupo": "Inflador",
-  "general": true,
-  "p": 4799,
-  "antes": 4999,
-  "foto": "https://m.media-amazon.com/images/I/31xNhi-clIL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/31xNhi-clIL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41xu9Al-ktL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51hOr9EBbcL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/417VyVpVPuL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41AhCCMMthL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41rvtgpvU7L._SL500_.jpg"
-  ],
-  "puntos": [
-   "Aumento del 25% en la velocidad en comparación con el compresor 1S. Puede hinchar una rueda vacía en solo 8 minutos",
-   "Presión de inflado de hasta 150 psi. Solo se necesitan 86 segundos para hinchar un neumático de bicicleta",
-   "Seis modos preestablecidos. Seis diferentes modos para todas las necesidades. El modo manual permite recordar los valores de presión. Configúralo una vez y di adiós",
-   "Batería de litio de 2000 mAh (14.4Wh). Tiempo de carga: 3 horas"
-  ]
- },
- {
   "asin": "B0GGHRS6S8",
   "titulo": "HOVVIDA Inflador Ruedas Coche, Compresor Aire Portatil, Batería de 7800 mAh, 12 V DC, 10,3 Bar, 40 L/min, Inflado Rápido, Hinchador Ruedas Coche para MPV, SUV, Coche, Motocicleta, Bicicleta, Pelota",
   "grupo": "Inflador",
@@ -1626,7 +1550,7 @@
   "p": 4799,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51pUC5XZ3WL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51pUC5XZ3WL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51jh1lPDtPL._SL500_.jpg",
@@ -1650,7 +1574,7 @@
   "p": 2199,
   "antes": 2899,
   "foto": "https://m.media-amazon.com/images/I/51pCsvBWGEL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51pCsvBWGEL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51hNsKmOpqL._SL500_.jpg",
@@ -1667,30 +1591,6 @@
   ]
  },
  {
-  "asin": "B0FWRPZFHN",
-  "titulo": "SERVOMASTER Compresor Aire Portatil, 150PSI Compresor Aire Coche | Inflador Ruedas Coche con Manómetro, Inflador Electrico, con Luz LED para Coches Moto Bicicleta Bola",
-  "grupo": "Inflador",
-  "general": true,
-  "p": 1899,
-  "antes": 2299,
-  "foto": "https://m.media-amazon.com/images/I/41mAAA1UlAL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41mAAA1UlAL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51MmO2uU39L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51ZdMwtufYL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41Qu+JldJIL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41vZUgvg-VL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/4196NW+aNRL._SL500_.jpg"
-  ],
-  "puntos": [
-   "INFLADO RÁPIDO Y SEGURO: Se acabaron los largos tiempos de inflado, nuestro compresor aire coche inalámbrico puede cargar un neumático de coche 195/55/R15 de 0 a 35psi en 5 minutos. Además, sólo tiene que ajustar la presión requerida y el inflador ruedas coche se apagará automáticamente cuando se al",
-   "FLASHLIGHT & DIGITAL DISPLAY: El compresor aire coche está equipado con 3 modos de luces LED (iluminación/strobo/SOS). Las luces súper brillantes le ayudan a inflar y cambiar neumáticos más fácilmente por la noche, los modos estroboscópico y SOS son útiles en rescates de emergencia. ¡El inflador ele",
-   "MULTI-FUNCIÓN: El compresor aire portatil coche viene con 5 boquillas auxiliares adicionales para satisfacer sus diversas necesidades de inflado. La compresor de aire portatil varios vehículos como motocicletas y bicicletas, así como otros artículos inflables como pelotas de pickleball y anillos de ",
-   "FÁCIL DE TRANSPORTAR: Mini compresor de aire que mide sólo 17,53 * 7,62 * 5,59 cm y pesa sólo 0,42 KG, ocupa tan poco espacio que puede guardarlo en cualquier sitio: en el coche, en la mochila, incluso en el bolsillo. Además, la inflador electrico bicicleta es ideal para viajar y también se puede ut"
-  ]
- },
- {
   "asin": "B0D17RJP1T",
   "titulo": "ETENWOLF Zephyr S3 7800mAh Compresor de Aire Portátil 11.03 Bar | Inflador para Ruedas de Coche Motos Bicicletas Balones - Llenado Rápido de 1 Min - Luces LED Digitales - Banco de Energía USB",
   "grupo": "Inflador",
@@ -1698,7 +1598,7 @@
   "p": 6226,
   "antes": 6899,
   "foto": "https://m.media-amazon.com/images/I/41cFWEbG66L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41cFWEbG66L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51johAYSqrL._SL500_.jpg",
@@ -1722,7 +1622,7 @@
   "p": 5224,
   "antes": 5499,
   "foto": "https://m.media-amazon.com/images/I/41IZa8xeQoL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41IZa8xeQoL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/515UnyeJDjL._SL500_.jpg",
@@ -1746,7 +1646,7 @@
   "p": 2699,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41ozohKNovL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41ozohKNovL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51yyzlQ9J9L._SL500_.jpg",
@@ -1763,27 +1663,27 @@
   ]
  },
  {
-  "asin": "B0H97FQXKV",
-  "titulo": "SCOVEE Aspiradora de Mano,Aspiradora de Teclado,26000Pa Fuerza de succión Fuerte con Motor sin Cepillo,4 en 1 portátil sin Cable,2 etapas Mini Aspirateur Fácil Llevar módem (Negro)",
-  "grupo": "Aspirador",
+  "asin": "B0HPM5K8NB",
+  "titulo": "Enerfero Compresor Aire Portatil Coche (Negro) | 150 PSI [Compacto & Portátil] HD LED Pantalla, con 4 Boquillas, Inflador Ruedas para Coche/Moto/Bicicleta",
+  "grupo": "Inflador",
   "general": true,
-  "p": 2999,
-  "antes": 3239,
-  "foto": "https://m.media-amazon.com/images/I/41tXB06BHmL._SL500_.jpg",
-  "f": "2026-12-14",
+  "p": 2299,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41Z7xeShMdL._SL500_.jpg",
+  "f": "2026-12-15",
   "fotos": [
-   "https://m.media-amazon.com/images/I/41tXB06BHmL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51VS2bFEkHL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41TWXr+8gkL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51g9+oGX+7L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51bGGWrP-QL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41DAU14BdSL._SL500_.jpg"
+   "https://m.media-amazon.com/images/I/41Z7xeShMdL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51bqXkWhGBL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51EaQrqNWYL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51V8HlYj3cL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/511GGvsqA0L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/512Q6zw0wgL._SL500_.jpg"
   ],
   "puntos": [
-   "【26000 Pa Succión Extrema & 2 Engranajes】Experimente una capacidad de limpieza incomparable. Nuestra aspiradora portátil sin cable está equipada con un potente motor sin cepillo con una succión de hasta 26000 Pa, que es muy adecuada para la suciedad continua. El regulador de potencia de nivel 2 es a",
-   "【Versatilidad 4 en 1 Para Todos los Campos】No solo una aspiradora, este versátil 4 en 1 no solo puede inhalar, sino también soplar, inflar e inhalar aire.Muy adecuado para automóviles (asientos, alfombras, ranuras de ventilación), hogares (rincones, alféizar de la ventana) y salidas (inflación de co",
-   "【Con 9 accesorios Prácticos】Adecuado para diversas necesidades de uso, el kit incluye 9 escenarios especiales que se pueden limpiar a fondo sin compromiso. El tubo telescópico puede llegar a rincones inaccesibles, y la boquilla inferior es muy adecuada para alfombras y pequeños cepillos redondos par",
-   "【Función de Conexión Rápida Cableada y Compacta】Libertad máxima sin pérdida de potencia. Las aspiradoras compactas y ligeras son adecuadas para cada caja de Mano. Todos los componentes extraíbles (incluidos los filtros) son lavables y reutilizables,ahorrando dinero y protegiendo el medio ambiente. S"
+   "Inflado Rápido y Presión Máxima 150PSI:Cilindro de 17mm, flujo de aire de 18 L/min, un 27% más rápido que infladores convencionales. Presión máxima 150 PSI, pantalla LCD digital, preajusta la presión y se detiene automáticamente al alcanzar el valor deseado.",
+   "Batería Recargable 4000mAh con Carga USB‑C:Batería integrada de 4000 mAh (2×2000mAh), no requiere cable conectado al coche. Interfaz USB‑C para carga rápida, cómodo para cargar en casa o con power bank, portabilidad sin cables.",
+   "Multiusos con 4 Boquillas Incluidas:Viene con 4 accesorios de boquillas, válido para coche, motocicleta, bicicleta, baloncesto, balón y juguetes inflables. Cuenta con 4 modos preestablecidos para inflado rápido de diferentes artículos.",
+   "Luz LED Integrada para Emergencias Nocturnas:Luz LED incorporada, perfecta para reparaciones e inflado por la noche. Diseño compacto con asa de transporte, fácil guardar en la guantera o maletero del vehículo."
   ]
  },
  {
@@ -1794,7 +1694,7 @@
   "p": 3429,
   "antes": 3999,
   "foto": "https://m.media-amazon.com/images/I/41002Z3OErL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41002Z3OErL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51COiN6jnnL._SL500_.jpg",
@@ -1811,54 +1711,6 @@
   ]
  },
  {
-  "asin": "B07SWXRZPX",
-  "titulo": "Cecotec Aspirador de Mano Conga Immortal ExtremeSuction 22,2 V Hand. Potente. para sólidos y líquidos. Tecnología ciclónica. Accesorios para casa y Coche. Autonomía de 25 Minutos.",
-  "grupo": "Aspirador",
-  "general": true,
-  "p": 4490,
-  "antes": 4990,
-  "foto": "https://m.media-amazon.com/images/I/41bUA83FNFL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41bUA83FNFL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41f3odRAOmL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51EbhRgPgyL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41x+l2bPusL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51IkoniJw5L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41PHprnH2eL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Aspirador de mano de sólidos y líquidos ligero, práctico y potente. Batería extraíble de Li-Ion que alarga la vida del aspirador x 2. Diseñado sin cables podrás aspirar tu hogar o vehículo con total libertad.",
-   "Sistema ExtremeSuction Technology que proporciona un máximo poder de succión gracias a su batería de 22,2 V.",
-   "Autonomía de 25 minutos y tiempo de carga reducido. Gran depósito de 500 ml de capacidad con vaciado fácil e higiénico. Fácil de usar y transportar.",
-   "Tecnología ciclónica sin bolsas que mantiene la potencia de succión como el primer día. Aspirar cualquier suciedad en todo tipo de superficies. Base de carga: ten tu aspirador siempre a mano."
-  ]
- },
- {
-  "asin": "B0HQGDL9K9",
-  "titulo": "Aspirador de Mano, 32000Pa 4 en 1 Aspirador Coche sin Cable Potente | Descarga de Polvo Automática con un Toque, Motor sin Escobillas, 3 Niveles, Ideal para Pelo de Mascotas, Coche, Hogar",
-  "grupo": "Aspirador",
-  "general": true,
-  "p": 3699,
-  "antes": 5999,
-  "foto": "https://m.media-amazon.com/images/I/41keC899T4L._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41keC899T4L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51ERCoEHZuL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51HeNM3Er2L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51uxvhNKK0L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51-5zr257ZL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51CJSnpFOYL._SL500_.jpg"
-  ],
-  "puntos": [
-   "【Aspiración Potente 32000Pa & Motor sin Escobillas】Este aspirador de mano está equipado con un motor de alta velocidad sin escobillas que entrega hasta 32000Pa de aspiración – 80 % más fuerte que los modelos convencionales. Elimina sin esfuerzo arena, polvo, migas, colillas y pelo de mascotas de asi",
-   "【Batería 6000mAh & Carga Rápida Type-C】Alimentado por tres baterías de 2000mAh, esta aspiradora sin cable se recarga completamente en unas 4 horas y ofrece 15-35 minutos de autonomía (35 min en nivel 1 / 25 min en nivel 2 / 15 min en nivel 3). Con el cable Type-C incluido se recarga en cualquier par",
-   "【4 en 1 Multifunción Con 4 Boquillas Especializadas】Un solo aparato para aspirar, soplar, inflar y desinflar. La boquilla de aspiración con cepillo mejorado ofrece mejor contacto en grietas, esquinas, suelos y sofás. La boquilla de soplado saca el polvo de teclados, ranuras y carcasas de PC. La boqu",
-   "【3 Niveles de Succión & Pantalla Digital HD】Esta mini aspiradora ofrece tres velocidades ajustables: 9000Pa para polvo ligero, 18000Pa para el día a día y hasta 32000Pa para la suciedad incrustada. Encendido con pulsación larga de 3 segundos, cambio de nivel con pulsación corta. La clara pantalla HD"
-  ]
- },
- {
   "asin": "B0F9W71RQQ",
   "titulo": "Lyiazsoy Aspirador de Mano con Batería para Coche, 27000 PA Mini Portátil | Lyiazsoy Motor sin escobillas, Mini Recargable y Portátil, Ideal para Pelo de Mascota, Coche, hogar, Oficina y Cocina",
   "grupo": "Aspirador",
@@ -1866,7 +1718,7 @@
   "p": 3609,
   "antes": 3999,
   "foto": "https://m.media-amazon.com/images/I/41ypLT6ywML._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41ypLT6ywML._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51tFRU6ngdL._SL500_.jpg",
@@ -1883,6 +1735,30 @@
   ]
  },
  {
+  "asin": "B07SWXRZPX",
+  "titulo": "Cecotec Aspirador de Mano Conga Immortal ExtremeSuction 22,2 V Hand. Potente. para sólidos y líquidos. Tecnología ciclónica. Accesorios para casa y Coche. Autonomía de 25 Minutos.",
+  "grupo": "Aspirador",
+  "general": true,
+  "p": 4490,
+  "antes": 4990,
+  "foto": "https://m.media-amazon.com/images/I/41bUA83FNFL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41bUA83FNFL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41f3odRAOmL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51EbhRgPgyL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41x+l2bPusL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51IkoniJw5L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41PHprnH2eL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Aspirador de mano de sólidos y líquidos ligero, práctico y potente. Batería extraíble de Li-Ion que alarga la vida del aspirador x 2. Diseñado sin cables podrás aspirar tu hogar o vehículo con total libertad.",
+   "Sistema ExtremeSuction Technology que proporciona un máximo poder de succión gracias a su batería de 22,2 V.",
+   "Autonomía de 25 minutos y tiempo de carga reducido. Gran depósito de 500 ml de capacidad con vaciado fácil e higiénico. Fácil de usar y transportar.",
+   "Tecnología ciclónica sin bolsas que mantiene la potencia de succión como el primer día. Aspirar cualquier suciedad en todo tipo de superficies. Base de carga: ten tu aspirador siempre a mano."
+  ]
+ },
+ {
   "asin": "B0HPLCQZSW",
   "titulo": "Piarhlie 30KPa Aspiradora de Mano Mini Potente Aspirador Coche sin Cable | Portátil Recargable con Motor sin Escobillas para Oficina Hogar Coche Cocina Pelo de Mascota",
   "grupo": "Aspirador",
@@ -1890,7 +1766,7 @@
   "p": 2699,
   "antes": 9900,
   "foto": "https://m.media-amazon.com/images/I/412ezcjTfLL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/412ezcjTfLL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41ZjF9EtMXL._SL500_.jpg",
@@ -1907,30 +1783,6 @@
   ]
  },
  {
-  "asin": "B0FX2QCHCJ",
-  "titulo": "SERVOMASTER Aspiradora de Mano Potente, Aspirador Coche Potente Sin Cable | Aspirador de Mano con Filtro HEPA, Mini Aspiradora de Mano, para pelos de Mascotas, Limpieza del hogar, Coche y Oficina",
-  "grupo": "Aspirador",
-  "general": true,
-  "p": 1627,
-  "antes": 1999,
-  "foto": "https://m.media-amazon.com/images/I/41us+ADBfQL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41us+ADBfQL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41rav192gnL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/514WJ2S30zL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41r5UULY4lL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/417x9FTLpvL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41PdsZ1QOJL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Diseño recargable: Si la batería está baja cuando necesite usar el aspirador coche potente, solo conecte el cable al encendedor y pulse el botón de encendido. La carga es rápida y podrá limpiar en cuanto esté completamente cargado. Esta potente aspiradora sin cable coche es ideal para el hogar, la o",
-   "Succión potente: Esta aspiradora de mano inalámbrica está equipada con un motor de alta eficiencia que ofrece una potente succión. Con esta aspiradora de mano potente, podrá eliminar fácilmente el polvo, la suciedad, los pelos de mascotas y mucho más de su coche y su hogar, dejando cada rincón como ",
-   "Diseño inalámbrico y portátil: Este aspirador coche es inalámbrico, tiene una capacidad de hasta 2000 mAh*2 y se puede recargar rápidamente. Esta aspiradora coche potente puede funcionar hasta 20 minutos seguidos sin cable de alimentación, por lo que se puede utilizar fácilmente en el coche y en cas",
-   "Kit de accesorios profesional y práctico: La mini aspiradora de mano inalámbrica viene con dos accesorios. Boquilla para hendiduras: ideal para limpiar hendiduras, costuras o interiores de automóviles. Boquilla para cepillos: perfecta para eliminar fácilmente los pelos de mascotas de cojines o muebl"
-  ]
- },
- {
   "asin": "B0HJC9V39D",
   "titulo": "BDDMINJOL Aspiradoras de Mano, Aspirador Coche Potente 20000Pa,Recargable Aspiradora De Mano Sin Cable,Mini Aspiradora para Hogar,Pelo de Mascotas",
   "grupo": "Aspirador",
@@ -1938,7 +1790,7 @@
   "p": 2998,
   "antes": 3598,
   "foto": "https://m.media-amazon.com/images/I/41fyLS4zRxL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41fyLS4zRxL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51JcBgUhhGL._SL500_.jpg",
@@ -1955,30 +1807,6 @@
   ]
  },
  {
-  "asin": "B0HPF57QN8",
-  "titulo": "Aspirador de Mano, 32000Pa mini Aspiradora Coche sin Cable Potente | 4 en 1 Aspirador Portátil con Motor sin Escobillas, Descarga de Polvo con un Toque, para Coche, Hogar, Oficina",
-  "grupo": "Aspirador",
-  "general": true,
-  "p": 3599,
-  "antes": 4999,
-  "foto": "https://m.media-amazon.com/images/I/41q3EGU1AIL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41q3EGU1AIL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51ru0a+U37L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51Jo3bPeGwL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/518Qd5IDodL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51VicgAV3jL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51LGel-jreL._SL500_.jpg"
-  ],
-  "puntos": [
-   "【3 Niveles Hasta 32000Pa】Elige la potencia adecuada para cada superficie: 9000Pa para tejidos delicados, 18000Pa para el día a día y 32000Pa para la suciedad incrustada, la arena y el pelo de mascotas. Este aspirador de mano se enciende con una pulsación larga de 3 segundos y cambia de nivel con una",
-   "【70 % Más Rápido Que Los Aspiradores Tradicionales】¿Sigues esperando 6 horas la carga de tu viejo aspirador coche? La batería mejorada de esta mini aspiradora sin cable ofrece 20-40 minutos de autonomía continua tras solo 2,5-3 horas de carga. ¡Se acabaron las esperas de 5-6 horas! Se recarga por ca",
-   "【Aspiración & Soplado En Un Aparato Compacto】Esta mini aspiradora hace mucho más que aspirar: sopla polvo y residuos fuera de teclados, rejillas de ventilación y raíles de ventanas, aspira migas y pelos de escritorio y suelo, infla flotadores y globos y desinfla las bolsas de vacío para ahorrar espa",
-   "【Sin Cable, Ligero Como Una Pluma & Arranque 1 Toque】Con solo 0,82 libras y sin cable que te retenga, este aspirador de mano se transporta y se usa en cualquier parte – escaleras, coche, oficina. Su arranque a un toque lo hace ideal para personas mayores y quienes sufren artritis, a los que las aspi"
-  ]
- },
- {
   "asin": "B0HJZ5WSDP",
   "titulo": "Aspirador de Mano, 28000PA Aspiradora de Coche con Pantalla LED | Batería de 7800 mAh, 4 en 1 Aspirador con Motor Sin Escobillas, Aspiradora Sin Cable para Pelo de Mascotas, Coche, Hogar",
   "grupo": "Aspirador",
@@ -1986,7 +1814,7 @@
   "p": 3790,
   "antes": 5999,
   "foto": "https://m.media-amazon.com/images/I/41dvQiafo1L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41dvQiafo1L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41RncMLdaIL._SL500_.jpg",
@@ -2003,6 +1831,54 @@
   ]
  },
  {
+  "asin": "B0HPF57QN8",
+  "titulo": "Aspirador de Mano, 32000Pa mini Aspiradora Coche sin Cable Potente | 4 en 1 Aspirador Portátil con Motor sin Escobillas, Descarga de Polvo con un Toque, para Coche, Hogar, Oficina",
+  "grupo": "Aspirador",
+  "general": true,
+  "p": 3999,
+  "antes": 4999,
+  "foto": "https://m.media-amazon.com/images/I/41q3EGU1AIL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41q3EGU1AIL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51ru0a+U37L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51Jo3bPeGwL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/518Qd5IDodL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51VicgAV3jL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51LGel-jreL._SL500_.jpg"
+  ],
+  "puntos": [
+   "【3 Niveles Hasta 32000Pa】Elige la potencia adecuada para cada superficie: 9000Pa para tejidos delicados, 18000Pa para el día a día y 32000Pa para la suciedad incrustada, la arena y el pelo de mascotas. Este aspirador de mano se enciende con una pulsación larga de 3 segundos y cambia de nivel con una",
+   "【70 % Más Rápido Que Los Aspiradores Tradicionales】¿Sigues esperando 6 horas la carga de tu viejo aspirador coche? La batería mejorada de esta mini aspiradora sin cable ofrece 20-40 minutos de autonomía continua tras solo 2,5-3 horas de carga. ¡Se acabaron las esperas de 5-6 horas! Se recarga por ca",
+   "【Aspiración & Soplado En Un Aparato Compacto】Esta mini aspiradora hace mucho más que aspirar: sopla polvo y residuos fuera de teclados, rejillas de ventilación y raíles de ventanas, aspira migas y pelos de escritorio y suelo, infla flotadores y globos y desinfla las bolsas de vacío para ahorrar espa",
+   "【Sin Cable, Ligero Como Una Pluma & Arranque 1 Toque】Con solo 0,82 libras y sin cable que te retenga, este aspirador de mano se transporta y se usa en cualquier parte – escaleras, coche, oficina. Su arranque a un toque lo hace ideal para personas mayores y quienes sufren artritis, a los que las aspi"
+  ]
+ },
+ {
+  "asin": "B0FX2QCHCJ",
+  "titulo": "SERVOMASTER Aspiradora de Mano Potente, Aspirador Coche Potente Sin Cable | Aspirador de Mano con Filtro HEPA, Mini Aspiradora de Mano, para pelos de Mascotas, Limpieza del hogar, Coche y Oficina",
+  "grupo": "Aspirador",
+  "general": true,
+  "p": 1999,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41us+ADBfQL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41us+ADBfQL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41rav192gnL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/514WJ2S30zL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41r5UULY4lL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/417x9FTLpvL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41PdsZ1QOJL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Diseño recargable: Si la batería está baja cuando necesite usar el aspirador coche potente, solo conecte el cable al encendedor y pulse el botón de encendido. La carga es rápida y podrá limpiar en cuanto esté completamente cargado. Esta potente aspiradora sin cable coche es ideal para el hogar, la o",
+   "Succión potente: Esta aspiradora de mano inalámbrica está equipada con un motor de alta eficiencia que ofrece una potente succión. Con esta aspiradora de mano potente, podrá eliminar fácilmente el polvo, la suciedad, los pelos de mascotas y mucho más de su coche y su hogar, dejando cada rincón como ",
+   "Diseño inalámbrico y portátil: Este aspirador coche es inalámbrico, tiene una capacidad de hasta 2000 mAh*2 y se puede recargar rápidamente. Esta aspiradora coche potente puede funcionar hasta 20 minutos seguidos sin cable de alimentación, por lo que se puede utilizar fácilmente en el coche y en cas",
+   "Kit de accesorios profesional y práctico: La mini aspiradora de mano inalámbrica viene con dos accesorios. Boquilla para hendiduras: ideal para limpiar hendiduras, costuras o interiores de automóviles. Boquilla para cepillos: perfecta para eliminar fácilmente los pelos de mascotas de cojines o muebl"
+  ]
+ },
+ {
   "asin": "B0CKSG4G98",
   "titulo": "bokman EV Cable de Carga Tipo 2 22kW 5 Metros | Modo 3, 32A,Trifásico, Cable de Carga Rápida Híbrido Enchufable para Vehículo Eléctrico Tipo 2 a Tipo 2",
   "grupo": "Carga",
@@ -2010,7 +1886,7 @@
   "p": 9999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41ouG1CoVFL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41ouG1CoVFL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/418FgXXkdtL._SL500_.jpg",
@@ -2034,7 +1910,7 @@
   "p": 8122,
   "antes": 9849,
   "foto": "https://m.media-amazon.com/images/I/41loSeH2sHL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41loSeH2sHL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/411JHX+8oPL._SL500_.jpg",
@@ -2058,7 +1934,7 @@
   "p": 9859,
   "antes": 12999,
   "foto": "https://m.media-amazon.com/images/I/41h42AquR8L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41h42AquR8L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41CTawDQcnL._SL500_.jpg",
@@ -2082,7 +1958,7 @@
   "p": 9499,
   "antes": 9999,
   "foto": "https://m.media-amazon.com/images/I/41k5ozTpj6L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41k5ozTpj6L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51ELAwG5zVL._SL500_.jpg",
@@ -2099,6 +1975,30 @@
   ]
  },
  {
+  "asin": "B0DT6WYJH4",
+  "titulo": "bokman EV Cable de Carga Tipo 2 7,4kW 5 Metros | Modo 3, 32A, Monofásico, Cable de Carga Rápida Híbrido Enchufable para Vehículo Eléctrico Tipo 2 a Tipo 2",
+  "grupo": "Carga",
+  "general": true,
+  "p": 9599,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41HEH981kZL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41HEH981kZL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41AVoF4FcKL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41cg7LC0TeL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41la2btgo3L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51orX4hrlvL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41Ksom9TLaL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Carga de alta velocidad: El cable de carga admite carga de alta velocidad, lo que le permite cargar su vehículo eléctrico de forma rápida y eficiente. Pase menos tiempo esperando y más tiempo en la carretera.",
+   "Compatibilidad versátil: Este cable es compatible con todos los vehículos eléctricos con estándar de carga Tipo 2, lo que garantiza una amplia compatibilidad y flexibilidad.",
+   "Calidad superior: Fabricado con materiales duraderos y robustos, el cable de carga está diseñado para soportar las exigencias del uso diario. Cuenta con cables de cobre de alta calidad y una cubierta aislante engrosada, que proporciona una protección superior contra el desgaste.",
+   "Diseño fácil de usar: Con agarres ergonómicos y conectores fáciles de usar, conectar y desconectar su vehículo eléctrico es muy sencillo. El diseño flexible y antienredos del cable garantiza un almacenamiento y manejo sin complicaciones."
+  ]
+ },
+ {
   "asin": "B0H2FH3FMH",
   "titulo": "Bosch Cable de Carga EV - Tipo 2/2, Modo 3-22 kW, 5 m, trifásico, 32 A | Cable Resistente para vehículos eléctricos e híbridos enchufables, Incluye Bolsa de Transporte",
   "grupo": "Carga",
@@ -2106,7 +2006,7 @@
   "p": 16500,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41Rk96jQBpL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41Rk96jQBpL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41D3biD5AfL._SL500_.jpg",
@@ -2122,102 +2022,6 @@
   ]
  },
  {
-  "asin": "B0FCSH6KVR",
-  "titulo": "GONEO EV Cable Carga Coche Electrico Tipo 2 22kW 4 Metros | Mode 3, 32A, Trifásico, TÜV/CE, UL94 V-0,con Bolsa de Transporte, Tipo 2 a Tipo 2, Cable de Carga rápida para EV/PHEV",
-  "grupo": "Carga",
-  "general": true,
-  "p": 8998,
-  "antes": 10999,
-  "foto": "https://m.media-amazon.com/images/I/41YgkxbYgBL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41YgkxbYgBL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41CTawDQcnL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/412luMQXkkL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41JDdIGvv1L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41FXhmnLwhL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51LrYmoV6yL._SL500_.jpg"
-  ],
-  "puntos": [
-   "[Carga Rápida y Eficiente]：El cable de carga EV Tipo 2 GONEO admite carga rápida para vehículos eléctricos, permite una recarga ágil y eficiente, reduce el tiempo de espera y te permite volver a la carretera en menos tiempo. ⚠️ No uses alargadores, conecta directamente el vehículo con la estación de",
-   "[Amplia Compatibilidad con Modelos Europeos]：El cable de carga para coche eléctrico GONEO es apto para los principales modelos BEV y PHEV europeos, compatible con todos los vehículos de conector Tipo 2 / CCS2. ⚠️ No es compatible con conectores Tipo 1, CCS1, CHAdeMO ni GB/T. Verifica el conector de ",
-   "[Durabilidad y Seguridad de Gama Premium]：El cable de carga Tipo 2 EV GONEO incorpora tecnología de soldadura ultrasónica para menor generación de calor y mayor seguridad eléctrica. Cuenta con contactos bañados en plata de 8±2μm que ofrecen excelente conductividad. Su estructura robusta protege tu v",
-   "[Alta Resistencia y Protección Completa]：El cable EV Tipo 2 cumple con las normativas IEC 62196 y EN, cuenta con grado de impermeabilidad IP54 y clasificación ignífuga UL94 V-0. Fabricado en nailon PA66 + TPU de alta calidad, libre de halógenos, resistente al desgaste y a las flexiones. Supera prueb"
-  ]
- },
- {
-  "asin": "B0D9GYR4GP",
-  "titulo": "Cable de Carga Tipo 2 de 32 A/7,4 kW/1 Fase/5 Metros, de TPU para Coche eléctrico Tipo 2 EV, Cable de Carga para EV/PHEV Modo 3, Compatible con Model Y 3 S X, ID.3, ID.4, ID.5, IONIQ 5, IP65 (Blanco)",
-  "grupo": "Carga",
-  "general": true,
-  "p": 7666,
-  "antes": 8330,
-  "foto": "https://m.media-amazon.com/images/I/41fROLoKEZL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41fROLoKEZL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51Lc9IieYvL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51pjGQt6U1L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51F-Y3nUceL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41n6wk3lpRL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41FYtuVK9+L._SL500_.jpg"
-  ],
-  "puntos": [
-   "Mayor compatibilidad: los cables de carga tipo 2 cumplen con la norma IEC 62196-2 y son compatibles con todos los vehículos eléctricos, incluyendo Y/3, ID.4, 500e, Kuga Phev, ID.3, Enyaq, Spring, 208EV, Q4 e-tron, Kona EV, Niro EV, Ioniq 6, Zoe y más.",
-   "Mayor potencia de carga: nuestro cable de carga trifásico tipo 2 de 32 amperios permite una potencia de carga máxima de hasta 7,4 kW. Esto te permite reducir significativamente tu tiempo de carga Con un voltaje de 220 V, tu vehículo eléctrico puede alcanzar una autonomía de hasta 111 km en una hora ",
-   "Fácil de usar: el cable de carga para automóviles de 6 m de largo para vehículos eléctricos proporciona a su vehículo una carga rápida y confiable en cualquier estación de carga pública o doméstica y lo deja listo para su viaje en cualquier momento. El cable de carga está equipado con tapas antipolv",
-   "Seguridad y certificación: Nuestro cargador de vehículos eléctricos cumple con las certificaciones CE, RoHS, BV, UKCA y CB y cumple con los estándares IP55 para protección contra el agua y el polvo. El cable de carga EV tiene mecanismos de protección contra sobrecorriente, sobretensión, subtensión, "
-  ]
- },
- {
-  "asin": "B0DT9BZGJ4",
-  "titulo": "bokman EV Cable de Carga Tipo 2 22kW 8 Metros | Modo 3, 32A, Monofásico, Cable de Carga Rápida Híbrido Enchufable para Vehículo Eléctrico Tipo 2 a Tipo 2",
-  "grupo": "Carga",
-  "general": true,
-  "p": 13999,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41zR9aeWjrL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41zR9aeWjrL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/418FgXXkdtL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41cg7LC0TeL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41la2btgo3L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51orX4hrlvL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41XVnUbjlkL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Carga de alta velocidad: El cable de carga admite carga de alta velocidad, lo que le permite cargar su vehículo eléctrico de forma rápida y eficiente. Pase menos tiempo esperando y más tiempo en la carretera.",
-   "Compatibilidad versátil: Este cable es compatible con todos los vehículos eléctricos con estándar de carga Tipo 2, lo que garantiza una amplia compatibilidad y flexibilidad.",
-   "Calidad superior: Fabricado con materiales duraderos y robustos, el cable de carga está diseñado para soportar las exigencias del uso diario. Cuenta con cables de cobre de alta calidad y una cubierta aislante engrosada, que proporciona una protección superior contra el desgaste.",
-   "Diseño fácil de usar: Con agarres ergonómicos y conectores fáciles de usar, conectar y desconectar su vehículo eléctrico es muy sencillo. El diseño flexible y antienredos del cable garantiza un almacenamiento y manejo sin complicaciones."
-  ]
- },
- {
-  "asin": "B0C8SFXJHM",
-  "titulo": "dé Cargador Coche Electrico Schuko 3,7kW 6m | Cargador vehículo eléctrico Tipo 2, Corriente Ajustable 6-16A, Carga programada 0,5-8 h, IP66, RCD Tipo A 30mA AC + 6mA DC",
-  "grupo": "Carga",
-  "general": true,
-  "p": 11495,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41zzPhh-GfL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41zzPhh-GfL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41h2s3bICrL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41pzxOQdINL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51btiToce9L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/5191askFnrL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/4139hR3odUL._SL500_.jpg"
-  ],
-  "puntos": [
-   "【Carga Plug & Play 1,5 veces más rápida】Conecte simplemente y cargue hasta 3,7 kW (230 V, 16 A), ofreciendo una velocidad de carga hasta 1,5 veces superior a la de un cargador estándar de 10 A. Ajuste fácilmente la corriente de carga (6/8/10/13/16 A) y programe un inicio diferido de 0,5 a 8 horas me",
-   "【Protección Avanzada contra el Sobrecalentamiento】 Un sensor de temperatura integrado supervisa continuamente el enchufe durante la carga. Si la temperatura alcanza los 77°C, la carga se pausa automáticamente y se reanuda a los 67°C después de enfriarse, ayudando a mantener unas condiciones de funci",
-   "【Diseñado para Carga Exterior y Mayor Seguridad】Diseñado para carga en casa y al aire libre, este cargador EV ofrece una construcción resistente para uso diario en diferentes condiciones meteorológicas. El RCD Tipo A (30mA) con protección DC de 6mA mejora la seguridad durante la carga y garantiza un",
-   "【Cable de 6 m & Kit de Carga Completo】Este cargador EV incluye un cable de carga de 6 m de longitud total, ofreciendo un equilibrio práctico entre flexibilidad y fácil almacenamiento. El kit completo incluye una funda impermeable, soporte de pared, soporte para cable, bolsa de transporte y paño de m"
-  ]
- },
- {
   "asin": "B0CRR369BM",
   "titulo": "Ezgogo Cable de Carga Tipo 2 EV, 32A/22kW/Trifásico/5 Metros/Modo 3, Carga Rápida Híbrido Enchufable para Vehículo Eléctrico",
   "grupo": "Carga",
@@ -2225,7 +2029,7 @@
   "p": 9999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41BHeMInNuL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41BHeMInNuL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41yentjGPbL._SL500_.jpg",
@@ -2242,6 +2046,78 @@
   ]
  },
  {
+  "asin": "B0FT3CG8MJ",
+  "titulo": "GONEO EV Cable Carga Coche Electrico Tipo 2 11kW 5 Metros | Mode 3, 16A, Trifásico, TÜV/CE, UL94 V-0,con Bolsa de Transporte, Tipo 2 a Tipo 2, Cable de Carga rápida para EV/PHEV",
+  "grupo": "Carga",
+  "general": true,
+  "p": 7999,
+  "antes": 9999,
+  "foto": "https://m.media-amazon.com/images/I/416JU07pj2L._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/416JU07pj2L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51VquUW4ZDL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41fXpHeHssL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51pE77YXSIL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51EkUzNmYdL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41MV9j1F9VL._SL500_.jpg"
+  ],
+  "puntos": [
+   "[Carga Rápida y Eficiente]：El cable de carga EV Tipo 2 GONEO admite carga rápida para vehículos eléctricos, permite una recarga ágil y eficiente, reduce el tiempo de espera y te permite volver a la carretera en menos tiempo. ⚠️ No uses alargadores, conecta directamente el vehículo con la estación de",
+   "[Amplia Compatibilidad con Modelos Europeos]：El cable de carga para coche eléctrico GONEO es apto para los principales modelos BEV y PHEV europeos, compatible con todos los vehículos de conector Tipo 2 / CCS2. ⚠️ No es compatible con conectores Tipo 1, CCS1, CHAdeMO ni GB/T. Verifica el conector de ",
+   "[Durabilidad y Seguridad de Gama Premium]：El cable de carga Tipo 2 EV GONEO incorpora tecnología de soldadura ultrasónica para menor generación de calor y mayor seguridad eléctrica. Cuenta con contactos bañados en plata de 8±2μm que ofrecen excelente conductividad. Su estructura robusta protege tu v",
+   "[Alta Resistencia y Protección Completa]：El cable EV Tipo 2 cumple con las normativas IEC 62196 y EN, cuenta con grado de impermeabilidad IP54 y clasificación ignífuga UL94 V-0. Fabricado en nailon PA66 + TPU de alta calidad, libre de halógenos, resistente al desgaste y a las flexiones. Supera prueb"
+  ]
+ },
+ {
+  "asin": "B0C8SFXJHM",
+  "titulo": "dé Cargador Coche Electrico Schuko 3,7kW 6m | Cargador vehículo eléctrico Tipo 2, Corriente Ajustable 6-16A, Carga programada 0,5-8 h, IP66, RCD Tipo A 30mA AC + 6mA DC",
+  "grupo": "Carga",
+  "general": true,
+  "p": 11495,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41zzPhh-GfL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41zzPhh-GfL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41h2s3bICrL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41pzxOQdINL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51btiToce9L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/5191askFnrL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/4139hR3odUL._SL500_.jpg"
+  ],
+  "puntos": [
+   "【Carga Plug & Play 1,5 veces más rápida】Conecte simplemente y cargue hasta 3,7 kW (230 V, 16 A), ofreciendo una velocidad de carga hasta 1,5 veces superior a la de un cargador estándar de 10 A. Ajuste fácilmente la corriente de carga (6/8/10/13/16 A) y programe un inicio diferido de 0,5 a 8 horas me",
+   "【Protección Avanzada contra el Sobrecalentamiento】 Un sensor de temperatura integrado supervisa continuamente el enchufe durante la carga. Si la temperatura alcanza los 77°C, la carga se pausa automáticamente y se reanuda a los 67°C después de enfriarse, ayudando a mantener unas condiciones de funci",
+   "【Diseñado para Carga Exterior y Mayor Seguridad】Diseñado para carga en casa y al aire libre, este cargador EV ofrece una construcción resistente para uso diario en diferentes condiciones meteorológicas. El RCD Tipo A (30mA) con protección DC de 6mA mejora la seguridad durante la carga y garantiza un",
+   "【Cable de 6 m & Kit de Carga Completo】Este cargador EV incluye un cable de carga de 6 m de longitud total, ofreciendo un equilibrio práctico entre flexibilidad y fácil almacenamiento. El kit completo incluye una funda impermeable, soporte de pared, soporte para cable, bolsa de transporte y paño de m"
+  ]
+ },
+ {
+  "asin": "B0D9GYR4GP",
+  "titulo": "Cable de Carga Tipo 2 de 32 A/7,4 kW/1 Fase/5 Metros, de TPU para Coche eléctrico Tipo 2 EV, Cable de Carga para EV/PHEV Modo 3, Compatible con Model Y 3 S X, ID.3, ID.4, ID.5, IONIQ 5, IP65 (Blanco)",
+  "grupo": "Carga",
+  "general": true,
+  "p": 7666,
+  "antes": 8330,
+  "foto": "https://m.media-amazon.com/images/I/41fROLoKEZL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41fROLoKEZL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51Lc9IieYvL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51pjGQt6U1L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51F-Y3nUceL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41n6wk3lpRL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41FYtuVK9+L._SL500_.jpg"
+  ],
+  "puntos": [
+   "Mayor compatibilidad: los cables de carga tipo 2 cumplen con la norma IEC 62196-2 y son compatibles con todos los vehículos eléctricos, incluyendo Y/3, ID.4, 500e, Kuga Phev, ID.3, Enyaq, Spring, 208EV, Q4 e-tron, Kona EV, Niro EV, Ioniq 6, Zoe y más.",
+   "Mayor potencia de carga: nuestro cable de carga trifásico tipo 2 de 32 amperios permite una potencia de carga máxima de hasta 7,4 kW. Esto te permite reducir significativamente tu tiempo de carga Con un voltaje de 220 V, tu vehículo eléctrico puede alcanzar una autonomía de hasta 111 km en una hora ",
+   "Fácil de usar: el cable de carga para automóviles de 6 m de largo para vehículos eléctricos proporciona a su vehículo una carga rápida y confiable en cualquier estación de carga pública o doméstica y lo deja listo para su viaje en cualquier momento. El cable de carga está equipado con tapas antipolv",
+   "Seguridad y certificación: Nuestro cargador de vehículos eléctricos cumple con las certificaciones CE, RoHS, BV, UKCA y CB y cumple con los estándares IP55 para protección contra el agua y el polvo. El cable de carga EV tiene mecanismos de protección contra sobrecorriente, sobretensión, subtensión, "
+  ]
+ },
+ {
   "asin": "B0D49GGJ85",
   "titulo": "GKU 4K Dashcam Cámara Coche, 5GHz WiFi &GPS, 1.5'' IPS Dash CAM Coche Doble con Tarjeta de 64GB, Camara Coche Grabadora, 170° Gran Angular, Visión Nocturna, WDR, Sensor G, Modo Parking, Control App",
   "grupo": "Cámara",
@@ -2249,7 +2125,7 @@
   "p": 7219,
   "antes": 8999,
   "foto": "https://m.media-amazon.com/images/I/51J2TEfCSxL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51J2TEfCSxL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51i9lYf07cL._SL500_.jpg",
@@ -2273,7 +2149,7 @@
   "p": 2999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41Ft9BAmirL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41Ft9BAmirL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41ufYaN5QFL._SL500_.jpg",
@@ -2297,7 +2173,7 @@
   "p": 8999,
   "antes": 14999,
   "foto": "https://m.media-amazon.com/images/I/51IbXluR8nL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51IbXluR8nL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41QCZpo+NUL._SL500_.jpg",
@@ -2321,7 +2197,7 @@
   "p": 6649,
   "antes": 8999,
   "foto": "https://m.media-amazon.com/images/I/41lnebeQu0L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41lnebeQu0L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51+ziPzRnYL._SL500_.jpg",
@@ -2345,7 +2221,7 @@
   "p": 3999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41KF77HBj5L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41KF77HBj5L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51-X9clnutL._SL500_.jpg",
@@ -2369,7 +2245,7 @@
   "p": 6599,
   "antes": 8999,
   "foto": "https://m.media-amazon.com/images/I/51aAQWTMvRL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51aAQWTMvRL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51DTQwJ+3kL._SL500_.jpg",
@@ -2393,7 +2269,7 @@
   "p": 12349,
   "antes": 12999,
   "foto": "https://m.media-amazon.com/images/I/51jo2wMRIIL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51jo2wMRIIL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41fHsM+dWgL._SL500_.jpg",
@@ -2417,7 +2293,7 @@
   "p": 4599,
   "antes": 6999,
   "foto": "https://m.media-amazon.com/images/I/41oikhyTqEL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41oikhyTqEL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41LMKiPVsoL._SL500_.jpg",
@@ -2434,30 +2310,6 @@
   ]
  },
  {
-  "asin": "B0H3Z8M52C",
-  "titulo": "DDPAI Mini Pro 4K Dash CAM Coche, Cámara 2160P, Giración de 360°, Tarjeta 64GB Incluida, Visión Nocturna, 24H Monitor Aparcamiento, 5.8G WiFi 6, Grabación en Bucle, Control por App, Supercondensador",
-  "grupo": "Cámara",
-  "general": true,
-  "p": 5499,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/41cAFGMy+1L._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41cAFGMy+1L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/518elXyuvDL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51d2TRx2d-L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/5105lBsJGdL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51SoHrRDoML._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51wUTvlt8lL._SL500_.jpg"
-  ],
-  "puntos": [
-   "【Grabación HD 2160P + 18 meses de garantía】Esta dashcam coche graba vídeo de la carretera con una resolución de 3840*2160 a 25 fps, garantizando una grabación precisa de matrículas, señales de tráfico y detalles de accidentes. Protege tus derechos y facilita las reclamaciones de responsabilidad civi",
-   "【Visión nocturna superior】Esta dash cam coche DDPAI MINI Pro cuenta con 6 lentes ópticas de alta definición y una gran apertura F1.8, lo que mejora significativamente el rendimiento en condiciones de poca luz y captura imágenes nítidas y detalladas incluso en entornos con iluminación tenue. Incluso ",
-   "【Lente giratoria de 360°】La lente frontal de esta camara coche permite una instalación flexible. Puedes montarla en el parabrisas o la luneta trasera según tus necesidades y preferencias para grabar vistas interiores o exteriores. Esta función te permite capturar un campo de visión más amplio, inclu",
-   "【Control por APP】Controla fácilmente tu camara vigilancia coche con la aplicación \"DDPAI\" (Android/iOS). Puedes ver imágenes en directo, reproducir grabaciones, ajustar la configuración y descargar vídeos directamente a tu teléfono. También puedes descargar vídeos y compartirlos fácilmente en redes "
-  ]
- },
- {
   "asin": "B0D632989Y",
   "titulo": "WOLFANG Cámara de Coche Delantera y Trasera 4K UHD, Dashcam de Doble | Lente para Coches de 170º Gran Angular Monitor de Aparcamiento 24H con Grabación en Bucle y Sensor G",
   "grupo": "Cámara",
@@ -2465,7 +2317,7 @@
   "p": 3862,
   "antes": 5999,
   "foto": "https://m.media-amazon.com/images/I/41V0JK2kF9L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41V0JK2kF9L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51VnIzgvvcL._SL500_.jpg",
@@ -2482,6 +2334,30 @@
   ]
  },
  {
+  "asin": "B0H3Z8M52C",
+  "titulo": "DDPAI Mini Pro 4K Dash CAM Coche, Cámara 2160P, Giración de 360°, Tarjeta 64GB Incluida, Visión Nocturna, 24H Monitor Aparcamiento, 5.8G WiFi 6, Grabación en Bucle, Control por App, Supercondensador",
+  "grupo": "Cámara",
+  "general": true,
+  "p": 5499,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/41cAFGMy+1L._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41cAFGMy+1L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/518elXyuvDL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51d2TRx2d-L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/5105lBsJGdL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51SoHrRDoML._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51wUTvlt8lL._SL500_.jpg"
+  ],
+  "puntos": [
+   "【Grabación HD 2160P + 18 meses de garantía】Esta dashcam coche graba vídeo de la carretera con una resolución de 3840*2160 a 25 fps, garantizando una grabación precisa de matrículas, señales de tráfico y detalles de accidentes. Protege tus derechos y facilita las reclamaciones de responsabilidad civi",
+   "【Visión nocturna superior】Esta dash cam coche DDPAI MINI Pro cuenta con 6 lentes ópticas de alta definición y una gran apertura F1.8, lo que mejora significativamente el rendimiento en condiciones de poca luz y captura imágenes nítidas y detalladas incluso en entornos con iluminación tenue. Incluso ",
+   "【Lente giratoria de 360°】La lente frontal de esta camara coche permite una instalación flexible. Puedes montarla en el parabrisas o la luneta trasera según tus necesidades y preferencias para grabar vistas interiores o exteriores. Esta función te permite capturar un campo de visión más amplio, inclu",
+   "【Control por APP】Controla fácilmente tu camara vigilancia coche con la aplicación \"DDPAI\" (Android/iOS). Puedes ver imágenes en directo, reproducir grabaciones, ajustar la configuración y descargar vídeos directamente a tu teléfono. También puedes descargar vídeos y compartirlos fácilmente en redes "
+  ]
+ },
+ {
   "asin": "B0DHK6KBGH",
   "titulo": "Miracase Soporte Movil Coche [Doble Gancho Metálico Resistente] | Suporte Telemovel Carro del Aire Ventilación, Rotación 360°, Manejo con Una Sola Mano, Compatible con Phones 4.0''-7.0''",
   "grupo": "Soporte móvil",
@@ -2489,7 +2365,7 @@
   "p": 1263,
   "antes": 1699,
   "foto": "https://m.media-amazon.com/images/I/51nc4QYCfRL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51nc4QYCfRL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51WxBEkLHOL._SL500_.jpg",
@@ -2506,30 +2382,6 @@
   ]
  },
  {
-  "asin": "B0DCZMTJ34",
-  "titulo": "Miracase Soporte Movil Coche [Ventosa Potente] Suporte Telemovel Carro | Succión Ultra Fuerte, Rotación 360°,Uso Fácil con una Sola Mano, Compatibilidad con iPhone y Telefono de 4-7.2\"",
-  "grupo": "Soporte móvil",
-  "general": true,
-  "p": 1221,
-  "antes": 1499,
-  "foto": "https://m.media-amazon.com/images/I/51x90yAFIoL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/51x90yAFIoL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41Em0EOS-yL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41FPGbTRtIL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41pxMnX6UYL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/418Ewey2MOL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41Chy54cJLL._SL500_.jpg"
-  ],
-  "puntos": [
-   "【Potencia de Succión Ultra Fuerte】: Miracase soporte para movil coche ofrece una fijación excepcionalmente sólida,gracias a su ventosa de alta resistencia y gel adhesivo ultrapoderoso. ¡Tu teléfono se mantendrá estable incluso en carreteras irregulares!",
-   "【Protección Completa y Súper Estable】: Miracase soporte telefono coche cuenta con una almohadilla de alta densidad y elasticidad, brazos de sujeción reforzados y una base antirayaduras que brindan protección integral a tu móviles. Su diseño tecnológico garantiza que tu phone permanezca firme durante",
-   "【Rotación 360° Multidireccional】: La bola giratoria de sujeta moviles para coche permite ajustar tu dispositivo al ángulo perfecto para una visualización segura. Úsalo en vertical, horizontal o cualquier posición intermedia mientras navegas,llamas,escuchas música.",
-   "【Uso Fácil con una Sola Mano】: Con un botón de desbloqueo rápido y brazos de fijación ajustables,Miracase soporte de movil para coche permite insertar y retirar fácilmente tu dispositivo con una sola mano. Esto te garantiza una conducción segura mientras realizas llamadas, navegas, escuchas música."
-  ]
- },
- {
   "asin": "B0F3J3QHD7",
   "titulo": "GRIFEMA Soporte Móvil para Coche, Rejilla con Cierre Automático | Rotación 360 Grados, para teléfonos de 4,7 a 7 Pulgadas Incluso con Funda",
   "grupo": "Soporte móvil",
@@ -2537,7 +2389,7 @@
   "p": 699,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41XgjUniR0L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41XgjUniR0L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41NI+7F6wQL._SL500_.jpg",
@@ -2554,6 +2406,30 @@
   ]
  },
  {
+  "asin": "B0DCZMTJ34",
+  "titulo": "Miracase Soporte Movil Coche [Ventosa Potente] Suporte Telemovel Carro | Succión Ultra Fuerte, Rotación 360°,Uso Fácil con una Sola Mano, Compatibilidad con iPhone y Telefono de 4-7.2\"",
+  "grupo": "Soporte móvil",
+  "general": true,
+  "p": 1221,
+  "antes": 1499,
+  "foto": "https://m.media-amazon.com/images/I/51x90yAFIoL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/51x90yAFIoL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41Em0EOS-yL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41FPGbTRtIL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41pxMnX6UYL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/418Ewey2MOL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41Chy54cJLL._SL500_.jpg"
+  ],
+  "puntos": [
+   "【Potencia de Succión Ultra Fuerte】: Miracase soporte para movil coche ofrece una fijación excepcionalmente sólida,gracias a su ventosa de alta resistencia y gel adhesivo ultrapoderoso. ¡Tu teléfono se mantendrá estable incluso en carreteras irregulares!",
+   "【Protección Completa y Súper Estable】: Miracase soporte telefono coche cuenta con una almohadilla de alta densidad y elasticidad, brazos de sujeción reforzados y una base antirayaduras que brindan protección integral a tu móviles. Su diseño tecnológico garantiza que tu phone permanezca firme durante",
+   "【Rotación 360° Multidireccional】: La bola giratoria de sujeta moviles para coche permite ajustar tu dispositivo al ángulo perfecto para una visualización segura. Úsalo en vertical, horizontal o cualquier posición intermedia mientras navegas,llamas,escuchas música.",
+   "【Uso Fácil con una Sola Mano】: Con un botón de desbloqueo rápido y brazos de fijación ajustables,Miracase soporte de movil para coche permite insertar y retirar fácilmente tu dispositivo con una sola mano. Esto te garantiza una conducción segura mientras realizas llamadas, navegas, escuchas música."
+  ]
+ },
+ {
   "asin": "B0F3J49MGY",
   "titulo": "GRIFEMA Soporte móvil Coche con Ventosa y Clip de Rejilla | para salpicadero y Parabrisas, rotación 360°, Compatible con móviles de 4,7 a 7,2 Pulgadas",
   "grupo": "Soporte móvil",
@@ -2561,7 +2437,7 @@
   "p": 899,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41lQVMg-fdL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41lQVMg-fdL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/414TMIkwp0L._SL500_.jpg",
@@ -2578,30 +2454,6 @@
   ]
  },
  {
-  "asin": "B0D2Q5M35Y",
-  "titulo": "UGREEN Soporte Móvil Coche MagSafe 360° Rotación Suporte Telemovel Carro | Magnético Gancho Metálico para Rejilla del Aire Compatible con iPhone 18 Pro Max 17 16 15 14 Galaxy S25 S24 Negro",
-  "grupo": "Soporte móvil",
-  "general": true,
-  "p": 1199,
-  "antes": 1599,
-  "foto": "https://m.media-amazon.com/images/I/41dzWU+GhoL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/41dzWU+GhoL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51O-aVpktuL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51eAbSCneaL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51xoLT9KuJL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41to+vQ5j7L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51ikdj1JdGL._SL500_.jpg"
-  ],
-  "puntos": [
-   "[ Fuerza Magnética Superior ] UGREEN soporte movil coche magsafe para coche cuenta con 20 imanes N52 integrados de gran potencia, que proporcionan una fuerza magnética muy superior a la de los soportes tradicionales. Sujeta tu teléfono de forma segura, evitando que se caiga, incluso en carreteras co",
-   "[ Gancho Mejorado ] El gancho metálico reforzado y el robusto sistema de bloqueo garantizan que el soporte telefono coche se fije de forma segura tanto a las rejillas de ventilación horizontales como verticales. Puedes estar seguro de que el soporte se mantendrá estable y no se moverá, incluso en ca",
-   "[ Instalación Instantánea ] Simplemente acerca tu iPhone MagSafe al soporte magnético movil coche hasta que oigas un clic, y tu teléfono quedará sujeto de forma segura al instante. Disfruta de una instalación ultrarrápida y sin complicaciones, incluso mientras conduces.",
-   "[ Modo Vertical Horizontal ] Este porta movil coche ofrece una rotación de 360°, lo que te permite cambiar fácilmente entre los modos vertical y horizontal. Disfruta del ángulo perfecto para la navegación GPS, llamadas manos libres o ver vídeos sin sacrificar la comodidad."
-  ]
- },
- {
   "asin": "B0FFTSCSVD",
   "titulo": "Coolpow Soporte Movil Coche para Magsafe [Ventosa Potente & Super Imanes] | 360°Ajustable Magnetico Suporte Telemovel Carro Parabrisas/Salpicadero Accesorios Coche Interior para iPhone 17 Pro MAX 16 15",
   "grupo": "Soporte móvil",
@@ -2609,7 +2461,7 @@
   "p": 1699,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51CGRbKp3aL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51CGRbKp3aL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51VnIgU3z-L._SL500_.jpg",
@@ -2626,51 +2478,27 @@
   ]
  },
  {
-  "asin": "B0FFGZQHLT",
-  "titulo": "Mohard 2026 Soporte Movil Coche para MagSafe [Gel Nano+Succión de Vacío] | 360° Ajustable Plegable & Imán Potente 2400GF, Magnético Suporte Telemovel Carro Compatible con iPhone 18/17/16/15/14/13/12",
+  "asin": "B0D2Q5M35Y",
+  "titulo": "UGREEN Soporte Móvil Coche MagSafe 360° Rotación Suporte Telemovel Carro | Magnético Gancho Metálico para Rejilla del Aire Compatible con iPhone 18 Pro Max 17 16 15 14 Galaxy S25 S24 Negro",
   "grupo": "Soporte móvil",
   "general": true,
-  "p": 1184,
-  "antes": 1699,
-  "foto": "https://m.media-amazon.com/images/I/51qS8TsnSjL._SL500_.jpg",
-  "f": "2026-12-14",
+  "p": 1199,
+  "antes": 1599,
+  "foto": "https://m.media-amazon.com/images/I/41dzWU+GhoL._SL500_.jpg",
+  "f": "2026-12-15",
   "fotos": [
-   "https://m.media-amazon.com/images/I/51qS8TsnSjL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51jCM6EB8GL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41oCQrFArPL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41fqyH2KOjL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41ocWuyblIL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41q75lSmpGL._SL500_.jpg"
+   "https://m.media-amazon.com/images/I/41dzWU+GhoL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51O-aVpktuL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51eAbSCneaL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51xoLT9KuJL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41to+vQ5j7L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51ikdj1JdGL._SL500_.jpg"
   ],
   "puntos": [
-   "【Succión Dual-Lock, Estabilidad Inquebrantable】Alimentado por gel nano de alta adhesión y un avanzado mecanismo de bloqueo por vacío, este soporte para movil coche ofrece una sujeción hasta un 65% más fuerte que un sujeta moviles para coche de succión tradicional. Se adhiere firmemente a tableros o ",
-   "【Precisión Tres Ejes, Ángulos Infinitos】Con 360° de rotación horizontal y 180° de inclinación vertical, este porta movil coche ofrece ajuste de ángulo completo para cualquier preferencia de visualización. Su bisagra de doble rodamiento reforzada se bloquea firmemente, garantizando visibilidad establ",
-   "【Imanes Anchos, Magnetismo Fuerte】Equipado con una matriz de imanes N52 más ancha y actualizada, este soporte de movil para coche ofrece 2400 GF de fuerza magnética, un 150% más fuerte que los estándar. El diseño magnético circular de este soporte móvil coche se alinea con precisión a dispositivos c",
-   "【Compatibilidad Universal Mag-Safe y Más】Este soporte movil coche ventosa es compatible con iPhone 12–17 y dispositivos Mag-Safe. Incluye 2 anillos magnéticos para modelos sin Mag-Safe, con igual sujeción. Nota: No funciona con fundas de gamuza, cuero, anillo, desiguales, ni teléfonos de vidrio al u"
-  ]
- },
- {
-  "asin": "B0HJ4T2ZFK",
-  "titulo": "YISH Soporte Móvil Coche 360° Portamoviles Coche (Negro) | Soporte para Móvil Coche [Gancho Mejorado y Silicona] Sujeción Móvil Coche con iPhone, Samsung, Google, Sony y Más (Negro)",
-  "grupo": "Soporte móvil",
-  "general": true,
-  "p": 599,
-  "antes": 799,
-  "foto": "https://m.media-amazon.com/images/I/51HJHKotupL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/51HJHKotupL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41bDwvQsdEL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41NpbsD3puL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/516gfFy9+gL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51L91H59TTL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51TE1Et2BSL._SL500_.jpg"
-  ],
-  "puntos": [
-   "Ganchos Mejorados: Soporte movil coche's Los ganchos han sido recientemente mejorados, el metal incorporado hace que los ganchos sean más sólidos y se puedan colgar firmemente en las rejillas de ventilación, la superficie exterior está envuelta con una gruesa capa de silicona, que protege las rejill",
-   "No se Caerá: El brazo de sujeción de suporte telemovel carro está hecho de 2x silicona con un diseño rayado para una mayor fricción, por lo que su teléfono no se caerá del soporte incluso cuando conduzca por carreteras llenas de baches.",
-   "Operación Con Una Sola Mano: Porta movil coche adopta un diseño simple de un solo toque, sólo tiene que pulsar los botones en ambos lados, el brazo de sujeción se puede abrir automáticamente, inserte el teléfono móvil con una mano y sujete el brazo de sujeción para bloquear el dispositivo, no hay ne",
-   "Rotación de 360°: La cabeza esférica puede proporcionarle una vista omnidireccional de 360 °, puede girar y ajustar el ángulo de su teléfono móvil de acuerdo con sus necesidades para encontrar un ángulo de conducción cómodo, elija YISH sujeta moviles para coche para que su viaje sea más seguro."
+   "[ Fuerza Magnética Superior ] UGREEN soporte movil coche magsafe para coche cuenta con 20 imanes N52 integrados de gran potencia, que proporcionan una fuerza magnética muy superior a la de los soportes tradicionales. Sujeta tu teléfono de forma segura, evitando que se caiga, incluso en carreteras co",
+   "[ Gancho Mejorado ] El gancho metálico reforzado y el robusto sistema de bloqueo garantizan que el soporte telefono coche se fije de forma segura tanto a las rejillas de ventilación horizontales como verticales. Puedes estar seguro de que el soporte se mantendrá estable y no se moverá, incluso en ca",
+   "[ Instalación Instantánea ] Simplemente acerca tu iPhone MagSafe al soporte magnético movil coche hasta que oigas un clic, y tu teléfono quedará sujeto de forma segura al instante. Disfruta de una instalación ultrarrápida y sin complicaciones, incluso mientras conduces.",
+   "[ Modo Vertical Horizontal ] Este porta movil coche ofrece una rotación de 360°, lo que te permite cambiar fácilmente entre los modos vertical y horizontal. Disfruta del ángulo perfecto para la navegación GPS, llamadas manos libres o ver vídeos sin sacrificar la comodidad."
   ]
  },
  {
@@ -2681,7 +2509,7 @@
   "p": 1059,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41YhfxYp2AL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41YhfxYp2AL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51KYBohIoHL._SL500_.jpg",
@@ -2698,6 +2526,30 @@
   ]
  },
  {
+  "asin": "B0HJ4T2ZFK",
+  "titulo": "YISH Soporte Móvil Coche 360° Portamoviles Coche (Negro) | Soporte para Móvil Coche [Gancho Mejorado y Silicona] Sujeción Móvil Coche con iPhone, Samsung, Google, Sony y Más (Negro)",
+  "grupo": "Soporte móvil",
+  "general": true,
+  "p": 599,
+  "antes": 799,
+  "foto": "https://m.media-amazon.com/images/I/51HJHKotupL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/51HJHKotupL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41bDwvQsdEL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41NpbsD3puL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/516gfFy9+gL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51L91H59TTL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51TE1Et2BSL._SL500_.jpg"
+  ],
+  "puntos": [
+   "Ganchos Mejorados: Soporte movil coche's Los ganchos han sido recientemente mejorados, el metal incorporado hace que los ganchos sean más sólidos y se puedan colgar firmemente en las rejillas de ventilación, la superficie exterior está envuelta con una gruesa capa de silicona, que protege las rejill",
+   "No se Caerá: El brazo de sujeción de suporte telemovel carro está hecho de 2x silicona con un diseño rayado para una mayor fricción, por lo que su teléfono no se caerá del soporte incluso cuando conduzca por carreteras llenas de baches.",
+   "Operación Con Una Sola Mano: Porta movil coche adopta un diseño simple de un solo toque, sólo tiene que pulsar los botones en ambos lados, el brazo de sujeción se puede abrir automáticamente, inserte el teléfono móvil con una mano y sujete el brazo de sujeción para bloquear el dispositivo, no hay ne",
+   "Rotación de 360°: La cabeza esférica puede proporcionarle una vista omnidireccional de 360 °, puede girar y ajustar el ángulo de su teléfono móvil de acuerdo con sus necesidades para encontrar un ángulo de conducción cómodo, elija YISH sujeta moviles para coche para que su viaje sea más seguro."
+  ]
+ },
+ {
   "asin": "B0CR3P1SVL",
   "titulo": "Coolpow Soporte Movil Coche Magsafe [Super imanes] Suporte Telemovel Carro | 【360°Rotación】Soporte Magnetico Movil Coche Ventilación,Soporte Movil Auto Iman Accesorios Coche para iPhone 18 Pro MAX 17 16",
   "grupo": "Soporte móvil",
@@ -2705,7 +2557,7 @@
   "p": 1299,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51Xd8X1IbML._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51Xd8X1IbML._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51MAEXlNSEL._SL500_.jpg",
@@ -2722,6 +2574,30 @@
   ]
  },
  {
+  "asin": "B0C273FR2T",
+  "titulo": "Miracase Soporte Móvil Coche 3 en 1 [Robusto y Seguro] | Universal Suporte Telemovel Carro, Rotazione a 360°, Brazo de Ajuste Telescópico, Compatible con iPhone y Otras Phones",
+  "grupo": "Soporte móvil",
+  "general": true,
+  "p": 1189,
+  "antes": 1499,
+  "foto": "https://m.media-amazon.com/images/I/41pM5LonFAL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/41pM5LonFAL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51dBOldoBvL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41xcexP6O+L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41n2cbnuMdL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51Z-r+8UeHL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51o23lwLL2L._SL500_.jpg"
+  ],
+  "puntos": [
+   "🏆【4 en 1 Soporte Multifunción Movil Coche】Más de 10 años centrándose en la construcción de Ultra-Stable & Sturdy suporte movil coche para customers.Miracase soporte telemovel carro se puede montar en el salpicadero, parabrisas, rejilla de ventilación, y el escritorio, por lo que es el asistente perf",
+   "🏆【60 Libras Potencia de Succión Súper Fuerte】Con una ventosa extra fuerte mejorada y una almohadilla de gel súper pegajosa, el soporte para móvil coche salpciadero proporciona una potencia de succión extremadamente fuerte, asegurando que su teléfono permanezca firmemente en su lugar incluso en carre",
+   "🏆【Ángulos de visión ajustables】Equipado con un brazo largo telescópico ajustable (de 6,5 \"- 8,5\") y rótula giratoria de 360 grados, este soporte telefono coche de montaje en automóville permite ajustar su teléfono a si landscope, retrato o cualquier otro ángulo que desee, proporcionando la mejor vis",
+   "🏆【Se Adapta a Todos Los Teléfonos y Fundas】Miracase sujeta moviles para coche compatible con todos los teléfonos móviles (4,0-7,0 pulgadas) y fundas de teléfono gruesas, incluyendo Otterbox y fundas de batería. Funciona con iPhone 16/16 Pro/16 Pro Max/iPhone 15/15 Pro/15 Pro Max/iPhone 14/14 Pro/14 "
+  ]
+ },
+ {
   "asin": "B0BVZFVH7Y",
   "titulo": "LISEN Cargador Coche Carga Rápida Mechero USB C 69W+60W Cable, Accesorios | Coche Camper Electrónicos Flash del Dia, Adaptador Enchufe Mechero 12/24V Gadgets para iPhone 18 Pro 17 Samsung Kindle iPad",
   "grupo": "Cargador USB",
@@ -2729,7 +2605,7 @@
   "p": 854,
   "antes": 1199,
   "foto": "https://m.media-amazon.com/images/I/41SedzTKaDL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41SedzTKaDL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41acs78xyrL._SL500_.jpg",
@@ -2753,7 +2629,7 @@
   "p": 999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41BiWDfBA7L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41BiWDfBA7L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41OIv1aAdmL._SL500_.jpg",
@@ -2775,9 +2651,9 @@
   "grupo": "Cargador USB",
   "general": true,
   "p": 1139,
-  "antes": 1599,
+  "antes": 1399,
   "foto": "https://m.media-amazon.com/images/I/41EbyKAB2yL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41EbyKAB2yL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41fVZBFAaxL._SL500_.jpg",
@@ -2801,7 +2677,7 @@
   "p": 1999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/316mh2ApZEL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/316mh2ApZEL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41xxCTxc5IL._SL500_.jpg",
@@ -2825,7 +2701,7 @@
   "p": 949,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41ZBe1oR58L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41ZBe1oR58L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51GSrSY76oL._SL500_.jpg",
@@ -2842,30 +2718,6 @@
   ]
  },
  {
-  "asin": "B0DG2TQ4R9",
-  "titulo": "MOSWAG Cargador Coche Carga Rápida, Coche USB Carga Rápida PD, USB C Cargador Mechero Compatible con El iPhone 17/16/15/14 / Pro MAX, El iPad, Samsung Galaxy S24 S23 S22",
-  "grupo": "Cargador USB",
-  "general": true,
-  "p": 599,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/31EMwknmEZL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/31EMwknmEZL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51ZpQsK0r0L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/411x53FwzDL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41+slClsDbL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41sjqrufwBL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41646lWuTjL._SL500_.jpg"
-  ],
-  "puntos": [
-   "[MOSWAG Cargador de Coche de Doble Puerto]Este cargador de coche admite los puertos USB-C de 7.5W (máximo) y USB-A de 33W (máximo), y puede proporcionar una carga rápida de hasta 15W de potencia máxima de forma simultánea a todos los dispositivos USB-C y USB-A. Este adaptador de carga rápida para en",
-   "【Compatibilidad del Cargador Rápido para Coche QC3.0】Cargador de Coche MOSWAG de Doble Puerto con Puertos USB A y USB C, soporta una amplia gama de dispositivos USB, compatible con iPhone 17/16/15/14/13/12/11, XS/XR/X/8/7/6, iPad, Samsung Galaxy S24/S23/S22/S21, Note 20/10/9, Google Pixel 8/7/6/5, A",
-   "[Diseño Oculto y Conveniente]El cargador de coche de doble puerto MOSWAG presenta un diseño compacto del tamaño de un pulgar, que se adapta perfectamente a la mayoría de los encendedores de cigarrillos de los coches. Su diseño minimalista ocupa poco espacio adicional y ofrece una apariencia elegante",
-   "[Protección de Seguridad Mejorada]Este cargador de coche de doble puerto USB-C y USB-A prioriza la seguridad mientras ofrece una carga rápida, gracias a su avanzado chip de gestión de energía. Ha superado estrictas pruebas y cumple con los estándares CE, FCC y RoHS. Fabricado con material ignífugo P"
-  ]
- },
- {
   "asin": "B0BS3TZ1B1",
   "titulo": "LISEN 2 Pack Cargador Mechero USB Carga Rapida PD36W Cargador Coche USB C | Adaptador Toma Mechero 12V Mini Metal Accesorios Coche Camper 12/24V Gadget para iPhone 17 15 13 Samsung S26 A15 Xiaomi iPad",
   "grupo": "Cargador USB",
@@ -2873,7 +2725,7 @@
   "p": 1399,
   "antes": 1899,
   "foto": "https://m.media-amazon.com/images/I/41CrKvbOnzL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41CrKvbOnzL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/410a1RQ9DPL._SL500_.jpg",
@@ -2890,6 +2742,30 @@
   ]
  },
  {
+  "asin": "B0DG2TQ4R9",
+  "titulo": "MOSWAG Cargador Coche Carga Rápida, Coche USB Carga Rápida PD, USB C Cargador Mechero Compatible con El iPhone 17/16/15/14 / Pro MAX, El iPad, Samsung Galaxy S24 S23 S22",
+  "grupo": "Cargador USB",
+  "general": true,
+  "p": 599,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/31EMwknmEZL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/31EMwknmEZL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51ZpQsK0r0L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/411x53FwzDL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41+slClsDbL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41sjqrufwBL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41646lWuTjL._SL500_.jpg"
+  ],
+  "puntos": [
+   "[MOSWAG Cargador de Coche de Doble Puerto]Este cargador de coche admite los puertos USB-C de 7.5W (máximo) y USB-A de 33W (máximo), y puede proporcionar una carga rápida de hasta 15W de potencia máxima de forma simultánea a todos los dispositivos USB-C y USB-A. Este adaptador de carga rápida para en",
+   "【Compatibilidad del Cargador Rápido para Coche QC3.0】Cargador de Coche MOSWAG de Doble Puerto con Puertos USB A y USB C, soporta una amplia gama de dispositivos USB, compatible con iPhone 17/16/15/14/13/12/11, XS/XR/X/8/7/6, iPad, Samsung Galaxy S24/S23/S22/S21, Note 20/10/9, Google Pixel 8/7/6/5, A",
+   "[Diseño Oculto y Conveniente]El cargador de coche de doble puerto MOSWAG presenta un diseño compacto del tamaño de un pulgar, que se adapta perfectamente a la mayoría de los encendedores de cigarrillos de los coches. Su diseño minimalista ocupa poco espacio adicional y ofrece una apariencia elegante",
+   "[Protección de Seguridad Mejorada]Este cargador de coche de doble puerto USB-C y USB-A prioriza la seguridad mientras ofrece una carga rápida, gracias a su avanzado chip de gestión de energía. Ha superado estrictas pruebas y cumple con los estándares CE, FCC y RoHS. Fabricado con material ignífugo P"
+  ]
+ },
+ {
   "asin": "B0CP7NV936",
   "titulo": "Anker Cargador Coche USB C 30W con 2 Puertos | PowerIQ 3.0, para iPhone 18 Pro MAX 17 16 15 14 13 12, Samsung Galaxy S23 S22 S21, iPad",
   "grupo": "Cargador USB",
@@ -2897,7 +2773,7 @@
   "p": 1039,
   "antes": 1199,
   "foto": "https://m.media-amazon.com/images/I/31DvSfxi+eL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/31DvSfxi+eL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41Bi-rsvouL._SL500_.jpg",
@@ -2921,7 +2797,7 @@
   "p": 1999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41a-RP8ig4L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41a-RP8ig4L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/510rWMu-XiL._SL500_.jpg",
@@ -2945,7 +2821,7 @@
   "p": 1999,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41NgkNNLfoL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41NgkNNLfoL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41crIk4CCaL._SL500_.jpg",
@@ -2969,7 +2845,7 @@
   "p": 1709,
   "antes": 1799,
   "foto": "https://m.media-amazon.com/images/I/41amfnTKY7L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41amfnTKY7L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/518tBHnNeSL._SL500_.jpg",
@@ -2986,54 +2862,6 @@
   ]
  },
  {
-  "asin": "B0GYJ4RJ5G",
-  "titulo": "Parasol Rígido Plegable para Parabrisas de Coche 130 x 80 cm, 300 g | Protector Solar Reflectante con Espuma Aislante, diseño más rígido y ventosas para su colocación",
-  "grupo": "Parasol",
-  "general": true,
-  "p": 1299,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/515+FO08x7L._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/515+FO08x7L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51gXO+NCHLL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51-NAV9369L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51bCq26pFJL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51uxmr2xp1L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41H8e98BO8L._SL500_.jpg"
-  ],
-  "puntos": [
-   "DISEÑO MÁS RÍGIDO DE 300 G: Parasol con una estructura más rígida que la de los modelos finos convencionales. Su cuerpo ofrece mayor consistencia al colocarlo sobre el parabrisas y ayuda a mantenerlo desplegado para cubrir la superficie del cristal.",
-   "PROTECCIÓN SOLAR PARA EL INTERIOR: Su superficie reflectante y la espuma aislante ayudan a reducir la entrada directa de luz solar y la acumulación de calor en el habitáculo. También contribuye a proteger el salpicadero y otros elementos interiores de la exposición al sol mientras el vehículo está e",
-   "FORMATO AMPLIO DE 130 X 80 CM: Diseñado para cubrir parabrisas delanteros de diferentes vehículos. Antes de comprar, mide el cristal de tu coche y compara sus dimensiones con las del parasol para comprobar si se ajusta correctamente.",
-   "COLOCACIÓN CON VENTOSAS: Incluye ventosas que facilitan su fijación al parabrisas y un recorte para adaptarse a la zona del espejo retrovisor. Despliégalo y colócalo en el interior del cristal antes de dejar el coche aparcado."
-  ]
- },
- {
-  "asin": "B0GWDYNQHG",
-  "titulo": "RydRoad Parasol Coche Retráctil y Plegable 140 x 80 cm, Parasol Parabrisas Universal, Protección Solar UV y Térmica, Fácil de Instalar y Guardar, para Coche, SUV y Furgoneta",
-  "grupo": "Parasol",
-  "general": true,
-  "p": 1250,
-  "antes": 1480,
-  "foto": "https://m.media-amazon.com/images/I/51Em1u2dvTL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/51Em1u2dvTL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51gG8mIpfvL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51PmgYYiYSL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51vPowUOPML._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51HDTf-mH+L._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51JCCBhP9LL._SL500_.jpg"
-  ],
-  "puntos": [
-   "DISEÑO DE DOBLE BURBUJA QUE REDUCE HASTA 40ºC LA TEMPERATURA INTERIOR: La estructura de doble capa con burbujas de aire crea una barrera extra que mejora significativamente el aislamiento térmico. Mantiene el interior del coche fresco y reduce la formación de hielo.",
-   "COMPACTO Y PORTÁTIL: Este parasol coche delantero plegable fácilmente. Se guarda en el maletero o guantera, listo para usar en cualquier momento.",
-   "INSTALACIÓN RÁPIDA Y SENCILLA: Protector sol coche con un diseño ajustable que se coloca en segundos sin herramientas ni ventosas complicadas.",
-   "TAMAÑO UNIVERSAL: Para sol coche delantero de 140x80cm compatible con la mayoría de turismos, SUV y vehículos familiares; se adapta perfectamente al parabrisas delantero."
-  ]
- },
- {
   "asin": "B0H11V8456",
   "titulo": "Parasol Coche Delantero 140x80 cm Tipo Paraguas + Protector de Volante Anticalor, Pack 2 en 1 para Reducir Calor Interior, Sombrilla Parabrisas Coche Plegable Universal con Funda",
   "grupo": "Parasol",
@@ -3041,7 +2869,7 @@
   "p": 1499,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41axeH0dcFL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41axeH0dcFL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41PuzfbdgYL._SL500_.jpg",
@@ -3065,7 +2893,7 @@
   "p": 1299,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/515+FO08x7L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/515+FO08x7L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51-vdqfcnRL._SL500_.jpg",
@@ -3089,7 +2917,7 @@
   "p": 1150,
   "antes": 1371,
   "foto": "https://m.media-amazon.com/images/I/51Em1u2dvTL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51Em1u2dvTL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51gG8mIpfvL._SL500_.jpg",
@@ -3106,6 +2934,54 @@
   ]
  },
  {
+  "asin": "B0GYJ4RJ5G",
+  "titulo": "Parasol Rígido Plegable para Parabrisas de Coche 130 x 80 cm, 300 g | Protector Solar Reflectante con Espuma Aislante, diseño más rígido y ventosas para su colocación",
+  "grupo": "Parasol",
+  "general": true,
+  "p": 1299,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/515+FO08x7L._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/515+FO08x7L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51gXO+NCHLL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51-NAV9369L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51bCq26pFJL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51uxmr2xp1L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41H8e98BO8L._SL500_.jpg"
+  ],
+  "puntos": [
+   "DISEÑO MÁS RÍGIDO DE 300 G: Parasol con una estructura más rígida que la de los modelos finos convencionales. Su cuerpo ofrece mayor consistencia al colocarlo sobre el parabrisas y ayuda a mantenerlo desplegado para cubrir la superficie del cristal.",
+   "PROTECCIÓN SOLAR PARA EL INTERIOR: Su superficie reflectante y la espuma aislante ayudan a reducir la entrada directa de luz solar y la acumulación de calor en el habitáculo. También contribuye a proteger el salpicadero y otros elementos interiores de la exposición al sol mientras el vehículo está e",
+   "FORMATO AMPLIO DE 130 X 80 CM: Diseñado para cubrir parabrisas delanteros de diferentes vehículos. Antes de comprar, mide el cristal de tu coche y compara sus dimensiones con las del parasol para comprobar si se ajusta correctamente.",
+   "COLOCACIÓN CON VENTOSAS: Incluye ventosas que facilitan su fijación al parabrisas y un recorte para adaptarse a la zona del espejo retrovisor. Despliégalo y colócalo en el interior del cristal antes de dejar el coche aparcado."
+  ]
+ },
+ {
+  "asin": "B0GWDYNQHG",
+  "titulo": "RydRoad Parasol Coche Retráctil y Plegable 140 x 80 cm, Parasol Parabrisas Universal, Protección Solar UV y Térmica, Fácil de Instalar y Guardar, para Coche, SUV y Furgoneta",
+  "grupo": "Parasol",
+  "general": true,
+  "p": 1250,
+  "antes": 1480,
+  "foto": "https://m.media-amazon.com/images/I/51Em1u2dvTL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/51Em1u2dvTL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51gG8mIpfvL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51PmgYYiYSL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51vPowUOPML._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51HDTf-mH+L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51JCCBhP9LL._SL500_.jpg"
+  ],
+  "puntos": [
+   "DISEÑO DE DOBLE BURBUJA QUE REDUCE HASTA 40ºC LA TEMPERATURA INTERIOR: La estructura de doble capa con burbujas de aire crea una barrera extra que mejora significativamente el aislamiento térmico. Mantiene el interior del coche fresco y reduce la formación de hielo.",
+   "COMPACTO Y PORTÁTIL: Este parasol coche delantero plegable fácilmente. Se guarda en el maletero o guantera, listo para usar en cualquier momento.",
+   "INSTALACIÓN RÁPIDA Y SENCILLA: Protector sol coche con un diseño ajustable que se coloca en segundos sin herramientas ni ventosas complicadas.",
+   "TAMAÑO UNIVERSAL: Para sol coche delantero de 140x80cm compatible con la mayoría de turismos, SUV y vehículos familiares; se adapta perfectamente al parabrisas delantero."
+  ]
+ },
+ {
   "asin": "B0GTRZ4TGG",
   "titulo": "Spigen Parasol Coche Delantero para Parabrisas, Protección UV y Térmica | [148 x 85 cm] Parasol Plegable Universal Coche, Protector Solar para Coches y SUV Compactos, Incluye Bolsa de Almacenamiento",
   "grupo": "Parasol",
@@ -3113,7 +2989,7 @@
   "p": 2239,
   "antes": 2799,
   "foto": "https://m.media-amazon.com/images/I/313lBl-oR3L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/313lBl-oR3L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41ukcCRzkCL._SL500_.jpg",
@@ -3137,7 +3013,7 @@
   "p": 899,
   "antes": 1099,
   "foto": "https://m.media-amazon.com/images/I/517u2qWUuwL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/517u2qWUuwL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51b-3RiHe4L._SL500_.jpg",
@@ -3161,7 +3037,7 @@
   "p": 2849,
   "antes": 2999,
   "foto": "https://m.media-amazon.com/images/I/414gzSjr8vL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/414gzSjr8vL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51IcnztYOoL._SL500_.jpg",
@@ -3185,7 +3061,7 @@
   "p": 2374,
   "antes": 2499,
   "foto": "https://m.media-amazon.com/images/I/410QpIM1kfL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/410QpIM1kfL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51NEQ0QO9DL._SL500_.jpg",
@@ -3209,7 +3085,7 @@
   "p": 1499,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/51KdMOuwWsL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51KdMOuwWsL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51aE29COv8L._SL500_.jpg",
@@ -3233,7 +3109,7 @@
   "p": 1330,
   "antes": 1415,
   "foto": "https://m.media-amazon.com/images/I/41fujInm7qL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41fujInm7qL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/511kz9uDtHL._SL500_.jpg",
@@ -3250,30 +3126,6 @@
   ]
  },
  {
-  "asin": "B085XTBZF3",
-  "titulo": "URAQT Organizador Maletero Coche, Bolsas para Maletero delCoche Malla Coche | con 9 Bolsillos,Correa Ajustable y 3 Cinta de Fijación, Adecuado para SUV, MVP, 52x105cm",
-  "grupo": "Maletero",
-  "general": true,
-  "p": 1599,
-  "antes": null,
-  "foto": "https://m.media-amazon.com/images/I/51DAuA0RQuL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/51DAuA0RQuL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51n+7Ub1FLL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/510NJSG2dIL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41N2LbA5yJL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41pQtU7DqbL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51OSNWFJZ2L._SL500_.jpg"
-  ],
-  "puntos": [
-   "【Buen almacenamiento】 Hay muchos bolsillos y espacio para guardar cosas y mantenerlas organizadas. Y puede usar el bolsillo de la bolsa para almacenar libros, revistas, refrigerios, refrigerios, bebidas, botellas, libros, revistas, tabletas, bolígrafos, llaves, muñecos de peluche, casi todo para via",
-   "【Material duradero e impermeable de calidad superior】 Hecho de tela Oxford 600D de alta calidad de alta calidad + PVC esmerilado impermeable respetuoso con el medio ambiente muy seguro para los niños. Puede proporcionar protección a su tapicería contra rasguños y suciedad. Y fácil de limpiar esas hu",
-   "【Adecuado para la mayoría de vehículos SUV】2 tamaños para elegir, tamaño estándar: 45x87 cm, tamaño grande: 52x105 cm, tamaño personalizado que se adapta perfectamente a todos los tipos de vehículos SUV. Es lo suficientemente grande para cubrir muy bien el respaldo de los asientos delanteros. Asegúr",
-   "【Conveniente y fácil de instalar】 Organizador universal para autos para niños, las correas y las hebillas son muy fáciles de ajustar y asegurar en su lugar. Perfecto para mantener a los niños felices y el auto ordenado durante los viajes en automóvil, viendo sus películas favoritas con bocadillos y "
-  ]
- },
- {
   "asin": "B0FW5CG2N1",
   "titulo": "Praknu Organizador Maletero Plegable 40 L – Caja para Maletero de Coche | Base antideslizante con topes de goma, 5 bolsillos, menos de 1 kg, repelente al agua, asas acolchadas, maleteros pequeños",
   "grupo": "Maletero",
@@ -3281,7 +3133,7 @@
   "p": 1199,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41j4NwEt6-L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41j4NwEt6-L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/518UqBRCakL._SL500_.jpg",
@@ -3298,6 +3150,30 @@
   ]
  },
  {
+  "asin": "B085XTBZF3",
+  "titulo": "URAQT Organizador Maletero Coche, Bolsas para Maletero delCoche Malla Coche | con 9 Bolsillos,Correa Ajustable y 3 Cinta de Fijación, Adecuado para SUV, MVP, 52x105cm",
+  "grupo": "Maletero",
+  "general": true,
+  "p": 1599,
+  "antes": null,
+  "foto": "https://m.media-amazon.com/images/I/51DAuA0RQuL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/51DAuA0RQuL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51n+7Ub1FLL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/510NJSG2dIL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41N2LbA5yJL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41pQtU7DqbL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51OSNWFJZ2L._SL500_.jpg"
+  ],
+  "puntos": [
+   "【Buen almacenamiento】 Hay muchos bolsillos y espacio para guardar cosas y mantenerlas organizadas. Y puede usar el bolsillo de la bolsa para almacenar libros, revistas, refrigerios, refrigerios, bebidas, botellas, libros, revistas, tabletas, bolígrafos, llaves, muñecos de peluche, casi todo para via",
+   "【Material duradero e impermeable de calidad superior】 Hecho de tela Oxford 600D de alta calidad de alta calidad + PVC esmerilado impermeable respetuoso con el medio ambiente muy seguro para los niños. Puede proporcionar protección a su tapicería contra rasguños y suciedad. Y fácil de limpiar esas hu",
+   "【Adecuado para la mayoría de vehículos SUV】2 tamaños para elegir, tamaño estándar: 45x87 cm, tamaño grande: 52x105 cm, tamaño personalizado que se adapta perfectamente a todos los tipos de vehículos SUV. Es lo suficientemente grande para cubrir muy bien el respaldo de los asientos delanteros. Asegúr",
+   "【Conveniente y fácil de instalar】 Organizador universal para autos para niños, las correas y las hebillas son muy fáciles de ajustar y asegurar en su lugar. Perfecto para mantener a los niños felices y el auto ordenado durante los viajes en automóvil, viendo sus películas favoritas con bocadillos y "
+  ]
+ },
+ {
   "asin": "B0FH21LTMJ",
   "titulo": "VAGCARS Organizador de maletero de coche, organizador de maletero de coche con tapa, bolsa de almacenamiento plegable antideslizante para herramientas de automóviles interior (1 pieza)",
   "grupo": "Maletero",
@@ -3305,7 +3181,7 @@
   "p": 1199,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41UY5xyu0-L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41UY5xyu0-L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41KtoOANgNL._SL500_.jpg",
@@ -3329,7 +3205,7 @@
   "p": 3609,
   "antes": 3799,
   "foto": "https://m.media-amazon.com/images/I/414gzSjr8vL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/414gzSjr8vL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51IcnztYOoL._SL500_.jpg",
@@ -3353,7 +3229,7 @@
   "p": 1199,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41OwL1cVEtL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41OwL1cVEtL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/511dnN6EftL._SL500_.jpg",
@@ -3377,7 +3253,7 @@
   "p": 1159,
   "antes": null,
   "foto": "https://m.media-amazon.com/images/I/41B-sCFr+yL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41B-sCFr+yL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41lh37opUYL._SL500_.jpg",
@@ -3401,7 +3277,7 @@
   "p": 1140,
   "antes": 1198,
   "foto": "https://m.media-amazon.com/images/I/41SZbtrIuvL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41SZbtrIuvL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51irfxHMt0L._SL500_.jpg",
@@ -3425,7 +3301,7 @@
   "p": 898,
   "antes": 1199,
   "foto": "https://m.media-amazon.com/images/I/513xCTAptGL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/513xCTAptGL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51CTMKejT1L._SL500_.jpg",
@@ -3449,7 +3325,7 @@
   "p": 1048,
   "antes": 1099,
   "foto": "https://m.media-amazon.com/images/I/41H5yY0317L._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41H5yY0317L._SL500_.jpg",
    "https://m.media-amazon.com/images/I/41cECqMTySL._SL500_.jpg",
@@ -3466,6 +3342,30 @@
   ]
  },
  {
+  "asin": "B0GQTC9QNV",
+  "titulo": "Baliza V16 Homologada DGT con Geolocalización | Luz de Emergencia Coche LED 360° 1km | Conectada DGT 3.0 | Resistente a la Lluvia | Indicador de Batería | Bip&Drive (Baliza + Funda)",
+  "grupo": "Emergencia",
+  "general": true,
+  "p": 998,
+  "antes": 1299,
+  "foto": "https://m.media-amazon.com/images/I/518On6NqnjL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/518On6NqnjL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51CTMKejT1L._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51LdfoOxAsL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41nlchw81jL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41PeFk53IFL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51QbKYwJfZL._SL500_.jpg"
+  ],
+  "puntos": [
+   "⚠️ [ HOMOLOGADA POR LA DGT Y LISTA PARA 2026 ]: Nuestra baliza V16 cumple con la normativa obligatoria RD 159/2021. Número de homologación verificado y visible en la web oficial de la DGT. Es la luz de emergencia legal que sustituye a los triángulos. Máxima seguridad en emergencias.",
+   "⚡ [ GEOLOCALIZACIÓN EN TIEMPO REAL Y SIM INTEGRADA HASTA 2038 ]: Incluye SIM integrada con conectividad activa hasta el 31/12/2038, enviando tu ubicación automáticamente a la DGT 3.0 de manera anónima al encenderse. No necesitas apps ni suscripciones.",
+   "📊 [ VISIBILIDAD TOTAL Y BASE IMANTADA ]: Luz LED intermitente visible a 1 km y 360º. Base magnética de alta adherencia para colocarla sin salir del vehículo. Su base magnética es ideal también para motocicletas, garantizando adherencia incluso con viento o lluvia. Perfecta para guardar en la guanter",
+   "🔋 [ INDICADOR DE BATERÍA + GARANTÍA EXTENDIDA ]: Incluye Luz LED integrada que indica el nivel de batería por colores (verde,azul, amarillo, rojo). Viene con batería 9V incluída en el kit de emergencia baliza v16 de Bip&Drive. Registra tu baliza con el QR para activar 15 años de garantía desde la fe"
+  ]
+ },
+ {
   "asin": "B0FH6WF685",
   "titulo": "ZTE Luz Emergencia Baliza V16 Homologada DGT con Geolocalización, Baliza Coche Conectada DGT 3.0, Datos Incluidos hasta 10/2040, Pack 2 Unidades",
   "grupo": "Emergencia",
@@ -3473,7 +3373,7 @@
   "p": 2279,
   "antes": 2488,
   "foto": "https://m.media-amazon.com/images/I/41mJgocv+oL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41mJgocv+oL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51irfxHMt0L._SL500_.jpg",
@@ -3490,6 +3390,30 @@
   ]
  },
  {
+  "asin": "B0GYVL3MD2",
+  "titulo": "RAYKONG Baliza V16 Geolocalización DGT | Luz Emergencia Coche Homologada y Conectada DGT 3.0 | SIM y Datos Pagados hasta 12/2038 | 1 Unidad",
+  "grupo": "Emergencia",
+  "general": true,
+  "p": 899,
+  "antes": 1199,
+  "foto": "https://m.media-amazon.com/images/I/517PfVLRCGL._SL500_.jpg",
+  "f": "2026-12-15",
+  "fotos": [
+   "https://m.media-amazon.com/images/I/517PfVLRCGL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41D+o31lOkL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/41Huc1joWVL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51f7tcmnkKL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51NeAVnrurL._SL500_.jpg",
+   "https://m.media-amazon.com/images/I/51UWop1XSOL._SL500_.jpg"
+  ],
+  "puntos": [
+   "La Baliza V16 Conectada DGT 3.0: Esta luz V16 con Geolocalizador integrado envía tu posición en tiempo real a la DGT, asegurando que puedas ser localizado de manera rápida y eficiente | Emite una luz visible a más de 1 km en 360° | Resistencia al viento | IP54 resistencia al agua",
+   "Aprobada y Homologada por la DGT: Certificado (IDIADA PC25110058) La Baliza V16 con geolocalización será el único dispositivo legal de preseñalización de peligro. Reemplaza a los triángulos de emergencia cumpliendo con las regulaciones de seguridad vial exigidas por la DGT actuales y las que serán o",
+   "Material Incluida: 3 pilas (AA) 4.5V.",
+   "Datos eSIM PAGADOs: Incluye un plan de datos Pagado de Telefónica Tech con más de 12 años de validez hasta 12/2038. eSIM incorporada con Conectividad a la red V16-IoT con Telefónica Tech. sin suscripciones ni costes adicionales. Su tarjeta de datos virtual es completamente anónima, solo para avisar "
+  ]
+ },
+ {
   "asin": "B0GQT91N1S",
   "titulo": "Baliza V16 Homologada DGT con Geolocalización | Luz de Emergencia Coche LED 360° 1km | Conectada DGT 3.0 | Resistente a la Lluvia | Indicador de Batería | Bip&Drive (2 Balizas + 2 Fundas)",
   "grupo": "Emergencia",
@@ -3497,7 +3421,7 @@
   "p": 1896,
   "antes": 1996,
   "foto": "https://m.media-amazon.com/images/I/41wtrxevBYL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/41wtrxevBYL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51CTMKejT1L._SL500_.jpg",
@@ -3521,7 +3445,7 @@
   "p": 1999,
   "antes": 2887,
   "foto": "https://m.media-amazon.com/images/I/51w79PRkPOL._SL500_.jpg",
-  "f": "2026-12-14",
+  "f": "2026-12-15",
   "fotos": [
    "https://m.media-amazon.com/images/I/51w79PRkPOL._SL500_.jpg",
    "https://m.media-amazon.com/images/I/51RUmvUu1zL._SL500_.jpg",
@@ -3535,30 +3459,6 @@
    "🧲 V16 con Doble Fijación Universal: Imanes y Ventosa INCLUIDA: Esta baliza V16 homologada viene completa: incluye imanes de alta potencia para techos metálicos y VENTOSA INCLUIDA para techos solares o de aluminio. Sujete su baliza V16 en cualquier coche con firmeza y en segundos",
    "📶 Baliza V16 con Geolocalizador Conectado a la DGT – 12 Años GRATIS: Es la baliza V16 homologada DGT con geolocalizador. Transmite su ubicación anónima a la DGT cada 100 segundos. Incluye 12 AÑOS DE SERVICIO DE DATOS IoT GRATIS (hasta 2038), con V16 con geolocalización multioperador en España",
    "⚡ Activación Inmediata y Autoverificación por QR – 100% Anónima: La baliza V16 funciona con un botón, sin apps ni registro. Usted mismo verifica el estado (batería, red, GPS) escaneando el QR. Totalmente autónoma, con geolocalización anónima y alertas 100% privadas"
-  ]
- },
- {
-  "asin": "B0GYVL3MD2",
-  "titulo": "RAYKONG Baliza V16 Geolocalización DGT | Luz Emergencia Coche Homologada y Conectada DGT 3.0 | SIM y Datos Pagados hasta 12/2038 | 1 Unidad",
-  "grupo": "Emergencia",
-  "general": true,
-  "p": 899,
-  "antes": 1199,
-  "foto": "https://m.media-amazon.com/images/I/517PfVLRCGL._SL500_.jpg",
-  "f": "2026-12-14",
-  "fotos": [
-   "https://m.media-amazon.com/images/I/517PfVLRCGL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41D+o31lOkL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/41Huc1joWVL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51f7tcmnkKL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51NeAVnrurL._SL500_.jpg",
-   "https://m.media-amazon.com/images/I/51UWop1XSOL._SL500_.jpg"
-  ],
-  "puntos": [
-   "La Baliza V16 Conectada DGT 3.0: Esta luz V16 con Geolocalizador integrado envía tu posición en tiempo real a la DGT, asegurando que puedas ser localizado de manera rápida y eficiente | Emite una luz visible a más de 1 km en 360° | Resistencia al viento | IP54 resistencia al agua",
-   "Aprobada y Homologada por la DGT: Certificado (IDIADA PC25110058) La Baliza V16 con geolocalización será el único dispositivo legal de preseñalización de peligro. Reemplaza a los triángulos de emergencia cumpliendo con las regulaciones de seguridad vial exigidas por la DGT actuales y las que serán o",
-   "Material Incluida: 3 pilas (AA) 4.5V.",
-   "Datos eSIM PAGADOs: Incluye un plan de datos Pagado de Telefónica Tech con más de 12 años de validez hasta 12/2038. eSIM incorporada con Conectividad a la red V16-IoT con Telefónica Tech. sin suscripciones ni costes adicionales. Su tarjeta de datos virtual es completamente anónima, solo para avisar "
   ]
  }
 ]

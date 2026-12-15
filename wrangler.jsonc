@@ -1,0 +1,11 @@
+// Web de Chollo Voltio en Cloudflare Workers (solo archivos estáticos).
+// Cloudflare ejecuta `python3 web/generar.py` y despliega web/dist. Ver web/LEEME.md.
+{
+  "name": "chollovoltio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./web/dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

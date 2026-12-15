@@ -16,13 +16,13 @@ No toca nada de lo que publica reels ni Telegram: solo lee `catalogo.json`.
 - Aviso de afiliado de Amazon en el pie y en cada ficha.
 - Las previews (ramas que no son `main`) salen con `noindex`.
 
-## Despliegue en Cloudflare Pages
-Workers & Pages > Create > Pages > Connect to Git > `Vicjordan23/chollovoltio`:
+## Despliegue en Cloudflare (Worker con archivos estáticos, como Chollesla)
+Workers & Pages > Create application > From Git repository > `Vicjordan23/chollovoltio` (usa `wrangler.jsonc` de la raíz):
 - Production branch: `main`
 - Build command: `python3 web/generar.py`
-- Build output directory: `web/dist`
-- Build watch paths (Settings > Builds): incluir `catalogo.json` y `web/*`. Importante: el canal hace commits cada 30 min («Anotar publicacion») y sin este filtro gastaría builds de más.
-- Variables (Settings > Variables and secrets, ninguna es secreta): `SITIO` (p. ej. `https://chollovoltio.es`), `AMAZON_TAG=chollovoltio-21`, `TITULAR_NOMBRE`, `TITULAR_NIF`, `TITULAR_DIRECCION` (aviso legal; si faltan sale «pendiente de completar»).
+- Deploy command: `npx wrangler deploy`
+- Build watch paths (Settings > Build): incluir `catalogo.json` y `web/*`. Importante: el canal hace commits cada 30 min («Anotar publicacion») y sin este filtro gastaría builds de más.
+- Variables (Settings > Build > Variables and secrets, ninguna es secreta): `SITIO` (p. ej. `https://chollovoltio.es`), `AMAZON_TAG=chollovoltio-21`, `TITULAR_NOMBRE`, `TITULAR_NIF`, `TITULAR_DIRECCION` (aviso legal; si faltan sale «pendiente de completar»).
 - Opcional: Web Analytics de Cloudflare (sin cookies) desde la pestaña Metrics.
 
 La web se reconstruye sola cada vez que `actualizar.yml` guarda el catálogo del día.

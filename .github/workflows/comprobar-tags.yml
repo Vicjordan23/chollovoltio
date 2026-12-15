@@ -1,0 +1,31 @@
+name: Comprobar etiquetas de Amazon
+
+# Avisa (GitHub manda un correo si falla) cuando algún enlace de Amazon de Chollo Voltio
+# sale sin etiqueta o con la de otra marca. La etiqueta buena es chollovoltio-21.
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths: ["sitio/src/**", "web/**", "*.py", "fabrica/**", ".github/workflows/**"]
+  schedule:
+    - cron: "15 8 * * *"   # cada día, revisa la web y el Telegram publicados
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  codigo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 comprobar_tags.py --codigo
+
+  publicado:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 comprobar_tags.py --vivo

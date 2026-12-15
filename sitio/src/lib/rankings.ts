@@ -581,6 +581,464 @@ const DASHCAM_BARATAS: Ranking = {
   respuesta: "Por menos de 50 € ya hay cámaras 2K o 4K delanteras con WiFi; si quieres trasera, mira que la ficha diga «delantera y trasera».",
 };
 
+
+// ─────────────────────────── Temas nuevos (15/12) ───────────────────────────
+
+const NEVERAS: Ranking = {
+  slug: "mejores-neveras-portatiles-para-coche",
+  titulo: "Las mejores neveras portátiles para coche eléctrico",
+  h1: "Las mejores neveras portátiles para coche",
+  descripcion: "Neveras eléctricas de 12 V para el coche: litros, termoeléctrica o de compresor, toma de 230 V y precio de hoy en Amazon.es, con cuál elegir según tu viaje.",
+  resumen: "Litros, compresor o termoeléctrica, 12 V y 230 V.",
+  grupo: "Seguridad y viaje",
+  filtro: { categoria: "neveras" },
+  respuesta: "Para mantener frío lo que ya sale frío de casa basta una termoeléctrica de 20-30 L; si quieres enfriar de verdad o congelar, hace falta una de compresor, que cuesta bastante más.",
+  intro: [
+    "Una nevera de 12 V es de los accesorios que mejor encajan en un eléctrico: la toma del coche da corriente mientras conduces y, en muchos modelos, también con el coche parado sin el miedo a quedarte sin batería de arranque que hay en un coche de combustión.",
+    "Hay dos tipos. Las termoeléctricas enfrían unos 18-20 °C por debajo de la temperatura ambiente y son baratas y silenciosas. Las de compresor funcionan como un frigorífico de casa: enfrían o congelan aunque fuera haga calor, pero pesan y cuestan más.",
+  ],
+  datos: [
+    { etiqueta: "Capacidad", re: "(\\d{1,2})\\s?(?:l|litros)\\b", formato: (v) => `${v} L` },
+    { etiqueta: "Compresor", re: "compresor" },
+    { etiqueta: "Toma 230 V", re: "230\\s?v|220\\s?v|100-240\\s?v|\\bac\\b" },
+    { etiqueta: "Calienta", re: "calienta|calor|calentador" },
+  ],
+  pros: [
+    { re: "compresor", texto: "Nevera de compresor: enfría de verdad aunque haga calor y puede congelar." },
+    { re: "(\\d{1,2})\\s?(?:l|litros)\\b", texto: "Capacidad de $1 L." },
+    { re: "230\\s?v|220\\s?v|100-240\\s?v|\\bac\\b", texto: "Se enchufa también en casa a 230 V, para enfriarla antes de salir." },
+    { re: "calienta|calor|calentador", texto: "Además de enfriar, mantiene comida caliente." },
+    { re: "app|wifi|bluetooth", texto: "Se controla desde el móvil, según la ficha." },
+    { re: "ruedas", texto: "Lleva ruedas y asa para moverla cargada." },
+  ],
+  faltas: [{ re: "\\d{1,2}\\s?(?:l|litros)\\b", texto: "La ficha no deja clara la capacidad." }],
+  casos: [
+    { caso: "Viajes largos en verano", re: "compresor", porque: "Es de compresor: no depende de la temperatura de fuera." },
+    { caso: "Llevarla también al camping", re: "230\\s?v|220\\s?v|100-240\\s?v", porque: "Funciona a 12 V y a 230 V." },
+  ],
+  queMirar: [
+    "Termoeléctrica o de compresor: la primera mantiene el frío; la segunda enfría y congela.",
+    "Litros reales: 20-25 L dan para la comida de un día de 3-4 personas.",
+    "Que funcione a 230 V para enfriarla en casa antes de salir.",
+    "Medidas: mide el hueco del maletero o del suelo trasero.",
+    "Consumo: en un eléctrico apenas se nota en la autonomía, pero compruébalo en la ficha.",
+  ],
+  errores: [
+    "Meter la comida a temperatura ambiente en una termoeléctrica y esperar que la enfríe como un frigorífico.",
+    "Taparle las rejillas de ventilación con equipaje: pierde mucha capacidad de enfriar.",
+    "Dejarla enchufada con el coche parado sin mirar si la toma de 12 V sigue dando corriente en tu modelo.",
+  ],
+  preguntas: [
+    { pregunta: "¿Gasta mucha batería del coche eléctrico?", respuesta: "Poco: una nevera de 12 V suele consumir entre 40 y 60 W, frente a los miles de vatios que usa el motor. Lo que sí conviene saber es si tu coche mantiene la toma de 12 V activa con el coche apagado." },
+    { pregunta: "¿Qué diferencia hay entre termoeléctrica y de compresor?", respuesta: "La termoeléctrica enfría unos grados por debajo del ambiente y es barata. La de compresor funciona como un frigorífico: alcanza la temperatura que marques, incluso bajo cero, pero cuesta y pesa más." },
+    PROBADO,
+    AFILIADO,
+  ],
+  comparativa: "neveras-coche",
+};
+
+const FUNDAS: Ranking = {
+  slug: "mejores-fundas-de-asiento-para-coche",
+  titulo: "Las mejores fundas de asiento universales para coche",
+  h1: "Las mejores fundas de asiento universales",
+  descripcion: "Fundas de asiento universales para coche eléctrico: material, juego completo o delanteras y compatibilidad con airbag lateral, con precio de Amazon.es.",
+  resumen: "Material, juego completo y airbag lateral.",
+  grupo: "Interior",
+  filtro: { categoria: "fundas" },
+  respuesta: "Lo primero es que la ficha diga que es compatible con airbags laterales; después elige entre juego completo o solo delanteras y el material (poliéster, más barato, o piel sintética, más fácil de limpiar).",
+  intro: [
+    "Las fundas protegen la tapicería de manchas, roces y desgaste, y son útiles si llevas niños, haces deporte o quieres conservar el valor del coche.",
+    "Casi todos los eléctricos llevan airbag lateral en el respaldo de los asientos delanteros. Una funda que no tenga las costuras preparadas puede impedir que se despliegue bien, así que es lo primero que hay que comprobar.",
+  ],
+  datos: [
+    { etiqueta: "Airbag lateral", re: "airbag" },
+    { etiqueta: "Juego", re: "(juego completo|delanteros y traseros|delantero|2 \\+ 1|1 \\+ 2)", formato: (v) => v.toLowerCase() },
+    { etiqueta: "Material", re: "(piel sint[eé]tica|cuero|poli[eé]ster|malla|neopreno)", formato: (v) => v.toLowerCase() },
+  ],
+  pros: [
+    { re: "airbag", texto: "La ficha dice que es compatible con airbag lateral." },
+    { re: "juego completo|delanteros y traseros", texto: "Juego completo: delanteros y traseros." },
+    { re: "piel sint[eé]tica|cuero", texto: "Piel sintética: se limpia con un paño." },
+    { re: "transpirable|malla", texto: "Tejido transpirable, menos calor en verano." },
+    { re: "impermeable", texto: "Impermeable, según la ficha." },
+  ],
+  contras: [{ re: "furgoneta|cami[oó]n", texto: "Pensada también para furgonetas: revisa que el ajuste valga para tu asiento." }],
+  faltas: [{ re: "airbag", texto: "La ficha no menciona compatibilidad con airbag lateral." }],
+  casos: [
+    { caso: "Niños pequeños", re: "piel sint[eé]tica|impermeable", porque: "Material fácil de limpiar." },
+    { caso: "Cubrir todo el coche", re: "juego completo|delanteros y traseros", porque: "Incluye delanteros y traseros." },
+  ],
+  queMirar: [
+    "Compatibilidad con airbag lateral: imprescindible si tu coche lo tiene en el asiento.",
+    "Si incluye traseros y si el respaldo trasero se puede abatir con la funda puesta.",
+    "Material: poliéster (barato), malla (fresco) o piel sintética (fácil de limpiar).",
+    "Ajuste universal: no quedará como una funda a medida, pero mira las medidas.",
+    "Huecos para reposacabezas y anclajes Isofix si llevas sillas infantiles.",
+  ],
+  errores: [
+    "Poner una funda sin costura para el airbag en un asiento que lo lleva.",
+    "Tapar los anclajes Isofix y no poder fijar bien la silla del niño.",
+    "Esperar un ajuste perfecto de una funda universal.",
+  ],
+  preguntas: [
+    { pregunta: "¿Las fundas afectan al airbag?", respuesta: "Pueden, si el asiento lleva airbag lateral y la funda no tiene la costura que se rompe al desplegarse. Elige una que diga en la ficha que es compatible con airbags laterales." },
+    { pregunta: "¿Valen para mi coche?", respuesta: "Las universales se adaptan a la mayoría de asientos de turismo, pero no a todos. Mira las medidas y si el asiento tiene reposacabezas integrado, que es lo que más problemas da." },
+    PROBADO,
+    AFILIADO,
+  ],
+  comparativa: "fundas-asiento",
+};
+
+const MASCOTAS: Ranking = {
+  slug: "mejores-fundas-para-perro-coche",
+  titulo: "Las mejores fundas de coche para perro",
+  h1: "Las mejores fundas de coche para perros",
+  descripcion: "Fundas y protectores de asiento trasero para viajar con perro: impermeables, con ventana de malla y protección lateral, con precio de Amazon.es hoy.",
+  resumen: "Impermeables, con ventana y protección lateral.",
+  grupo: "Interior",
+  filtro: { categoria: "mascotas" },
+  respuesta: "Para un perro mediano o grande, busca una funda tipo hamaca impermeable con protección lateral y ventana de malla; si el perro es pequeño, una funda plana barata suele bastar.",
+  intro: [
+    "Pelos, barro y uñas son lo que más estropea la tapicería trasera. Una funda para perro protege el asiento y, si es tipo hamaca, impide que el perro se caiga al hueco de los pies al frenar.",
+    "Recuerda que la funda no sustituye a la sujeción: el perro debe ir atado con un arnés al cinturón o en un transportín, como exige la DGT para que no moleste al conductor.",
+  ],
+  datos: [
+    { etiqueta: "Medidas", re: "(\\d{2,3}\\s?x\\s?\\d{2,3})\\s?(?:x\\s?\\d+\\s?)?cm", formato: (v) => `${v} cm` },
+    { etiqueta: "Impermeable", re: "impermeable" },
+    { etiqueta: "Ventana de malla", re: "ventana|malla" },
+    { etiqueta: "Protección lateral", re: "lateral" },
+  ],
+  pros: [
+    { re: "impermeable", texto: "Impermeable, según la ficha." },
+    { re: "ventana|malla", texto: "Ventana de malla para que el perro vea y el aire circule." },
+    { re: "lateral", texto: "Protege también los laterales de las puertas." },
+    { re: "base r[ií]gida|soporta", texto: "Base rígida: el perro no se hunde en el hueco." },
+    { re: "antidesliz", texto: "Antideslizante, para que no se mueva al frenar." },
+    { re: "cintur[oó]n", texto: "Incluye cinturón de seguridad para el perro." },
+  ],
+  faltas: [{ re: "impermeable", texto: "La ficha no dice que sea impermeable." }],
+  casos: [
+    { caso: "Perro grande o inquieto", re: "base r[ií]gida|lateral", porque: "Base rígida o protección lateral." },
+    { caso: "Salidas al campo y la playa", re: "impermeable", porque: "Impermeable para el barro y el agua." },
+  ],
+  queMirar: [
+    "Impermeable de verdad, no solo «resistente al agua».",
+    "Tipo hamaca con protección lateral para perros grandes.",
+    "Ranuras para pasar los cinturones y anclar el arnés.",
+    "Que se pueda lavar a máquina o con manguera.",
+    "Medidas: compara con el ancho de tu asiento trasero.",
+  ],
+  errores: [
+    "Usar la funda como sustituto del arnés o el transportín.",
+    "Comprar una funda plana para un perro que se baja al hueco de los pies.",
+    "Dejar al perro suelto en el coche: además de peligroso, puede costar una multa.",
+  ],
+  preguntas: [
+    { pregunta: "¿Cómo debe ir el perro en el coche según la DGT?", respuesta: "Sujeto de forma que no pueda molestar al conductor: con arnés enganchado al cinturón, en transportín o detrás de una rejilla separadora. La funda protege el asiento, pero no lo sujeta." },
+    { pregunta: "¿Hamaca o funda plana?", respuesta: "La hamaca se engancha a los reposacabezas delanteros y traseros y cierra el hueco de los pies, así que es mejor para perros grandes. La plana solo cubre el asiento y basta para perros pequeños y tranquilos." },
+    PROBADO,
+    AFILIADO,
+  ],
+  comparativa: "fundas-perro",
+};
+
+const ORGANIZADORES: Ranking = {
+  slug: "mejores-organizadores-de-asiento-coche",
+  titulo: "Los mejores organizadores de asiento para coche",
+  h1: "Los mejores organizadores de asiento trasero",
+  descripcion: "Organizadores para el respaldo del asiento: bolsillos, hueco para tablet, mesa plegable y protección contra patadas, con precio de Amazon.es hoy.",
+  resumen: "Bolsillos, tablet, mesa plegable y antipatadas.",
+  grupo: "Interior",
+  filtro: { categoria: "asiento" },
+  respuesta: "Si viajas con niños, elige uno impermeable con bolsillo transparente para la tablet; la mesa plegable es un extra útil en viajes largos.",
+  intro: [
+    "Un organizador en el respaldo del asiento delantero recoge juguetes, botellas y cables, y de paso protege la tapicería de las patadas de los niños.",
+    "Son baratos y se colocan en un minuto con correas al reposacabezas y al asiento. Lo que los diferencia es el número de bolsillos, si son impermeables y si caben tablets grandes.",
+  ],
+  datos: [
+    { etiqueta: "Tablet", re: "tablet|tableta" },
+    { etiqueta: "Mesa plegable", re: "mesa" },
+    { etiqueta: "Impermeable", re: "impermeable|resistente al agua" },
+  ],
+  pros: [
+    { re: "tablet|tableta", texto: "Bolsillo para tablet, para ver vídeos en el viaje." },
+    { re: "mesa", texto: "Mesa plegable para comer o dibujar." },
+    { re: "impermeable|resistente al agua", texto: "Impermeable y fácil de limpiar." },
+    { re: "(\\d+)\\s?bolsillos", texto: "$1 bolsillos." },
+    { re: "patadas", texto: "Protege el respaldo de las patadas." },
+  ],
+  queMirar: [
+    "Tamaño del bolsillo de la tablet: comprueba las pulgadas que admite.",
+    "Material impermeable para derrames.",
+    "Correas regulables que no se muevan al frenar.",
+    "Que no tape el airbag lateral ni los mandos del asiento.",
+  ],
+  errores: [
+    "Llenarlo de objetos pesados: en un frenazo salen despedidos.",
+    "Elegir uno con bolsillo de tablet demasiado pequeño para la vuestra.",
+  ],
+  preguntas: [
+    { pregunta: "¿Cabe una tablet de 11 pulgadas?", respuesta: "Depende del modelo: algunos lo indican en la ficha. Si no lo dice, compara las medidas del bolsillo con las de tu tablet con funda." },
+    PROBADO,
+    AFILIADO,
+  ],
+  comparativa: "organizadores-asiento",
+};
+
+const BOLSAS_CABLE: Ranking = {
+  slug: "mejores-bolsas-para-cable-de-carga",
+  titulo: "Las mejores bolsas para el cable de carga del coche eléctrico",
+  h1: "Las mejores bolsas para guardar el cable de carga",
+  descripcion: "Bolsas y organizadores para el cable de carga Tipo 2 del coche eléctrico: impermeables, rígidas o planas, con precio de Amazon.es hoy.",
+  resumen: "Impermeables y para Tipo 1 y Tipo 2.",
+  grupo: "Carga y energía",
+  filtro: { categoria: "accesorios-carga" },
+  respuesta: "Busca una bolsa impermeable con fondo antideslizante o velcro, que el cable sale a menudo mojado o con barro del poste de carga.",
+  intro: [
+    "El cable de carga Tipo 2 pesa, ocupa y a menudo vuelve mojado o sucio del cargador público. Una bolsa evita que manche el maletero y que ruede de un lado a otro.",
+    "Son productos baratos y muy parecidos entre sí. Lo que cambia es la forma (redonda, cuadrada o plana), si cierra bien y si se sujeta al suelo del maletero.",
+  ],
+  datos: [
+    { etiqueta: "Impermeable", re: "impermeable" },
+    { etiqueta: "Medidas", re: "(\\d{2}\\s?x\\s?\\d{2}\\s?x\\s?\\d{1,2})\\s?cm", formato: (v) => `${v} cm` },
+    { etiqueta: "Antideslizante", re: "antidesliz|velcro" },
+  ],
+  pros: [
+    { re: "impermeable", texto: "Impermeable: puedes guardar el cable mojado." },
+    { re: "antidesliz|velcro", texto: "Se sujeta al maletero y no se mueve." },
+    { re: "2 piezas", texto: "Vienen dos bolsas." },
+    { re: "cargador", texto: "Cabe también un cargador portátil, según la ficha." },
+  ],
+  queMirar: [
+    "Que quepa tu cable: los de 7-10 m abultan bastante más que uno de 5 m.",
+    "Impermeable y fácil de limpiar por dentro.",
+    "Velcro o base antideslizante para el maletero.",
+    "Si tu coche tiene maletero delantero, mide el hueco.",
+  ],
+  errores: ["Guardar el cable mojado en una bolsa que no transpira durante días.", "Comprar una demasiado justa: enrollar el cable apretado lo estropea antes."],
+  preguntas: [
+    { pregunta: "¿Sirve para el cargador portátil Schuko?", respuesta: "Muchas sí, si la caja de control no es muy grande. Compara las medidas de la bolsa con las de tu cargador." },
+    PROBADO,
+    AFILIADO,
+  ],
+  relacionados: ["mejores-cables-de-carga-tipo-2"],
+  comparativa: "bolsas-cable-carga",
+};
+
+const ARRANCADORES: Ranking = {
+  slug: "mejores-arrancadores-de-bateria",
+  titulo: "Los mejores arrancadores de batería portátiles",
+  h1: "Los mejores arrancadores de batería portátiles",
+  descripcion: "Arrancadores de batería (jump starter) de 12 V: amperios, capacidad, pinzas inteligentes y extras como compresor o linterna, con precio de Amazon.es.",
+  resumen: "Amperios, capacidad, pinzas y compresor.",
+  grupo: "Seguridad y viaje",
+  filtro: { categoria: "arrancadores" },
+  respuesta: "Que un eléctrico tenga batería de tracción no le libra de quedarse sin la de 12 V; para eso, cualquier arrancador con pinzas inteligentes de esta lista sobra en potencia.",
+  intro: [
+    "Los coches eléctricos también llevan una batería de 12 V que alimenta la electrónica y el encendido. Si se descarga, el coche no arranca aunque la batería grande esté llena, y es una avería frecuente.",
+    "Para reactivar esa batería no hace falta mucha potencia: los miles de amperios que anuncian estos arrancadores están pensados para motores de gasolina y diésel grandes. Lo importante es que las pinzas protejan contra la polaridad inversa y los cortocircuitos.",
+  ],
+  datos: [
+    { etiqueta: "Pico", re: "(\\d{3,5})\\s?a\\b", formato: (v) => `${v} A` },
+    { etiqueta: "Capacidad", re: "(\\d[\\d.]*\\s?mah)" },
+    { etiqueta: "Compresor", re: "compresor|inflador" },
+    { etiqueta: "Pantalla", re: "pantalla|lcd" },
+  ],
+  pros: [
+    { re: "pinzas inteligentes|protecci[oó]n inteligente|antichispas", texto: "Pinzas inteligentes con protección, según la ficha." },
+    { re: "compresor|inflador", texto: "Incluye compresor para inflar ruedas." },
+    { re: "(\\d[\\d.]*\\s?mah)", texto: "Batería de $1, sirve también como power bank." },
+    { re: "pantalla|lcd", texto: "Pantalla con la carga que le queda." },
+    { re: "linterna|luz led", texto: "Linterna LED integrada." },
+  ],
+  queMirar: [
+    "Pinzas inteligentes: protección contra polaridad inversa y cortocircuito.",
+    "Que mantenga la carga meses en el maletero.",
+    "Salida USB para usarlo como batería externa.",
+    "Consulta en el manual de tu eléctrico dónde están los bornes para arrancar con pinzas.",
+  ],
+  errores: [
+    "Conectar las pinzas sin mirar el manual: en muchos eléctricos hay bornes específicos bajo el capó.",
+    "Dejarlo meses sin cargar: cuando lo necesites estará vacío.",
+    "Pensar que sirve para cargar la batería de tracción: solo vale para la de 12 V.",
+  ],
+  preguntas: [
+    { pregunta: "¿Un coche eléctrico puede quedarse sin batería de 12 V?", respuesta: "Sí. Es una de las averías más comunes en eléctricos: si la batería de 12 V se descarga, el coche no se enciende aunque la de tracción esté cargada." },
+    { pregunta: "¿Cuántos amperios necesito?", respuesta: "Para la batería de 12 V de un eléctrico, muy pocos: cualquier arrancador de esta lista va sobrado. Las cifras altas son para motores grandes de combustión." },
+    PROBADO,
+    AFILIADO,
+  ],
+  comparativa: "arrancadores-bateria",
+};
+
+const LIMPIEZA: Ranking = {
+  slug: "mejores-kits-de-limpieza-de-coche",
+  titulo: "Los mejores kits de limpieza de coche",
+  h1: "Los mejores kits de limpieza para el coche",
+  descripcion: "Kits de limpieza interior y exterior para el coche: cepillos, microfibras, limpiasalpicaderos y productos, con precio de Amazon.es y cuál elegir.",
+  resumen: "Cepillos, microfibras y productos de limpieza.",
+  grupo: "Interior",
+  filtro: { categoria: "limpieza" },
+  respuesta: "Si ya tienes productos, un kit de cepillos y microfibras es lo más útil; si empiezas de cero, uno que incluya limpiasalpicaderos y limpiacristales sale más a cuenta.",
+  intro: [
+    "Los eléctricos tienen muchas superficies brillantes, pantallas grandes y plásticos negros que muestran cada huella y cada mota de polvo. Un buen kit de microfibras y cepillos suaves marca la diferencia.",
+    "Las pantallas táctiles no deben limpiarse con productos agresivos ni con papel: basta una microfibra limpia, ligeramente húmeda si hace falta.",
+  ],
+  datos: [
+    { etiqueta: "Piezas", re: "(\\d{1,2})\\s?(?:piezas|productos)", formato: (v) => v },
+    { etiqueta: "Microfibra", re: "microfibra" },
+    { etiqueta: "Interior y exterior", re: "interior y exterior|interiores y exteriores" },
+  ],
+  pros: [
+    { re: "(\\d{1,2})\\s?(?:piezas|productos)", texto: "Kit de $1 piezas." },
+    { re: "microfibra", texto: "Incluye paños de microfibra." },
+    { re: "interior y exterior|interiores y exteriores", texto: "Sirve para dentro y fuera del coche." },
+    { re: "salpicadero", texto: "Incluye limpiasalpicaderos." },
+    { re: "bolsa", texto: "Viene con bolsa para guardarlo en el maletero." },
+  ],
+  queMirar: [
+    "Qué incluye: solo herramientas o también productos.",
+    "Microfibras de buena densidad para pantallas y cristales.",
+    "Cepillos finos para rejillas y huecos.",
+    "Productos sin silicona brillante para el salpicadero, que refleja en el parabrisas.",
+  ],
+  errores: [
+    "Limpiar la pantalla táctil con limpiacristales o papel de cocina.",
+    "Usar la misma microfibra para llantas y para el interior.",
+  ],
+  preguntas: [
+    { pregunta: "¿Cómo limpio la pantalla del coche?", respuesta: "Con la pantalla apagada y una microfibra limpia y seca o apenas húmeda con agua. Evita alcohol, amoniaco y papel, que la rayan o dañan el tratamiento antirreflejos." },
+    PROBADO,
+    AFILIADO,
+  ],
+  relacionados: ["mejores-aspiradores-de-coche"],
+  comparativa: "limpieza-coche",
+};
+
+const ANTIHIELO: Ranking = {
+  slug: "mejores-protectores-parabrisas-antihielo",
+  titulo: "Los mejores protectores de parabrisas antihielo",
+  h1: "Los mejores protectores de parabrisas antihielo",
+  descripcion: "Cubiertas de parabrisas antihielo y antiescarcha para el coche: imanes, medidas y fijación a las puertas, con precio de Amazon.es hoy.",
+  resumen: "Imanes, medidas y fijación a las puertas.",
+  grupo: "Seguridad y viaje",
+  filtro: { categoria: "invierno" },
+  respuesta: "Elige una con fijación a las puertas (solapas o clips) además de imanes, y que mida al menos lo que tu parabrisas; así no se vuela y la quitas en segundos por la mañana.",
+  intro: [
+    "Desempañar el parabrisas con la climatización gasta batería, aunque en un eléctrico puedes programarlo mientras está enchufado. Una cubierta antihielo evita la escarcha sin gastar nada y te ahorra rascar.",
+    "En verano muchas también sirven de parasol exterior, que es más eficaz que uno interior.",
+  ],
+  datos: [
+    { etiqueta: "Medidas", re: "(\\d{3}\\s?[x×]\\s?\\d{2,3})\\s?cm", formato: (v) => `${v} cm` },
+    { etiqueta: "Imanes", re: "(\\d+)\\s?imanes", formato: (v) => `${v} imanes` },
+    { etiqueta: "Reflectante", re: "reflectante" },
+  ],
+  pros: [
+    { re: "(\\d+)\\s?imanes", texto: "Se sujeta con $1 imanes." },
+    { re: "magn[eé]tic", texto: "Fijación magnética." },
+    { re: "puertas|clips|correas", texto: "Se ancla también a las puertas: no se la lleva el viento." },
+    { re: "reflectante", texto: "Bandas reflectantes para verla de noche." },
+    { re: "verano|solar|uv", texto: "También sirve de parasol en verano." },
+  ],
+  queMirar: [
+    "Medidas frente al tamaño de tu parabrisas (SUV y compactos varían mucho).",
+    "Fijación a las puertas además de imanes.",
+    "Que cubra también los limpiaparabrisas para que no se peguen.",
+    "Ojo con los imanes en coches con carrocería de aluminio o plástico: no se pegan.",
+  ],
+  errores: [
+    "Ponerla sobre el parabrisas mojado: se congela pegada.",
+    "Confiar solo en los imanes en un día de viento.",
+  ],
+  preguntas: [
+    { pregunta: "¿No es mejor preclimatizar el coche?", respuesta: "Si lo dejas enchufado, preclimatizar desde la app es muy cómodo y apenas gasta autonomía. Si duermes en la calle sin cargador, la cubierta evita gastar batería por la mañana." },
+    PROBADO,
+    AFILIADO,
+  ],
+  relacionados: ["mejores-parasoles-de-coche"],
+  comparativa: "antihielo-parabrisas",
+};
+
+const MARTILLOS: Ranking = {
+  slug: "mejores-martillos-de-emergencia-coche",
+  titulo: "Los mejores martillos de emergencia para coche",
+  h1: "Los mejores martillos rompecristales para coche",
+  descripcion: "Martillos de emergencia con cortacinturones para el coche: rompecristales, soporte y packs de dos, con precio de Amazon.es hoy.",
+  resumen: "Rompecristales y cortacinturones.",
+  grupo: "Seguridad y viaje",
+  filtro: { categoria: "seguridad" },
+  respuesta: "Cualquiera de esta lista con cortacinturones sirve; lo importante es llevarlo al alcance del conductor (no en la guantera) y saber que no rompe el parabrisas ni los cristales laminados.",
+  intro: [
+    "Un martillo de emergencia sirve para salir del coche si las puertas no abren tras un accidente o una inundación. Cuesta menos de 10 € y suele venir en packs de dos.",
+    "Muchos coches modernos llevan cristales laterales laminados, que no se rompen con un martillo. Mira en el propio cristal o en el manual cuáles son templados: son los que puedes romper.",
+  ],
+  datos: [
+    { etiqueta: "Cortacinturones", re: "cort\\w*\\s?cintur|cintur[oó]n" },
+    { etiqueta: "Pack de varios", re: "\\b[2-9]\\s?(?:piezas|martillos?)|paquete de [2-9]" },
+    { etiqueta: "Soporte", re: "soporte" },
+  ],
+  pros: [
+    { re: "cort\\w*\\s?cintur|cintur[oó]n", texto: "Lleva cortacinturones." },
+    { re: "\\b[2-9]\\s?(?:piezas|martillos?)|paquete de [2-9]", texto: "Vienen varios: uno delante y otro detrás." },
+    { re: "soporte", texto: "Incluye soporte para tenerlo a mano." },
+  ],
+  queMirar: [
+    "Cortacinturones protegido para no cortarte.",
+    "Un soporte para fijarlo al alcance del conductor.",
+    "Saber qué ventanillas son templadas (las laminadas no se rompen).",
+  ],
+  errores: ["Guardarlo en la guantera o en el maletero, donde no llegas si estás atrapado.", "Intentar romper el parabrisas: es laminado y no cede."],
+  preguntas: [
+    { pregunta: "¿Rompe cualquier cristal del coche?", respuesta: "No. Rompe los cristales templados. El parabrisas siempre es laminado y en muchos coches también lo son las ventanillas delanteras. El manual o una marca en el propio cristal te lo dice." },
+    PROBADO,
+    AFILIADO,
+  ],
+  relacionados: ["mejores-balizas-v16-conectadas"],
+  comparativa: "martillos-emergencia",
+};
+
+const LUCES: Ranking = {
+  slug: "mejores-luces-led-interior-coche",
+  titulo: "Las mejores luces LED de interior para coche",
+  h1: "Las mejores luces LED para el interior del coche",
+  descripcion: "Tiras LED ambientales, luces de lectura y bombillas LED para el interior del coche: colores, control por app y alimentación USB, con precio de Amazon.es.",
+  resumen: "Ambiente RGB, lectura y bombillas LED.",
+  grupo: "Interior",
+  filtro: { categoria: "luces" },
+  respuesta: "Para ambiente, una tira RGB por USB con app es lo más fácil de instalar; para ver mejor de noche, unas luces de lectura recargables o un kit de bombillas LED blancas.",
+  intro: [
+    "La luz ambiental es de lo que más se nota al entrar en un coche por la noche, y muchos eléctricos de gama media no la traen. Las tiras LED por USB se instalan en minutos y sin tocar la instalación del coche.",
+    "Antes de cambiar las bombillas originales por LED, comprueba que el coche no da error de lámpara fundida: los kits que dicen «sin errores» llevan resistencia para evitarlo.",
+  ],
+  datos: [
+    { etiqueta: "Tipo", re: "(tira|bombillas|luz de lectura|alfombra)", formato: (v) => v.toLowerCase() },
+    { etiqueta: "Control", re: "(app|mando|control remoto|t[aá]ctil)", formato: (v) => v.toLowerCase() },
+    { etiqueta: "USB", re: "usb" },
+  ],
+  pros: [
+    { re: "app", texto: "Se controla con una app del móvil." },
+    { re: "m[uú]sica|sonido", texto: "Cambia al ritmo de la música." },
+    { re: "usb", texto: "Funciona por USB, sin tocar la instalación." },
+    { re: "recargable|inal[aá]mbric", texto: "Sin cables, recargables." },
+    { re: "sin errores", texto: "Bombillas que no dan error en el cuadro, según la ficha." },
+  ],
+  queMirar: [
+    "Alimentación: USB, toma de 12 V o pilas recargables.",
+    "Que la luz no refleje en el parabrisas ni deslumbre al conducir.",
+    "En bombillas, el casquillo exacto (C5W, T10…) de tu coche.",
+  ],
+  errores: [
+    "Poner luces muy intensas o parpadeantes mientras conduces.",
+    "Cambiar bombillas por LED sin comprobar si el coche da error.",
+  ],
+  preguntas: [
+    { pregunta: "¿Es legal la luz ambiental en el coche?", respuesta: "Las luces de interior no están prohibidas, pero no deben deslumbrar ni confundirse con luces de emergencia desde fuera. Úsalas suaves y nunca intermitentes rojas o azules visibles desde el exterior." },
+    PROBADO,
+    AFILIADO,
+  ],
+  comparativa: "luces-interior",
+};
+
 export const RANKINGS: Ranking[] = [
   ASPIRADORES,
   INFLADORES,
@@ -591,6 +1049,16 @@ export const RANKINGS: Ranking[] = [
   PARASOLES,
   BALIZAS,
   MALETERO,
+  NEVERAS,
+  FUNDAS,
+  MASCOTAS,
+  ORGANIZADORES,
+  BOLSAS_CABLE,
+  ARRANCADORES,
+  LIMPIEZA,
+  ANTIHIELO,
+  MARTILLOS,
+  LUCES,
   ...MODELOS.map(alfombrillasDe),
   ...MODELOS.map(accesoriosDe),
   MENOS_DE_20,

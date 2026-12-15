@@ -37,8 +37,15 @@ export default function Privacidad() {
           <strong>Fotos de producto</strong>: se cargan directamente desde los servidores de Amazon, que reciben tu IP al
           mostrarlas, como en cualquier imagen enlazada.
         </li>
+        <li>
+          <strong>Google Analytics</strong>, solo si aceptas las cookies: páginas vistas, de dónde vienes, tipo de
+          dispositivo y ubicación aproximada, con un identificador de cookie. Lo trata Google Ireland Ltd. como encargado,
+          con la IP anonimizada. Base legal: tu consentimiento (art. 6.1.a del RGPD), que puedes retirar en la{" "}
+          <Link href="/cookies">política de cookies</Link>. Sin consentimiento, Google solo recibe avisos sin cookies ni
+          identificadores.
+        </li>
       </ul>
-      <p>No usamos cookies, analítica de terceros ni perfiles. No vendemos ni cedemos datos.</p>
+      <p>No hacemos perfiles ni publicidad personalizada. No vendemos ni cedemos datos.</p>
 
       <h2>Al salir a una tienda</h2>
       <p>
@@ -54,6 +61,10 @@ export default function Privacidad() {
           que ofrece cláusulas contractuales tipo de la Comisión Europea.
         </li>
         <li>Las estadísticas propias se guardan en la base de datos de Cloudflare (D1), dentro de la misma cuenta.</li>
+        <li>
+          Google Ireland Ltd. (Google Analytics), solo con tu consentimiento. Google LLC puede tratar datos en EE. UU.; está
+          adherida al Marco de Privacidad de Datos UE-EE. UU.
+        </li>
       </ul>
 
       <h2>Tus derechos</h2>

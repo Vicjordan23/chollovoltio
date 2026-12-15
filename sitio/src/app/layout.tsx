@@ -6,6 +6,7 @@ import { formatoFecha, ULTIMA_REVISION } from "@/datos/chollos";
 import { AVISO_AMAZON, MODELOS_WEB } from "@/core";
 import { BuscadorInstantaneo } from "@/components/BuscadorInstantaneo";
 import { Analitica } from "@/components/Analitica";
+import { CambiarCookies, GoogleAnalytics, SCRIPT_CONSENTIMIENTO } from "@/components/GoogleAnalytics";
 import { Suspense } from "react";
 import { CierraMenus } from "@/components/CierraMenus";
 import { SCRIPT_TEMA, SelectorTema } from "@/components/SelectorTema";
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="es-ES" className={`${cuerpo.variable} ${display.variable} ${menu.variable} h-full antialiased`} data-tema="claro" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_TEMA }} />
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT_CONSENTIMIENTO }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -168,10 +170,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <Link href="/aviso-legal" className="hover:text-texto hover:underline">Aviso legal</Link>
               <Link href="/privacidad" className="hover:text-texto hover:underline">Privacidad</Link>
               <Link href="/cookies" className="hover:text-texto hover:underline">Cookies</Link>
+              <CambiarCookies className="hover:text-texto hover:underline" />
             </nav>
           </div>
         </footer>
         <Analitica />
+        <GoogleAnalytics />
         </SoloSitio>
         <Suspense fallback={null}>
           <CierraMenus />

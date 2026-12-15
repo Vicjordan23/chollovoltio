@@ -1,14 +1,178 @@
 [
-  {"id": "cables-tipo-2", "grupo": "Carga", "icono": "🔌", "nombre": "Cables y cargadores Tipo 2", "intro": "Para cargar en postes públicos que no llevan cable o en un enchufe de casa. En Europa todos los eléctricos usan el conector Tipo 2 para la carga en alterna.", "productos": []},
-  {"id": "cargadores-usb-coche", "grupo": "Carga", "icono": "⚡", "nombre": "Cargadores USB-C para el coche", "intro": "Cargadores de mechero e inalámbricos para tener el móvil siempre con batería en el coche, con carga rápida por USB-C.", "productos": []},
-  {"id": "alfombrillas", "grupo": "Interior", "icono": "🧩", "nombre": "Alfombrillas a medida", "intro": "Alfombrillas de goma o TPE cortadas para cada modelo de eléctrico: retienen agua y barro y protegen la moqueta desde el primer día.", "productos": []},
-  {"id": "organizadores-consola", "grupo": "Interior", "icono": "🗃️", "nombre": "Organizadores de consola", "intro": "Bandejas y cajas a medida para los huecos de la consola central y el reposabrazos, donde suelen acabar sueltos el móvil, las llaves y las monedas.", "productos": []},
-  {"id": "protectores-pantalla", "grupo": "Interior", "icono": "🖥️", "nombre": "Protectores de pantalla", "intro": "Cristal templado a medida para la pantalla central y el cuadro de instrumentos: menos arañazos, huellas y reflejos.", "productos": []},
-  {"id": "soportes-movil", "grupo": "Interior", "icono": "📲", "nombre": "Soportes de móvil", "intro": "Soportes magnéticos, de rejilla o de salpicadero para llevar el móvil a la vista y usar el navegador sin quitar los ojos de la carretera.", "productos": []},
-  {"id": "parasoles", "grupo": "Interior", "icono": "☀️", "nombre": "Parasoles de parabrisas", "intro": "Parasoles plegables o de paraguas para que el interior y la pantalla no se recalienten con el coche aparcado al sol.", "productos": []},
-  {"id": "maletero", "grupo": "Maletero y limpieza", "icono": "🧳", "nombre": "Maletero", "intro": "Bandejas a medida y organizadores plegables para que la compra, el equipaje y los cables de carga no vayan rodando por el maletero.", "productos": []},
-  {"id": "aspiradores-coche", "grupo": "Maletero y limpieza", "icono": "🧹", "nombre": "Aspiradores de coche", "intro": "Aspiradores pequeños sin cable para quitar migas, arena y pelos de la moqueta y los asientos en un par de minutos.", "productos": []},
-  {"id": "balizas-v16", "grupo": "Seguridad", "icono": "🚨", "nombre": "Balizas V16 conectadas", "intro": "La luz de emergencia que sustituye a los triángulos en España desde 2026: se pone en el techo sin salir a la carretera y avisa de tu posición.", "productos": []},
-  {"id": "infladores-neumaticos", "grupo": "Seguridad", "icono": "🛞", "nombre": "Infladores de neumáticos", "intro": "Infladores portátiles para revisar la presión en casa. Muchos eléctricos no llevan rueda de repuesto, así que es de lo más útil que puedes llevar.", "productos": []},
-  {"id": "camaras-coche", "grupo": "Seguridad", "icono": "📹", "nombre": "Cámaras para coche (dashcam)", "intro": "Cámaras que graban la carretera mientras conduces y, algunas, también con el coche aparcado. Útiles como prueba en un golpe.", "productos": []}
+  {
+    "id": "cables-tipo-2",
+    "grupo": "Carga",
+    "icono": "🔌",
+    "nombre": "Cables y cargadores Tipo 2",
+    "intro": "Para cargar en postes públicos que no llevan cable o en un enchufe de casa. En Europa todos los eléctricos usan el conector Tipo 2 para la carga en alterna.",
+    "productos": []
+  },
+  {
+    "id": "cargadores-usb-coche",
+    "grupo": "Carga",
+    "icono": "⚡",
+    "nombre": "Cargadores USB-C para el coche",
+    "intro": "Cargadores de mechero e inalámbricos para tener el móvil siempre con batería en el coche, con carga rápida por USB-C.",
+    "productos": []
+  },
+  {
+    "id": "bolsas-cable-carga",
+    "grupo": "Carga",
+    "icono": "🧳",
+    "nombre": "Bolsas para el cable de carga",
+    "intro": "Para guardar el cable Tipo 2 mojado o sucio sin manchar el maletero.",
+    "productos": []
+  },
+  {
+    "id": "alfombrillas",
+    "grupo": "Interior",
+    "icono": "🧩",
+    "nombre": "Alfombrillas a medida",
+    "intro": "Alfombrillas de goma o TPE cortadas para cada modelo de eléctrico: retienen agua y barro y protegen la moqueta desde el primer día.",
+    "productos": []
+  },
+  {
+    "id": "organizadores-consola",
+    "grupo": "Interior",
+    "icono": "🗃️",
+    "nombre": "Organizadores de consola",
+    "intro": "Bandejas y cajas a medida para los huecos de la consola central y el reposabrazos, donde suelen acabar sueltos el móvil, las llaves y las monedas.",
+    "productos": []
+  },
+  {
+    "id": "protectores-pantalla",
+    "grupo": "Interior",
+    "icono": "🖥️",
+    "nombre": "Protectores de pantalla",
+    "intro": "Cristal templado a medida para la pantalla central y el cuadro de instrumentos: menos arañazos, huellas y reflejos.",
+    "productos": []
+  },
+  {
+    "id": "soportes-movil",
+    "grupo": "Interior",
+    "icono": "📲",
+    "nombre": "Soportes de móvil",
+    "intro": "Soportes magnéticos, de rejilla o de salpicadero para llevar el móvil a la vista y usar el navegador sin quitar los ojos de la carretera.",
+    "productos": []
+  },
+  {
+    "id": "parasoles",
+    "grupo": "Interior",
+    "icono": "☀️",
+    "nombre": "Parasoles de parabrisas",
+    "intro": "Parasoles plegables o de paraguas para que el interior y la pantalla no se recalienten con el coche aparcado al sol.",
+    "productos": []
+  },
+  {
+    "id": "fundas-asiento",
+    "grupo": "Interior",
+    "icono": "💺",
+    "nombre": "Fundas de asiento",
+    "intro": "Fundas universales para proteger la tapicería. Si tu coche lleva airbag lateral en el asiento, elige una compatible.",
+    "productos": []
+  },
+  {
+    "id": "fundas-perro",
+    "grupo": "Interior",
+    "icono": "🐕",
+    "nombre": "Viajar con perro",
+    "intro": "Fundas y hamacas para el asiento trasero que protegen de pelos, barro y uñas. El perro, además, siempre sujeto con arnés o transportín.",
+    "productos": []
+  },
+  {
+    "id": "organizadores-asiento",
+    "grupo": "Interior",
+    "icono": "🎒",
+    "nombre": "Organizadores de asiento",
+    "intro": "Bolsillos para el respaldo con hueco para tablet y protección contra las patadas de los niños.",
+    "productos": []
+  },
+  {
+    "id": "luces-interior",
+    "grupo": "Interior",
+    "icono": "💡",
+    "nombre": "Luces de interior",
+    "intro": "Tiras LED ambientales por USB, luces de lectura y bombillas LED para el interior del coche.",
+    "productos": []
+  },
+  {
+    "id": "maletero",
+    "grupo": "Maletero y limpieza",
+    "icono": "🧳",
+    "nombre": "Maletero",
+    "intro": "Bandejas a medida y organizadores plegables para que la compra, el equipaje y los cables de carga no vayan rodando por el maletero.",
+    "productos": []
+  },
+  {
+    "id": "aspiradores-coche",
+    "grupo": "Maletero y limpieza",
+    "icono": "🧹",
+    "nombre": "Aspiradores de coche",
+    "intro": "Aspiradores pequeños sin cable para quitar migas, arena y pelos de la moqueta y los asientos en un par de minutos.",
+    "productos": []
+  },
+  {
+    "id": "limpieza-coche",
+    "grupo": "Maletero y limpieza",
+    "icono": "🧽",
+    "nombre": "Kits de limpieza",
+    "intro": "Microfibras, cepillos y productos para dejar el interior y las pantallas sin huellas ni polvo.",
+    "productos": []
+  },
+  {
+    "id": "balizas-v16",
+    "grupo": "Seguridad",
+    "icono": "🚨",
+    "nombre": "Balizas V16 conectadas",
+    "intro": "La luz de emergencia que sustituye a los triángulos en España desde 2026: se pone en el techo sin salir a la carretera y avisa de tu posición.",
+    "productos": []
+  },
+  {
+    "id": "infladores-neumaticos",
+    "grupo": "Seguridad",
+    "icono": "🛞",
+    "nombre": "Infladores de neumáticos",
+    "intro": "Infladores portátiles para revisar la presión en casa. Muchos eléctricos no llevan rueda de repuesto, así que es de lo más útil que puedes llevar.",
+    "productos": []
+  },
+  {
+    "id": "camaras-coche",
+    "grupo": "Seguridad",
+    "icono": "📹",
+    "nombre": "Cámaras para coche (dashcam)",
+    "intro": "Cámaras que graban la carretera mientras conduces y, algunas, también con el coche aparcado. Útiles como prueba en un golpe.",
+    "productos": []
+  },
+  {
+    "id": "arrancadores-bateria",
+    "grupo": "Seguridad",
+    "icono": "🔋",
+    "nombre": "Arrancadores de batería",
+    "intro": "Los eléctricos también tienen batería de 12 V y, si se descarga, el coche no arranca. Un arrancador portátil la reactiva en minutos.",
+    "productos": []
+  },
+  {
+    "id": "martillos-emergencia",
+    "grupo": "Seguridad",
+    "icono": "🔨",
+    "nombre": "Martillos de emergencia",
+    "intro": "Rompecristales con cortacinturones para salir del coche si las puertas no abren. Llévalo al alcance del conductor.",
+    "productos": []
+  },
+  {
+    "id": "neveras-coche",
+    "grupo": "Viaje",
+    "icono": "🧊",
+    "nombre": "Neveras para coche",
+    "intro": "Neveras eléctricas de 12 V para viajes y camping: termoeléctricas para mantener el frío o de compresor para enfriar de verdad.",
+    "productos": []
+  },
+  {
+    "id": "antihielo-parabrisas",
+    "grupo": "Viaje",
+    "icono": "❄️",
+    "nombre": "Antihielo para el parabrisas",
+    "intro": "Cubiertas que evitan la escarcha sin gastar batería por la mañana y que en verano hacen de parasol exterior.",
+    "productos": []
+  }
 ]

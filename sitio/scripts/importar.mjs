@@ -91,6 +91,16 @@ export const COMPARATIVA_DE = {
   emergencia: "balizas-v16",
   infladores: "infladores-neumaticos",
   camaras: "camaras-coche",
+  "neveras": "neveras-coche",
+  "arrancadores": "arrancadores-bateria",
+  "seguridad": "martillos-emergencia",
+  "invierno": "antihielo-parabrisas",
+  "fundas": "fundas-asiento",
+  "mascotas": "fundas-perro",
+  "asiento": "organizadores-asiento",
+  "luces": "luces-interior",
+  "accesorios-carga": "bolsas-cable-carga",
+  "limpieza": "limpieza-coche",
 };
 
 export function categoriaDe(p) {

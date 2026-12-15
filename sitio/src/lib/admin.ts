@@ -1,5 +1,5 @@
 /**
- * Acceso al panel: la clave va en el secreto ADMIN_CLAVE del Worker (Cloudflare → chollovoltio → Settings →
+ * Acceso al panel: la clave va en el secreto ADMIN_CLAVE del Worker (Cloudflare → chollovoltio-web → Settings → Runtime
  * Variables and secrets). El panel la manda como «Authorization: Bearer <clave>». Sin secreto, el panel está cerrado.
  */
 function iguales(a: string, b: string): boolean {

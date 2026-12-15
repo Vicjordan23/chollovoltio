@@ -53,7 +53,7 @@ const ENLACE_MENU = "flex items-center gap-2 rounded px-3 py-2 text-texto hover:
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es-ES" className={`${cuerpo.variable} ${display.variable} ${menu.variable} h-full antialiased`} data-tema="oscuro" suppressHydrationWarning>
+    <html lang="es-ES" className={`${cuerpo.variable} ${display.variable} ${menu.variable} h-full antialiased`} data-tema="claro" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_TEMA }} />
         <script

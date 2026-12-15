@@ -355,6 +355,16 @@ const CONSEJOS: Record<IdCategoria, string[]> = {
     "Confirma con la ficha de la tienda la compatibilidad con tu coche y qué trae el pedido antes de pagar.",
     "Revisa en la tienda la compatibilidad con tu modelo y el contenido del paquete antes de pagar.",
   ],
+  "neveras": ["En una nevera para el coche, distingue la de compresor (enfría de verdad) de la termoeléctrica (baja unos grados respecto al ambiente). Mira los litros, si va a 12 V y si tiene protección de batería."],
+  "fundas": ["Las fundas universales deben dejar libres los airbags laterales del asiento: busca que el anuncio lo indique. Compara también si son para delanteros, traseros o el juego completo."],
+  "mascotas": ["Para viajar con perro, una funda tipo hamaca protege el asiento trasero y evita que pase adelante. Mira que sea impermeable, que tenga aberturas para los cinturones y que no tape los anclajes."],
+  "asiento": ["Un organizador de respaldo ordena la parte de atrás. Comprueba cómo se sujeta al reposacabezas y si tiene soporte para tablet o bolsillos aislantes."],
+  "accesorios-carga": ["Una bolsa o un soporte para el cable de carga evita llevarlo suelto por el maletero. Mira que quepa tu cable (los de 5 m y 22 kW abultan) y que el adaptador, si lo compras, esté certificado."],
+  "arrancadores": ["Los eléctricos también tienen batería de 12 V y puede descargarse. Un arrancador portátil sirve para despertarla: mira los amperios de pico y que tenga protección contra inversión de polaridad."],
+  "limpieza": ["Para limpiar el interior, microfibras y productos que no dejen brillo en pantallas. En la carrocería, champú de pH neutro y nada de cepillos duros en la pintura."],
+  "invierno": ["Una funda antihielo ahorra rascar el parabrisas, aunque muchos eléctricos pueden preclimatizar desde la app. Mira que cubra todo el cristal y que se sujete bien a las puertas o con imanes."],
+  "seguridad": ["Un martillo rompecristales con cortacinturones debe ir a mano del conductor, no en la guantera. Mira cómo se fija y que el cortacinturones esté protegido."],
+  "luces": ["Las luces LED de interior se alimentan por USB o 12 V. Evita las que deslumbran al conducir y que obligan a pasar cables por zonas de airbags."],
 };
 
 // ───────────────────── generador ─────────────────────

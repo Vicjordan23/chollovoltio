@@ -12,6 +12,16 @@ export type IdCategoria =
   | "aspiradores"
   | "parasoles"
   | "emergencia"
+  | "neveras"
+  | "fundas"
+  | "mascotas"
+  | "asiento"
+  | "accesorios-carga"
+  | "arrancadores"
+  | "limpieza"
+  | "invierno"
+  | "seguridad"
+  | "luces"
   | "otros";
 
 export interface Categoria {
@@ -32,6 +42,16 @@ export const CATEGORIAS: Categoria[] = [
   { id: "aspiradores", nombre: "Aspiradores de coche" },
   { id: "parasoles", nombre: "Parasoles" },
   { id: "emergencia", nombre: "Balizas V16" },
+  { id: "neveras", nombre: "Neveras para coche" },
+  { id: "fundas", nombre: "Fundas de asiento" },
+  { id: "mascotas", nombre: "Viajar con perro" },
+  { id: "asiento", nombre: "Organizadores de asiento" },
+  { id: "accesorios-carga", nombre: "Accesorios para el cable de carga" },
+  { id: "arrancadores", nombre: "Arrancadores de batería" },
+  { id: "limpieza", nombre: "Limpieza del coche" },
+  { id: "invierno", nombre: "Antihielo e invierno" },
+  { id: "seguridad", nombre: "Martillos de emergencia" },
+  { id: "luces", nombre: "Luces de interior" },
   { id: "otros", nombre: "Otros" },
 ];
 
@@ -46,6 +66,16 @@ export const CATEGORIA_DE_GRUPO: Record<string, IdCategoria> = {
   Aspirador: "aspiradores",
   Parasol: "parasoles",
   Emergencia: "emergencia",
+  "Nevera": "neveras",
+  "Funda asiento": "fundas",
+  "Mascotas": "mascotas",
+  "Organizador asiento": "asiento",
+  "Accesorios de carga": "accesorios-carga",
+  "Arrancador": "arrancadores",
+  "Limpieza": "limpieza",
+  "Invierno": "invierno",
+  "Martillo": "seguridad",
+  "Luces interior": "luces",
 };
 
 const REGLAS: [IdCategoria, RegExp][] = [

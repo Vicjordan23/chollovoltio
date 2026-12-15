@@ -50,6 +50,16 @@ const CATEGORIA_DE_GRUPO = {
   Aspirador: "aspiradores",
   Parasol: "parasoles",
   Emergencia: "emergencia",
+  "Nevera": "neveras",
+  "Funda asiento": "fundas",
+  "Mascotas": "mascotas",
+  "Organizador asiento": "asiento",
+  "Accesorios de carga": "accesorios-carga",
+  "Arrancador": "arrancadores",
+  "Limpieza": "limpieza",
+  "Invierno": "invierno",
+  "Martillo": "seguridad",
+  "Luces interior": "luces",
 };
 
 const sinAcentos = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");

@@ -74,7 +74,12 @@ def datos(nombre):
 
 
 def nombre_corto(titulo, tope=42):
-    t = re.split(r"\s[-–|:]\s|,|\(|\[", titulo)[0].strip()
+    # 15/12: títulos como «[2 pzs] GAFAT …» dejaban el nombre vacío y «Pack de 2, …» no decía qué era
+    titulo = re.sub(r"^\s*(?:\[[^\]]*\]|【[^】]*】|\([^)]*\))\s*", "", titulo)
+    partes = [x.strip() for x in re.split(r"\s[-–|:]\s|,|\(|\[", titulo) if x.strip()]
+    t = partes[0] if partes else titulo.strip()
+    if len(partes) > 1 and not [w for w in t.split() if len(w) > 3 and w.lower() not in ("pack", "piezas", "unidades")]:
+        t = f"{t} {partes[1]}"
     palabras, corto = t.split(), ""
     for p in palabras:
         if len(corto) + len(p) + 1 > tope:

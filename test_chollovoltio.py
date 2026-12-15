@@ -16,6 +16,16 @@ def item(asin, titulo, precio=29.99, antes=None, stock="IN_STOCK"):
             "offersV2": {"listings": [oferta]}}
 
 
+class NombreCorto(unittest.TestCase):
+    def test_titulo_que_empieza_por_corchete_no_queda_vacio(self):
+        from reels_dia import nombre_corto
+        self.assertEqual(nombre_corto('[2 pzs] MARCAX Protector de pantalla, para coche'), "MARCAX Protector de pantalla")
+
+    def test_pack_dice_que_es(self):
+        from reels_dia import nombre_corto
+        self.assertEqual(nombre_corto("Pack de 2, Martillo de emergencia, rojo"), "Pack de 2 Martillo de emergencia")
+
+
 class Filtros(unittest.TestCase):
     def test_no_mezcla_modelos_parecidos(self):
         self.assertFalse(buscar.modelo_vale("BYD Dolphin Surf", "Alfombrillas para BYD Dolphin 2023"))

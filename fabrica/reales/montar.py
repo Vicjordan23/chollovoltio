@@ -122,15 +122,16 @@ MARCA = "tesla"
 
 
 def panel_cierre_voltio(p):
-    w, h = W - 2 * MARGEN, 400
+    w, h = W - 2 * MARGEN, 450
     im = caja_redonda((w, h), 40, (11, 23, 48, 240))
     d = ImageDraw.Draw(im)
     d.text((w // 2, 70), "Más chollos en", font=fuente("Montserrat-SemiBold.ttf", 46), fill=(205, 207, 213), anchor="mm")
     d.text((w // 2, 160), "Chollo Voltio", font=fuente("Montserrat-Black.ttf", 92), fill="white", anchor="mm")
     d.rounded_rectangle([w // 2 - 380, 232, w // 2 + 380, 304], 36, fill=(255, 196, 0, 255))
-    d.text((w // 2, 268), "t.me/CholloVoltio", font=fuente("Montserrat-Black.ttf", 42), fill=(11, 23, 48), anchor="mm")
+    d.text((w // 2, 268), "chollovoltio.es", font=fuente("Montserrat-Black.ttf", 42), fill=(11, 23, 48), anchor="mm")
+    d.text((w // 2, 346), "Telegram: t.me/CholloVoltio", font=fuente("Montserrat-SemiBold.ttf", 36), fill=(205, 207, 213), anchor="mm")
     if p.get("precio"):
-        d.text((w // 2, 352), "%s en Amazon el %s" % (p["precio"], p["fecha_precio"][:5]),
+        d.text((w // 2, 404), "%s en Amazon el %s" % (p["precio"], p["fecha_precio"][:5]),
                font=fuente("Montserrat-Medium.ttf", 30), fill=(170, 172, 180), anchor="mm")
     return con_sombra(im)
 
@@ -613,12 +614,18 @@ def textos_recetas(g, p):
 
 
 def textos_voltio(g, p):
-    """Sin enlace de Amazon: los vídeos llevan al canal de Telegram (enlace en la bio)."""
-    base = ["⚡ %s" % p["corto"], "💶 %s en Amazon (precio del %s)" % (p["precio"], p["fecha_precio"][:5]), "",
-            "📢 Más chollos para tu coche eléctrico en Telegram: t.me/CholloVoltio", "",
-            "#CocheElectrico #Chollos #AccesoriosCoche %s" % p.get("etiqueta_extra", "")]
-    return "\n".join("\n".join(["## " + red, "TITULO: " + g["titulo"]] + base + [""])
-                     for red in ("Facebook", "Instagram", "TikTok"))
+    """Sin enlace de Amazon: los vídeos llevan a la ficha de chollovoltio.es y al Telegram (16/12: web en el texto;
+    Instagram y TikTok no tienen enlace pulsable en la descripción: «enlace en la bio»; Facebook lo pone en el primer comentario)."""
+    web = lambda red: "%s?utm_source=%s&utm_medium=social&utm_campaign=%s" % (p["ficha_web"], red, p["campana"])
+    salida = []
+    for red in ("Facebook", "Instagram", "TikTok"):
+        enlace = web(red.lower())
+        linea_web = "🌐 Ficha con fotos y precio: " + enlace if red == "Facebook" else "🌐 Ficha y más chollos: chollovoltio.es (enlace en la bio)"
+        base = ["⚡ %s" % p["corto"], "💶 %s en Amazon (precio del %s)" % (p["precio"], p["fecha_precio"][:5]), "",
+                linea_web, "📢 Telegram: t.me/CholloVoltio", "",
+                "#CocheElectrico #Chollos #AccesoriosCoche %s" % p.get("etiqueta_extra", "")]
+        salida.append("\n".join(["## " + red, "TITULO: " + g["titulo"]] + base + [""]))
+    return "\n".join(salida)
 
 
 def textos(g, nombre):

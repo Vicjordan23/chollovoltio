@@ -58,6 +58,16 @@ def candidatos(catalogo, hechos, hoy, cuantos):
     return salida
 
 
+def ficha_web(asin):
+    """Dirección de la ficha del chollo en chollovoltio.es (el apodo sale del mismo listado que usa la web)."""
+    try:
+        listado = json.loads((AQUI / "sitio" / "src" / "datos" / "oficiales.json").read_text(encoding="utf-8"))
+        apodo = next(o["slug"] for o in listado if o["id"] == asin)
+        return "https://chollovoltio.es/chollo/" + apodo
+    except (OSError, ValueError, StopIteration, KeyError):
+        return "https://chollovoltio.es"
+
+
 def montar(p, i, hoy, destino):
     nombre = slug(nombre_corto(p["titulo"])) or p["asin"].lower()
     carpeta = FABRICA / "reales" / nombre
@@ -97,12 +107,12 @@ def montar(p, i, hoy, destino):
                    "planos": [plano(carpeta, 1, "aleja", rotulo={"txt": precio, "estilo": "precio", "y": 0.22},
                                     sonido="caja_registradora")]})
     lineas.append({"id": "cierre", "voz": "narra",
-                   "texto": "Más chollos para tu coche eléctrico en nuestro canal de Telegram: Chollo Voltio.",
+                   "texto": "Más chollos para tu coche eléctrico en chollovoltio.es y en nuestro Telegram: Chollo Voltio.",
                    "planos": [plano(carpeta, foto_n(1), "aleja", modo="cierre")]})
     fecha = f"{hoy[8:10]}/{hoy[5:7]}/{hoy[:4]}"
     g = {"titulo": f"{corto} | {precio}", "estilo": "viral", "marca": "voltio", "fecha": hoy,
          "producto": {"asin": p["asin"], "nombre": corto, "corto": corto, "precio": precio, "fecha_precio": fecha,
-                      "ficha_web": "https://t.me/CholloVoltio", "campana": "voltio-" + nombre,
+                      "ficha_web": ficha_web(p["asin"]), "campana": "voltio-" + nombre,
                       "etiqueta_extra": "#" + p["grupo"].replace(" ", "").replace("-", ""), "frase": corto},
          "resumen": corto, "fotos_origen": f"Fotos de la ficha de Amazon.es {p['asin']}.",
          "datos": [{"dato": f"Precio {precio} en Amazon.es", "fuentes": [f"https://www.amazon.es/dp/{p['asin']} ({fecha})"]}],

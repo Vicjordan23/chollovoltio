@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Comprueba que todo enlace de Amazon de Chollo Voltio lleva la etiqueta de afiliado de la marca (chollovoltio-21).
+"""Comprueba que todo enlace de Amazon de Chollo Voltio lleva la etiqueta de afiliado de su canal.
+
+Etiquetas de la marca (todas en la misma cuenta de Amazon Afiliados):
+    chollovoltioweb-21   la web chollovoltio.es (botones «Ver en Amazon», cesta, salida /ir/)
+    chollovoltiotg-21    el canal de Telegram @CholloVoltio
+    chollovoltio-21      la búsqueda del catálogo (AMAZON_TAG de GitHub); no sale en enlaces públicos nuevos
 
 Dos modos:
     python3 comprobar_tags.py --codigo   revisa el código del repo (web, Telegram, reels): ninguna otra etiqueta fija
@@ -16,7 +21,10 @@ import sys
 import urllib.request
 from pathlib import Path
 
-TAG = "chollovoltio-21"  # el mismo valor que sitio/src/core/afiliado.ts y la variable AMAZON_TAG de GitHub
+TAG_WEB = "chollovoltioweb-21"  # = sitio/src/core/afiliado.ts
+TAG_TELEGRAM = "chollovoltiotg-21"  # = publicar.py
+TAG_BUSQUEDA = "chollovoltio-21"  # = variable AMAZON_TAG de GitHub
+TAGS_MARCA = {TAG_WEB, TAG_TELEGRAM, TAG_BUSQUEDA}
 AQUI = Path(__file__).resolve().parent
 
 # Etiquetas de Amazon (todas acaban en -21 en Amazon.es)
@@ -47,8 +55,8 @@ def revisar_codigo():
             vistos.add(rel)
             for n, linea in enumerate(f.read_text(encoding="utf-8", errors="ignore").splitlines(), 1):
                 for et in ETIQUETA.findall(linea):
-                    if et != TAG:
-                        errores.append(f"{rel}:{n}: etiqueta {et} (debería ser {TAG})")
+                    if et not in TAGS_MARCA:
+                        errores.append(f"{rel}:{n}: etiqueta {et} (las de Chollo Voltio: {', '.join(sorted(TAGS_MARCA))})")
     return errores
 
 
@@ -58,8 +66,8 @@ def descargar(url):
         return r.read().decode("utf-8", errors="ignore")
 
 
-def revisar_texto(nombre, texto):
-    """Cada enlace de Amazon del texto debe llevar exactamente la etiqueta de la marca."""
+def revisar_texto(nombre, texto, validas):
+    """Cada enlace de Amazon del texto debe llevar una de las etiquetas válidas de su canal."""
     errores = []
     enlaces = ENLACE_AMAZON.findall(texto)
     for e in enlaces:
@@ -67,30 +75,32 @@ def revisar_texto(nombre, texto):
         if not tags:
             errores.append(f"{nombre}: enlace sin etiqueta: {e[:120]}")
         for t in tags:
-            if t != TAG:
+            if t not in validas:
                 errores.append(f"{nombre}: etiqueta {t} en {e[:120]}")
     return errores, len(enlaces)
 
 
-PAGINAS = ["https://chollovoltio.es/", "https://chollovoltio.es/mejores", "https://t.me/s/CholloVoltio"]
+PAGINAS = [("https://chollovoltio.es/", {TAG_WEB}), ("https://chollovoltio.es/mejores", {TAG_WEB}),
+           # los mensajes de Telegram anteriores al 16/12 llevan chollovoltio-21 y siguen valiendo
+           ("https://t.me/s/CholloVoltio", {TAG_TELEGRAM, TAG_BUSQUEDA})]
 
 
 def revisar_vivo():
     errores = []
     paginas = list(PAGINAS)
     try:  # además, la primera ficha de chollo de la portada (allí están los botones de compra y cesta)
-        ficha = re.search(r'href="(/chollo/[^"#?]+)"', descargar(PAGINAS[0]))
+        ficha = re.search(r'href="(/chollo/[^"#?]+)"', descargar(PAGINAS[0][0]))
         if ficha:
-            paginas.append("https://chollovoltio.es" + ficha.group(1))
+            paginas.append(("https://chollovoltio.es" + ficha.group(1), {TAG_WEB}))
     except Exception:
         pass
-    for url in paginas:
+    for url, validas in paginas:
         try:
             texto = descargar(url)
         except Exception as e:  # una caída puntual no debe ocultar lo demás
             errores.append(f"{url}: no se pudo descargar ({e})")
             continue
-        e, n = revisar_texto(url, texto)
+        e, n = revisar_texto(url, texto, validas)
         print(f"{url}: {n} enlaces de Amazon, {len(e)} con problema")
         errores += e
     return errores
@@ -105,8 +115,8 @@ def main(args):
     for e in unicos[:50]:
         print(f"::error::{e}")
     if unicos:
-        sys.exit(f"{len(unicos)} problemas con la etiqueta de afiliado (debe ser {TAG})")
-    print(f"OK: todo con {TAG}")
+        sys.exit(f"{len(unicos)} problemas con las etiquetas de afiliado")
+    print("OK: cada canal con su etiqueta")
 
 
 if __name__ == "__main__":

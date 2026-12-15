@@ -70,5 +70,17 @@ class Publicacion(unittest.TestCase):
         self.assertNotIn("<s>", publicar.mensaje(caro, "prueba-21")[0])
 
 
+class EnlaceEnReels(unittest.TestCase):
+    def test_comentario_de_facebook_lleva_la_ficha_de_la_web(self):
+        import publicar_reels
+        texto = "🌐 Ficha: https://chollovoltio.es/chollo/x-y?utm_source=facebook&utm_medium=social&utm_campaign=voltio-x\n"
+        self.assertEqual(publicar_reels.enlace_comentario(texto),
+                         "https://chollovoltio.es/chollo/x-y?utm_source=facebook&utm_medium=social&utm_campaign=comentario.voltio-x")
+
+    def test_ficha_desconocida_cae_a_la_portada(self):
+        import reels
+        self.assertEqual(reels.ficha_web("NOEXISTE"), "https://chollovoltio.es")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -35,7 +35,7 @@ VIGENCIA = timedelta(hours=24)
 ESPERAS, PAUSA = 30, 10  # Instagram procesa el video: hasta 5 minutos
 # Prueba de una semana (Vic, 12/12/2026): el enlace de la ficha en el primer comentario del reel de Facebook
 # (en la descripción de un reel no se puede pulsar). Pasada esta fecha deja de comentar solo.
-COMENTAR_HASTA = "2026-12-19"
+COMENTAR_HASTA = "2027-01-09"  # 16/12: ampliado a la fecha de decisión de Chollo Voltio
 
 
 class Fallo(Exception):
@@ -161,7 +161,7 @@ def preparar_telegram(video, texto, token, llamar, dormir):
 
 def enlace_comentario(texto):
     """Enlace a la web que lleva el texto de Facebook, con la campaña marcada para contar sus visitas aparte."""
-    m = re.search(r"https://chollesla\.es/[^\s]*utm_source=facebook[^\s]*utm_campaign=[^\s&]+", texto)
+    m = re.search(r"https://(?:chollesla\.es|chollovoltio\.es)/[^\s]*utm_source=facebook[^\s]*utm_campaign=[^\s&]+", texto)
     return m[0].replace("utm_campaign=", "utm_campaign=comentario.") if m else ""
 
 

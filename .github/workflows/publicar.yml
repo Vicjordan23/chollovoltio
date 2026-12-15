@@ -48,7 +48,6 @@ jobs:
       group: reels
     env:
       FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-      IG_USER_ID: ${{ secrets.IG_USER_ID }}
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       TIKTOK_CANAL: voltio
       GUARDAR_GIT: "1"

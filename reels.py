@@ -24,7 +24,7 @@ from reels_dia import (ahora_madrid, guion_por_reglas, limpiar, nombre_corto, pl
 AQUI = Path(__file__).resolve().parent
 FABRICA = AQUI / "fabrica"
 HORAS = (11, 14, 19)  # hora de Madrid
-SIN_INSTAGRAM_OK = True  # 15/12: provisional, ver reels.py --cuentas
+SIN_INSTAGRAM_OK = False  # 15/12: IG nuevo @voltiochollo conectado a la página; se vuelve a exigir
 GANCHOS = [("¿Tienes un coche eléctrico? Mira esto.", "MIRA ESTO"), ("¿Has visto lo que ha bajado hoy?", "HA BAJADO"),
            ("¿Le falta esto a tu eléctrico?", "¿TE FALTA?"), ("¿Esto merece la pena?", "¿MERECE LA PENA?")]
 

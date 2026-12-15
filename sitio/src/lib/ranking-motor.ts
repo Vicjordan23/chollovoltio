@@ -71,6 +71,9 @@ export interface PuestoRanking {
   ficha: string[];
 }
 
+/** Mínimo de productos para publicar un artículo «Los mejores». */
+export const MINIMO_RANKING = 3;
+
 const re = (patron: string) => new RegExp(patron, "i");
 
 /** Todo el texto que anuncia el vendedor. */
@@ -85,6 +88,9 @@ export function titular(punto: string): string {
   const limpio = punto.replace(/[【】\[\]]/g, " ").replace(/\s+/g, " ").trim();
   const dos = limpio.match(/^(.{6,90}?)[:：]/);
   if (dos) return dos[1]!.trim();
+  // «Batería y tiempo de carga Este aspirador…»: el titular acaba donde empieza la frase.
+  const frase = limpio.match(/^(.{6,70}?)\s+(?:Este|Esta|Estos|Estas|Nuestro|Nuestra|Con|Gracias|El|La|Los|Las|Su|Sus)\s/);
+  if (frase) return frase[1]!.trim();
   const corto = limpio.slice(0, 110);
   return corto.length < limpio.length ? `${corto.replace(/\s+\S*$/, "")}…` : corto;
 }
@@ -179,7 +185,7 @@ export function casosDe(r: Ranking, puestos: PuestoRanking[]): { caso: string; p
     usados.add(p.c.slug);
   };
   const primero = puestos[0]!;
-  poner("Lo quieres todo", primero, primero.pros.length > 0 ? `${primero.pros[0]}` : "Es la ficha más completa de la lista.");
+  poner("Lo quieres todo", primero, primero.pros.length > 1 ? `Es la ficha más completa: ${primero.pros.slice(0, 2).map((p) => p.replace(/\.$/, "").toLowerCase()).join("; ")}.` : "Es la ficha más completa de la lista.");
   for (const k of r.casos ?? []) {
     const p = puestos.find((x) => !usados.has(x.c.slug) && re(k.re).test(textoFicha(x.c)));
     poner(k.caso, p, k.porque);
@@ -189,4 +195,9 @@ export function casosDe(r: Ranking, puestos: PuestoRanking[]): { caso: string; p
   const rebajado = [...puestos].filter((x) => ahorroDe(x.c) >= 10).sort((a, b) => ahorroDe(b.c) - ahorroDe(a.c))[0];
   if (rebajado && !usados.has(rebajado.c.slug)) poner("Aprovechar una rebaja", rebajado, `Hoy está un ${ahorroDe(rebajado.c)} % por debajo de su precio anterior.`);
   return salida;
+}
+
+/** Artículos con productos suficientes para publicarse. */
+export function publicables<T extends Ranking>(lista: T[]): T[] {
+  return lista.filter((r) => ranking(r).length >= MINIMO_RANKING);
 }

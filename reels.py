@@ -24,6 +24,7 @@ from reels_dia import (ahora_madrid, guion_por_reglas, limpiar, nombre_corto, pl
 AQUI = Path(__file__).resolve().parent
 FABRICA = AQUI / "fabrica"
 HORAS = (11, 14, 19)  # hora de Madrid
+SIN_INSTAGRAM_OK = True  # 15/12: provisional, ver reels.py --cuentas
 GANCHOS = [("¿Tienes un coche eléctrico? Mira esto.", "MIRA ESTO"), ("¿Has visto lo que ha bajado hoy?", "HA BAJADO"),
            ("¿Le falta esto a tu eléctrico?", "¿TE FALTA?"), ("¿Esto merece la pena?", "¿MERECE LA PENA?")]
 
@@ -139,6 +140,11 @@ def main(args):
     if args == ["--cuentas"]:
         nombres = cuentas()
         print(json.dumps(nombres, ensure_ascii=False))
+        # 15/12: el token no ve la cuenta de Instagram (vic está recuperándola). Mientras tanto, una cuenta de IG
+        # VACÍA solo avisa y se publica en Facebook y TikTok. Para volver a exigirla: SIN_INSTAGRAM_OK = False
+        if SIN_INSTAGRAM_OK and not nombres.get("instagram"):
+            print("::warning::El token no ve ninguna cuenta de Instagram: se publica solo en Facebook y TikTok")
+            nombres = {r: v for r, v in nombres.items() if r != "instagram"}
         if not all("voltio" in v.lower().replace(" ", "") for v in nombres.values()):
             sys.exit("Alguna cuenta no es de Chollo Voltio: no se publica")
         return

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "kia-ev3",
+  "nombre": "Kia EV3",
+  "marca": "Kia"
+ },
+ {
+  "id": "byd-dolphin-surf",
+  "nombre": "BYD Dolphin Surf",
+  "marca": "BYD"
+ },
+ {
+  "id": "leapmotor-b10",
+  "nombre": "Leapmotor B10",
+  "marca": "Leapmotor"
+ },
+ {
+  "id": "renault-5-e-tech",
+  "nombre": "Renault 5 E-Tech",
+  "marca": "Renault"
+ },
+ {
+  "id": "byd-atto-2",
+  "nombre": "BYD Atto 2",
+  "marca": "BYD"
+ },
+ {
+  "id": "byd-seal",
+  "nombre": "BYD Seal",
+  "marca": "BYD"
+ }
+]

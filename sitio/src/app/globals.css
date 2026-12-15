@@ -1,0 +1,442 @@
+@import "tailwindcss";
+
+/* Paleta de Chollo Voltio: azul noche, amarillo voltio y azul rayo, sobre la estructura de Chollesla. */
+:root {
+  /* Paleta Voltio: azul noche, amarillo voltio y azul rayo (logo de la marca). */
+  --fondo: #070c18;
+  --superficie: #0b1322;
+  --tarjeta: #0e1729;
+  --tarjeta-borde: #1d2a44;
+  --texto: #eef3ff;
+  --texto-suave: #9fb0cc;
+  --verde: #22c06e;
+  --oferta: #1a9d52;
+  --oferta-hover: #22c06e;
+  --verde-boton: #ffc21a;
+  --verde-boton-hover: #ffd451;
+  --verde-claro: #12301f;
+  --ambar: #ffc21a;
+  --ambar-claro: #2c2410;
+  --borde: #1d2a44;
+  --rayo: #5aa6ff;
+
+  --ficha: #0b1322;
+  --ficha-chip: #13203a;
+  --ficha-texto: #ffffff;
+  --ficha-suave: #a8b6cf;
+  --ficha-borde: #1d2a44;
+  --ficha-precio: #ffc21a;
+  --ficha-boton: #ffc21a;
+  --ficha-boton-hover: #ffd451;
+  --ficha-frio: #5aa6ff;
+  --ficha-calor: #ff8a65;
+  --ficha-descuento: var(--oferta);
+  --ficha-descuento-texto: #ffffff;
+  --ficha-aviso: #3a2a0a;
+  --ficha-aviso-texto: #ffd451;
+}
+
+@theme inline {
+  --color-fondo: var(--fondo);
+  --color-superficie: var(--superficie);
+  --color-tarjeta: var(--tarjeta);
+  --color-tarjeta-borde: var(--tarjeta-borde);
+  --color-texto: var(--texto);
+  --color-texto-suave: var(--texto-suave);
+  --color-verde: var(--verde);
+  --color-oferta: var(--oferta);
+  --color-oferta-hover: var(--oferta-hover);
+  --color-verde-boton: var(--verde-boton);
+  --color-verde-boton-hover: var(--verde-boton-hover);
+  --color-verde-claro: var(--verde-claro);
+  --color-ambar: var(--ambar);
+  --color-ambar-claro: var(--ambar-claro);
+  --color-borde: var(--borde);
+  --color-ficha: var(--ficha);
+  --color-ficha-chip: var(--ficha-chip);
+  --color-ficha-texto: var(--ficha-texto);
+  --color-ficha-suave: var(--ficha-suave);
+  --color-ficha-borde: var(--ficha-borde);
+  --color-ficha-precio: var(--ficha-precio);
+  --color-ficha-boton: var(--ficha-boton);
+  --color-ficha-boton-hover: var(--ficha-boton-hover);
+  --color-ficha-frio: var(--ficha-frio);
+  --color-ficha-calor: var(--ficha-calor);
+  --color-ficha-descuento: var(--ficha-descuento);
+  --color-ficha-descuento-texto: var(--ficha-descuento-texto);
+  --color-ficha-aviso: var(--ficha-aviso);
+  --color-ficha-aviso-texto: var(--ficha-aviso-texto);
+  --font-sans: var(--font-cuerpo), system-ui, sans-serif;
+  --font-display: var(--font-display-next), 'Arial Narrow', sans-serif;
+  --font-menu: var(--font-menu-next), system-ui, sans-serif;
+}
+
+html {
+  color-scheme: dark;
+}
+
+h1, h2, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+}
+
+/* Etiquetas de descuento (12/12/2026): verde de oferta y un latido muy lento para llamar la atención sin molestar. */
+@keyframes latido-dto {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(1.07) rotate(-2deg); }
+  75% { transform: scale(1.07) rotate(2deg); }
+}
+[class*="bg-ficha-descuento"] {
+  animation: latido-dto 5s ease-in-out infinite;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  [class*="bg-ficha-descuento"] { animation: none; }
+}
+h1, h2 {
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* Fondo azul noche con dos brillos suaves (azul rayo y amarillo voltio). */
+body {
+  background-color: var(--fondo);
+  background-image: radial-gradient(1200px 500px at 15% -10%, rgb(90 166 255 / 10%), transparent 60%), radial-gradient(900px 400px at 100% 0%, rgb(255 194 26 / 6%), transparent 60%);
+  background-attachment: fixed;
+  color: var(--texto);
+  font-family: var(--font-sans);
+}
+
+/* Tema claro (opcional, lo elige la persona con el botón sol/luna de la cabecera). El oscuro sigue siendo el de la marca. */
+:root[data-tema="claro"] {
+  --fondo: #ffffff;
+  --superficie: #ffffff;
+  --tarjeta: #ffffff;
+  --tarjeta-borde: #d9dde3;
+  --texto: #14171b;
+  --texto-suave: #5b616a;
+  --verde: #2d7a00;
+  --verde-claro: #e6f4d8;
+  --ambar: #b26a00;
+  --ambar-claro: #fff1d6;
+  --borde: #d9dde3;
+  --ficha: #ffffff;
+  --ficha-chip: #eef0f3;
+  --ficha-texto: #14171b;
+  --ficha-suave: #5b616a;
+  --ficha-borde: #d9dde3;
+  --ficha-precio: #d62d10;
+  --ficha-frio: #1f6fd1;
+  --ficha-calor: #c43b3b;
+  --ficha-descuento: var(--oferta);
+  --ficha-descuento-texto: #ffffff;
+  --ficha-aviso: #fff4d6;
+  --ficha-aviso-texto: #8a5a00;
+  --verde-boton: #1f5fd6;
+  --verde-boton-hover: #3b78ea;
+  --ficha-boton: #1f5fd6;
+  --ficha-boton-hover: #3b78ea;
+  --rayo: #1f5fd6;
+}
+:root[data-tema="claro"] {
+  color-scheme: light;
+}
+:root[data-tema="claro"] body {
+  background-image: none;
+}
+
+/* Barra de luz bajo la franja de Telegram: un destello amarillo voltio que va y vuelve despacio. */
+.led-roadster {
+  position: relative;
+  height: 3px;
+  overflow: hidden;
+  background: linear-gradient(90deg, #0a1120, #121d33, #0a1120);
+}
+.led-roadster::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 22%;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 194, 26, 0.18) 20%, rgba(255, 194, 26, 0.8) 50%, rgba(255, 194, 26, 0.18) 80%, transparent 100%);
+  box-shadow: 0 0 8px 1px rgba(255, 194, 26, 0.35);
+  animation: led-barrido 7s ease-in-out infinite alternate;
+}
+@keyframes led-barrido {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(354%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .led-roadster::before {
+    animation: none;
+    width: 100%;
+    opacity: 0.25;
+  }
+}
+
+/* Hover y transiciones en todo lo interactivo (calidad percibida) */
+a, button, summary, select, input, textarea, label, [role="button"] {
+  transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease, transform 0.25s ease;
+}
+button:not(:disabled), summary, [role="button"], select, a[class*="border"], a[class*="bg-"] {
+  cursor: pointer;
+}
+button:not(:disabled):hover, a[class*="bg-verde-boton"]:hover, a[class*="bg-ficha-boton"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(232, 33, 39, 0.28);
+}
+button:not(:disabled):active, a[class*="bg-verde-boton"]:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+a[class*="border"]:hover, summary:hover, select:hover, input:hover, textarea:hover {
+  border-color: var(--verde-boton);
+}
+a:not([class*="bg-"]):not([class*="border"]):hover {
+  color: var(--verde-boton);
+}
+input:focus-visible, textarea:focus-visible, select:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--verde-boton);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  a, button, summary, select, input, textarea, label, [role="button"] {
+    transition: none;
+  }
+}
+
+/* Cinta de canales por tienda: dos tiras iguales que se desplazan una anchura completa y vuelven a empezar. */
+.cinta {
+  overflow: hidden;
+}
+.cinta-pista {
+  display: flex;
+  width: max-content;
+  animation: cinta-pasa 70s linear infinite;
+}
+.cinta-tira {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: space-around;
+  min-width: 100vw;
+}
+.cinta:hover .cinta-pista,
+.cinta:focus-within .cinta-pista {
+  animation-play-state: paused;
+}
+@keyframes cinta-pasa {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cinta {
+    overflow-x: auto;
+  }
+  .cinta-pista {
+    animation: none;
+  }
+  .cinta-tira[aria-hidden] {
+    display: none;
+  }
+}
+
+/* ===== Aviso de revisión de precios (amarillo, Comic Sans, borde negro grueso) y animaciones de clic ===== */
+.cuenta-fomo {
+  background: #ffe500;
+  color: #111;
+  border: 4px solid #000;
+  border-radius: 12px;
+  box-shadow: 5px 5px 0 #000;
+  font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", "Comic Neue", cursive;
+  font-weight: 700;
+  animation: fomo-latido 2.4s ease-in-out infinite;
+}
+.cuenta-fomo-reloj {
+  background: #000;
+  color: #ffe500;
+  border-radius: 8px;
+  letter-spacing: 0.06em;
+  padding: 2px 10px;
+}
+.cuenta-fomo-urgente .cuenta-fomo-reloj {
+  animation: fomo-parpadeo 1s steps(2, start) infinite;
+}
+.cuenta-fomo-reloj-icono {
+  display: inline-block;
+  animation: fomo-tictac 1s ease-in-out infinite;
+  transform-origin: 50% 60%;
+}
+@keyframes fomo-latido {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.025); }
+}
+@keyframes fomo-parpadeo {
+  to { background: #dc2626; color: #fff; }
+}
+@keyframes fomo-tictac {
+  0%, 100% { transform: rotate(-12deg); }
+  50% { transform: rotate(12deg); }
+}
+
+/* Botones de compra: latido suave, brillo que barre y pequeño meneo cada pocos segundos */
+@property --ang {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.btn-reclamo {
+  position: relative;
+  overflow: hidden;
+  animation: reclamo-latido 2.2s ease-in-out infinite, reclamo-meneo 6s ease-in-out infinite 3s;
+}
+.btn-reclamo::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -60%;
+  width: 40%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: skewX(-20deg);
+  animation: reclamo-brillo 3.2s ease-in-out infinite;
+  pointer-events: none;
+}
+.btn-reclamo:hover {
+  animation-play-state: paused;
+}
+@keyframes reclamo-latido {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 164, 28, 0.55); }
+  50% { box-shadow: 0 0 0 10px rgba(255, 164, 28, 0); }
+}
+@keyframes reclamo-brillo {
+  0% { left: -60%; }
+  55%, 100% { left: 140%; }
+}
+@keyframes reclamo-meneo {
+  0%, 88%, 100% { transform: translateX(0) rotate(0); }
+  90% { transform: translateX(-3px) rotate(-1deg); }
+  92% { transform: translateX(3px) rotate(1deg); }
+  94% { transform: translateX(-3px) rotate(-1deg); }
+  96% { transform: translateX(3px) rotate(1deg); }
+  98% { transform: translateX(0) rotate(0); }
+}
+/* Insignia de bajada de precio: parpadea para llamar la atención */
+.insignia-late {
+  animation: insignia-late 1.6s ease-in-out infinite;
+}
+@keyframes insignia-late {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+/* Las tarjetas entran con un pequeño deslizamiento */
+.entra-suave {
+  animation: entra-suave 0.5s ease-out both;
+}
+@keyframes entra-suave {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cuenta-fomo, .cuenta-fomo-reloj, .cuenta-fomo-reloj-icono, .btn-reclamo, .btn-reclamo::after, .insignia-late, .entra-suave {
+    animation: none !important;
+  }
+}
+
+/* Borde que gira muy despacio alrededor de los botones de compra */
+.btn-reclamo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 3px;
+  background: conic-gradient(from var(--ang), rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.35) 55%, #fff 80%, rgba(0, 0, 0, 0.35) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: borde-gira 12s linear infinite;
+  pointer-events: none;
+}
+@keyframes borde-gira {
+  to { --ang: 360deg; }
+}
+
+/* Banda de ancho completo con el contador (fija, sin movimiento lateral) */
+.cuenta-banda {
+  width: 100%;
+  overflow: hidden;
+  background: var(--ficha-chip);
+  color: var(--texto-suave);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+/* Reloj discreto (Vic, 10/12/2026: la banda amarilla era demasiado llamativa). */
+.cuenta-banda .cuenta-fomo-reloj {
+  background: var(--superficie);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+}
+.cuenta-banda-fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 0.9rem;
+  padding: 0.6rem 1rem;
+}
+.cuenta-banda-texto {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn-reclamo::before { animation: none; }
+}
+
+/* Menús diferenciados (Vic, 13/12/2026): cabecera carbón y menú izquierdo gris azulado, con hover rojo muy visible. */
+.zona-cabecera {
+  --fondo: #0f1a30;
+  --superficie: #0a1120;
+  --tarjeta: #0a1120;
+  --texto: #ffffff;
+  --texto-suave: #c9d6ee;
+  --borde: #22345a;
+  color: var(--texto);
+}
+.zona-cabecera form input { background: #ffffff; color: #14171b; }
+.zona-cabecera form input::placeholder { color: #5b616a; }
+.zona-cabecera form > svg { color: #5b616a; }
+.zona-cabecera #resultados-busqueda {
+  --superficie: #ffffff;
+  --texto: #14171b;
+  --texto-suave: #5b616a;
+  --borde: #d9dde3;
+}
+.zona-cabecera > nav { gap: 0.25rem; }
+.zona-cabecera > nav a { padding: 0.2rem 0.65rem; border-radius: 999px; transition: background-color 0.15s, color 0.15s; }
+.zona-cabecera > nav a:hover,
+.zona-cabecera details a:hover { background: #ffc21a; color: #0a1120; }
+.zona-cabecera summary:hover { background: #ffc21a; border-color: #ffc21a; color: #0a1120; }
+
+.menu-lateral { --borde: #c3ccd9; background: #e6ebf2; }
+:root:not([data-tema="claro"]) .menu-lateral { --borde: #22345a; background: #0c1527; }
+.menu-lateral a { transition: background-color 0.15s, color 0.15s, transform 0.15s; }
+.menu-lateral a:not([aria-current]):hover { background: var(--verde-boton); color: var(--sobre-acento); font-weight: 700; }
+@media (min-width: 1024px) {
+  .menu-lateral a:not([aria-current]):hover { transform: translateX(6px); box-shadow: 0 3px 10px rgb(0 0 0 / 25%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .menu-lateral a:not([aria-current]):hover { transform: none; }
+}
+
+/* Texto sobre el amarillo voltio: oscuro (en el tema claro el acento es azul y el texto vuelve a blanco). */
+:root { --sobre-acento: #0a1120; }
+:root[data-tema="claro"] { --sobre-acento: #ffffff; }
+[class*="bg-verde-boton"], [class*="bg-ficha-boton"] { color: var(--sobre-acento) !important; }
+.zona-cabecera > nav a:hover { background: #ffc21a; color: #0a1120; }
+.rayo-voltio { color: #ffc21a; }

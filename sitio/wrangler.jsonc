@@ -1,0 +1,32 @@
+{
+  // Web nueva de Chollo Voltio (formato Chollesla) en Cloudflare Workers con OpenNext (@opennextjs/cloudflare).
+  // Workers Builds: raíz «sitio», build `npm run cf:build`, deploy `npx opennextjs-cloudflare deploy`, NODE_VERSION=24.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chollovoltio-web",
+  "main": "worker.mjs",
+  // La dirección workers.dev da error en Cloudflare para este Worker; se sirve en chollovoltio.es.
+  "workers_dev": false,
+  "preview_urls": false,
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "chollovoltio-web"
+    }
+  ],
+  // Estadísticas propias (visitas, clics, ingresos y redes del panel /admin). Las tablas se crean solas.
+  "d1_databases": [
+    {
+      "binding": "BD",
+      "database_name": "chollovoltio-estadisticas"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

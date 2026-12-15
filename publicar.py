@@ -117,15 +117,19 @@ def enviar(token, chat, p, texto, boton):
                                            "link_preview_options": {"is_disabled": True}}, {})
 
 
+TAG_TELEGRAM = "chollovoltiotg-21"  # etiqueta de este canal en Amazon Afiliados (comprobar_tags.py la vigila)
+
+
 def main():
     try:
         sys.stdout.reconfigure(encoding="utf-8")
     except Exception:
         pass
     prueba = "--prueba" in sys.argv
-    tag = os.environ.get("AMAZON_TAG")
-    if not tag:
+    if not os.environ.get("AMAZON_TAG"):
         sys.exit("Falta AMAZON_TAG: sin etiqueta de afiliado no se publica")
+    # 16/12: los enlaces del canal salen con su propia etiqueta (AMAZON_TAG se queda para la búsqueda del catálogo)
+    tag = TAG_TELEGRAM
     historial = leer("publicados.json", [])
     if os.environ.get("PROGRAMADO"):
         if hora_madrid() not in HORAS:

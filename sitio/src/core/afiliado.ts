@@ -2,7 +2,9 @@ import { esAcortador, tiendaDeUrl, type IdTienda } from "./tiendas";
 
 /** Datos de afiliado de Vic. No son secretos: van en todos los enlaces públicos. */
 export const AFILIADO = {
-  amazonTag: "chollovoltio-21",
+  // 16/12/2026: una etiqueta por canal para saber qué vende (web: chollovoltioweb-21; Telegram: chollovoltiotg-21,
+  // en publicar.py; chollovoltio-21 queda para la búsqueda del catálogo). comprobar_tags.py vigila las tres.
+  amazonTag: "chollovoltioweb-21",
 } as const;
 
 export const AVISO_AMAZON =

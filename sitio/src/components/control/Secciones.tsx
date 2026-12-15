@@ -140,7 +140,7 @@ function Ingresos({ datos, token, guardado }: { datos: DatosAfiliados | null; to
         </form>
         {estado && <p className="ctl-nota" role="status">{estado}</p>}
       </details>
-      <div className="ctl-upd">«—» = no hay datos anotados en este periodo (no significa cero). Apúntalos a mano desde el informe de la etiqueta chollovoltio-21 de Amazon Afiliados.</div>
+      <div className="ctl-upd">«—» = no hay datos anotados en este periodo (no significa cero). Apúntalos a mano desde el informe de las etiquetas chollovoltioweb-21 y chollovoltiotg-21 de Amazon Afiliados.</div>
     </section>
   );
 }

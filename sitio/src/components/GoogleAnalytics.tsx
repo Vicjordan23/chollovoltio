@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Script from "next/script";
 import { useEffect, useState } from "react";
+import { NO_MEDIR } from "@/lib/no-medir";
 
 /** Google Analytics 4 con modo de consentimiento: no guarda cookies hasta que aceptas (como Chollesla y Recetas). */
 export const GA_ID = "G-MRFKJSF4E8";
@@ -13,12 +14,17 @@ type Eleccion = "si" | "no";
 declare global {
   interface Window {
     dataLayer?: unknown[];
+    __sinStats?: boolean;
     gtag?: (...args: unknown[]) => void;
   }
 }
 
-/** Va en <head> antes de cargar gtag.js: todo denegado por defecto, salvo que el navegador ya aceptara. */
-export const SCRIPT_CONSENTIMIENTO = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;var c="denied";try{if(localStorage.getItem("${CLAVE}")==="si")c="granted"}catch(e){}gtag("consent","default",{analytics_storage:c,ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",wait_for_update:500});gtag("js",new Date());gtag("config","${GA_ID}");`;
+/**
+ * Va en <head> antes de cargar gtag.js: todo denegado por defecto, salvo que el navegador ya aceptara.
+ * Antes aplica `?sin-stats` / `?con-stats` (o `?medir=no|si`): con la marca de propietario no se configura GA
+ * y el componente tampoco carga gtag.js, así que no sale ningún evento aunque se acepten las cookies.
+ */
+export const SCRIPT_CONSENTIMIENTO = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;var f=false;try{var p=new URLSearchParams(location.search);if(p.has("sin-stats")||p.get("medir")==="no")localStorage.setItem("${NO_MEDIR}","1");if(p.has("con-stats")||p.get("medir")==="si")localStorage.removeItem("${NO_MEDIR}");f=localStorage.getItem("${NO_MEDIR}")==="1"}catch(e){}window.__sinStats=f;if(!f){var c="denied";try{if(localStorage.getItem("${CLAVE}")==="si")c="granted"}catch(e){}gtag("consent","default",{analytics_storage:c,ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",wait_for_update:500});gtag("js",new Date());gtag("config","${GA_ID}")}`;
 
 function guardar(e: Eleccion) {
   try {
@@ -32,8 +38,12 @@ function guardar(e: Eleccion) {
 /** Carga gtag.js y muestra el aviso de cookies hasta que se elige. */
 export function GoogleAnalytics() {
   const [ver, setVer] = useState(false);
+  // Se decide en el navegador: en este, ¿hay marca de propietario (`?sin-stats`)? Entonces nada de GA ni aviso.
+  const [cargar, setCargar] = useState(false);
 
   useEffect(() => {
+    if (window.__sinStats) return;
+    queueMicrotask(() => setCargar(true));
     let elegido: string | null = null;
     try {
       elegido = localStorage.getItem(CLAVE);
@@ -50,6 +60,8 @@ export function GoogleAnalytics() {
     guardar(e);
     setVer(false);
   };
+
+  if (!cargar) return null;
 
   return (
     <>

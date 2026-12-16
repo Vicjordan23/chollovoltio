@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { NO_MEDIR } from "@/lib/no-medir";
+import { NO_MEDIR, pedidoMedir } from "@/lib/no-medir";
 
 /** Aviso al recuento propio (sin cookies ni identificadores). No cuenta navegadores automáticos ni los excluidos. */
 function avisar(ruta: string, cuerpo?: string) {
@@ -25,9 +25,9 @@ function origen(): string {
   return `${limpio(de) || "directo"}${campana ? `_${campana}` : ""}`.slice(0, 60);
 }
 
-/** Aplica `?medir=no|si` y dice si este navegador está excluido. Renueva la cookie en cada visita. */
+/** Aplica `?sin-stats` / `?con-stats` (o `?medir=no|si`) y dice si este navegador está excluido. Renueva la cookie en cada visita. */
 function excluido(): boolean {
-  const pedido = new URLSearchParams(window.location.search).get("medir");
+  const pedido = pedidoMedir(window.location.search);
   try {
     if (pedido === "no") localStorage.setItem(NO_MEDIR, "1");
     if (pedido === "si") localStorage.removeItem(NO_MEDIR);
@@ -44,17 +44,20 @@ export function Analitica() {
 
   useEffect(() => {
     const fuera = excluido();
-    const pedido = new URLSearchParams(window.location.search).get("medir");
+    const pedido = pedidoMedir(window.location.search);
     const mensaje =
       pedido === "no"
         ? fuera
-          ? "Este navegador ya no cuenta en las estadísticas."
+          ? "Listo: este navegador ya no cuenta en las estadísticas ni en Google Analytics."
           : "No se pudo guardar: este navegador sigue contando."
         : pedido === "si"
-          ? "Este navegador vuelve a contar en las estadísticas."
+          ? "Este navegador vuelve a contar en las estadísticas y en Google Analytics."
           : "";
     // Fuera del cuerpo del efecto: el aviso depende de lo que hay en el navegador.
-    if (mensaje) queueMicrotask(() => setAviso(mensaje));
+    if (!mensaje) return;
+    queueMicrotask(() => setAviso(mensaje));
+    const t = setTimeout(() => setAviso(""), 6000);
+    return () => clearTimeout(t);
   }, []);
 
   const ruta = usePathname();
@@ -92,7 +95,7 @@ export function Analitica() {
 
   if (aviso) {
     return (
-      <p role="status" className="fixed inset-x-0 bottom-0 z-50 border-t border-borde bg-superficie px-4 py-4 text-center text-sm font-medium text-texto shadow-2xl">
+      <p role="status" className="fixed bottom-3 left-1/2 z-[60] -translate-x-1/2 rounded-lg border border-borde bg-superficie px-3 py-2 text-center text-xs font-medium text-texto shadow-lg">
         {aviso}
       </p>
     );

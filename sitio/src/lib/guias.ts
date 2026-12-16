@@ -1,5 +1,7 @@
 import type { IdCategoria, IdModelo, IdTienda, PreguntaFrecuente } from "@/core";
 import type { IdOrden } from "@/datos/chollos";
+import { yaPublicado } from "./calendario";
+import { GUIAS_NUEVAS } from "./guias-nuevas";
 
 /**
  * Guías de compra (páginas editoriales). El texto son consejos generales verdaderos para cualquier unidad;
@@ -47,6 +49,10 @@ export interface Guia {
   fuentes?: { texto: string; url: string }[];
   /** Otra guía que se enlaza destacada bajo la introducción. */
   destacada?: { slug: string; texto: string };
+  /** Día de publicación (AAAA-MM-DD, hora de Madrid). Antes no existe. Ver calendario.ts. */
+  publicar?: string;
+  /** Rutas internas (/guias/…, /mejores/…) que se enlazan en «Sigue leyendo». Las que aún no existen se omiten. */
+  lecturas?: string[];
 }
 
 const PREGUNTA_AFILIADO: PreguntaFrecuente = {
@@ -97,7 +103,7 @@ function guiaModelo(id: IdModelo, nombre: string, extra: { intro: string; desde:
   };
 }
 
-export const GUIAS: Guia[] = [
+const GUIAS_DE_SIEMPRE: Guia[] = [
   {
     slug: "regalos-para-coche-electrico",
     titulo: "Regalos para quien tiene un coche eléctrico: ideas con precio",
@@ -280,6 +286,12 @@ export const GUIAS: Guia[] = [
     consejo: "Revisa si la ficha es para el Atto 2 eléctrico o para el DM-i: hay organizadores que solo valen para uno de los dos.",
   }),
 ];
+
+/** Guías publicadas hoy: las de siempre y las nuevas cuya fecha ha llegado. */
+export const GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS].filter(yaPublicado);
+
+/** Todas, también las programadas (para el calendario y las pruebas). */
+export const TODAS_LAS_GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS];
 
 export const GUIA_POR_SLUG = new Map(GUIAS.map((g) => [g.slug, g]));
 

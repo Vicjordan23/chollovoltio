@@ -16,6 +16,7 @@ import { CHOLLOS, chollosDeVersion, formatoFecha, primeros, resumen, ULTIMA_REVI
 import { listaDelBloque, MIN_BLOQUE, portadaDe, seleccion } from "@/lib/guias-fotos";
 import { CONSEJOS_CATEGORIA, HUBS } from "@/lib/contenido";
 import { GUIA_POR_SLUG, GUIAS, guiasRelacionadas, type BloqueGuia, type Guia } from "@/lib/guias";
+import { lecturasDe } from "@/lib/lecturas";
 import { metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
 
@@ -72,7 +73,8 @@ export default async function PaginaGuia({ params }: PageProps<"/guias/[slug]">)
   const base = g.version ? chollosDeVersion(g.version) : bloques[0] ? listaDelBloque(bloques[0].b) : CHOLLOS;
   const r = resumen(base);
   const hub = g.version ? HUBS[g.version] : undefined;
-  const otras = guiasRelacionadas(g);
+  const lecturas = lecturasDe(`/guias/${g.slug}`, g.lecturas);
+  const otras = guiasRelacionadas(g).filter((o) => !lecturas.some((l) => l.ruta === `/guias/${o.slug}`));
   const categorias = COMPARATIVAS.filter((c) => GUIAS_CATEGORIA[c.id]?.guias.includes(g.slug));
 
   return (
@@ -159,6 +161,13 @@ export default async function PaginaGuia({ params }: PageProps<"/guias/[slug]">)
       <section className="flex max-w-3xl flex-col gap-2 text-texto-suave">
         <h2 className="text-2xl font-semibold text-texto">Sigue leyendo</h2>
         <ul className="list-disc space-y-1 pl-5">
+          {lecturas.map((l) => (
+            <li key={l.ruta}>
+              <Link href={l.ruta} className="font-medium text-verde-boton hover:underline">
+                {l.titulo}
+              </Link>
+            </li>
+          ))}
           {categorias.map((c) => (
             <li key={c.id}>
               <Link href={`/comparativas/${c.id}`} className="font-medium text-verde-boton hover:underline">

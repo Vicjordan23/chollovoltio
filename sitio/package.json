@@ -12,7 +12,8 @@
     "cf:build": "node scripts/importar.mjs && opennextjs-cloudflare build",
     "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "cf:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "test": "node --test scripts/*.test.mjs"
+    "test": "node --test scripts/*.test.mjs",
+    "calendario": "node scripts/calendario.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

@@ -1,4 +1,7 @@
 import { MODELOS } from "@/core";
+import { GUIAS } from "@/lib/guias";
+import { publicables } from "@/lib/ranking-motor";
+import { RANKINGS } from "@/lib/rankings";
 import { SITIO } from "@/lib/sitio";
 import { TELEGRAM } from "@/lib/telegram";
 
@@ -7,6 +10,8 @@ export const dynamic = "force-static";
 /** Resumen para asistentes de IA (formato llms.txt). Google no lo usa; es opcional y solo describe lo que ya es público. */
 export function GET() {
   const modelos = MODELOS.map((m) => `- [Accesorios ${m.nombre}](${SITIO}/modelo/${m.id}): accesorios a medida y universales para el ${m.nombre}.`).join("\n");
+  const guias = GUIAS.map((g) => `- [${g.h1}](${SITIO}/guias/${g.slug}): ${g.resumen}`).join("\n");
+  const mejores = publicables(RANKINGS).map((r) => `- [${r.h1}](${SITIO}/mejores/${r.slug}): ${r.resumen}`).join("\n");
   const cuerpo = `# Chollo Voltio
 
 > Web gratuita en español con chollos en accesorios para coches eléctricos (Kia, BYD, Renault, Leapmotor y otros) que se venden en Amazon.es. Cada producto muestra su precio en Amazon, revisado cada día. Solo llamamos chollo a una bajada real de al menos el 10 % y 2 €.
@@ -16,8 +21,15 @@ export function GET() {
 - [Bajadas de precio](${SITIO}/bajadas-de-precio): productos que cuestan menos que en la revisión anterior.
 - [Comparativas](${SITIO}/comparativas): cables Tipo 2, balizas V16, alfombrillas, cargadores USB y más, comparados por tipo.
 - [Guías](${SITIO}/guias): qué comprar primero, kit de emergencia, regalos y guías por modelo.
+- [Los mejores](${SITIO}/mejores): artículos «Los mejores…» con los productos ordenados por lo que anuncia cada ficha y el precio de hoy.
 - [Cómo elegimos](${SITIO}/como-elegimos): de dónde salen los precios y qué es un chollo aquí.
 ${modelos}
+
+## Guías
+${guias}
+
+## Los mejores
+${mejores}
 
 ## Notas
 - Los precios se revisan a diario y pueden cambiar; Amazon.es es la fuente final.

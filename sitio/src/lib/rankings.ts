@@ -1,4 +1,5 @@
 import type { IdModelo, PreguntaFrecuente } from "@/core";
+import { yaPublicado } from "./calendario";
 import type { Ranking } from "./ranking-motor";
 
 /**
@@ -1039,7 +1040,315 @@ const LUCES: Ranking = {
   comparativa: "luces-interior",
 };
 
-export const RANKINGS: Ranking[] = [
+
+// ─────────────────────────── Búsquedas concretas (16/12, programados: ver calendario.ts) ───────────────────────────
+
+const BALIZAS_BARATAS: Ranking = {
+  ...BALIZAS,
+  slug: "mejores-balizas-v16-baratas",
+  publicar: "2026-12-16",
+  titulo: "Las mejores balizas V16 baratas (menos de 15 €)",
+  h1: "Las mejores balizas V16 baratas",
+  descripcion: "Balizas V16 conectadas y homologadas por menos de 15 € en Amazon.es: hasta qué año incluyen los datos, sujeción y precio de hoy. Obligatorias desde 2026.",
+  resumen: "V16 conectadas y homologadas por menos de 15 €.",
+  grupo: "Por precio",
+  filtro: { categoria: "emergencia", maxEuros: 15 },
+  respuesta: "Una V16 barata cumple lo mismo que una cara si está homologada y conectada a la DGT 3.0: entre las baratas, mira hasta qué año incluye los datos y que la sujeción sirva para tu techo.",
+  intro: [
+    "Todas las balizas V16 conectadas y homologadas tienen que cumplir los mismos requisitos de luz y conexión con la DGT, así que no hace falta gastar mucho. Esta lista junta las que hoy cuestan menos de 15 € en Amazon.es.",
+    "Lo que sí cambia entre unas y otras es hasta qué año incluyen la conexión, cómo se sujetan al techo y el tipo de pila o batería.",
+  ],
+  lecturas: ["/guias/baliza-v16-obligatoria", "/mejores/mejores-balizas-v16-conectadas", "/guias/kit-emergencia-coche-electrico"],
+};
+
+const DASHCAM_TRASERA: Ranking = {
+  ...DASHCAMS,
+  slug: "mejores-dashcam-delantera-y-trasera",
+  publicar: "2026-12-16",
+  titulo: "Las mejores dashcam con cámara delantera y trasera",
+  h1: "Las mejores dashcam delantera y trasera",
+  descripcion: "Dashcam con cámara trasera: resolución de cada cámara, tarjeta incluida, GPS y modo aparcamiento, con el precio de hoy en Amazon.es y cuál elegir.",
+  resumen: "Graban delante y detrás: resolución, tarjeta y modo aparcamiento.",
+  filtro: { categoria: "camaras", buscar: "delantera y trasera|4k\\s?\\+|\\+\\s?(1080p|2k|4k)|frontal y trasera" },
+  respuesta: "Si conduces mucho en ciudad, la cámara trasera es la que graba los golpes por alcance; elige una que grabe al menos 1080p detrás y que el cable trasero llegue a tu luneta.",
+  intro: [
+    "Una dashcam doble lleva una cámara delante y otra pequeña en la luneta trasera unida por cable. Es útil sobre todo en ciudad, donde los golpes por detrás son de los más habituales.",
+    "Fíjate en la resolución de cada cámara por separado: «4K+1080P» quiere decir 4K delante y Full HD detrás.",
+  ],
+  lecturas: ["/guias/dashcam-legal-en-espana", "/mejores/mejores-dashcam-para-coche", "/mejores/mejores-dashcam-4k"],
+};
+
+const CABLES_22: Ranking = {
+  ...CABLES,
+  slug: "mejores-cables-tipo-2-22-kw",
+  publicar: "2026-12-18",
+  titulo: "Los mejores cables Tipo 2 de 22 kW (trifásicos)",
+  h1: "Los mejores cables Tipo 2 de 22 kW",
+  descripcion: "Cables de carga Tipo 2 de 22 kW y 32 A trifásicos: longitud, certificados y precio de hoy en Amazon.es, y cuándo compensa uno de 22 kW.",
+  resumen: "Trifásicos de 32 A: longitud y certificados.",
+  filtro: { categoria: "carga", buscar: "22\\s?kw", excluir: "monof" },
+  respuesta: "Un cable de 22 kW vale en cualquier poste de alterna y para cualquier coche, pero tu eléctrico cargará a lo que admita su cargador de a bordo (muchos, 11 kW): compra uno de 22 kW si quieres no preocuparte más del cable.",
+  intro: [
+    "Un cable Tipo 2 de 22 kW es trifásico y de 32 A: es el más capaz para carga en alterna. Sirve también en postes monofásicos y en coches que cargan menos, porque la potencia la limita siempre el elemento más lento.",
+    "La diferencia de precio con uno de 11 kW suele ser pequeña, por eso muchos conductores lo compran para no tener que cambiarlo si cambian de coche.",
+  ],
+  lecturas: ["/guias/cuanto-tarda-en-cargar-un-coche-electrico", "/guias/cable-tipo-2-cual-comprar", "/mejores/mejores-cables-de-carga-tipo-2", "/mejores/mejores-bolsas-para-cable-de-carga"],
+};
+
+const INFLADORES_BATERIA: Ranking = {
+  ...INFLADORES,
+  slug: "mejores-infladores-con-bateria",
+  publicar: "2026-12-20",
+  titulo: "Los mejores infladores de ruedas inalámbricos (con batería)",
+  h1: "Los mejores infladores de ruedas con batería",
+  descripcion: "Infladores y compresores de aire inalámbricos con batería para el coche: capacidad, caudal, parada automática y precio de hoy en Amazon.es.",
+  resumen: "Sin cable: batería, caudal y parada automática.",
+  filtro: { categoria: "infladores", buscar: "inal[aá]mbric|mah|recargable" },
+  respuesta: "Con batería es más cómodo: llegas a las cuatro ruedas sin cables y lo cargas por USB. Busca parada automática y, si vas a inflar ruedas muy bajas, la batería más grande.",
+  intro: [
+    "Un inflador con batería se usa como una herramienta más: lo llevas a la rueda, marcas la presión y se para solo. No depende de la toma de 12 V del coche, que en algunos eléctricos está lejos o solo da corriente con el coche encendido.",
+    "La batería anunciada en mAh sirve para comparar entre ellos; para rellenar presiones da de sobra, pero inflar una rueda desde cero gasta bastante más.",
+  ],
+  lecturas: ["/guias/presion-neumaticos-coche-electrico", "/mejores/mejores-infladores-de-neumaticos", "/mejores/mejores-infladores-baratos"],
+};
+
+const PROTECTORES_PANTALLA: Ranking = {
+  slug: "mejores-protectores-pantalla-coche-electrico",
+  publicar: "2026-12-22",
+  titulo: "Los mejores protectores de pantalla para coche eléctrico",
+  h1: "Los mejores protectores de pantalla para tu eléctrico",
+  descripcion: "Protectores de cristal templado para la pantalla del Kia EV3, BYD, Renault 5 y otros eléctricos: medida, modelo y años compatibles y precio de hoy en Amazon.es.",
+  resumen: "Cristal templado a medida de cada modelo.",
+  grupo: "Interior",
+  filtro: { categoria: "pantalla" },
+  respuesta: "Lo único que importa de verdad es que sea a medida de tu modelo y año (la pulgada de la pantalla lo dice todo); después, que sea de cristal templado y, si te molestan los reflejos, mate.",
+  intro: [
+    "Las pantallas táctiles de los eléctricos se llevan huellas, polvo y algún golpe con las llaves o el móvil. Un protector de cristal templado cuesta poco y evita rayas en una pieza cara de cambiar.",
+    "Cada protector está cortado para una pantalla concreta, así que esta lista va por modelos: busca el tuyo y comprueba años y pulgadas en la ficha.",
+  ],
+  datos: [
+    { etiqueta: "Pantalla", re: "(\\d{1,2}[.,]\\d)\\s?(?:\"|''|pulgadas|in\\b)", formato: (v) => `${v.replace(".", ",")}"` },
+    { etiqueta: "Cristal templado", re: "cristal templado|vidrio templado|tempered|9h" },
+    { etiqueta: "Mate / antirreflejos", re: "mate|antirreflej|anti.?glare" },
+  ],
+  pros: [
+    { re: "cristal templado|vidrio templado|tempered", texto: "Cristal templado, según la ficha." },
+    { re: "9h", texto: "Dureza 9H anunciada." },
+    { re: "mate|antirreflej|anti.?glare", texto: "Acabado mate que reduce reflejos y huellas." },
+    { re: "\\[?2 (pzs|unidades|piezas)|pack de 2|2 piezas", texto: "Trae dos: uno de repuesto o para el cuadro." },
+    { re: "burbujas|f[aá]cil (de )?instal", texto: "Promete instalación fácil y sin burbujas." },
+  ],
+  faltas: [{ re: "20\\d\\d", texto: "La ficha no indica los años del modelo: confírmalos antes de comprar." }],
+  queMirar: ["Modelo, año y pulgadas de tu pantalla.", "Cristal templado mejor que film de plástico.", "Mate si te molestan los reflejos; brillante si prefieres más nitidez.", "Si incluye el del cuadro de instrumentos."],
+  errores: ["Comprar por pulgadas sin mirar el modelo: los cortes y esquinas cambian.", "Ponerlo con polvo: limpia bien y hazlo en un sitio sin corrientes."],
+  preguntas: [
+    { pregunta: "¿Afecta el protector a la respuesta táctil?", respuesta: "Un cristal templado fino a medida apenas se nota. Si la ficha habla de sensibilidad táctil, mejor." },
+    PROBADO,
+    AFILIADO,
+  ],
+  lecturas: ["/guias/primeros-accesorios-coche-electrico"],
+};
+
+const SOPORTES_MAGSAFE: Ranking = {
+  ...SOPORTES,
+  slug: "mejores-soportes-magsafe-coche",
+  publicar: "2026-12-24",
+  titulo: "Los mejores soportes de móvil MagSafe para coche",
+  h1: "Los mejores soportes MagSafe para el coche",
+  descripcion: "Soportes de móvil magnéticos MagSafe para el coche: rejilla o ventosa, fuerza de los imanes y precio de hoy en Amazon.es, y si valen para Android.",
+  resumen: "Magnéticos para iPhone con MagSafe (y Android con anilla).",
+  grupo: "Interior",
+  filtro: { categoria: "soportes", buscar: "magsafe" },
+  respuesta: "Si tienes un iPhone con MagSafe, un soporte magnético es lo más cómodo: acercas el móvil y se queda. Con Android o con funda gruesa necesitarás una anilla metálica o una funda compatible MagSafe.",
+  intro: [
+    "Los soportes MagSafe sujetan el móvil con imanes, sin pinzas. Encajan con los iPhone que llevan MagSafe y con fundas compatibles; en otros móviles hace falta pegar una anilla metálica.",
+    "En muchos eléctricos el salpicadero es liso y con pocas rejillas a mano, así que mira bien si te conviene la versión de rejilla o la de ventosa.",
+  ],
+  lecturas: ["/mejores/mejores-soportes-de-movil-para-coche", "/mejores/mejores-cargadores-usb-c-60w-para-coche"],
+};
+
+const CARGADORES_60W: Ranking = {
+  ...CARGADORES_USB,
+  slug: "mejores-cargadores-usb-c-60w-para-coche",
+  publicar: "2026-12-25",
+  titulo: "Los mejores cargadores de coche USB-C de 60 W o más",
+  h1: "Los mejores cargadores de coche USB-C de 60 W o más",
+  descripcion: "Cargadores de mechero USB-C de 60 W a 130 W para cargar el móvil rápido, la tablet o el portátil en el coche, con el precio de hoy en Amazon.es.",
+  resumen: "Para portátil, tablet y carga rápida: 60 W o más.",
+  filtro: { categoria: "cargadores-usb", buscar: "\\b(6\\d|[7-9]\\d|1[0-4]\\d)\\s?w\\b", excluir: "pd\\s?36w|\\b30w" },
+  respuesta: "Para un portátil necesitas al menos 60 W en un solo puerto USB-C; ojo, porque muchas fichas suman la potencia de todos los puertos. Para móvil y tablet, con 30-45 W por puerto vas sobrado.",
+  intro: [
+    "Un cargador de mechero de 60 W o más permite cargar un portátil USB-C en el coche o dos móviles a la vez a buena velocidad. En un eléctrico, la toma de 12 V tira de la batería de 12 V, que se recarga desde la principal mientras el coche está encendido.",
+    "La potencia que anuncian muchos es la suma de todos los puertos. Lo importante es la que da un puerto solo: búscala en las ventajas de la ficha.",
+  ],
+  lecturas: ["/mejores/mejores-cargadores-usb-c-para-coche", "/mejores/mejores-soportes-magsafe-coche"],
+};
+
+const DASHCAM_4K: Ranking = {
+  ...DASHCAMS,
+  slug: "mejores-dashcam-4k",
+  publicar: "2026-12-27",
+  titulo: "Las mejores dashcam 4K para coche",
+  h1: "Las mejores dashcam 4K",
+  descripcion: "Cámaras de coche con grabación 4K: sensor, cámara trasera, GPS, WiFi y tarjeta incluida, con el precio de hoy en Amazon.es y cuál elegir.",
+  resumen: "Grabación 4K: sensor, trasera, GPS y WiFi.",
+  filtro: { categoria: "camaras", buscar: "4k|2160p" },
+  respuesta: "El 4K ayuda a leer matrículas a más distancia, pero de noche manda el sensor: si conduces a menudo de noche, prioriza un sensor STARVIS frente a una cifra de resolución más alta.",
+  intro: [
+    "Una dashcam 4K graba con más detalle que una 2K o Full HD, lo que se nota sobre todo al leer matrículas de lejos o en movimiento. A cambio, los vídeos ocupan más y conviene una tarjeta de buena capacidad y resistencia.",
+    "Que la ficha diga 4K no garantiza buena imagen de noche: el sensor y el procesado importan tanto como la resolución.",
+  ],
+  lecturas: ["/guias/dashcam-legal-en-espana", "/mejores/mejores-dashcam-delantera-y-trasera", "/mejores/mejores-dashcam-baratas"],
+};
+
+const NEVERAS_230: Ranking = {
+  ...NEVERAS,
+  slug: "mejores-neveras-coche-12v-y-230v",
+  publicar: "2026-12-29",
+  titulo: "Las mejores neveras para coche de 12 V y 230 V",
+  h1: "Las mejores neveras de coche que también van a 230 V",
+  descripcion: "Neveras portátiles que funcionan en el coche (12 V) y en un enchufe de casa (230 V): litros, tipo de frío y precio de hoy en Amazon.es.",
+  resumen: "Para el coche y para casa o el camping: 12 V y 230 V.",
+  filtro: { categoria: "neveras", buscar: "230|220|ac/dc|100-240" },
+  respuesta: "Si la vas a enchufar también en casa, en el hotel o en un camping, que funcione a 230 V evita comprar un adaptador. Para enfriar de verdad, compresor; para mantener frío, termoeléctrica.",
+  intro: [
+    "Una nevera que admite 12 V y 230 V se enchufa al coche durante el viaje y a un enchufe normal al llegar. Así puedes enfriarla en casa la noche antes y no gastar nada del coche al empezar.",
+    "Fíjate en si es termoeléctrica (enfría unos grados por debajo del ambiente) o de compresor (enfría y congela de verdad, pero cuesta y pesa más).",
+  ],
+  lecturas: ["/mejores/mejores-neveras-portatiles-para-coche", "/guias/viajar-con-perro-en-coche-electrico"],
+};
+
+const ANTIHIELO_MAGNETICOS: Ranking = {
+  ...ANTIHIELO,
+  slug: "mejores-protectores-parabrisas-magneticos",
+  publicar: "2027-01-01",
+  titulo: "Los mejores protectores de parabrisas magnéticos antihielo",
+  h1: "Los mejores protectores de parabrisas magnéticos",
+  descripcion: "Cubiertas antihielo para el parabrisas con imanes: cuántos imanes, medidas, fijación a las puertas y precio de hoy en Amazon.es.",
+  resumen: "Con imanes: se ponen y se quitan en segundos.",
+  filtro: { categoria: "invierno", buscar: "im[aá]n|magn[eé]tic" },
+  respuesta: "Los imanes la sujetan mientras la colocas; lo que evita que se la lleve el viento son las solapas o clips a las puertas. Busca las dos cosas.",
+  intro: [
+    "Una cubierta magnética se coloca sola sobre el capó y los bordes del techo, sin pelearte con gomas. Por la mañana la quitas, la sacudes y tienes el parabrisas limpio sin rascar ni gastar batería desempañando.",
+    "Los imanes solo agarran en carrocería de acero: si tu coche tiene partes de aluminio o plástico donde apoya la cubierta, confía en las solapas de las puertas.",
+  ],
+  lecturas: ["/guias/coche-electrico-en-invierno", "/mejores/mejores-protectores-parabrisas-antihielo"],
+};
+
+const ASPIRADORES_BARATOS: Ranking = {
+  ...ASPIRADORES,
+  slug: "mejores-aspiradores-coche-baratos",
+  publicar: "2027-01-02",
+  titulo: "Los mejores aspiradores de coche baratos (menos de 30 €)",
+  h1: "Los mejores aspiradores de coche baratos",
+  descripcion: "Aspiradores de mano sin cable para el coche por menos de 30 € en Amazon.es: succión, batería y filtro, con el precio de hoy.",
+  resumen: "Sin cable y por menos de 30 €.",
+  grupo: "Por precio",
+  filtro: { categoria: "aspiradores", maxEuros: 30 },
+  respuesta: "Por menos de 30 € hay aspiradores de mano de sobra para migas, arena y polvo; si tienes perro y quieres quitar pelo incrustado, sube de presupuesto.",
+  intro: ["No hace falta gastar mucho para tener el coche limpio a diario. Estos son los aspiradores de mano del catálogo que hoy cuestan menos de 30 €, ordenados por lo que anuncia su ficha."],
+  lecturas: ["/mejores/mejores-aspiradores-de-coche", "/mejores/mejores-kits-de-limpieza-de-coche", "/guias/viajar-con-perro-en-coche-electrico"],
+};
+
+const INFLADORES_BARATOS: Ranking = {
+  ...INFLADORES,
+  slug: "mejores-infladores-baratos",
+  publicar: "2027-01-03",
+  titulo: "Los mejores infladores de ruedas baratos (menos de 25 €)",
+  h1: "Los mejores infladores de ruedas baratos",
+  descripcion: "Infladores y compresores de aire portátiles por menos de 25 € en Amazon.es: parada automática, batería y precio de hoy.",
+  resumen: "Por menos de 25 €, con parada automática.",
+  grupo: "Por precio",
+  filtro: { categoria: "infladores", maxEuros: 25 },
+  respuesta: "Por menos de 25 € ya hay infladores con parada automática y pantalla digital: para revisar la presión una vez al mes, no necesitas más.",
+  intro: ["Revisar la presión de las ruedas es de lo que más ayuda a la autonomía y no necesita un compresor caro. Estos son los infladores del catálogo que hoy cuestan menos de 25 €."],
+  lecturas: ["/guias/presion-neumaticos-coche-electrico", "/mejores/mejores-infladores-con-bateria", "/mejores/mejores-infladores-de-neumaticos"],
+};
+
+const PARASOLES_PARAGUAS: Ranking = {
+  ...PARASOLES,
+  slug: "mejores-parasoles-tipo-paraguas",
+  publicar: "2027-01-04",
+  titulo: "Los mejores parasoles de coche tipo paraguas",
+  h1: "Los mejores parasoles tipo paraguas",
+  descripcion: "Parasoles de coche tipo paraguas o retráctiles para el parabrisas: medidas, varilla y precio de hoy en Amazon.es.",
+  resumen: "Se abren como un paraguas y se guardan en la puerta.",
+  filtro: { categoria: "parasoles", buscar: "paraguas|retr[aá]ctil" },
+  respuesta: "El parasol paraguas se abre y se guarda en segundos y ocupa poco, pero mide bien tu parabrisas: si se queda corto, entra sol por los lados.",
+  intro: ["Los parasoles tipo paraguas se despliegan dentro del coche y se apoyan en el retrovisor y el salpicadero. Son de los más cómodos de guardar, en la puerta o en la guantera."],
+  lecturas: ["/mejores/mejores-parasoles-de-coche", "/mejores/mejores-protectores-parabrisas-antihielo"],
+};
+
+// Por modelo: aparecen solos en cuanto el catálogo tiene 3 o más productos de ese modelo (ver publicables).
+
+function consolaDe(m: { id: IdModelo; nombre: string }): Ranking {
+  return {
+    slug: `mejores-organizadores-consola-${m.id}`,
+    publicar: "2026-12-30",
+    titulo: `Los mejores organizadores de consola para el ${m.nombre}`,
+    h1: `Los mejores organizadores de consola para el ${m.nombre}`,
+    descripcion: `Bandejas y cajas a medida para la consola central y el reposabrazos del ${m.nombre}, con el precio de hoy en Amazon.es y qué mirar antes de comprar.`,
+    resumen: `Bandejas a medida de la consola del ${m.nombre}.`,
+    grupo: "Por modelo",
+    filtro: { categoria: "consola", modelo: m.id, soloModelo: true },
+    respuesta: `Un organizador a medida del ${m.nombre} aprovecha huecos que de serie quedan abiertos; mira bien en la ficha la versión y el año, porque algunos solo valen para un acabado.`,
+    intro: [
+      `Los huecos de la consola central del ${m.nombre} son amplios y abiertos, y lo que dejas dentro rueda en cada curva. Las bandejas y cajas a medida encajan en esos huecos y los dividen.`,
+      "Antes de comprar, revisa los años y la versión que indica la ficha: un cambio pequeño de diseño entre años puede hacer que no encaje.",
+    ],
+    datos: [
+      { etiqueta: "Material", re: "(silicona|tpe|abs|pl[aá]stico|cuero)", formato: (v) => v[0]!.toUpperCase() + v.slice(1).toLowerCase() },
+      { etiqueta: "Piezas", re: "(\\d)\\s?(?:pzs|piezas|unidades)" },
+    ],
+    pros: [
+      { re: "silicona|tpe", texto: "Base de silicona o TPE: no hace ruido y se lava." },
+      { re: "antidesliz", texto: "Base antideslizante." },
+      { re: "(\\d)\\s?(?:pzs|piezas|unidades)", texto: "Juego de $1 piezas." },
+      { re: "reposabrazos", texto: "Incluye el hueco del reposabrazos." },
+    ],
+    faltas: [{ re: "20\\d\\d", texto: "La ficha no indica los años del modelo: confírmalos con el vendedor." }],
+    queMirar: ["Años y versión del coche.", "Qué hueco ocupa (bajo la consola, reposabrazos, portavasos).", "Material: silicona o TPE hacen menos ruido."],
+    errores: ["Comprar el de la versión híbrida o de otro año.", "Tapar con el organizador la zona de carga inalámbrica si la usas."],
+    preguntas: [PROBADO, AFILIADO],
+    lecturas: [`/guias/accesorios-${m.id}`, `/mejores/mejores-accesorios-${m.id}`],
+  };
+}
+
+function bandejaMaleteroDe(m: { id: IdModelo; nombre: string }): Ranking {
+  return {
+    slug: `mejores-bandejas-maletero-${m.id}`,
+    publicar: "2026-12-31",
+    titulo: `Las mejores bandejas de maletero para el ${m.nombre}`,
+    h1: `Las mejores bandejas de maletero para el ${m.nombre}`,
+    descripcion: `Bandejas y alfombrillas de maletero a medida del ${m.nombre}: material, borde y precio de hoy en Amazon.es, y qué mirar antes de comprar.`,
+    resumen: `Protección a medida del maletero del ${m.nombre}.`,
+    grupo: "Por modelo",
+    filtro: { categoria: "maletero", modelo: m.id, soloModelo: true },
+    respuesta: `Para el ${m.nombre}, una bandeja de goma o TPE con borde alto protege mejor de líquidos y barro que una alfombrilla plana; comprueba si es para el piso de carga alto o bajo.`,
+    intro: [
+      `Una bandeja a medida del maletero del ${m.nombre} protege la moqueta de serie de la compra, el barro o el cable de carga mojado, y se saca para lavarla.`,
+      "Muchos coches tienen el piso del maletero regulable en altura: las fichas suelen indicar si la bandeja es para la posición alta o la baja.",
+    ],
+    datos: [
+      { etiqueta: "Material", re: "(tpe|goma|caucho|xpe)", formato: (v) => v.toUpperCase() },
+      { etiqueta: "Borde alto", re: "borde (extra )?alto|cubeta|bordes elevados" },
+      { etiqueta: "Piso", re: "(piso (de carga )?(superior|inferior|alto|bajo)|maletero superior|maletero inferior)" },
+    ],
+    pros: [
+      { re: "tpe|goma|caucho", texto: "De goma o TPE: se lava con agua." },
+      { re: "borde (extra )?alto|cubeta|bordes elevados", texto: "Borde alto que retiene líquidos." },
+      { re: "antidesliz", texto: "Base antideslizante." },
+      { re: "imperme", texto: "Impermeable, según la ficha." },
+    ],
+    faltas: [{ re: "superior|inferior|alto|bajo", texto: "La ficha no aclara si es para el piso alto o bajo del maletero." }],
+    queMirar: ["Años del coche y si es la versión eléctrica.", "Piso de carga alto o bajo.", "Borde alto si llevas líquidos, barro o la compra."],
+    errores: ["Comprarla para el piso equivocado del maletero.", "Confundirla con un juego de alfombrillas del habitáculo."],
+    preguntas: [PROBADO, AFILIADO],
+    lecturas: [`/guias/accesorios-${m.id}`, `/mejores/mejores-alfombrillas-${m.id}`, "/guias/organizar-maletero-coche-electrico"],
+  };
+}
+
+const TODOS: Ranking[] = [
   ASPIRADORES,
   INFLADORES,
   CABLES,
@@ -1064,6 +1373,27 @@ export const RANKINGS: Ranking[] = [
   MENOS_DE_20,
   MENOS_DE_50,
   DASHCAM_BARATAS,
+  BALIZAS_BARATAS,
+  DASHCAM_TRASERA,
+  CABLES_22,
+  INFLADORES_BATERIA,
+  PROTECTORES_PANTALLA,
+  SOPORTES_MAGSAFE,
+  CARGADORES_60W,
+  DASHCAM_4K,
+  NEVERAS_230,
+  ...MODELOS.map(consolaDe),
+  ...MODELOS.map(bandejaMaleteroDe),
+  ANTIHIELO_MAGNETICOS,
+  ASPIRADORES_BARATOS,
+  INFLADORES_BARATOS,
+  PARASOLES_PARAGUAS,
 ];
+
+/** Todos, también los programados (para el calendario y las pruebas). */
+export const TODOS_LOS_RANKINGS: Ranking[] = TODOS;
+
+/** Publicados hoy: sin fecha o con la fecha ya llegada (ver calendario.ts). */
+export const RANKINGS: Ranking[] = TODOS.filter(yaPublicado);
 
 export const RANKING_POR_SLUG = new Map(RANKINGS.map((r) => [r.slug, r]));

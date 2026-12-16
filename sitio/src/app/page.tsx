@@ -12,6 +12,7 @@ import { popular } from "@/lib/populares";
 import { Faq } from "@/components/Faq";
 import { LoMasBuscado } from "@/components/LoMasBuscado";
 import { ListaGuias } from "@/components/ListaGuias";
+import { masRecientes } from "@/lib/calendario";
 import { GUIAS } from "@/lib/guias";
 import { metaPagina } from "@/lib/seo";
 
@@ -68,7 +69,7 @@ export default function Inicio() {
         </Link>
       </p>
       <AvisoTelegram />
-      <ListaGuias titulo="Guías de compra" guias={GUIAS.slice(0, 6)} />
+      <ListaGuias titulo="Guías de compra" guias={masRecientes(GUIAS).slice(0, 6)} />
       <section className="flex max-w-3xl flex-col gap-3 text-texto-suave">
         <h2 className="text-2xl font-semibold text-texto">Accesorios para coche eléctrico, con su precio real</h2>
         <p>

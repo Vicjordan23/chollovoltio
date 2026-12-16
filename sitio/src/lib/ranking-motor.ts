@@ -58,6 +58,10 @@ export interface Ranking {
   preguntas: PreguntaFrecuente[];
   /** Otros artículos y comparativas relacionados. */
   relacionados?: string[];
+  /** Día de publicación (AAAA-MM-DD, hora de Madrid). Antes no existe. Ver calendario.ts. */
+  publicar?: string;
+  /** Rutas internas (/guias/…, /mejores/…) que se enlazan en «Sigue leyendo». Las que aún no existen se omiten. */
+  lecturas?: string[];
   comparativa?: string;
 }
 

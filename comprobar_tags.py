@@ -55,7 +55,8 @@ def revisar_codigo():
             vistos.add(rel)
             for n, linea in enumerate(f.read_text(encoding="utf-8", errors="ignore").splitlines(), 1):
                 for et in ETIQUETA.findall(linea):
-                    if et not in TAGS_MARCA:
+                    # Las etiquetas llevan letras: «2026-12-21» es una fecha, no una etiqueta.
+                    if et not in TAGS_MARCA and not et.replace("-", "").isdigit():
                         errores.append(f"{rel}:{n}: etiqueta {et} (las de Chollo Voltio: {', '.join(sorted(TAGS_MARCA))})")
     return errores
 

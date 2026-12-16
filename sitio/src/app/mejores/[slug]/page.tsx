@@ -10,6 +10,7 @@ import { Migas } from "@/components/Migas";
 import { finalDe, formatoFecha, rebajaDe, ULTIMA_REVISION, type CholloOficial } from "@/datos/chollos";
 import { COMPARATIVAS } from "@/lib/comparativas";
 import { casosDe, MINIMO_RANKING, publicables, ranking } from "@/lib/ranking-motor";
+import { lecturasDe } from "@/lib/lecturas";
 import { RANKING_POR_SLUG, RANKINGS } from "@/lib/rankings";
 import { atributosSalida, enlaceSalida } from "@/lib/salida";
 import { metaPagina } from "@/lib/seo";
@@ -70,6 +71,7 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
   const otros = RANKINGS.filter((x) => x.slug !== r.slug && (x.grupo === r.grupo || (r.relacionados ?? []).includes(x.slug)))
     .filter((x) => ranking(x).length >= MINIMO_RANKING)
     .slice(0, 6);
+  const lecturas = lecturasDe(`/mejores/${r.slug}`, r.lecturas, 6, otros.map((o) => `/mejores/${o.slug}`));
   const h1 = r.h1.replace(/^(Los|Las) mejores/, `$1 ${puestos.length} mejores`);
 
   return (
@@ -338,6 +340,13 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
               </Link>
             </li>
           )}
+          {lecturas.map((l) => (
+            <li key={l.ruta}>
+              <Link href={l.ruta} className="font-medium text-verde-boton hover:underline">
+                {l.titulo}
+              </Link>
+            </li>
+          ))}
           {otros.map((o) => (
             <li key={o.slug}>
               <Link href={`/mejores/${o.slug}`} className="font-medium text-verde-boton hover:underline">

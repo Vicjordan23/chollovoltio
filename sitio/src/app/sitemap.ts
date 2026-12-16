@@ -6,6 +6,8 @@ import { fichaIndexable } from "@/datos/textos";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
 import { COMPARATIVAS } from "@/lib/comparativas";
 import { GUIAS } from "@/lib/guias";
+import { publicables } from "@/lib/ranking-motor";
+import { RANKINGS } from "@/lib/rankings";
 import { SITIO } from "@/lib/sitio";
 
 /** Mismo mínimo que `app/modelo/[modelo]/[categoria]`: solo se listan las páginas que existen. */
@@ -23,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...COMPARATIVAS.map((c) => ({ url: `${SITIO}/comparativas/${c.id}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.9 })),
     { url: `${SITIO}/guias`, lastModified: revision, changeFrequency: "weekly", priority: 0.8 },
     ...GUIAS.map((g) => ({ url: `${SITIO}/guias/${g.slug}`, lastModified: revision, changeFrequency: "weekly" as const, priority: 0.8 })),
+    { url: `${SITIO}/mejores`, lastModified: revision, changeFrequency: "daily", priority: 0.8 },
+    ...publicables(RANKINGS).map((r) => ({ url: `${SITIO}/mejores/${r.slug}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.8 })),
     ...hubs.map((h) => ({ url: `${SITIO}/modelo/${h.modelo}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.9 })),
     ...hubs.flatMap((h) =>
       A_MEDIDA.filter((c) => chollosSoloDeModelo(h.modelo).filter((x) => x.categoria === c).length >= MINIMO_MODELO_CATEGORIA).map((c) => ({

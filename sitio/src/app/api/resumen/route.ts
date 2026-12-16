@@ -15,7 +15,8 @@ export async function GET() {
   const treinta = periodo("30");
   const ayer = periodo("ayer");
   const ahora = Date.now();
-  const transcurrido = ahora - Date.parse(hoy.desde); // lo que llevamos de hoy, para comparar con ayer a la misma hora
+  const horas = Math.floor((ahora - Date.parse(hoy.desde)) / 3600000); // horas completas de hoy; hoy y ayer se comparan hasta esa hora
+  const transcurrido = horas * 3600000;
   const filas: Fila[] | null = await leerClics({ desde: treinta.desde, hasta: treinta.hasta });
   if (!filas) return respuesta({ error: "sin datos" }, 503);
   const cifrasEntre = (desde: number, hasta: number) => {
@@ -23,5 +24,5 @@ export async function GET() {
     return { visitas: t.entradas, paginas: t.paginas, clics: t.clics };
   };
   const cifras = (p: { desde: string }) => cifrasEntre(Date.parse(p.desde), Infinity);
-  return respuesta({ web: "chollovoltio", generado: new Date().toISOString(), hoy: cifras(hoy), d7: cifras(periodo("7")), d30: cifras(treinta), ayer: cifrasEntre(Date.parse(ayer.desde), Date.parse(ayer.hasta)), ayer_h: cifrasEntre(Date.parse(ayer.desde), Date.parse(ayer.desde) + transcurrido) });
+  return respuesta({ web: "chollovoltio", generado: new Date().toISOString(), hoy: cifras(hoy), d7: cifras(periodo("7")), d30: cifras(treinta), ayer: cifrasEntre(Date.parse(ayer.desde), Date.parse(ayer.hasta)), hasta_hora: horas, hoy_h: cifrasEntre(Date.parse(hoy.desde), Date.parse(hoy.desde) + transcurrido), ayer_h: cifrasEntre(Date.parse(ayer.desde), Date.parse(ayer.desde) + transcurrido) });
 }

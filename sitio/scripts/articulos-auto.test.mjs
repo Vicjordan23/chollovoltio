@@ -93,3 +93,10 @@ test("las guías de búsqueda guardan el coche y la búsqueda", () => {
   assert.equal(g.busqueda, "funda llave byd atto 2");
   assert.deepEqual(g.bloques, [{ titulo: "Más fundas de llave para BYD Atto 2", version: "byd-atto-2", categoria: "llaves" }]);
 });
+
+test("las búsquedas de otra versión del coche no dan temas", () => {
+  const catalogo = [p("l1", "llaves", "Funda llave silicona Acme BYD Seal negra", 1000, "BYD Seal"), p("l2", "llaves", "Carcasa TPU Zeta para mando BYD Seal", 1200, "BYD Seal")];
+  const coches = [{ id: "byd-seal", nombre: "BYD Seal", puesto: 13, excluir: ["seal u"] }];
+  assert.equal(temasDeBusquedas({ coches, busquedas: { "byd-seal": ["funda llave byd seal u dm i"] }, catalogo }).length, 0);
+  assert.equal(temasDeBusquedas({ coches, busquedas: { "byd-seal": ["funda llave byd seal u dm i", "funda llave byd seal"] }, catalogo })[0].busqueda, "funda llave byd seal");
+});

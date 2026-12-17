@@ -38,7 +38,7 @@ export function demandaDe(busquedas) {
 export function temasDeBusquedas({ coches, busquedas, catalogo, hechas = new Set(), escritas = [] }) {
   const propuestas = [];
   for (const coche of coches) {
-    const lista = busquedas[coche.id] ?? [];
+    const lista = (busquedas[coche.id] ?? []).filter((q) => !(coche.excluir ?? []).some((x) => q.includes(x)));
     for (const d of demandaDe(lista)) {
       if (hechas.has(d.principal)) continue;
       const productos = catalogo

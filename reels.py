@@ -5,10 +5,12 @@
     python3 reels.py --toca          dice si toca generar los de hoy
     python3 reels.py --medios DIR    genera los videos de hoy en DIR y los apunta en reels/cola.json
     python3 reels.py --prueba DIR    genera 1 video en DIR sin tocar la cola
+    python3 reels.py --prueba-flash DIR [ASIN]   1 video de prueba con el formato «flash» (17/12), sin tocar la cola
 Publican publicar_reels.py (Facebook e Instagram) y publicar_tiktok.py (Buffer).
 """
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -18,12 +20,12 @@ from pathlib import Path
 import buscar
 import publicar
 from publicar_reels import leer, peticion, seccion
-from reels_dia import (ahora_madrid, guion_con_ia, guion_por_reglas, limpiar, nombre_corto, plano, precio_dicho, precio_texto,
-                       segundo_plano, slug)
+from reels_dia import (ahora_madrid, guion_con_ia, guion_por_reglas, letras, limpiar, nombre_corto, plano, precio_dicho,
+                       precio_texto, segundo_plano, slug)
 
 AQUI = Path(__file__).resolve().parent
 FABRICA = AQUI / "fabrica"
-HORAS = (11, 14, 19)  # hora de Madrid
+HORAS = (14, 21)  # hora de Madrid. 17/12 (vic): formato «flash», 2 al día de más calidad
 SIN_INSTAGRAM_OK = False  # 15/12: IG nuevo @voltiochollo conectado a la página; se vuelve a exigir
 GANCHOS = [("¿Tienes un coche eléctrico? Mira esto.", "MIRA ESTO"), ("¿Has visto lo que ha bajado hoy?", "HA BAJADO"),
            ("¿Le falta esto a tu eléctrico?", "¿TE FALTA?"), ("¿Esto merece la pena?", "¿MERECE LA PENA?")]
@@ -146,6 +148,185 @@ def montar(p, i, hoy, destino):
     return {red: seccion(texto, red) for red in ("facebook", "instagram", "tiktok")}
 
 
+# ---------------------------------------------------------------- formato «flash» (17/12, en prueba)
+# Lo que dicen las guías de TikTok/Instagram y los datos de Chollesla (17/12): la propuesta en los 3 primeros segundos y
+# legible SIN sonido, vídeo de 15-18 s (los de ahora duran 28 s), sin «Mira: MARCA» al principio, la rebaja a la vista
+# desde el primer fotograma y un cierre que pida guardar o compartir (lo que más pesa para llegar a gente nueva).
+# Gasta lo mismo que ahora: 1 petición de texto y 1 de voz a Gemini por vídeo.
+CATEGORIAS_EV = ("Carga", "Cargador", "Cable", "Adaptador", "Wallbox")
+
+
+def guion_flash(p):
+    """Gancho + 2 frases cortas (Gemini, solo con datos de la ficha). None si no hay clave o no pasa la comprobación."""
+    clave = (re.split(r"[\s,]+", os.environ.get("GEMINI_API_KEY", "").strip()) or [""])[0]
+    if not clave:
+        return None
+    from reels_dia import MODELOS_TEXTO
+    fuente = p["titulo"] + "\n" + "\n".join(p["puntos"])
+    para = f"dueños de un {p['grupo']}" if not p["general"] else "conductores de coche eléctrico"
+    pedido = ("Eres guionista de vídeos cortos virales de chollos para " + para + ", en español de España. Escribe un "
+              "vídeo de 15 segundos sobre este producto usando SOLO datos de la ficha (no inventes, no digas que lo has "
+              "probado, sin precios ni marcas). Devuelve JSON: "
+              '{"gancho":"de 5 a 9 palabras: una situación o fastidio concreto que vive ese conductor y que este producto '
+              'resuelve, hablándole de tú; puede ser pregunta o frase («Tu cable de carga se queda corto»)",'
+              '"gancho_pantalla":"el gancho en 2 líneas cortas separadas por \\n, máximo 18 caracteres por línea",'
+              '"frases":[{"texto":"de 6 a 10 palabras, como a un amigo","rotulo":"2 o 3 palabras"}]} con 2 frases: '
+              "la solución (qué hace) y el dato más útil de la ficha.\n\nFICHA:\n" + fuente)
+    cuerpo = json.dumps({"contents": [{"parts": [{"text": pedido}]}],
+                         "generationConfig": {"responseMimeType": "application/json"}}).encode()
+    numeros = set(re.findall(r"\d+", fuente))
+    for modelo in MODELOS_TEXTO:
+        try:
+            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                                         cuerpo, {"Content-Type": "application/json", "x-goog-api-key": clave})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                d = json.loads(json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"])
+            gancho = limpiar(d["gancho"]).rstrip(".")
+            pantalla = "\n".join(limpiar(x).upper() for x in d.get("gancho_pantalla", "").split("\n") if limpiar(x))[:44]
+            frases = [{"texto": limpiar(x["texto"]).rstrip(".") + ".", "rotulo": limpiar(x.get("rotulo", ""))[:22]}
+                      for x in d["frases"][:2]]
+            todo = gancho + pantalla + "".join(x["texto"] + x["rotulo"] for x in frases)
+            if (3 <= len(gancho.split()) <= 11 and pantalla and len(frases) == 2
+                    and all(len(x["texto"].split()) <= 14 for x in frases) and set(re.findall(r"\d+", todo)) <= numeros):
+                if "?" in gancho and not gancho.startswith("¿"):
+                    gancho = "¿" + gancho
+                print("guion flash: Gemini", modelo, "·", gancho)
+                return {"gancho": gancho, "pantalla": pantalla, "frases": frases}
+            print(f"guion flash: {modelo} no pasa la comprobación")
+        except Exception as e:
+            print(f"guion flash: {modelo} no ha podido ({type(e).__name__} {getattr(e, 'code', '')})")
+    return None
+
+
+def guion_flash_reglas(p):
+    """Sin IA: gancho fijo por tipo de producto y las 2 primeras características."""
+    frases = guion_por_reglas(p["puntos"])[:2]
+    quien = f"tu {p['grupo']}" if not p["general"] else "tu eléctrico"
+    return {"gancho": f"Lo que le falta a {quien}", "pantalla": f"LO QUE LE FALTA\nA {quien.upper()}"[:44], "frases": frases}
+
+
+def en_dos_lineas(txt, tope=18):
+    """Parte un texto en 2 líneas parecidas (para el rótulo del gancho)."""
+    if "\n" in txt or len(txt) <= tope:
+        return txt
+    pal = txt.split()
+    mejor = min(range(1, len(pal)), key=lambda k: abs(len(" ".join(pal[:k])) - len(" ".join(pal[k:]))))
+    return " ".join(pal[:mejor]) + "\n" + " ".join(pal[mejor:])
+
+
+def montar_flash(p, hoy, destino, guardar_guion=False):
+    nombre = "flash-" + (slug(nombre_corto(p["titulo"])) or p["asin"].lower())
+    carpeta = FABRICA / "reales" / nombre
+    shutil.rmtree(carpeta, ignore_errors=True)
+    (carpeta / "fotos").mkdir(parents=True)
+    n = 0
+    for url in p["fotos"][:6]:
+        try:
+            req = urllib.request.Request(re.sub(r"\._[^./]*_\.", "._SL1500_.", url), headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                foto = r.read()
+        except OSError:
+            continue
+        n += 1
+        (carpeta / "fotos" / f"a{n:02d}.jpg").write_bytes(foto)
+    if not n:
+        raise RuntimeError("sin fotos")
+    foto_n = lambda k: k % n + 1
+    corto, precio = limpiar(nombre_corto(p["titulo"])), precio_texto(p["p"])
+    pct = round(publicar.rebaja(p))
+    gu = guion_flash(p) or guion_flash_reglas(p)
+    chip = f"-{pct} % HOY" if pct >= 5 else "CHOLLO HOY"
+    lineas = [{"id": "gancho", "voz": "narra", "pausa": 0.1, "texto": gu["gancho"],
+               "planos": [plano(carpeta, 1, "acerca", rotulo={"txt": en_dos_lineas(gu["pantalla"]), "estilo": "gancho",
+                                                              "chip": chip, "fijo": True, "y": 0.235})]}]
+    movs = ["izq", "der", "sube"]
+    for j, f in enumerate(gu["frases"]):
+        uno = plano(carpeta, foto_n(j + 1), movs[j], efecto="destello" if j == 0 else None, sonido="golpe" if j == 0 else None)
+        uno = {k: v for k, v in uno.items() if v is not None}
+        if f["rotulo"]:
+            uno["rotulo"] = {"txt": f["rotulo"][:1].upper() + f["rotulo"][1:], "estilo": "beneficio"}
+        lineas.append({"id": f"l{j}", "voz": "narra", "texto": f["texto"],
+                       "planos": [uno] + segundo_plano(f["texto"], carpeta, foto_n(j + 3), movs[(j + 1) % 3])})
+    if pct >= 5:
+        dicho = "Hoy, un {%d %%|%s por ciento} más barato: {%s|%s}." % (pct, letras(pct), precio, precio_dicho(p["p"]))
+        rot = {"txt": precio, "estilo": "rebaja", "antes": precio_texto(p["antes"]), "pct": f"-{pct} %", "y": 0.24}
+    else:
+        dicho = "Hoy está a {%s|%s} en Amazon." % (precio, precio_dicho(p["p"]))
+        rot = {"txt": precio, "estilo": "precio", "y": 0.22}
+    lineas.append({"id": "precio", "voz": "narra", "texto": dicho,
+                   "planos": [plano(carpeta, 1, "aleja", rotulo=rot, sonido="caja_registradora")]
+                   + ([plano(carpeta, foto_n(1), "acerca", rotulo=dict(rot, fijo=True), desde="barato#1")] if pct >= 5 else [])})
+    quien = f"tenga un {p['grupo']}" if not p["general"] else "tenga un eléctrico"
+    lineas.append({"id": "cierre", "voz": "narra", "texto": f"Enlace en la bio. Mándaselo a quien {quien}.",
+                   "planos": [plano(carpeta, 1, "acerca", modo="cierre")]})
+    fecha = f"{hoy[8:10]}/{hoy[5:7]}/{hoy[:4]}"
+    g = {"titulo": f"{corto} | {precio}", "estilo": "viral", "marca": "voltio", "fecha": hoy, "sin_telegram": True,
+         "producto": {"asin": p["asin"], "nombre": corto, "corto": corto, "precio": precio, "fecha_precio": fecha,
+                      "ficha_web": ficha_web(p["asin"]), "campana": "voltio-" + nombre, "cierre_titulo": "Enlace en la bio",
+                      "etiqueta_extra": "#" + p["grupo"].replace(" ", "").replace("-", ""), "frase": gu["gancho"]},
+         "resumen": f"{gu['gancho']}\n👉 {corto}: {precio}" + (f" (-{pct} %)" if pct >= 5 else ""),
+         "fotos_origen": f"Fotos de la ficha de Amazon.es {p['asin']}.",
+         "datos": [{"dato": f"Precio {precio} en Amazon.es", "fuentes": [f"https://www.amazon.es/dp/{p['asin']} ({fecha})"]}],
+         "voces": {"narra": {"gemini": "Fenrir", "ritmo": 1.0, "rate": "+12%", "edge": "es-ES-AlvaroNeural",
+                             "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"}},
+         "musica": [{"estilo": "electronica"}, {"linea": "precio", "desde": "Hoy", "estilo": "epica"}],
+         "cola": 0.5, "lineas": lineas}
+    (carpeta / "guion.json").write_text(json.dumps(g, ensure_ascii=False, indent=1), encoding="utf-8")
+    final = "voltio-" + nombre
+    video = FABRICA / "PUBLICAR" / f"{final}.mp4"
+    video.unlink() if video.exists() else None
+    voces = ["auto", "edge"] if os.environ.get("GEMINI_API_KEY", "").strip() else ["edge"]
+    for voz in voces:
+        subprocess.run([sys.executable, str(FABRICA / "reales" / "montar.py"), "video", nombre],
+                       env=dict(os.environ, VOZ_PROVEEDOR=voz))
+        if video.exists():
+            break
+        print(f"  sin video publicable con la voz {voz}")
+    if not video.exists():
+        raise RuntimeError("el montador no ha dado un video publicable")
+    shutil.move(str(video), str(destino))
+    texto = (FABRICA / "PUBLICAR" / f"{final}.txt").read_text(encoding="utf-8")
+    if guardar_guion:
+        shutil.copy2(str(carpeta / "guion.json"), str(Path(destino).with_suffix(".guion.json")))
+    return {red: seccion(texto, red) for red in ("facebook", "instagram", "tiktok")}
+
+
+def candidatos_flash(catalogo, hechos, hoy, cuantos):
+    """Chollos de hoy con rebaja de verdad; primero los de coche eléctrico (carga) y los de un modelo concreto."""
+    validos = [p for p in catalogo if p["f"] == hoy and p["asin"] not in hechos and len(p.get("fotos", [])) >= 3
+               and len(p.get("puntos", [])) >= 2 and publicar.rebaja(p) >= 15]
+    validos.sort(key=lambda p: (not any(c.lower() in p["grupo"].lower() for c in CATEGORIAS_EV), p["general"],
+                                -publicar.rebaja(p), p["asin"]))
+    salida, grupos = [], set()
+    for p in validos:
+        if p["grupo"] not in grupos and len(salida) < cuantos:
+            grupos.add(p["grupo"])
+            salida.append(p)
+    return salida or candidatos(catalogo, hechos, hoy, cuantos)
+
+
+def prueba_flash(carpeta, asin=None):
+    """1 vídeo «flash» de prueba: el ASIN pedido o el mejor chollo de coche eléctrico de hoy (carga primero)."""
+    hoy = ahora_madrid().strftime("%Y-%m-%d")
+    catalogo = leer(AQUI / "catalogo.json", [])
+    if not any(p["f"] == hoy and p.get("fotos") for p in catalogo):
+        buscar.main()
+        catalogo = leer(AQUI / "catalogo.json", [])
+    validos = [p for p in catalogo if p.get("fotos") and len(p.get("puntos", [])) >= 2 and (p["asin"] == asin or not asin)]
+    if not asin:  # del día, de coche eléctrico (carga o de un modelo concreto) y con rebaja de verdad
+        validos = [p for p in validos if p["f"] == hoy and publicar.rebaja(p) >= 15]
+        validos.sort(key=lambda p: (not any(c.lower() in p["grupo"].lower() for c in CATEGORIAS_EV), p["general"],
+                                    -publicar.rebaja(p)))
+    if not validos:
+        sys.exit("No hay producto para la prueba")
+    p = validos[0]
+    carpeta.mkdir(parents=True, exist_ok=True)
+    video = carpeta / f"flash-{hoy}-{p['asin']}.mp4"
+    textos = montar_flash(p, hoy, video, guardar_guion=True)
+    (carpeta / "textos.txt").write_text("\n\n".join(f"## {r}\n{t}" for r, t in textos.items()), encoding="utf-8")
+    print("hecho:", video.name, p["grupo"], f"-{publicar.rebaja(p):.0f} %")
+
+
 def main(args):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -171,6 +352,8 @@ def main(args):
             with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                 f.write(f"toca={'si' if si else 'no'}\n")
         return
+    if args[:1] == ["--prueba-flash"] and len(args) in (2, 3):
+        return prueba_flash(Path(args[1]), args[2] if len(args) == 3 else None)
     if len(args) != 2 or args[0] not in ("--medios", "--prueba"):
         sys.exit(__doc__)
     prueba, carpeta = args[0] == "--prueba", Path(args[1])
@@ -181,14 +364,14 @@ def main(args):
         catalogo = leer(AQUI / "catalogo.json", [])
     hechos = {e["id"].rsplit("-", 1)[-1] for e in cola}
     cupo, nuevas = 1 if prueba else len(HORAS), []
-    for p in candidatos(catalogo, hechos, hoy, cupo + 4):  # de reserva, por si alguno falla
+    for p in candidatos_flash(catalogo, hechos, hoy, cupo + 4):  # de reserva, por si alguno falla
         if len(nuevas) == cupo:
             break
         i = len(nuevas)
         id_ = f"dia-{hoy}-{i + 1}-{p['asin']}"
         video = carpeta / f"{id_}.mp4"
         try:
-            textos = montar(p, i, hoy, video)
+            textos = montar_flash(p, hoy, video, guardar_guion=True)
         except Exception as e:  # un producto que falle no deja el dia sin los demas
             print(f"ERROR con {p['asin']}: {type(e).__name__}: {e}")
             continue

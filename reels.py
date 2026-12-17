@@ -254,7 +254,8 @@ def montar_flash(p, hoy, destino):
         dicho = "Hoy está a {%s|%s} en Amazon." % (precio, precio_dicho(p["p"]))
         rot = {"txt": precio, "estilo": "precio", "y": 0.22}
     lineas.append({"id": "precio", "voz": "narra", "texto": dicho,
-                   "planos": [plano(carpeta, 1, "aleja", rotulo=rot, sonido="caja_registradora")]})
+                   "planos": [plano(carpeta, 1, "aleja", rotulo=rot, sonido="caja_registradora")]
+                   + ([plano(carpeta, foto_n(1), "acerca", rotulo=dict(rot, fijo=True), desde="barato#1")] if pct >= 5 else [])})
     quien = f"tenga un {p['grupo']}" if not p["general"] else "tenga un eléctrico"
     lineas.append({"id": "cierre", "voz": "narra", "texto": f"Enlace en la bio. Mándaselo a quien {quien}.",
                    "planos": [plano(carpeta, 1, "acerca", modo="cierre")]})
@@ -263,11 +264,11 @@ def montar_flash(p, hoy, destino):
          "producto": {"asin": p["asin"], "nombre": corto, "corto": corto, "precio": precio, "fecha_precio": fecha,
                       "ficha_web": ficha_web(p["asin"]), "campana": "voltio-" + nombre, "cierre_titulo": "Enlace en la bio",
                       "etiqueta_extra": "#" + p["grupo"].replace(" ", "").replace("-", ""), "frase": gu["gancho"]},
-         "resumen": f"{gu['gancho']} 👉 {corto} a {precio}" + (f" (-{pct} %)" if pct >= 5 else ""),
+         "resumen": f"{gu['gancho']}\n👉 {corto}: {precio}" + (f" (-{pct} %)" if pct >= 5 else ""),
          "fotos_origen": f"Fotos de la ficha de Amazon.es {p['asin']}.",
          "datos": [{"dato": f"Precio {precio} en Amazon.es", "fuentes": [f"https://www.amazon.es/dp/{p['asin']} ({fecha})"]}],
-         "voces": {"narra": {"gemini": "Fenrir", "ritmo": 1.0, "rate": "+15%", "edge": "es-ES-AlvaroNeural",
-                             "estilo": "Creador joven hablando rápido y con energía a un amigo, como quien cuenta un chollo; nada de teletienda"}},
+         "voces": {"narra": {"gemini": "Fenrir", "ritmo": 1.0, "rate": "+12%", "edge": "es-ES-AlvaroNeural",
+                             "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"}},
          "musica": [{"estilo": "electronica"}, {"linea": "precio", "desde": "Hoy", "estilo": "epica"}],
          "cola": 0.5, "lineas": lineas}
     (carpeta / "guion.json").write_text(json.dumps(g, ensure_ascii=False, indent=1), encoding="utf-8")

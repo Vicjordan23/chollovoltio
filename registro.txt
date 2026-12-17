@@ -1,0 +1,21 @@
+voz gemini · 17.5 s · 8 planos · 1 peticiones
+aviso: plano 1 (a01) amplía la foto x2.52 (puede verse blanda)
+aviso: plano 2 (a02) dura 1.1 s
+aviso: plano 2 (a02) amplía la foto x2.52 (puede verse blanda)
+aviso: plano 3 (a04) amplía la foto x2.52 (puede verse blanda)
+aviso: plano 4 (a03) amplía la foto x2.52 (puede verse blanda)
+aviso: plano 5 (a05) amplía la foto x2.52 (puede verse blanda)
+aviso: plano 6 (a01) amplía la foto x2.52 (puede verse blanda)
+aviso: plano 7 (a02) amplía la foto x2.52 (puede verse blanda)
+aviso: plano 8 (a01) dura 3.6 s
+aviso: plano 8 (a01) amplía la foto x2.52 (puede verse blanda)
+sonidos: 13
+volumen: -16.1 -> -14.2 LUFS, pico -2.7 dB
+  fotograma 0/525
+  fotograma 150/525
+  fotograma 300/525
+  fotograma 450/525
+{"duracion": 17.5, "tamano_mb": 3.8, "negros": 0, "quemados": 0, "lufs": -14.2, "pico": -2.7, "parecido_voz": 0.85, "claridad_voz_db": 11.2, "palabras_por_segundo": 2.88}
+PUBLICABLE: está en PUBLICAR/voltio-flash-goneo-ev-cable-carga-coche-electrico-tip.mp4
+guion flash: Gemini gemini-3.8-flash · ¿Tu cable tarda mucho en cargar?
+hecho: flash-2026-12-17-B0FCSGJ6GV.mp4 Carga -24 %

@@ -1,0 +1,212 @@
+{
+ "titulo": "GONEO EV Cable Carga Coche Electrico Tipo | 98,59 €",
+ "estilo": "viral",
+ "marca": "voltio",
+ "fecha": "2026-12-17",
+ "sin_telegram": true,
+ "producto": {
+  "asin": "B0FCSGJ6GV",
+  "nombre": "GONEO EV Cable Carga Coche Electrico Tipo",
+  "corto": "GONEO EV Cable Carga Coche Electrico Tipo",
+  "precio": "98,59 €",
+  "fecha_precio": "17/12/2026",
+  "ficha_web": "https://chollovoltio.es/chollo/goneo-ev-cable-carga-coche-electrico-tipo-2-22kw",
+  "campana": "voltio-flash-goneo-ev-cable-carga-coche-electrico-tip",
+  "cierre_titulo": "Enlace en la bio",
+  "etiqueta_extra": "#Carga",
+  "frase": "¿Tu cable tarda mucho en cargar?"
+ },
+ "resumen": "¿Tu cable tarda mucho en cargar?\n👉 GONEO EV Cable Carga Coche Electrico Tipo: 98,59 € (-24 %)",
+ "fotos_origen": "Fotos de la ficha de Amazon.es B0FCSGJ6GV.",
+ "datos": [
+  {
+   "dato": "Precio 98,59 € en Amazon.es",
+   "fuentes": [
+    "https://www.amazon.es/dp/B0FCSGJ6GV (17/12/2026)"
+   ]
+  }
+ ],
+ "voces": {
+  "narra": {
+   "gemini": "Fenrir",
+   "ritmo": 1.0,
+   "rate": "+12%",
+   "edge": "es-ES-AlvaroNeural",
+   "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"
+  }
+ },
+ "musica": [
+  {
+   "estilo": "electronica"
+  },
+  {
+   "linea": "precio",
+   "desde": "Hoy",
+   "estilo": "epica"
+  }
+ ],
+ "cola": 0.5,
+ "lineas": [
+  {
+   "id": "gancho",
+   "voz": "narra",
+   "pausa": 0.1,
+   "texto": "¿Tu cable tarda mucho en cargar?",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "¿TU CABLE TARDA\nMUCHO EN CARGAR?",
+      "estilo": "gancho",
+      "chip": "-24 % HOY",
+      "fijo": true,
+      "y": 0.235
+     }
+    }
+   ]
+  },
+  {
+   "id": "l0",
+   "voz": "narra",
+   "texto": "Este cable Tipo 2 te ofrece una carga rápida.",
+   "planos": [
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "izq",
+     "efecto": "destello",
+     "sonido": "golpe",
+     "rotulo": {
+      "txt": "Recarga rápida",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a04",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "desde": "te#1"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "voz": "narra",
+   "texto": "Tiene veintidós kilovatios trifásicos y seis metros de longitud.",
+   "planos": [
+    {
+     "foto": "a03",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "rotulo": {
+      "txt": "Potencia de 22kW",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a05",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "sube",
+     "desde": "y#1"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "voz": "narra",
+   "texto": "Hoy, un {24 %|veinticuatro por ciento} más barato: {98,59 €|noventa y ocho euros con cincuenta y nueve}.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "aleja",
+     "rotulo": {
+      "txt": "98,59 €",
+      "estilo": "rebaja",
+      "antes": "129,99 €",
+      "pct": "-24 %",
+      "y": 0.24
+     },
+     "sonido": "caja_registradora"
+    },
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "98,59 €",
+      "estilo": "rebaja",
+      "antes": "129,99 €",
+      "pct": "-24 %",
+      "y": 0.24,
+      "fijo": true
+     },
+     "desde": "barato#1"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "voz": "narra",
+   "texto": "Enlace en la bio. Mándaselo a quien tenga un eléctrico.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "modo": "cierre"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+name: Artículos automáticos
+
+# 17/12/2026 (Vic): «más artículos al día, los que sean necesarios, máximo 5, en todas las webs». Una vez al día, desde
+# las 10:00 de Madrid, sitio/scripts/articulos-auto.mjs escribe con Gemini (GEMINI_API_KEY, la de los vídeos) las
+# comparativas y análisis que faltan, hasta 5 contando lo que el calendario ya publica ese día; si la web compila y pasan
+# los tests, lo sube a main (Cloudflare lo publica). Sin tareas en el PC y sin cron nuevo: se engancha a «Publicar en
+# Telegram», que cron-job.org ya lanza cada 30 minutos; sitio/scripts/articulos-ultimo.txt evita repetir en el mismo día.
+on:
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Solo enseñar una guía en el registro, sin publicar"
+        type: boolean
+        default: false
+  workflow_run:
+    workflows: ["Publicar en Telegram"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency: articulos-auto
+
+jobs:
+  toca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      si: ${{ steps.mirar.outputs.si }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: sitio/scripts
+      - id: mirar
+        run: |
+          hoy=$(TZ=Europe/Madrid date +%F); hora=$(TZ=Europe/Madrid date +%H)
+          ultimo=$(cat sitio/scripts/articulos-ultimo.txt 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || { [ "$ultimo" != "$hoy" ] && [ "$hora" -ge 10 ]; }; then
+            echo "si=si" >> "$GITHUB_OUTPUT"
+          else
+            echo "Hoy ya se ha hecho ($ultimo) o aún no son las 10 ($hora h)."
+          fi
+
+  escribir:
+    needs: toca
+    if: needs.toca.outputs.si == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: sitio
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: sitio/package-lock.json
+      - run: npm ci && node scripts/importar.mjs
+      - name: Redactar los artículos del día (hasta 5 contando el calendario)
+        id: guias
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/articulos-auto.mjs ${{ inputs.prueba && '--prueba' || '' }}
+      - name: Comprobar que la web compila con las guías nuevas
+        if: steps.guias.outputs.n > 0
+        run: npm test && npm run typecheck && npm run build
+      - name: Publicar
+        if: ${{ !inputs.prueba }}
+        env:
+          N: ${{ steps.guias.outputs.n }}
+          TITULO: ${{ steps.guias.outputs.titulo }}
+        run: |
+          TZ=Europe/Madrid date +%F > scripts/articulos-ultimo.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/datos/guias-auto.json scripts/articulos-descartados.json scripts/articulos-ultimo.txt
+          if [ "${N:-0}" -gt 0 ]; then MENSAJE="guías: $TITULO (automática)"; else MENSAJE="guías: nada nuevo hoy"; fi
+          git commit -qm "$MENSAJE"
+          for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          [ "${N:-0}" -gt 0 ] && echo "::notice::$N guías nuevas en https://chollovoltio.es/guias" || true
+      - name: Apuntar el día aunque algo falle (no se reintenta cada 30 minutos)
+        if: failure() && !inputs.prueba
+        run: |
+          git checkout -- . && git clean -fdq
+          TZ=Europe/Madrid date +%F > scripts/articulos-ultimo.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/articulos-ultimo.txt && git commit -qm "guías: fallo hoy, se reintenta mañana"
+          for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done

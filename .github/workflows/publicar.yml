@@ -39,7 +39,7 @@ jobs:
             git diff --cached --quiet || { git commit -m "Anotar publicacion"; git pull --rebase; git push; }
           fi
 
-  # 13/12/2026: 3 reels al dia (11, 14 y 19 h) en Facebook, Instagram y TikTok. Lo dispara la misma tarea de cada 30 min.
+  # 17/12/2026: 2 reels al dia con el formato flash (14 y 21 h; antes 3 a las 11, 14 y 19 h) en Facebook, Instagram y TikTok. Lo dispara la misma tarea de cada 30 min.
   reels:
     if: github.event_name == 'workflow_dispatch' && !inputs.prueba
     runs-on: ubuntu-latest
@@ -62,7 +62,7 @@ jobs:
       - name: Toca generar los reels de hoy
         id: dia
         run: python3 reels.py --toca
-      - name: Generar los 3 reels
+      - name: Generar los reels del dia
         if: steps.dia.outputs.toca == 'si'
         continue-on-error: true
         env:

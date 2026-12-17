@@ -25,7 +25,7 @@ from reels_dia import (ahora_madrid, guion_con_ia, guion_por_reglas, letras, lim
 
 AQUI = Path(__file__).resolve().parent
 FABRICA = AQUI / "fabrica"
-HORAS = (11, 14, 19)  # hora de Madrid
+HORAS = (14, 21)  # hora de Madrid. 17/12 (vic): formato «flash», 2 al día de más calidad
 SIN_INSTAGRAM_OK = False  # 15/12: IG nuevo @voltiochollo conectado a la página; se vuelve a exigir
 GANCHOS = [("¿Tienes un coche eléctrico? Mira esto.", "MIRA ESTO"), ("¿Has visto lo que ha bajado hoy?", "HA BAJADO"),
            ("¿Le falta esto a tu eléctrico?", "¿TE FALTA?"), ("¿Esto merece la pena?", "¿MERECE LA PENA?")]
@@ -214,7 +214,7 @@ def en_dos_lineas(txt, tope=18):
     return " ".join(pal[:mejor]) + "\n" + " ".join(pal[mejor:])
 
 
-def montar_flash(p, hoy, destino):
+def montar_flash(p, hoy, destino, guardar_guion=False):
     nombre = "flash-" + (slug(nombre_corto(p["titulo"])) or p["asin"].lower())
     carpeta = FABRICA / "reales" / nombre
     shutil.rmtree(carpeta, ignore_errors=True)
@@ -286,8 +286,23 @@ def montar_flash(p, hoy, destino):
         raise RuntimeError("el montador no ha dado un video publicable")
     shutil.move(str(video), str(destino))
     texto = (FABRICA / "PUBLICAR" / f"{final}.txt").read_text(encoding="utf-8")
-    shutil.copy2(str(carpeta / "guion.json"), str(Path(destino).with_suffix(".guion.json")))
+    if guardar_guion:
+        shutil.copy2(str(carpeta / "guion.json"), str(Path(destino).with_suffix(".guion.json")))
     return {red: seccion(texto, red) for red in ("facebook", "instagram", "tiktok")}
+
+
+def candidatos_flash(catalogo, hechos, hoy, cuantos):
+    """Chollos de hoy con rebaja de verdad; primero los de coche eléctrico (carga) y los de un modelo concreto."""
+    validos = [p for p in catalogo if p["f"] == hoy and p["asin"] not in hechos and len(p.get("fotos", [])) >= 3
+               and len(p.get("puntos", [])) >= 2 and publicar.rebaja(p) >= 15]
+    validos.sort(key=lambda p: (not any(c.lower() in p["grupo"].lower() for c in CATEGORIAS_EV), p["general"],
+                                -publicar.rebaja(p), p["asin"]))
+    salida, grupos = [], set()
+    for p in validos:
+        if p["grupo"] not in grupos and len(salida) < cuantos:
+            grupos.add(p["grupo"])
+            salida.append(p)
+    return salida or candidatos(catalogo, hechos, hoy, cuantos)
 
 
 def prueba_flash(carpeta, asin=None):
@@ -307,7 +322,7 @@ def prueba_flash(carpeta, asin=None):
     p = validos[0]
     carpeta.mkdir(parents=True, exist_ok=True)
     video = carpeta / f"flash-{hoy}-{p['asin']}.mp4"
-    textos = montar_flash(p, hoy, video)
+    textos = montar_flash(p, hoy, video, guardar_guion=True)
     (carpeta / "textos.txt").write_text("\n\n".join(f"## {r}\n{t}" for r, t in textos.items()), encoding="utf-8")
     print("hecho:", video.name, p["grupo"], f"-{publicar.rebaja(p):.0f} %")
 
@@ -349,14 +364,14 @@ def main(args):
         catalogo = leer(AQUI / "catalogo.json", [])
     hechos = {e["id"].rsplit("-", 1)[-1] for e in cola}
     cupo, nuevas = 1 if prueba else len(HORAS), []
-    for p in candidatos(catalogo, hechos, hoy, cupo + 4):  # de reserva, por si alguno falla
+    for p in candidatos_flash(catalogo, hechos, hoy, cupo + 4):  # de reserva, por si alguno falla
         if len(nuevas) == cupo:
             break
         i = len(nuevas)
         id_ = f"dia-{hoy}-{i + 1}-{p['asin']}"
         video = carpeta / f"{id_}.mp4"
         try:
-            textos = montar(p, i, hoy, video)
+            textos = montar_flash(p, hoy, video, guardar_guion=True)
         except Exception as e:  # un producto que falle no deja el dia sin los demas
             print(f"ERROR con {p['asin']}: {type(e).__name__}: {e}")
             continue

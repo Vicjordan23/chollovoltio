@@ -18,7 +18,7 @@ from pathlib import Path
 import buscar
 import publicar
 from publicar_reels import leer, peticion, seccion
-from reels_dia import (ahora_madrid, guion_por_reglas, limpiar, nombre_corto, plano, precio_dicho, precio_texto,
+from reels_dia import (ahora_madrid, guion_con_ia, guion_por_reglas, limpiar, nombre_corto, plano, precio_dicho, precio_texto,
                        segundo_plano, slug)
 
 AQUI = Path(__file__).resolve().parent
@@ -87,10 +87,15 @@ def montar(p, i, hoy, destino):
         raise RuntimeError("sin fotos")
     foto_n = lambda k: k % n + 1
     corto, precio = limpiar(nombre_corto(p["titulo"])), precio_texto(p["p"])
-    frases = guion_por_reglas(p["puntos"])
-    if not p["general"]:
-        frases = frases[:2] + [{"texto": f"Ojo: comprueba que encaja con tu {p['grupo']}.", "rotulo": "OJO: TU MODELO"}]
+    # 17/12: gancho con el problema concreto (Gemini, solo datos de la ficha) y vídeo más corto; reglas de reserva
+    frases = guion_con_ia(corto, p["puntos"], "voltio") or guion_por_reglas(p["puntos"])
     gancho, rotulo = GANCHOS[i % len(GANCHOS)]
+    if frases and frases[0].get("gancho"):
+        propio = frases.pop(0)
+        gancho, rotulo = propio["gancho"], propio["rotulo"] or rotulo
+    frases = [f for f in frases if not f["texto"].startswith("Ojo")][:2]
+    if not p["general"]:
+        frases = frases[:1] + [{"texto": f"Ojo: comprueba que encaja con tu {p['grupo']}.", "rotulo": "OJO: TU MODELO"}]
     movs = ["acerca", "izq", "der", "acerca", "sube", "aleja"]
     lineas = [{"id": "gancho", "voz": "narra", "pausa": 0.15, "texto": gancho,
                "planos": [plano(carpeta, 1, "acerca", rotulo={"txt": rotulo, "estilo": "beneficio", "fijo": True})]},
@@ -107,14 +112,14 @@ def montar(p, i, hoy, destino):
                    "planos": [plano(carpeta, 1, "aleja", rotulo={"txt": precio, "estilo": "precio", "y": 0.22},
                                     sonido="caja_registradora")]})
     lineas.append({"id": "cierre", "voz": "narra",
-                   "texto": "Más chollos para tu coche eléctrico en chollovoltio.es y en nuestro Telegram: Chollo Voltio.",
+                   "texto": "Más chollos en chollovoltio.es y en Telegram. Síguenos para el de mañana.",
                    "planos": [plano(carpeta, foto_n(1), "aleja", modo="cierre")]})
     fecha = f"{hoy[8:10]}/{hoy[5:7]}/{hoy[:4]}"
     g = {"titulo": f"{corto} | {precio}", "estilo": "viral", "marca": "voltio", "fecha": hoy,
          "producto": {"asin": p["asin"], "nombre": corto, "corto": corto, "precio": precio, "fecha_precio": fecha,
                       "ficha_web": ficha_web(p["asin"]), "campana": "voltio-" + nombre,
-                      "etiqueta_extra": "#" + p["grupo"].replace(" ", "").replace("-", ""), "frase": corto},
-         "resumen": corto, "fotos_origen": f"Fotos de la ficha de Amazon.es {p['asin']}.",
+                      "etiqueta_extra": "#" + p["grupo"].replace(" ", "").replace("-", ""), "frase": f"{gancho} {corto}"},
+         "resumen": f"{gancho} {corto}",  # 17/12: el gancho delante en el texto de las redes "fotos_origen": f"Fotos de la ficha de Amazon.es {p['asin']}.",
          "datos": [{"dato": f"Precio {precio} en Amazon.es", "fuentes": [f"https://www.amazon.es/dp/{p['asin']} ({fecha})"]}],
          "voces": {"narra": {"gemini": "Fenrir", "ritmo": 1.0, "rate": "+12%", "edge": "es-ES-AlvaroNeural",
                              "estilo": "Creador joven hablando a cámara a un amigo, con energía"}},

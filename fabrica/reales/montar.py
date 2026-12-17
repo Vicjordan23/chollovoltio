@@ -621,7 +621,7 @@ def textos_voltio(g, p):
     for red in ("Facebook", "Instagram", "TikTok"):
         enlace = web(red.lower())
         linea_web = "🌐 Ficha con fotos y precio: " + enlace if red == "Facebook" else "🌐 Ficha y más chollos: chollovoltio.es (enlace en la bio)"
-        base = ["⚡ %s" % p["corto"], "💶 %s en Amazon (precio del %s)" % (p["precio"], p["fecha_precio"][:5]), "",
+        base = ["⚡ %s" % (g.get("resumen") or p["corto"]), "💶 %s en Amazon (precio del %s)" % (p["precio"], p["fecha_precio"][:5]), "",
                 linea_web, "📢 Telegram: t.me/CholloVoltio", "",
                 "#CocheElectrico #Chollos #AccesoriosCoche %s" % p.get("etiqueta_extra", "")]
         salida.append("\n".join(["## " + red, "TITULO: " + g["titulo"]] + base + [""]))

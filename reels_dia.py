@@ -30,6 +30,7 @@ RAW = "https://raw.githubusercontent.com/Vicjordan23/tesla-telegram/main/"
 OFICIALES = "https://raw.githubusercontent.com/Vicjordan23/teslachollos/main/apps/web/src/datos/oficiales.json"
 CUANTOS = 6
 PRIMERA_HORA = 10
+GANCHO_EJEMPLO = {"tesla": "Tu Tesla es un horno al sol", "recetas": "Se te pega todo en la cesta", "voltio": "Siempre buscando el cable de carga"}
 MODELOS_TEXTO = ("gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest")
 
 SITIOS = {
@@ -182,7 +183,7 @@ def guion_por_reglas(puntos):
         texto = recortar(cuerpo)
         if len(texto.split()) >= 4:
             frases.append({"texto": texto, "rotulo": limpiar(rotulo)})
-        if len(frases) == 3:
+        if len(frases) == 2:  # 17/12: vídeos más cortos
             break
     return frases
 
@@ -193,10 +194,14 @@ def guion_con_ia(nombre, puntos, sitio):
     if not clave or not puntos:
         return None
     fuente = nombre + "\n" + "\n".join(puntos)
-    pedido = ("Escribe en español de España el cuerpo de un vídeo corto de 20 segundos sobre este producto. Usa SOLO datos "
+    # 17/12 (métricas de TikTok 3-16/12): los vídeos que abren con el PROBLEMA concreto que resuelve el producto
+    # («¿Tu Tesla es un horno al sol?») y duran poco tienen 2-3 veces más vistas que los de gancho genérico y 25 s.
+    pedido = ("Escribe en español de España un vídeo corto de 12 segundos sobre este producto. Usa SOLO datos "
               "de la ficha: no inventes nada, no digas que lo has probado, sin precios ni ofertas. Devuelve JSON: "
-              '{"frases":[{"texto":"frase hablada de 8 a 14 palabras, como a un amigo","rotulo":"2 o 3 palabras"}]} '
-              "con 3 frases (qué es, cómo se usa, qué ventaja tiene); si hay un aviso de compatibilidad, añade una cuarta "
+              '{"gancho":"pregunta de 4 a 9 palabras sobre el problema concreto que resuelve, hablando al que lo ve '
+              f'(«¿{GANCHO_EJEMPLO[sitio]}?»)","rotulo_gancho":"2 o 3 palabras en mayúsculas",'
+              '"frases":[{"texto":"frase hablada de 7 a 12 palabras, como a un amigo","rotulo":"2 o 3 palabras"}]} '
+              "con 2 frases (qué es y qué ventaja tiene); si hay un aviso de compatibilidad, añade una tercera "
               'que empiece por "Ojo".\n\nFICHA:\n' + fuente)
     cuerpo = json.dumps({"contents": [{"parts": [{"text": pedido}]}],
                          "generationConfig": {"responseMimeType": "application/json"}}).encode()
@@ -206,10 +211,14 @@ def guion_con_ia(nombre, puntos, sitio):
                                          cuerpo, {"Content-Type": "application/json", "x-goog-api-key": clave})
             with urllib.request.urlopen(req, timeout=90) as r:
                 d = json.loads(json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"])
-            frases = [{"texto": recortar(f["texto"]), "rotulo": limpiar(f.get("rotulo", ""))[:24]} for f in d["frases"][:4]]
+            frases = [{"texto": recortar(f["texto"]), "rotulo": limpiar(f.get("rotulo", ""))[:24]} for f in d["frases"][:3]]
+            gancho = limpiar(d.get("gancho", "")).strip(" ¿?")
+            gancho = f"¿{gancho[:1].upper()}{gancho[1:]}?" if 3 <= len(gancho.split()) <= 10 else ""
+            if gancho:  # el gancho va delante de todo: sin cifras que no estén en la ficha
+                frases.insert(0, {"gancho": gancho, "texto": gancho, "rotulo": limpiar(d.get("rotulo_gancho", "")).upper()[:20]})
             numeros = set(re.findall(r"\d+", fuente))
-            if len(frases) >= 3 and all(set(re.findall(r"\d+", f["texto"] + f["rotulo"])) <= numeros for f in frases):
-                print("guion: Gemini", modelo)
+            if len(frases) >= 2 and all(set(re.findall(r"\d+", f["texto"] + f["rotulo"])) <= numeros for f in frases):
+                print("guion: Gemini", modelo, "· gancho:", gancho or "(el genérico)")
                 return frases
             print(f"guion: {modelo} no pasa la comprobación de datos")
         except Exception as e:

@@ -160,4 +160,6 @@ export const CONSEJOS_CATEGORIA: Record<IdCategoria, string> = {
     "Un martillo rompecristales con cortacinturones debe ir a mano del conductor, no en la guantera. Mira cómo se fija y que el cortacinturones esté protegido.",
   "luces":
     "Las luces LED de interior se alimentan por USB o 12 V. Evita las que deslumbran al conducir y que obligan a pasar cables por zonas de airbags.",
+  "llaves":
+    "Las fundas de llave van a medida del mando de cada marca: compara la forma y los botones con tu llave y mira si es de silicona, TPU o piel, y si trae llavero.",
 };

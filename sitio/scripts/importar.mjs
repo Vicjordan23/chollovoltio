@@ -64,9 +64,11 @@ const CATEGORIA_DE_GRUPO = {
 
 const sinAcentos = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const REGLAS = [
+  ["llaves", /funda.{0,20}llave|carcasa.{0,20}llave|cubierta.{0,20}llave|llave.{0,30}(funda|carcasa|silicona|tpu)/],
   ["pantalla", /protector(a|es)? (de |para )?(la )?pantalla|protectora de pantalla|protector pantalla|cluster protector|cockpit protector|cristal templado|screen protector/],
   ["maletero", /^(?!.*(alfombrillas (de )?coche y maletero|alfombrillas y maletero|juego de alfombrillas|alfombrillas tpe premium)).*(alfombrilla[s]? (protectora )?(para |de )?(coche )?maletero|alfombrilla maletero|bandeja de maletero|cubeta maletero|protector maletero)/],
   ["alfombrillas", /alfombr|tapete|tapis de sol/],
+  ["fundas", /funda.{0,25}asiento|fundas? de asientos|cubre ?asientos?/],
   ["consola", /consola|reposabrazos|almacenamiento|organiza|bandeja|bajo asiento/],
   ["carga", /tipo ?2|type ?2|wallbox|cargador portatil|cable de carga/],
   ["cargadores-usb", /cargador|\busb|inalambric/],
@@ -101,6 +103,7 @@ export const COMPARATIVA_DE = {
   "luces": "luces-interior",
   "accesorios-carga": "bolsas-cable-carga",
   "limpieza": "limpieza-coche",
+  "llaves": "fundas-llave",
 };
 
 export function categoriaDe(p) {

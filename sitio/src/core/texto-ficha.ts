@@ -365,6 +365,7 @@ const CONSEJOS: Record<IdCategoria, string[]> = {
   "invierno": ["Una funda antihielo ahorra rascar el parabrisas, aunque muchos eléctricos pueden preclimatizar desde la app. Mira que cubra todo el cristal y que se sujete bien a las puertas o con imanes."],
   "seguridad": ["Un martillo rompecristales con cortacinturones debe ir a mano del conductor, no en la guantera. Mira cómo se fija y que el cortacinturones esté protegido."],
   "luces": ["Las luces LED de interior se alimentan por USB o 12 V. Evita las que deslumbran al conducir y que obligan a pasar cables por zonas de airbags."],
+  "llaves": ["Las fundas de llave van a medida del mando de cada marca: compara la forma y los botones con tu llave y mira si es de silicona, TPU o piel, y si trae llavero."],
 };
 
 // ───────────────────── generador ─────────────────────

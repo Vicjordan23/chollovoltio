@@ -29,8 +29,51 @@ MODELOS = {
     "Leapmotor B10": (r"leapmotor.*\bb10\b|\bb10\b.*leapmotor", "leapmotor b10"),
     "BYD Seal": (r"\bbyd\b.*\bseal\b(?!\s*(u\b|0?6\b))", "byd seal"),
     "Renault 5 E-Tech": (r"renault\s*(5|r5)\b.*(e-?tech|el[eé]ctric|202[4-7])", "renault 5 e-tech"),
+    # 17/12/2026: los 20 electricos mas vendidos en Espana (sin Tesla), ver sitio/src/datos/coches-top.json
+    "Toyota C-HR+": (r"c-?hr\s?\+|c-?hr\s?plus|c-?hr\b.{0,40}(el[eé]ctric|\bbev\b)", "toyota c-hr+"),
+    "Deepal S05": (r"deepal\s*s0?5\b", "deepal s05"),
+    "Citroën ë-C3": (r"\b[eë]-?\s?c3\b(?!\s*aircross)|citro[eë]n\s*c3\b(?!\s*aircross).*(el[eé]ctric|202[4-7])", "citroen e-c3"),
+    "BYD Atto 3": (r"\batto\s?3\b", "byd atto 3"),
+    "Skoda Elroq": (r"elroq", "skoda elroq"),
+    "Xpeng G6": (r"xpeng.*\bg6\b|\bg6\b.*xpeng", "xpeng g6"),
+    "Mercedes CLA": (r"\bcla\b.*(el[eé]ctric|\beq\b|c\s?174|202[5-7])", "mercedes cla electrico"),
+    "Kia EV2": (r"\bkia\b.*\bev\s?2\b|\bev\s?2\b.*\bkia\b", "kia ev2"),
+    "Volvo EX30": (r"\bex\s?30\b", "volvo ex30"),
+    "Cupra Raval": (r"cupra.*raval|raval.*cupra", "cupra raval"),
+    "Geely E2": (r"geely.*\be?x?2\b|\bex?2\b.*geely", "geely e2"),
+    "Leapmotor B05": (r"leapmotor.*\bb05\b|\bb05\b.*leapmotor", "leapmotor b05"),
+    "Volkswagen ID.4": (r"(vw|volkswagen).*\bid\.?\s?4\b|\bid\.?\s?4\b.*(vw|volkswagen)", "vw id4"),
+    "Leapmotor T03": (r"leapmotor.*\bt03\b|\bt03\b.*leapmotor", "leapmotor t03"),
 }
 CONSULTAS_MODELO = ["alfombrillas", "alfombrilla maletero", "accesorios"]
+
+# 17/12/2026: lo que la gente busca en Google de cada coche (sitio/scripts/busquedas-google.mjs) decide que mas se
+# busca en Amazon para ese modelo: tema: (lo que tiene que aparecer en alguna busqueda, consulta en Amazon)
+CONSULTAS_SEGUN_GOOGLE = {
+    "pantalla": (r"protector.{0,10}pantalla|cristal templado", "protector pantalla"),
+    "fundas": (r"funda.{0,6}asiento", "fundas asientos"),
+    "llaves": (r"funda.{0,10}llave|carcasa.{0,10}llave", "funda llave"),
+    "carga": (r"cargador(?! inal)|cable", "cargador"),
+    "consola": (r"organizador|consola|reposabrazos", "organizador consola"),
+}
+
+
+def consultas_de_modelo(nombre):
+    """Consultas de Amazon para un modelo: las de siempre y las que piden sus busquedas reales en Google."""
+    base = MODELOS[nombre][1]
+    consultas = [f"{q} {base}" for q in CONSULTAS_MODELO]
+    try:
+        datos = AQUI / "sitio" / "src" / "datos"
+        coches = json.loads((datos / "coches-top.json").read_text(encoding="utf-8"))["modelos"]
+        busquedas = json.loads((datos / "busquedas-google.json").read_text(encoding="utf-8"))["modelos"]
+    except (OSError, ValueError, KeyError):
+        return consultas
+    coche = next((c for c in coches if c["nombre"] == nombre), None)
+    lista = busquedas.get(coche["id"], []) if coche else []
+    for patron, consulta in CONSULTAS_SEGUN_GOOGLE.values():
+        if any(re.search(patron, b) for b in lista):
+            consultas.append(f"{consulta} {base}")
+    return consultas
 
 # chollos que valen para cualquier electrico: tema: (lo que tiene que decir el titulo, consulta)
 GENERALES = {
@@ -168,7 +211,7 @@ def main():
     hoy = hoy_madrid()
     token = obtener_token()
     catalogo = {}
-    consultas = [(m, False, f"{q} {nombre}") for m, (_, nombre) in MODELOS.items() for q in CONSULTAS_MODELO]
+    consultas = [(m, False, q) for m in MODELOS for q in consultas_de_modelo(m)]
     consultas += [(t, True, q) for t, (_, q) in GENERALES.items()]
     for grupo, general, consulta in consultas:
         for item in buscar(token, tag, consulta, general):

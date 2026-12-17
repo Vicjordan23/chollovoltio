@@ -22,6 +22,7 @@ export type IdCategoria =
   | "invierno"
   | "seguridad"
   | "luces"
+  | "llaves"
   | "otros";
 
 export interface Categoria {
@@ -52,6 +53,7 @@ export const CATEGORIAS: Categoria[] = [
   { id: "invierno", nombre: "Antihielo e invierno" },
   { id: "seguridad", nombre: "Martillos de emergencia" },
   { id: "luces", nombre: "Luces de interior" },
+  { id: "llaves", nombre: "Fundas de llave" },
   { id: "otros", nombre: "Otros" },
 ];
 
@@ -79,9 +81,11 @@ export const CATEGORIA_DE_GRUPO: Record<string, IdCategoria> = {
 };
 
 const REGLAS: [IdCategoria, RegExp][] = [
+  ["llaves", /funda.{0,20}llave|carcasa.{0,20}llave|cubierta.{0,20}llave|llave.{0,30}(funda|carcasa|silicona|tpu)/],
   ["pantalla", /protector(a|es)? (de |para )?(la )?pantalla|protectora de pantalla|protector pantalla|cluster protector|cockpit protector|cristal templado|screen protector/],
   ["maletero", /^(?!.*(alfombrillas (de )?coche y maletero|alfombrillas y maletero|juego de alfombrillas|alfombrillas tpe premium)).*(alfombrilla[s]? (protectora )?(para |de )?(coche )?maletero|alfombrilla maletero|bandeja de maletero|cubeta maletero|protector maletero)/],
   ["alfombrillas", /alfombr|tapete|tapis de sol/],
+  ["fundas", /funda.{0,25}asiento|fundas? de asientos|cubre ?asientos?/],
   ["consola", /consola|reposabrazos|almacenamiento|organiza|bandeja|bajo asiento/],
   ["carga", /tipo ?2|type ?2|wallbox|cargador portatil|cable de carga/],
   ["cargadores-usb", /cargador|\busb|inalambric|carga inalambrica/],

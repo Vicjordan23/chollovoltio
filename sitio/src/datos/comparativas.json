@@ -88,6 +88,14 @@
     "productos": []
   },
   {
+    "id": "fundas-llave",
+    "grupo": "Interior",
+    "icono": "🔑",
+    "nombre": "Fundas de llave",
+    "intro": "Fundas de silicona, TPU o piel para el mando de tu eléctrico. Van a medida de cada llave: compara la forma y los botones antes de comprar.",
+    "productos": []
+  },
+  {
     "id": "luces-interior",
     "grupo": "Interior",
     "icono": "💡",

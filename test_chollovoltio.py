@@ -34,6 +34,15 @@ class Filtros(unittest.TestCase):
         self.assertFalse(buscar.modelo_vale("BYD Atto 2", "Alfombrillas BYD Atto 2 DM-i 2025"))
         self.assertTrue(buscar.modelo_vale("BYD Atto 2", "Alfombrilla BYD Atto 2 (EV)/Atto 2 DM-i"))
         self.assertFalse(buscar.modelo_vale("Renault 5 E-Tech", "Alfombrillas Renault 5 GT Turbo 1985"))
+        # 17/12/2026: modelos nuevos del top 20
+        self.assertFalse(buscar.modelo_vale("Toyota C-HR+", "Alfombrillas Toyota C-HR 2024 hibrido"))
+        self.assertTrue(buscar.modelo_vale("Toyota C-HR+", "Alfombrillas Toyota C-HR+ electrico 2025"))
+        self.assertTrue(buscar.modelo_vale("Citroën ë-C3", "Alfombrillas Citroën ë-C3 2024"))
+        self.assertFalse(buscar.modelo_vale("Citroën ë-C3", "Alfombrillas Citroen C3 Aircross 2024"))
+        self.assertFalse(buscar.modelo_vale("Mercedes CLA", "Alfombrillas Mercedes CLA C117 2015"))
+        self.assertTrue(buscar.modelo_vale("Volkswagen ID.4", "Protector pantalla VW ID.4 ID.5"))
+        self.assertFalse(buscar.modelo_vale("Kia EV2", "Alfombrillas Kia EV3"))
+        self.assertIn("funda llave byd atto 2", buscar.consultas_de_modelo("BYD Atto 2"))
         self.assertTrue(buscar.modelo_vale("Kia EV3", "Alfombrillas de goma para Kia EV3 2025"))
 
     def test_sin_stock_no_entra(self):

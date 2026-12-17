@@ -96,7 +96,7 @@ function textos(guia) {
 }
 
 /** Lista de problemas (vacía si la guía se puede publicar). */
-export function validarGuia(guia, { productos, fuente, slugsUsados }) {
+export function validarGuia(guia, { productos, fuente, slugsUsados, extraNumeros = [] }) {
   const errores = [];
   const slugs = productos.map((p) => p.slug);
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(guia.slug) || guia.slug.length > 90) errores.push(`slug no válido: ${guia.slug}`);
@@ -112,7 +112,7 @@ export function validarGuia(guia, { productos, fuente, slugsUsados }) {
   if (guia.intro.length < 1 || guia.intro.length > 3) errores.push("intro de 1 a 3 párrafos");
   if (guia.comoElegir.length < 3) errores.push("al menos 3 consejos en comoElegir");
   if (guia.preguntas.length < 1 || guia.preguntas.length > 4) errores.push("de 1 a 4 preguntas");
-  const conocidos = new Set(fuente.match(NUMERO) ?? []);
+  const conocidos = new Set([...(fuente.match(NUMERO) ?? []), ...extraNumeros]);
   for (const t of textos(guia)) {
     for (const [re, motivo] of PROHIBIDO) if (re.test(t)) errores.push(`${motivo}: «${t.slice(0, 80)}»`);
     for (const n of t.match(NUMERO) ?? []) if (!conocidos.has(n)) errores.push(`el número ${n} no sale de las fichas: «${t.slice(0, 80)}»`);
@@ -121,7 +121,7 @@ export function validarGuia(guia, { productos, fuente, slugsUsados }) {
 }
 
 /** Guía lista para `guias-auto.json` (mismo formato que `Guia` de src/lib/guias.ts). */
-export function construirGuia(guia, { productos, nombreCategoria, fecha }) {
+export function construirGuia(guia, { productos, nombreCategoria, fecha, tema = null }) {
   const categoria = productos[0].categoria;
   const dia = new Date(`${fecha}T12:00:00Z`).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   return {
@@ -135,8 +135,13 @@ export function construirGuia(guia, { productos, nombreCategoria, fecha }) {
     comparativa: { slugs: guia.slugs, nombres: guia.nombres, filas: guia.filas },
     ...(guia.tituloLista ? { tituloLista: guia.tituloLista } : {}),
     comoElegir: guia.comoElegir,
-    bloques: [{ titulo: `Más ${nombreCategoria(categoria).toLowerCase()}`, categoria }],
+    bloques: [
+      tema
+        ? { titulo: `Más ${nombreCategoria(categoria).toLowerCase()} para ${tema.coche.nombre}`, version: tema.coche.id, categoria }
+        : { titulo: `Más ${nombreCategoria(categoria).toLowerCase()}`, categoria },
+    ],
     preguntas: guia.preguntas,
+    ...(tema ? { version: tema.coche.id, busqueda: tema.busqueda } : {}),
     publicar: fecha,
   };
 }

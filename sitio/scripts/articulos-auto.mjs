@@ -6,10 +6,14 @@
 // Redacta Gemini (GEMINI_API_KEY, gratis, la misma clave de los vídeos; empieza por la última y deja la primera para
 // la voz de los reels). Solo con datos de las fichas: el texto pasa por validarGuia.
 //
+// Desde el 17/12/2026 lo primero son los temas de búsquedas reales de Google de los 20 eléctricos más vendidos
+// (lib/temas-busquedas.mjs: «Los N mejores … para <coche>» y guías de compra); después, los temas propios de siempre.
+//
 // Uso: node scripts/articulos-auto.mjs [--prueba]   (--prueba: no escribe nada, enseña una guía)
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { programadas } from "./calendario.mjs";
-import { clavePropuesta, construirGuia, fichaTexto, propuestasPropias, validarGuia } from "./lib/articulos-auto.mjs";
+import { clavePropuesta, comparativasEscritas, construirGuia, fichaTexto, propuestasPropias, validarGuia } from "./lib/articulos-auto.mjs";
+import { numerosPermitidos, pedidoTema, temasDeBusquedas, validarTema } from "./lib/temas-busquedas.mjs";
 
 const SRC = new URL("../src/", import.meta.url);
 const AUTO = new URL("datos/guias-auto.json", SRC);
@@ -46,9 +50,9 @@ const EJEMPLO = {
 const ESQUEMA_CLAVES = ["publicar", "motivo", "slug", "titulo", "h1", "descripcion", "resumen", "intro", "slugs", "nombres", "filas", "tituloLista", "comoElegir", "preguntas"];
 const TIPOS = { publicar: "boolean", motivo: "string", slug: "string", titulo: "string", h1: "string", descripcion: "string", resumen: "string", tituloLista: "string" };
 
-function pedido(tipo, fuente, ejemplo) {
+function pedido(tipo, fuente, ejemplo, tema = null) {
   return `Eres el editor de chollovoltio.es, una web española de accesorios para coches eléctricos (Kia, BYD, Renault, Leapmotor... y universales) con enlaces de afiliado de Amazon.
-Escribe ${tipo === "comparativa" ? "una COMPARATIVA entre estos productos" : "un ANÁLISIS de este producto"} en español de España, tono cercano y útil, frases cortas.
+Escribe ${tipo === "comparativa" ? (tema ? "un ARTÍCULO que compara estos productos" : "una COMPARATIVA entre estos productos") : "un ANÁLISIS de este producto"} en español de España, tono cercano y útil, frases cortas.
 
 Reglas que no se pueden saltar:
 - Usa SOLO lo que dicen las fichas de abajo. Si un dato no consta en una ficha, escribe «No consta». No inventes medidas, materiales ni compatibilidades.
@@ -56,8 +60,8 @@ Reglas que no se pueden saltar:
 - Sin precios, sin «€» y sin enlaces: el precio y el botón de compra los pone la página.
 - No escribas ningún número que no aparezca tal cual en las fichas (ni años, ni litros, ni piezas).
 - Si los productos no resuelven la misma necesidad y compararlos no ayuda al lector, devuelve publicar=false con el motivo y deja el resto vacío.
-- ${tipo === "comparativa" ? "En slugs pon los productos que de verdad se comparan (2 a 4, de la lista): deja fuera el que no sea el mismo tipo de pieza o no valga para el mismo coche." : "En slugs pon solo el slug del producto."}
-- slug: en minúsculas con guiones, describe el contenido y ${tipo === "comparativa" ? "termina en «-comparativa»" : "empieza por «review-»"}.
+- ${tipo === "comparativa" ? `En slugs pon los productos que de verdad se comparan (${tema?.que === "Top" ? `3 a ${tema.slugs.length}` : "2 a 4"}, de la lista): deja fuera el que no sea el mismo tipo de pieza o no valga para el mismo coche.` : "En slugs pon solo el slug del producto."}
+- slug: en minúsculas con guiones, describe el contenido${tema ? "" : ` y ${tipo === "comparativa" ? "termina en «-comparativa»" : "empieza por «review-»"}`}.
 - titulo (máx. 70 caracteres, con el coche si es para uno concreto), h1, descripcion (100-160 caracteres, para Google), resumen (una frase para la tarjeta).
 - intro: 2 párrafos; el segundo da la respuesta corta («En corto: ...»).
 - nombres: nombre corto de cada producto (2-4 palabras), en el mismo orden que slugs.
@@ -65,7 +69,7 @@ Reglas que no se pueden saltar:
 - comoElegir: 3 a 5 consejos concretos.${tipo === "analisis" ? " Empieza cada uno por «A favor:» o «A tener en cuenta:», y pon tituloLista «A favor y a tener en cuenta»." : " tituloLista vacío."}
 - preguntas: 1 a 3 preguntas frecuentes reales con respuesta basada en la ficha (no preguntes si los enlaces son de afiliado).
 
-Ejemplo del estilo (otra guía):
+${tema ? pedidoTema(tema) + "\n\n" : ""}Ejemplo del estilo (otra guía):
 ${JSON.stringify(ejemplo, null, 1)}
 
 FICHAS:
@@ -102,19 +106,20 @@ async function redactar(texto) {
   throw Object.assign(new Error("Ninguna clave de Gemini ha respondido (¿cuota agotada en todas?)"), { sinCuota: true });
 }
 
-async function escribir(tipo, productos, auto, texto) {
+async function escribir(tipo, productos, auto, texto, tema = null) {
   const fuente = productos.map(fichaTexto).join("\n\n");
   const ejemplo = auto.at(-1) ?? EJEMPLO;
   const usados = slugsUsados(texto);
-  let peticion = pedido(tipo, fuente, ejemplo);
+  let peticion = pedido(tipo, fuente, ejemplo, tema);
   let errores = [];
   for (let intento = 1; intento <= 2; intento++) {
     const guia = await redactar(peticion);
     if (!guia.publicar) return { descartar: guia.motivo || "El redactor no lo ve útil." };
-    errores = validarGuia(guia, { productos, fuente, slugsUsados: usados });
-    if (!errores.length) return { nueva: construirGuia(guia, { productos: productos.filter((p) => guia.slugs.includes(p.slug)), nombreCategoria, fecha: hoy }) };
+    errores = validarGuia(guia, { productos, fuente, slugsUsados: usados, extraNumeros: tema ? numerosPermitidos(tema) : [] });
+    if (tema) errores.push(...validarTema(guia, tema));
+    if (!errores.length) return { nueva: construirGuia(guia, { productos: productos.filter((p) => guia.slugs.includes(p.slug)), nombreCategoria, fecha: hoy, tema }) };
     console.log(`Intento ${intento} no pasa las comprobaciones:\n- ${errores.join("\n- ")}`);
-    peticion = `${pedido(tipo, fuente, ejemplo)}\n\nTu versión anterior tenía estos fallos; corrígelos todos:\n- ${errores.join("\n- ")}\n\nVersión anterior:\n${JSON.stringify(guia)}`;
+    peticion = `${pedido(tipo, fuente, ejemplo, tema)}\n\nTu versión anterior tenía estos fallos; corrígelos todos:\n- ${errores.join("\n- ")}\n\nVersión anterior:\n${JSON.stringify(guia)}`;
   }
   return { fallo: errores };
 }
@@ -123,6 +128,8 @@ async function main() {
   const auto = leer(AUTO);
   const descartes = leer(DESCARTES);
   const catalogo = leer(new URL("datos/oficiales.json", SRC));
+  const coches = leer(new URL("datos/coches-top.json", SRC)).modelos;
+  const busquedas = leer(new URL("datos/busquedas-google.json", SRC)).modelos;
   const porSlug = new Map(catalogo.map((p) => [p.slug, p]));
   const yaHoy = programadas().filter((p) => p.publicar === hoy).length + auto.filter((g) => g.publicar === hoy).length;
   const cupo = PRUEBA ? 1 : Math.max(0, MAXIMO - yaHoy);
@@ -131,15 +138,17 @@ async function main() {
   const intentadas = new Set();
   while (nuevas.length < cupo) {
     const texto = textoGuias(auto);
-    const p = propuestasPropias(catalogo, texto).find((x) => !descartes[clavePropuesta(x.slugs)] && !intentadas.has(clavePropuesta(x.slugs)));
+    const hechas = new Set(auto.map((g) => g.busqueda).filter(Boolean));
+    const temas = temasDeBusquedas({ coches, busquedas, catalogo, hechas, escritas: comparativasEscritas(texto) });
+    const p = [...temas, ...propuestasPropias(catalogo, texto)].find((x) => !descartes[clavePropuesta(x.slugs)] && !intentadas.has(clavePropuesta(x.slugs)));
     if (!p) break;
     const clave = clavePropuesta(p.slugs);
     intentadas.add(clave);
-    const tipo = p.que === "Comparativa" ? "comparativa" : "analisis";
+    const tipo = p.que === "Análisis" ? "analisis" : "comparativa";
     console.log(`\nToca ${tipo}: ${p.nombre}`);
     let r;
     try {
-      r = await escribir(tipo, p.slugs.map((s) => porSlug.get(s)), auto, texto);
+      r = await escribir(tipo, p.slugs.map((s) => porSlug.get(s)), auto, texto, p.busqueda ? p : null);
     } catch (e) {
       if (e.sinCuota) { console.log(`::warning::${e.message} Se para aquí con ${nuevas.length} escritas.`); break; }
       throw e;

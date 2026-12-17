@@ -1,0 +1,27 @@
+{
+ "fuente": "Matriculaciones de turismos 100 % eléctricos en España, acumulado de 2026 (ANFAC/IDEAUTO), publicado por Motor.es el 2/12/2026",
+ "url": "https://www.motor.es/noticias/ranking-ventas-coches-electricos-2026-2026112377.html",
+ "nota": "Sin Tesla Model 3 y Model Y (puestos 1 y 2): los cubre Chollesla. Puesto = posición en ese ranking.",
+ "modelos": [
+  { "id": "byd-dolphin-surf", "nombre": "BYD Dolphin Surf", "busca": "byd dolphin surf", "puesto": 3, "unidades": 5283 },
+  { "id": "kia-ev3", "nombre": "Kia EV3", "busca": "kia ev3", "puesto": 4, "unidades": 5085 },
+  { "id": "toyota-c-hr", "nombre": "Toyota C-HR+", "busca": "toyota c-hr+", "puesto": 5, "unidades": 4360 },
+  { "id": "byd-atto-2", "nombre": "BYD Atto 2", "busca": "byd atto 2", "puesto": 6, "unidades": 4327 },
+  { "id": "deepal-s05", "nombre": "Deepal S05", "busca": "deepal s05", "puesto": 7, "unidades": 4173 },
+  { "id": "citroen-e-c3", "nombre": "Citroën ë-C3", "busca": "citroen e-c3", "puesto": 8, "unidades": 3175 },
+  { "id": "renault-5-e-tech", "nombre": "Renault 5 E-Tech", "busca": "renault 5 e-tech", "puesto": 9, "unidades": 3156 },
+  { "id": "byd-atto-3", "nombre": "BYD Atto 3", "busca": "byd atto 3", "puesto": 10, "unidades": 3100 },
+  { "id": "leapmotor-b10", "nombre": "Leapmotor B10", "busca": "leapmotor b10", "puesto": 11, "unidades": 3035 },
+  { "id": "skoda-elroq", "nombre": "Skoda Elroq", "busca": "skoda elroq", "puesto": 12, "unidades": 2654 },
+  { "id": "byd-seal", "nombre": "BYD Seal", "busca": "byd seal", "puesto": 13, "unidades": 2385 },
+  { "id": "xpeng-g6", "nombre": "Xpeng G6", "busca": "xpeng g6", "puesto": 14, "unidades": 2236 },
+  { "id": "mercedes-cla", "nombre": "Mercedes CLA", "busca": "mercedes cla electrico", "puesto": 15, "unidades": 2230 },
+  { "id": "kia-ev2", "nombre": "Kia EV2", "busca": "kia ev2", "puesto": 16, "unidades": 2155 },
+  { "id": "volvo-ex30", "nombre": "Volvo EX30", "busca": "volvo ex30", "puesto": 17, "unidades": 1945 },
+  { "id": "cupra-raval", "nombre": "Cupra Raval", "busca": "cupra raval", "puesto": 18, "unidades": 1935 },
+  { "id": "geely-e2", "nombre": "Geely E2", "busca": "geely e2", "puesto": 19, "unidades": 1903 },
+  { "id": "leapmotor-b05", "nombre": "Leapmotor B05", "busca": "leapmotor b05", "puesto": 20, "unidades": 1775 },
+  { "id": "volkswagen-id-4", "nombre": "Volkswagen ID.4", "busca": "vw id4", "puesto": 21, "unidades": 1664 },
+  { "id": "leapmotor-t03", "nombre": "Leapmotor T03", "busca": "leapmotor t03", "puesto": 22, "unidades": 1621 }
+ ]
+}

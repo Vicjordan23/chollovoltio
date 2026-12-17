@@ -49,3 +49,47 @@ test("la guía sale con fecha de publicación de hoy", () => {
   assert.deepEqual(g.comparativa.slugs, ["a", "b"]);
   assert.equal(g.bloques[0].categoria, "alfombrillas");
 });
+
+// ───── temas por búsquedas reales de Google (lib/temas-busquedas.mjs) ─────
+import { demandaDe, numerosPermitidos, temasDeBusquedas, validarTema } from "./lib/temas-busquedas.mjs";
+
+test("las búsquedas de Google deciden los temas: top con 4+ productos, guía con 2-3, nada sin productos", () => {
+  const busquedas = { "byd-atto-2": ["byd atto 2 opiniones", "funda llave byd atto 2", "protector pantalla byd atto 2", "protector pantalla byd atto 2 dmi", "fundas asientos byd atto 2", "byd atto 2 maletero litros"] };
+  const d = demandaDe(busquedas["byd-atto-2"]);
+  assert.deepEqual(d.map((x) => x.tema), ["pantalla", "llaves", "fundas"]);
+  assert.equal(d[0].principal, "protector pantalla byd atto 2");
+  assert.deepEqual(d[0].relacionadas, ["protector pantalla byd atto 2 dmi"]);
+  const catalogo = [
+    p("l1", "llaves", "Funda llave silicona Acme BYD Atto 2 negra", 1000, "BYD Atto 2"),
+    p("l2", "llaves", "Carcasa TPU Zeta para mando BYD Atto 2", 1200, "BYD Atto 2"),
+    p("p1", "pantalla", "Protector pantalla cristal Alfa BYD Atto 2 navegador", 1500, "BYD Atto 2"),
+    p("p2", "pantalla", "Lámina mate Beta para pantalla central BYD Atto 2", 1400, "BYD Atto 2"),
+    p("p3", "pantalla", "Gamma vidrio templado 9H display Atto 2 BYD", 1300, "BYD Atto 2"),
+    p("p4", "pantalla", "Delta film antirreflejos consola multimedia BYD Atto 2", 1600, "BYD Atto 2"),
+    p("f1", "fundas", "Fundas asiento universales Omega", 3000, ""),
+  ];
+  const coches = [{ id: "byd-atto-2", nombre: "BYD Atto 2", puesto: 6 }];
+  const t = temasDeBusquedas({ coches, busquedas, catalogo });
+  assert.deepEqual(t.map((x) => [x.que, x.tema, x.slugs.length]), [["Top", "pantalla", 4], ["Guía", "llaves", 2]]);
+  // ya escrito: ni la misma búsqueda ni los mismos productos
+  assert.equal(temasDeBusquedas({ coches, busquedas, catalogo, hechas: new Set(["protector pantalla byd atto 2"]) }).length, 1);
+  assert.equal(temasDeBusquedas({ coches, busquedas, catalogo, escritas: [["l1", "l2"]] }).length, 1);
+  const top = t[0];
+  assert.ok(numerosPermitidos(top).includes("4") && numerosPermitidos(top).includes("2"));
+  const g = { titulo: "Los 4 mejores protectores de pantalla para el BYD Atto 2", h1: "Protector de pantalla del BYD Atto 2", slug: "mejores-protectores-pantalla-byd-atto-2", slugs: ["p1", "p2", "p3", "p4"] };
+  assert.deepEqual(validarTema(g, top), []);
+  assert.ok(validarTema({ ...g, slugs: ["p1", "p2", "p3"] }, top).some((e) => e.includes("dice 4")));
+  assert.ok(validarTema({ ...g, titulo: "Protectores para tu coche", h1: "Protectores" }, top).length >= 2);
+  assert.ok(validarTema({ ...g, slug: "fundas-llave-byd-atto-2" }, t[1]).some((e) => e.includes("-guia")));
+});
+
+test("las guías de búsqueda guardan el coche y la búsqueda", () => {
+  const prod = [p("l1", "llaves", "Funda llave", 1000, "BYD Atto 2"), p("l2", "llaves", "Carcasa llave", 1000, "BYD Atto 2")];
+  const g = construirGuia(
+    { slug: "funda-llave-byd-atto-2-guia", titulo: "t", h1: "h", descripcion: "d", resumen: "r", intro: ["i"], slugs: ["l1", "l2"], nombres: ["a", "b"], filas: [], comoElegir: [], preguntas: [] },
+    { productos: prod, nombreCategoria: () => "Fundas de llave", fecha: "2026-12-18", tema: { busqueda: "funda llave byd atto 2", coche: { id: "byd-atto-2", nombre: "BYD Atto 2" } } },
+  );
+  assert.equal(g.version, "byd-atto-2");
+  assert.equal(g.busqueda, "funda llave byd atto 2");
+  assert.deepEqual(g.bloques, [{ titulo: "Más fundas de llave para BYD Atto 2", version: "byd-atto-2", categoria: "llaves" }]);
+});

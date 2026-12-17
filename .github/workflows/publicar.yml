@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     concurrency:
       group: datos
-    timeout-minutes: 5
+    timeout-minutes: 12   # la primera del dia rehace el catalogo: ~130 busquedas en Amazon (17/12/2026)
     steps:
       - uses: actions/checkout@v4
       - name: Publicar

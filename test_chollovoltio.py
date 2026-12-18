@@ -90,6 +90,16 @@ class EnlaceEnReels(unittest.TestCase):
         import reels
         self.assertEqual(reels.ficha_web("NOEXISTE"), "https://chollovoltio.es")
 
+    def test_un_reel_solo_sale_el_dia_de_su_precio(self):
+        import publicar_reels
+        from datetime import datetime
+        ahora = datetime(2026, 12, 18, 14, 50)
+        ayer = {"id": "dia-2026-12-17-1-A", "desde": "2026-12-17 21:00", "facebook": "x"}
+        fecha_ajena = {"id": "dia-2026-12-16-2-B", "desde": "2026-12-18 15:30", "facebook": "x"}
+        hoy = {"id": "dia-2026-12-18-1-C", "desde": "2026-12-18 14:00", "facebook": "x"}
+        self.assertIsNone(publicar_reels.pendiente([ayer, fecha_ajena], {}, ahora))
+        self.assertEqual(publicar_reels.pendiente([ayer, fecha_ajena, hoy], {}, ahora)["id"], hoy["id"])
+
 
 if __name__ == "__main__":
     unittest.main()

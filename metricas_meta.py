@@ -68,6 +68,16 @@ def valor(insights: dict, *nombres: str):
 
 
 AVISOS: dict[str, str] = {}
+# Reels que Meta no deja leer con este token porque son de otra cuenta (p. ej. los publicados en el Instagram antiguo @chollovoltio):
+# error «Meta 100 … does not exist». No es un fallo de permisos del token, así que no sale como aviso.
+AJENOS: dict[str, int] = {}
+
+
+def aviso(red: str, texto: str) -> None:
+    if texto.startswith("Meta 100"):
+        AJENOS[red] = AJENOS.get(red, 0) + 1
+    else:
+        AVISOS.setdefault(red, texto)
 
 
 def vistas_facebook(ids: list[str], token: str) -> tuple[int, int]:
@@ -79,7 +89,7 @@ def vistas_facebook(ids: list[str], token: str) -> tuple[int, int]:
             if n is None:
                 AVISOS.setdefault("facebook", "sin dato: " + json.dumps(r)[:200])
         except RuntimeError as e:
-            AVISOS.setdefault("facebook", str(e))
+            aviso("facebook", str(e))
             n = None
         if n is not None:
             total, leidos = total + n, leidos + 1
@@ -98,7 +108,7 @@ def vistas_instagram(ids: list[str], token: str) -> tuple[int, int]:
                     AVISOS.setdefault("instagram", "sin dato: " + json.dumps(r)[:200])
                 break
             except RuntimeError as e:
-                AVISOS.setdefault("instagram", str(e))
+                aviso("instagram", str(e))
                 continue
         if n is not None:
             total, leidos = total + n, leidos + 1
@@ -121,6 +131,8 @@ def medir(token: str, publicados: dict, ahora: datetime) -> dict:
         vistas, leidos = vistas_instagram(ids_ig, token)
         datos["instagram"] = {"usuario": ig.get("username"), "seguidores": ig.get("followers_count"), "publicaciones": ig.get("media_count"), "reels": len(ids_ig), "reels_leidos": leidos, "vistas": vistas}
     datos["avisos"] = AVISOS or None
+    if AJENOS:
+        datos["sin_acceso"] = AJENOS
     return datos
 
 

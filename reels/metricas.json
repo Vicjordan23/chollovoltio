@@ -1,24 +1,25 @@
 {
- "generado": "2026-12-18T11:34:46Z",
+ "generado": "2026-12-18T13:04:03Z",
  "dias": 7,
  "facebook": {
   "pagina": "Chollo Voltio",
   "seguidores": 1,
   "me_gusta": 1,
-  "reels": 14,
-  "reels_leidos": 14,
-  "vistas": 2742
+  "reels": 15,
+  "reels_leidos": 15,
+  "vistas": 2771
  },
  "instagram": {
   "usuario": "voltiochollo",
   "seguidores": 0,
-  "publicaciones": 8,
-  "reels": 14,
-  "reels_leidos": 8,
-  "vistas": 246
+  "publicaciones": 9,
+  "reels": 15,
+  "reels_leidos": 9,
+  "vistas": 254
  },
  "error": null,
- "avisos": {
-  "instagram": "Meta 100: Unsupported get request. Object with ID '18085015919744641' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+ "avisos": null,
+ "sin_acceso": {
+  "instagram": 12
  }
 }

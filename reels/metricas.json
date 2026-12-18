@@ -1,25 +1,24 @@
 {
- "generado": "2026-12-17T21:28:32Z",
+ "generado": "2026-12-18T11:02:21Z",
  "dias": 7,
  "facebook": {
   "pagina": "Chollo Voltio",
   "seguidores": 1,
   "me_gusta": 1,
-  "reels": 13,
-  "reels_leidos": 0,
-  "vistas": 0
+  "reels": 14,
+  "reels_leidos": 14,
+  "vistas": 2742
  },
  "instagram": {
   "usuario": "voltiochollo",
   "seguidores": 0,
-  "publicaciones": 7,
-  "reels": 13,
-  "reels_leidos": 0,
-  "vistas": 0
+  "publicaciones": 8,
+  "reels": 14,
+  "reels_leidos": 8,
+  "vistas": 240
  },
  "error": null,
  "avisos": {
-  "facebook": "Meta 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)",
-  "instagram": "Meta 10: (#10) Application does not have permission for this action"
+  "instagram": "Meta 100: Unsupported get request. Object with ID '18085015919744641' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
  }
 }

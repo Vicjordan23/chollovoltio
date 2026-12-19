@@ -45,7 +45,7 @@ MODELOS = {
     "Volkswagen ID.4": (r"(vw|volkswagen).*\bid\.?\s?4\b|\bid\.?\s?4\b.*(vw|volkswagen)", "vw id4"),
     "Leapmotor T03": (r"leapmotor.*\bt03\b|\bt03\b.*leapmotor", "leapmotor t03"),
 }
-# 19/12/2026 (vic): cada coche de la web necesita bastantes accesorios propios (la web solo enseña los que tienen >= 8),
+# 19/12/2026 (vic): cada coche de la web necesita bastantes accesorios propios (la web solo enseña los que tienen >= 20),
 # asi que se buscan siempre los tipos a medida, no solo los que piden sus busquedas en Google
 # 19/12/2026 (vic): «al menos 20 accesorios por coche, mejor 8 distintos que 5 iguales»: muchos tipos y como mucho
 # POR_CONSULTA productos de cada uno

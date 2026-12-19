@@ -10,7 +10,7 @@ export type IdVersion = string;
 export const MODELOS: { id: IdModelo; nombre: string; marca: string; n?: number }[] = lista;
 
 /** Accesorios a medida que necesita un modelo para salir en la web (menos que esto, su página se queda corta). */
-export const MINIMO_ACCESORIOS = 8;
+export const MINIMO_ACCESORIOS = 20;
 
 /** Modelos que la web ofrece para elegir: solo los que tienen al menos MINIMO_ACCESORIOS productos propios. */
 export const MODELOS_WEB = MODELOS.filter((m) => (m.n ?? 0) >= MINIMO_ACCESORIOS);

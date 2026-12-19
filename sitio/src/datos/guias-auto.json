@@ -646,5 +646,176 @@
     "version": "byd-dolphin-surf",
     "busqueda": "funda asiento byd dolphin surf",
     "publicar": "2026-12-18"
+  },
+  {
+    "slug": "fundas-asientos-byd-atto-2-guia",
+    "titulo": "Fundas de asientos para BYD Atto 2: guía de compra",
+    "h1": "Fundas de asientos para BYD Atto 2: comparativa y guía",
+    "descripcion": "Guía para elegir fundas de asientos para BYD Atto 2. Opciones universales de poliéster, cojines delanteros de lino o juegos completos de polipiel.",
+    "resumen": "Analizamos tres opciones de fundas y cojines de asiento para el BYD Atto 2 según cobertura, materiales y compatibilidad con airbags.",
+    "intro": [
+      "Equipar el BYD Atto 2 con fundas o protectores ayuda a conservar la tapicería frente a derrames, suciedad y el roce continuo en los trayectos diarios.",
+      "En corto: elige las fundas grises de poliéster si buscas cubrir delante y detrás con tejido lavable, el cojín de lino si solo necesitas confort transpirable en las plazas delanteras, o el juego FUNEAER si buscas cobertura completa de 360° en cuero sintético."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 19 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "fundas-asientos-coche-universales-gris-para-byd-atto-2",
+        "cojin-para-asientos-de-coche-para-byd-atto-2",
+        "funeaer-5-plazas-fundas-asiento-para-byd-atto-2"
+      ],
+      "nombres": [
+        "Funda Gris Poliéster",
+        "Cojín Delantero Lino",
+        "FUNEAER Cuero PU"
+      ],
+      "filas": [
+        [
+          "Plazas y cobertura",
+          "Delantero y trasero",
+          "Asientos delanteros",
+          "5 plazas (delanteros, trasero y reposacabezas)"
+        ],
+        [
+          "Material declarado",
+          "Tela de poliéster con espuma de 3 mm y malla",
+          "Tela de lino, esponja elástica y poliéster",
+          "Cuero sintético (PU) con acolchado de espuma"
+        ],
+        [
+          "Compatibilidad con airbag",
+          "Compatible con la instalación del airbag",
+          "No consta",
+          "Compatible con airbag lateral"
+        ],
+        [
+          "Años indicados en ficha",
+          "2025-2026",
+          "2025",
+          "2025"
+        ],
+        [
+          "Para quién",
+          "Quien busca proteger ambas filas con tela de poliéster y malla transpirable",
+          "Quien prefiere un cojín delantero de lino enfocado a aliviar la presión",
+          "Quien busca fundas completas de cuero sintético con cobertura de 360°"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Comprueba si necesitas proteger las cinco plazas del coche o únicamente los asientos delanteros.",
+      "Revisa los materiales declarados, como poliéster con espuma de 3 mm, tela de lino o cuero sintético (PU).",
+      "Verifica si la ficha declara compatibilidad con el airbag antes de colocar una funda que cubra los laterales.",
+      "Ten en cuenta los requisitos de montaje, como la necesidad de reposacabezas extraíbles para ciertas fundas."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más fundas de asiento para BYD Atto 2",
+        "version": "byd-atto-2",
+        "categoria": "fundas"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Son compatibles estas fundas con los airbags del BYD Atto 2?",
+        "respuesta": "La funda gris universal indica compatibilidad con la instalación del airbag y el juego de FUNEAER detalla compatibilidad con airbag lateral. En el cojín de lino este dato no consta."
+      },
+      {
+        "pregunta": "¿Cuáles cubren tanto los asientos delanteros como los traseros?",
+        "respuesta": "La funda universal de poliéster y el juego de FUNEAER incluyen cobertura delantera y trasera. El cojín de lino está indicado para los asientos delanteros."
+      }
+    ],
+    "version": "byd-atto-2",
+    "busqueda": "fundas asientos byd atto 2",
+    "publicar": "2026-12-19"
+  },
+  {
+    "slug": "mejores-fundas-asientos-byd-atto-3",
+    "titulo": "Las 4 mejores fundas de asientos para el BYD Atto 3",
+    "h1": "Fundas de asientos para BYD Atto 3: guía y modelos destacados",
+    "descripcion": "Descubre fundas de asientos para BYD Atto 3. Comparamos opciones de piel sintética PU, tejido compuesto y cuero de 5 capas compatibles con airbags.",
+    "resumen": "Analizamos cuatro fundas de asientos para BYD Atto 3 revisando materiales, ajuste para respaldos divididos y compatibilidad con airbags.",
+    "intro": [
+      "Equipar el BYD Atto 3 con fundas protectoras ayuda a mantener los asientos a salvo de derrames, suciedad y fricción continua durante los viajes.",
+      "En corto: elige AALXF si buscas tejido compuesto resistente a pelos de mascotas, el modelo para EVO 2026 si prefieres piel PU con divisiones 40/60 o 50/50, YXUO si tienes reposacabezas extraíbles y buscas montaje en 10-15 minutos, o NOBQUA si quieres cuero impermeable para 5 plazas."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 19 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "aalxf-fundas-asientos-coche-set-completo-para-byd-atto",
+        "para-byd-atto-3-evo-2026-fundas-asientos-coche",
+        "yxuo-funda-asiento-coche-para-byd-atto-3-universal",
+        "nobqua-fundas-de-asiento-de-coche-universales-de-cuero"
+      ],
+      "nombres": [
+        "AALXF Set Completo",
+        "Funda EVO Cuero PU",
+        "YXUO Set 5 Piezas",
+        "NOBQUA Cuero 5 Plazas"
+      ],
+      "filas": [
+        [
+          "Material declarado",
+          "Tejido compuesto resistente con esponja de alta densidad",
+          "Piel sintética (PU), malla transpirable y espuma compuesta",
+          "Material sintético (cuero de 5 capas) y esponja de alta densidad",
+          "Cuero, tejido transpirable y capas de esponja de alta densidad"
+        ],
+        [
+          "Configuración trasera",
+          "Respaldo con múltiples cremalleras para asientos divididos y apoyabrazos",
+          "Cremalleras para divisiones 40/60, 50/50 o 40/20/40",
+          "3 fundas traseras con ajuste mediante cremallera y velcro",
+          "Apta para el 95 % de vehículos de 5 plazas (detalles específicos no constan)"
+        ],
+        [
+          "Compatibilidad con airbag",
+          "Costuras laterales para despliegue de airbags",
+          "Costuras laterales compatibles con airbags",
+          "Airbags laterales totalmente funcionales",
+          "Costuras laterales precisas para despliegue de airbags"
+        ],
+        [
+          "Instalación y requisitos",
+          "No consta",
+          "Aberturas pre-cortadas para reposacabezas",
+          "Instalación en 10-15 minutos (requiere reposacabezas extraíbles)",
+          "No consta"
+        ],
+        [
+          "Para quién",
+          "Quien busca tejido compuesto que bloquea líquidos y pelos de mascotas",
+          "Quien busca piel PU con cremalleras para abatir respaldos divididos",
+          "Quien busca un juego de 5 capas con reposacabezas desmontables",
+          "Quien busca cuero resistente al agua compatible con 5 plazas"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Comprueba el tipo de reposacabezas de tu coche: la ficha de YXUO especifica que deben ser extraíbles.",
+      "Verifica si necesitas abatir la fila posterior con frecuencia para elegir fundas con cremalleras en configuraciones 40/60, 50/50 o 40/20/40.",
+      "Revisa los materiales indicados, que abarcan desde tejido compuesto hasta cuero o piel sintética PU de 5 capas.",
+      "Asegúrate de que la funda declare costuras laterales compatibles con el despliegue de los airbags."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más fundas de asiento para BYD Atto 3",
+        "version": "byd-atto-3",
+        "categoria": "fundas"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Son compatibles estas fundas con los airbags del BYD Atto 3?",
+        "respuesta": "Sí, las cuatro fundas detallan en sus características que cuentan con costuras laterales o diseño adecuado para permitir el despliegue de los airbags."
+      },
+      {
+        "pregunta": "¿Permiten abatir los asientos traseros sin quitar la funda?",
+        "respuesta": "Las fundas de AALXF y el modelo para EVO 2026 cuentan con cremalleras para respaldos divididos, mientras que YXUO incorpora ajuste por cremallera y velcro en la parte trasera. En NOBQUA este dato no consta."
+      }
+    ],
+    "version": "byd-atto-3",
+    "busqueda": "fundas asientos byd atto 3",
+    "publicar": "2026-12-19"
   }
 ]

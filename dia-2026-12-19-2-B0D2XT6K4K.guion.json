@@ -1,0 +1,212 @@
+{
+ "titulo": "tomons Cable de Carga Coche Electrico Tipo | 81,22 €",
+ "estilo": "viral",
+ "marca": "voltio",
+ "fecha": "2026-12-19",
+ "sin_telegram": true,
+ "producto": {
+  "asin": "B0D2XT6K4K",
+  "nombre": "tomons Cable de Carga Coche Electrico Tipo",
+  "corto": "tomons Cable de Carga Coche Electrico Tipo",
+  "precio": "81,22 €",
+  "fecha_precio": "19/12/2026",
+  "ficha_web": "https://chollovoltio.es/chollo/tomons-cable-de-carga-coche-electrico-tipo-2-22",
+  "campana": "voltio-flash-tomons-cable-de-carga-coche-electrico-ti",
+  "cierre_titulo": "Enlace en la bio",
+  "etiqueta_extra": "#Carga",
+  "frase": "¿Harto de esperar horas para cargar tu coche?"
+ },
+ "resumen": "¿Harto de esperar horas para cargar tu coche?\n👉 tomons Cable de Carga Coche Electrico Tipo: 81,22 € (-18 %)",
+ "fotos_origen": "Fotos de la ficha de Amazon.es B0D2XT6K4K.",
+ "datos": [
+  {
+   "dato": "Precio 81,22 € en Amazon.es",
+   "fuentes": [
+    "https://www.amazon.es/dp/B0D2XT6K4K (19/12/2026)"
+   ]
+  }
+ ],
+ "voces": {
+  "narra": {
+   "gemini": "Fenrir",
+   "ritmo": 1.0,
+   "rate": "+12%",
+   "edge": "es-ES-AlvaroNeural",
+   "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"
+  }
+ },
+ "musica": [
+  {
+   "estilo": "electronica"
+  },
+  {
+   "linea": "precio",
+   "desde": "Hoy",
+   "estilo": "epica"
+  }
+ ],
+ "cola": 0.5,
+ "lineas": [
+  {
+   "id": "gancho",
+   "voz": "narra",
+   "pausa": 0.1,
+   "texto": "¿Harto de esperar horas para cargar tu coche?",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "¿HARTO DE ESPERAR\nHORAS AL CARGAR?",
+      "estilo": "gancho",
+      "chip": "-18 % HOY",
+      "fijo": true,
+      "y": 0.235
+     }
+    }
+   ]
+  },
+  {
+   "id": "l0",
+   "voz": "narra",
+   "texto": "Carga tu coche eléctrico mucho más rápido en trifásica.",
+   "planos": [
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "izq",
+     "efecto": "destello",
+     "sonido": "golpe",
+     "rotulo": {
+      "txt": "Carga más rápido",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a04",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "desde": "mucho#1"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "voz": "narra",
+   "texto": "Consigues cien kilómetros de autonomía en solo una hora.",
+   "planos": [
+    {
+     "foto": "a03",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "rotulo": {
+      "txt": "100 km autonomía",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a05",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "sube",
+     "desde": "autonomía#1"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "voz": "narra",
+   "texto": "Hoy, un {18 %|dieciocho por ciento} más barato: {81,22 €|ochenta y un euros con veintidós}.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "aleja",
+     "rotulo": {
+      "txt": "81,22 €",
+      "estilo": "rebaja",
+      "antes": "98,49 €",
+      "pct": "-18 %",
+      "y": 0.24
+     },
+     "sonido": "caja_registradora"
+    },
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "81,22 €",
+      "estilo": "rebaja",
+      "antes": "98,49 €",
+      "pct": "-18 %",
+      "y": 0.24,
+      "fijo": true
+     },
+     "desde": "barato#1"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "voz": "narra",
+   "texto": "Enlace en la bio. Mándaselo a quien tenga un eléctrico.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "modo": "cierre"
+    }
+   ]
+  }
+ ]
+}

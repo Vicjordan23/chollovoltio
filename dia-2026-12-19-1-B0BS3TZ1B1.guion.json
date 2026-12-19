@@ -1,0 +1,212 @@
+{
+ "titulo": "LISEN 2 Pack Cargador Mechero USB Carga | 13,99 €",
+ "estilo": "viral",
+ "marca": "voltio",
+ "fecha": "2026-12-19",
+ "sin_telegram": true,
+ "producto": {
+  "asin": "B0BS3TZ1B1",
+  "nombre": "LISEN 2 Pack Cargador Mechero USB Carga",
+  "corto": "LISEN 2 Pack Cargador Mechero USB Carga",
+  "precio": "13,99 €",
+  "fecha_precio": "19/12/2026",
+  "ficha_web": "https://chollovoltio.es/chollo/lisen-2-pack-cargador-mechero-usb-carga-rapida-pd36w",
+  "campana": "voltio-flash-lisen-2-pack-cargador-mechero-usb-carga",
+  "cierre_titulo": "Enlace en la bio",
+  "etiqueta_extra": "#CargadorUSB",
+  "frase": "¿Cargas el coche pero no tu móvil?"
+ },
+ "resumen": "¿Cargas el coche pero no tu móvil?\n👉 LISEN 2 Pack Cargador Mechero USB Carga: 13,99 € (-26 %)",
+ "fotos_origen": "Fotos de la ficha de Amazon.es B0BS3TZ1B1.",
+ "datos": [
+  {
+   "dato": "Precio 13,99 € en Amazon.es",
+   "fuentes": [
+    "https://www.amazon.es/dp/B0BS3TZ1B1 (19/12/2026)"
+   ]
+  }
+ ],
+ "voces": {
+  "narra": {
+   "gemini": "Fenrir",
+   "ritmo": 1.0,
+   "rate": "+12%",
+   "edge": "es-ES-AlvaroNeural",
+   "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"
+  }
+ },
+ "musica": [
+  {
+   "estilo": "electronica"
+  },
+  {
+   "linea": "precio",
+   "desde": "Hoy",
+   "estilo": "epica"
+  }
+ ],
+ "cola": 0.5,
+ "lineas": [
+  {
+   "id": "gancho",
+   "voz": "narra",
+   "pausa": 0.1,
+   "texto": "¿Cargas el coche pero no tu móvil?",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      443,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "¿CARGAS EL COCHE\nPERO NO TU MÓVIL?",
+      "estilo": "gancho",
+      "chip": "-26 % HOY",
+      "fijo": true,
+      "y": 0.235
+     }
+    }
+   ]
+  },
+  {
+   "id": "l0",
+   "voz": "narra",
+   "texto": "Este adaptador de metal carga rápido dos dispositivos juntos.",
+   "planos": [
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      383,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "izq",
+     "efecto": "destello",
+     "sonido": "golpe",
+     "rotulo": {
+      "txt": "Doble puerto rápido",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a04",
+     "caja": [
+      0,
+      0,
+      383,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "desde": "carga#1"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "voz": "narra",
+   "texto": "Carga hasta un ochenta por ciento en veinticinco minutos.",
+   "planos": [
+    {
+     "foto": "a03",
+     "caja": [
+      0,
+      0,
+      383,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "rotulo": {
+      "txt": "En 25 minutos",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a05",
+     "caja": [
+      0,
+      0,
+      383,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "sube",
+     "desde": "por#1"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "voz": "narra",
+   "texto": "Hoy, un {26 %|veintiséis por ciento} más barato: {13,99 €|trece euros con noventa y nueve}.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      443,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "aleja",
+     "rotulo": {
+      "txt": "13,99 €",
+      "estilo": "rebaja",
+      "antes": "18,99 €",
+      "pct": "-26 %",
+      "y": 0.24
+     },
+     "sonido": "caja_registradora"
+    },
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      383,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "13,99 €",
+      "estilo": "rebaja",
+      "antes": "18,99 €",
+      "pct": "-26 %",
+      "y": 0.24,
+      "fijo": true
+     },
+     "desde": "barato#1"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "voz": "narra",
+   "texto": "Enlace en la bio. Mándaselo a quien tenga un eléctrico.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      443,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "modo": "cierre"
+    }
+   ]
+  }
+ ]
+}

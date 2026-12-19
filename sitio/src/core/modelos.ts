@@ -7,10 +7,20 @@ import lista from "../datos/modelos.json";
 export type IdModelo = string;
 export type IdVersion = string;
 
-export const MODELOS: { id: IdModelo; nombre: string; marca: string }[] = lista;
+export const MODELOS: { id: IdModelo; nombre: string; marca: string; n?: number }[] = lista;
 
-/** Modelos que la web ofrece para elegir (todos los que tienen productos propios). */
-export const MODELOS_WEB = MODELOS;
+/** Accesorios a medida que necesita un modelo para salir en la web (menos que esto, su página se queda corta). */
+export const MINIMO_ACCESORIOS = 8;
+
+/** Modelos que la web ofrece para elegir: solo los que tienen al menos MINIMO_ACCESORIOS productos propios. */
+export const MODELOS_WEB = MODELOS.filter((m) => (m.n ?? 0) >= MINIMO_ACCESORIOS);
+
+/** Marcas con algún modelo en la web, de más a menos accesorios, con sus modelos dentro. */
+export const MARCAS_WEB: { marca: string; n: number; modelos: typeof MODELOS_WEB }[] = [
+  ...MODELOS_WEB.reduce((mapa, m) => mapa.set(m.marca, [...(mapa.get(m.marca) ?? []), m]), new Map<string, typeof MODELOS_WEB>()),
+]
+  .map(([marca, modelos]) => ({ marca, n: modelos.reduce((s, m) => s + (m.n ?? 0), 0), modelos }))
+  .sort((a, b) => b.n - a.n || a.marca.localeCompare(b.marca));
 
 /** Chollo Voltio no distingue generaciones: la compatibilidad exacta la da el título de cada producto. */
 export const VERSIONES: { id: IdVersion; modelo: IdModelo; nombre: string; detalle: string }[] = [];

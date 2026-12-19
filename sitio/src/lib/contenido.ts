@@ -1,4 +1,5 @@
-import type { IdCategoria, IdModelo, PreguntaFrecuente } from "@/core";
+import { MODELOS_WEB, type IdCategoria, type IdModelo, type PreguntaFrecuente } from "@/core";
+import top from "@/datos/coches-top.json";
 
 /**
  * Textos editoriales de las páginas de cada modelo (hubs). Son consejos generales de compra, sin datos inventados:
@@ -28,7 +29,7 @@ const PRECIO_FINAL: PreguntaFrecuente = {
 const UNIVERSALES =
   "Además de lo que va a medida, aquí también aparecen los accesorios universales que sirven en cualquier eléctrico: cables Tipo 2, balizas V16, infladores, cargadores USB-C, soportes de móvil y organizadores plegables.";
 
-export const HUBS: Record<string, HubModelo> = {
+const ESCRITOS: Record<string, HubModelo> = {
   "kia-ev3": {
     modelo: "kia-ev3",
     nombre: "Kia EV3",
@@ -105,13 +106,38 @@ export const HUBS: Record<string, HubModelo> = {
     nombre: "BYD Seal",
     completo: "BYD Seal",
     parrafos: [
-      "El BYD Seal es la berlina eléctrica de BYD, a la venta en Europa desde 2023. De momento tenemos pocos accesorios a medida para él, pero sí todos los universales.",
+      "El BYD Seal es la berlina eléctrica de BYD, a la venta en Europa desde 2023. Aquí tienes sus accesorios a medida y todos los universales.",
       UNIVERSALES,
     ],
     preguntas: [PRECIO_FINAL],
     nota: "Para el BYD Seal, comprueba que la ficha nombre el Seal (no el Seal U, que es otro modelo).",
   },
 };
+
+/** Página de un modelo sin texto escrito a mano: solo datos ciertos (ventas de ANFAC y lo que hay en el catálogo). */
+function hubGenerico(m: { id: IdModelo; nombre: string }): HubModelo {
+  const t = top.modelos.find((c) => c.id === m.id);
+  const ventas = t
+    ? `El ${m.nombre} está entre los eléctricos más vendidos en España (puesto ${t.puesto} en las matriculaciones de 2026 según ANFAC). `
+    : "";
+  return {
+    modelo: m.id,
+    nombre: m.nombre,
+    completo: m.nombre,
+    parrafos: [
+      `${ventas}Aquí reunimos los accesorios de Amazon.es que nombran el ${m.nombre} en su ficha: alfombrillas, maletero, consola, pantalla y más.`,
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: `¿Cómo sé si un accesorio vale para mi ${m.nombre}?`, respuesta: "Lo que va a medida debe nombrar el modelo y su año en la ficha. Si tu coche tiene otro acabado o es de otro año, compruébalo antes de comprar." },
+      PRECIO_FINAL,
+    ],
+    nota: `Para el ${m.nombre}, comprueba que la ficha nombre tu modelo y su año.`,
+  };
+}
+
+/** Páginas de modelo: solo los modelos que la web ofrece (con accesorios suficientes), con su texto escrito o el genérico. */
+export const HUBS: Record<string, HubModelo> = Object.fromEntries(MODELOS_WEB.map((m) => [m.id, ESCRITOS[m.id] ?? hubGenerico(m)]));
 
 /** Consejo de compra por tipo de producto (genérico y verdadero para cualquier modelo). */
 export const CONSEJOS_CATEGORIA: Record<IdCategoria, string> = {

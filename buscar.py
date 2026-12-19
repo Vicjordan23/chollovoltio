@@ -45,7 +45,10 @@ MODELOS = {
     "Volkswagen ID.4": (r"(vw|volkswagen).*\bid\.?\s?4\b|\bid\.?\s?4\b.*(vw|volkswagen)", "vw id4"),
     "Leapmotor T03": (r"leapmotor.*\bt03\b|\bt03\b.*leapmotor", "leapmotor t03"),
 }
-CONSULTAS_MODELO = ["alfombrillas", "alfombrilla maletero", "accesorios"]
+# 19/12/2026 (vic): cada coche de la web necesita bastantes accesorios propios (la web solo enseña los que tienen >= 8),
+# asi que se buscan siempre los tipos a medida, no solo los que piden sus busquedas en Google
+CONSULTAS_MODELO = ["alfombrillas", "alfombrilla maletero", "accesorios", "protector pantalla", "organizador consola",
+                    "fundas asientos", "funda llave", "parasol"]
 
 # 17/12/2026: lo que la gente busca en Google de cada coche (sitio/scripts/busquedas-google.mjs) decide que mas se
 # busca en Amazon para ese modelo: tema: (lo que tiene que aparecer en alguna busqueda, consulta en Amazon)
@@ -73,7 +76,7 @@ def consultas_de_modelo(nombre):
     for patron, consulta in CONSULTAS_SEGUN_GOOGLE.values():
         if any(re.search(patron, b) for b in lista):
             consultas.append(f"{consulta} {base}")
-    return consultas
+    return list(dict.fromkeys(consultas))
 
 # chollos que valen para cualquier electrico: tema: (lo que tiene que decir el titulo, consulta)
 GENERALES = {

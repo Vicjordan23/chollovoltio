@@ -57,7 +57,13 @@ export function propuestasPropias(catalogo, texto) {
     grupos.set(k, [...(grupos.get(k) ?? []), p]);
   }
   const comparativas = [];
-  for (const [k, lista] of [...grupos].sort((a, b) => b[1].length - a[1].length)) {
+  // 19/12/2026 (vic: cada coche debe tener bastantes accesorios y artículos): primero los coches con menos artículos
+  // escritos; lo universal (sin coche) va detrás de todos
+  const escritosDe = (k) => {
+    const coche = k.split("|")[1];
+    return coche ? texto.split(coche).length - 1 : Number.MAX_SAFE_INTEGER;
+  };
+  for (const [k, lista] of [...grupos].sort((a, b) => escritosDe(a[0]) - escritosDe(b[0]) || b[1].length - a[1].length)) {
     const distintos = lista.filter((p, i) => !lista.slice(0, i).some((q) => clon(p, q)));
     if (distintos.length < 2) continue;
     const slugsGrupo = new Set(distintos.map((p) => p.slug));

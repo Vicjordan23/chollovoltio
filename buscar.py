@@ -47,8 +47,12 @@ MODELOS = {
 }
 # 19/12/2026 (vic): cada coche de la web necesita bastantes accesorios propios (la web solo enseña los que tienen >= 8),
 # asi que se buscan siempre los tipos a medida, no solo los que piden sus busquedas en Google
+# 19/12/2026 (vic): «al menos 20 accesorios por coche, mejor 8 distintos que 5 iguales»: muchos tipos y como mucho
+# POR_CONSULTA productos de cada uno
 CONSULTAS_MODELO = ["alfombrillas", "alfombrilla maletero", "accesorios", "protector pantalla", "organizador consola",
-                    "fundas asientos", "funda llave", "parasol"]
+                    "fundas asientos", "funda llave", "parasol", "soporte movil", "cargador inalambrico",
+                    "luces led interior", "protector umbral puerta", "funda volante", "guardabarros"]
+POR_CONSULTA = 4
 
 # 17/12/2026: lo que la gente busca en Google de cada coche (sitio/scripts/busquedas-google.mjs) decide que mas se
 # busca en Amazon para ese modelo: tema: (lo que tiene que aparecer en alguna busqueda, consulta en Amazon)
@@ -217,10 +221,14 @@ def main():
     consultas = [(m, False, q) for m in MODELOS for q in consultas_de_modelo(m)]
     consultas += [(t, True, q) for t, (_, q) in GENERALES.items()]
     for grupo, general, consulta in consultas:
+        nuevos = 0
         for item in buscar(token, tag, consulta, general):
+            if not general and nuevos >= POR_CONSULTA:
+                break  # variedad: el resto de tipos de accesorio del coche cuenta mas que el quinto juego de alfombrillas
             p = producto_de(item, grupo, general, hoy)
-            if p:
-                catalogo.setdefault(p["asin"], p)
+            if p and p["asin"] not in catalogo:
+                catalogo[p["asin"]] = p
+                nuevos += 1
     for grupo in [*MODELOS, *GENERALES]:
         print(f"{grupo}: {sum(p['grupo'] == grupo for p in catalogo.values())}")
     if not catalogo:

@@ -71,6 +71,7 @@ const REGLAS = [
   ["fundas", /funda.{0,25}asiento|fundas? de asientos|cubre ?asientos?/],
   ["consola", /consola|reposabrazos|almacenamiento|organiza|bandeja|bajo asiento/],
   ["carga", /tipo ?2|type ?2|wallbox|cargador portatil|cable de carga/],
+  ["luces", /(luz|luces|led).{0,40}(interior|ambiente|ambiental|maletero|puerta|charco|bienvenida)/],
   ["cargadores-usb", /cargador|\busb|inalambric/],
   ["soportes", /soporte (de |para )?(movil|telefono)|magsafe/],
   ["camaras", /dashcam|camara/],

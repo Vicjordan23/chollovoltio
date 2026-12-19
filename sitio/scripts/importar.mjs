@@ -71,6 +71,7 @@ const REGLAS = [
   ["fundas", /funda.{0,25}asiento|fundas? de asientos|cubre ?asientos?/],
   ["consola", /consola|reposabrazos|almacenamiento|organiza|bandeja|bajo asiento/],
   ["carga", /tipo ?2|type ?2|wallbox|cargador portatil|cable de carga/],
+  ["luces", /(luz|luces|led).{0,40}(interior|ambiente|ambiental|maletero|puerta|charco|bienvenida)/],
   ["cargadores-usb", /cargador|\busb|inalambric/],
   ["soportes", /soporte (de |para )?(movil|telefono)|magsafe/],
   ["camaras", /dashcam|camara/],
@@ -112,7 +113,6 @@ export function categoriaDe(p) {
   return REGLAS.find(([, r]) => r.test(t))?.[0] ?? "otros";
 }
 
-const MARCAS = { Kia: "Kia", BYD: "BYD", Leapmotor: "Leapmotor", Renault: "Renault" };
 const limpio = (t) => t.replace(/\s+/g, " ").trim();
 
 export function convertir(catalogo) {
@@ -152,7 +152,7 @@ export function convertir(catalogo) {
   for (const p of catalogo) if (!p.general) cuenta.set(p.grupo, (cuenta.get(p.grupo) ?? 0) + 1);
   const modelos = [...cuenta]
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-    .map(([nombre]) => ({ id: slug(nombre), nombre, marca: MARCAS[nombre.split(" ")[0]] ?? nombre.split(" ")[0] }));
+    .map(([nombre, n]) => ({ id: slug(nombre), nombre, marca: nombre.split(" ")[0], n }));
   return { hoy, oficiales, ofertas, bajadas, modelos };
 }
 

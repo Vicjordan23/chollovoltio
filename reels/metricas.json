@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T11:05:32Z",
+ "generado": "2026-12-20T20:42:30Z",
  "dias": 7,
  "facebook": {
   "pagina": "Chollo Voltio",
@@ -7,20 +7,20 @@
   "me_gusta": 1,
   "reels": 17,
   "reels_leidos": 16,
-  "vistas": 3397
+  "vistas": 3180
  },
  "instagram": {
   "usuario": "voltiochollo",
   "seguidores": 0,
-  "publicaciones": 12,
+  "publicaciones": 14,
   "reels": 17,
-  "reels_leidos": 12,
-  "vistas": 680
+  "reels_leidos": 14,
+  "vistas": 707
  },
  "error": null,
  "avisos": null,
  "sin_acceso": {
   "facebook": 1,
-  "instagram": 10
+  "instagram": 6
  }
 }

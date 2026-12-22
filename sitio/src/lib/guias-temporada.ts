@@ -64,7 +64,6 @@ export const GUIAS_TEMPORADA: Guia[] = [
       "Haz la lista antes de mirar ofertas: qué te falta y cuánto pagarías por ello.",
       "En lo que va a medida, comprueba modelo y año antes que el descuento.",
       "Los accesorios de invierno, como los protectores de parabrisas, aún tienen meses de uso por delante.",
-      "En cada ficha tienes «Avísame si baja»: dejas tu email o usas Telegram y te escribimos una sola vez, cuando baje el precio.",
     ],
     bloques: [
       { titulo: "Lo que más ha bajado hoy", orden: "descuento" },
@@ -234,7 +233,6 @@ export const GUIAS_TEMPORADA: Guia[] = [
     ],
     comoElegir: [
       "Apunta tres cosas que te falten y el precio que tienen ahora.",
-      "En cada ficha tienes «Avísame si baja»: dejas tu email o usas Telegram y te escribimos una sola vez, cuando baje el precio.",
       "En España, cuando una tienda anuncia una rebaja, el precio «antes» debe ser el más bajo de los 30 días anteriores. El «precio recomendado» es otra cosa: no te dice a cuánto se vendía la semana pasada.",
       "Guarda los productos en tu lista de Amazon: así ves de un vistazo si han bajado.",
       "En lo que va a medida, deja comprobados el modelo y el año antes de que empiece.",
@@ -271,7 +269,6 @@ export const GUIAS_TEMPORADA: Guia[] = [
       "Empieza por lo caro: en un cable de carga o una cámara un buen descuento se nota; en un detalle de 10 €, poco.",
       "Compra ya lo de invierno: antihielo, arrancador y alfombrillas.",
       "Si es un regalo de Navidad, mira hasta cuándo se puede devolver.",
-      "En cada ficha tienes «Avísame si baja»: dejas tu email o usas Telegram y te escribimos una sola vez, cuando baje el precio.",
     ],
     bloques: [
       { titulo: "Lo que más ha bajado hoy", orden: "descuento" },

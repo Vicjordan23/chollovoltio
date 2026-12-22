@@ -165,7 +165,7 @@ export function resumirTrafico(filas: Fila[], fechaDesde: string, fechaHasta: st
     semana,
     origenes: ordenar(m.origenes),
     detalleOrigenes: ordenar(m.origenes).map((o) => ({ ...o, pagina: ordenar(porOrigen.get(o.nombre) ?? mapa(), 1)[0]?.nombre ?? "—" })),
-    campanas: ordenar(m.campanas, 20),
+    campanas: ordenar(m.campanas, 300), // todas: /central las agrupa por formato de reel; la lista enseña 20
     telegram: ordenar(m.telegram),
     paginas: ordenar(m.paginas),
     entradas: ordenar(m.entradas),

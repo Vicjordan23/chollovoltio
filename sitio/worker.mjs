@@ -11,8 +11,23 @@ function conRed(peticion) {
   return new Request(peticion, { headers: cabeceras });
 }
 
+// Una sola dirección por página (22/12/2026): http y www van con 301 a https sin www, con la misma ruta y parámetros.
+function direccionUnica(peticion) {
+  if (peticion.method !== "GET" && peticion.method !== "HEAD") return null;
+  const url = new URL(peticion.url);
+  if (!url.hostname.endsWith("chollovoltio.es")) return null;
+  const visitante = JSON.parse(peticion.headers.get("cf-visitor") ?? "{}").scheme;
+  if (!url.hostname.startsWith("www.") && url.protocol !== "http:" && visitante !== "http") return null;
+  url.hostname = "chollovoltio.es";
+  url.protocol = "https:";
+  url.port = "";
+  return Response.redirect(url.href, 301);
+}
+
 const sinCacheVieja = {
   async fetch(original, env, ctx) {
+    const unica = direccionUnica(original);
+    if (unica) return unica;
     const peticion = conRed(original);
     const res = await opennext.fetch(peticion, env, ctx);
     if (!/s-maxage|stale-while-revalidate/.test(res.headers.get("cache-control") ?? "")) return res;

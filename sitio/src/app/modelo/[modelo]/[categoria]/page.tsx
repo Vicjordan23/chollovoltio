@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: PageProps<"/modelo/[modelo]/[
   const { hub, cat, lista } = r;
   return metaPagina({
     titulo: `${cat.nombre} para ${hub.nombre}: ${lista.length} opciones a medida`,
-    descripcion: `${lista.length} ${cat.nombre.toLowerCase()} compatibles con el ${hub.completo}, con su precio en Amazon.es`,
+    descripcion: `${lista.length} ${cat.nombre.toLowerCase()} compatibles con el ${hub.completo}, con su precio en Amazon.es revisado cada día y qué comprobar antes de comprar.`,
     ruta: `/modelo/${hub.modelo}/${cat.id}`,
   });
 }

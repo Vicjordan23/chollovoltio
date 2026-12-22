@@ -15,7 +15,7 @@ export function Comparativas() {
               if (lista.length === 0) return null;
               return (
                 <li key={c.id}>
-                  <Link href={`/comparativas/${c.id}`} className="flex h-full flex-col gap-3 rounded-2xl border border-tarjeta-borde bg-tarjeta p-4 hover:border-verde-boton">
+                  <Link href={`/comparativas/${c.id}`} className="tarjeta-viva flex h-full flex-col gap-3 rounded-2xl border border-tarjeta-borde bg-tarjeta p-4 hover:border-verde-boton">
                     <span className="flex items-center gap-2 text-lg font-semibold">
                       <span aria-hidden>{c.icono}</span> {c.nombre}
                     </span>

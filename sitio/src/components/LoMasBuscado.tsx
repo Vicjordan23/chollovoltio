@@ -6,7 +6,7 @@ export function LoMasBuscado({ grande = false }: { grande?: boolean }) {
   const d = DESTACADO;
   if (grande)
     return (
-      <Link href={d.ruta} className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl bg-gradient-to-r from-[#ffc21a] to-[#5aa6ff] px-5 py-4 text-[#0a1120] hover:brightness-110">
+      <Link href={d.ruta} className="brillo brillo-fijo flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl bg-gradient-to-r from-[#ffc21a] to-[#5aa6ff] px-5 py-4 text-[#0a1120] hover:brightness-110">
         <span className="rounded-full bg-[#0a1120] px-3 py-1 text-xs font-bold uppercase text-[#ffc21a]">⚡ Lo más buscado ahora</span>
         <span className="text-lg font-bold">{d.titulo} →</span>
       </Link>

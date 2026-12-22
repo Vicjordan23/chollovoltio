@@ -150,7 +150,7 @@ export default async function FichaChollo({ params }: PageProps<"/chollo/[slug]"
       {salida && (
         <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-borde bg-superficie px-4 py-3 sm:hidden">
           <strong className="text-xl">{formatoEuros(final)}</strong>
-          <a href={salida} rel="sponsored nofollow noopener" target="_blank" {...atributosSalida(c.slug, c.titulo, c.tienda)} className="ml-auto flex-1 rounded-full bg-oferta px-4 py-3 text-center font-bold text-white">
+          <a href={salida} rel="sponsored nofollow noopener" target="_blank" {...atributosSalida(c.slug, c.titulo, c.tienda)} className="brillo brillo-fijo ml-auto flex-1 rounded-full bg-oferta px-4 py-3 text-center font-bold text-white">
             Ver en Amazon
           </a>
           <BotonCesta compra={salida} slug={c.slug} titulo={c.titulo} texto="🛒 Cesta" className="px-4 py-3" />

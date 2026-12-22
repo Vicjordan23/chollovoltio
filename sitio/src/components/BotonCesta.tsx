@@ -1,7 +1,7 @@
 import { urlCestaAmazon } from "@/lib/amazon";
 import { atributosSalida } from "@/lib/salida";
 
-const BASE = "inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full border-2 border-black bg-[#FFA41C] text-center font-bold text-black hover:bg-[#FA8900]";
+const BASE = "btn-cesta inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full border-2 border-black bg-[#FFA41C] text-center font-bold text-black hover:bg-[#FA8900]";
 
 /** Carrito dibujado (el emoji 🛒 sale de colores y no se puede teñir de negro). */
 const Carrito = () => (

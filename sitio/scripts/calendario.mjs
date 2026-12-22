@@ -5,7 +5,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const LIB = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "lib");
-const FICHEROS = { "/guias/": ["guias.ts", "guias-nuevas.ts"], "/mejores/": ["rankings.ts"] };
+const FICHEROS = { "/guias/": ["guias.ts", "guias-nuevas.ts", "guias-demanda.ts", "guias-temporada.ts"], "/mejores/": ["rankings.ts"] };
 
 /** Piezas con fecha: [{ ruta, publicar, lecturas }]. Las de plantilla por modelo salen con `${m.id}`. */
 export function programadas() {

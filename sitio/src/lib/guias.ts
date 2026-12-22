@@ -1,6 +1,7 @@
 import type { IdCategoria, IdModelo, IdTienda, PreguntaFrecuente } from "@/core";
 import type { IdOrden } from "@/datos/chollos";
 import { yaPublicado } from "./calendario";
+import { GUIAS_TEMPORADA } from "./guias-temporada";
 import { GUIAS_NUEVAS } from "./guias-nuevas";
 import { GUIAS_DEMANDA } from "./guias-demanda";
 import guiasAuto from "@/datos/guias-auto.json";
@@ -293,10 +294,10 @@ const GUIAS_DE_SIEMPRE: Guia[] = [
 const GUIAS_AUTO = guiasAuto as unknown as Guia[];
 
 /** Guías publicadas hoy: las de siempre y las nuevas cuya fecha ha llegado. */
-export const GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_DEMANDA, ...GUIAS_AUTO].filter(yaPublicado);
+export const GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_TEMPORADA, ...GUIAS_DEMANDA, ...GUIAS_AUTO].filter(yaPublicado);
 
 /** Todas, también las programadas (para el calendario y las pruebas). */
-export const TODAS_LAS_GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_DEMANDA, ...GUIAS_AUTO];
+export const TODAS_LAS_GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_TEMPORADA, ...GUIAS_DEMANDA, ...GUIAS_AUTO];
 
 export const GUIA_POR_SLUG = new Map(GUIAS.map((g) => [g.slug, g]));
 

@@ -3,21 +3,24 @@
 // rankings.ts) y escribe el resto hasta 5 con temas que faltan: comparativas por categoría y coche, y análisis de
 // productos sin guía. Escribe src/datos/guias-auto.json; lo que no tiene sentido va a scripts/articulos-descartados.json.
 //
-// Redacta Gemini (GEMINI_API_KEY, gratis, la misma clave de los vídeos; empieza por la última y deja la primera para
-// la voz de los reels). Solo con datos de las fichas: el texto pasa por validarGuia.
+// Redacta Gemini (GEMINI_API_KEY, gratis, las claves de los vídeos): reparto de claves y modelos, y reintentos, en
+// lib/gemini.mjs. Solo con datos de las fichas: el texto pasa por validarGuia. Los días buenos se guardan artículos en
+// scripts/articulos-reserva.json y sale uno el día que no hay ninguno (lib/reserva.mjs).
 //
 // Desde el 17/12/2026 lo primero son los temas de búsquedas reales de Google de los 20 eléctricos más vendidos
 // (lib/temas-busquedas.mjs: «Los N mejores … para <coche>» y guías de compra); después, los temas propios de siempre.
 //
 // Uso: node scripts/articulos-auto.mjs [--prueba]   (--prueba: no escribe nada, enseña una guía)
-import { readFileSync, writeFileSync, readdirSync } from "node:fs";
-import { programadas } from "./calendario.mjs";
+import { existsSync, readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { clavePropuesta, comparativasEscritas, construirGuia, fichaTexto, propuestasPropias, validarGuia } from "./lib/articulos-auto.mjs";
+import { crearGemini, separarClaves } from "./lib/gemini.mjs";
+import { RESERVA, sacarDeReserva, vaALaReserva } from "./lib/reserva.mjs";
 import { numerosPermitidos, pedidoTema, temasDeBusquedas, validarTema } from "./lib/temas-busquedas.mjs";
 
 const SRC = new URL("../src/", import.meta.url);
 const AUTO = new URL("datos/guias-auto.json", SRC);
 const DESCARTES = new URL("./articulos-descartados.json", import.meta.url);
+const RESERVADAS = new URL("./articulos-reserva.json", import.meta.url);
 const PRUEBA = process.argv.includes("--prueba");
 const MAXIMO = Number(process.env.MAXIMO || 5);
 const hoy = process.env.HOY || new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Madrid" }).format(new Date());
@@ -33,6 +36,16 @@ function textoGuias(auto) {
   return texto;
 }
 const slugsUsados = (texto) => new Set([...texto.matchAll(/"?slug"?\s*:\s*[`"]([a-z0-9-]+)[`"]/g)].map((m) => m[1]));
+
+/** Cuántas piezas con fecha salen hoy: las de los .ts y, si hay, las de guias-busquedas.json que no estén ya en un .ts. */
+function programadasHoy() {
+  let texto = "";
+  for (const f of readdirSync(new URL("lib/", SRC))) if (/^(guias|rankings).*\.ts$/.test(f)) texto += readFileSync(new URL(`lib/${f}`, SRC), "utf8");
+  const busquedas = new URL("datos/guias-busquedas.json", SRC);
+  const usados = slugsUsados(texto);
+  const deBusquedas = existsSync(busquedas) ? leer(busquedas).filter((g) => g.publicar === hoy && !usados.has(g.slug)).length : 0;
+  return texto.split(`publicar: "${hoy}"`).length - 1 + deBusquedas;
+}
 
 const EJEMPLO = {
   slug: "alfombrillas-kia-ev3-comparativa",
@@ -78,32 +91,18 @@ ${fuente}
 Devuelve solo JSON con las claves: ${ESQUEMA_CLAVES.join(", ")}.`;
 }
 
-/** Gemini con las claves de GEMINI_API_KEY (una por línea): empieza por la última y no toca la primera si hay más de una. */
+let gemini;
+/** Pide el artículo a Gemini y deja el JSON con todas las claves y tipos esperados. */
 async function redactar(texto) {
-  const todas = (process.env.GEMINI_API_KEY ?? "").split(/\s+/).filter(Boolean);
-  if (!todas.length) throw new Error("Falta el secreto GEMINI_API_KEY en el repositorio.");
-  const claves = (todas.length > 1 ? todas.slice(1) : todas).reverse();
-  const cuerpo = JSON.stringify({ contents: [{ parts: [{ text: texto }] }], generationConfig: { responseMimeType: "application/json" } });
-  for (const clave of claves) {
-    for (const modelo of ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest"]) {
-      try {
-        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
-          method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": clave }, body: cuerpo,
-        });
-        if (!r.ok) { console.log(`Gemini clave ${todas.indexOf(clave) + 1} ${modelo}: HTTP ${r.status}`); continue; }
-        console.log(`Gemini: clave ${todas.indexOf(clave) + 1}, ${modelo}`);
-        const g = JSON.parse((await r.json()).candidates[0].content.parts[0].text);
-        const limpio = Object.fromEntries(ESQUEMA_CLAVES.map((k) => [k, g?.[k] ?? (TIPOS[k] === "boolean" ? false : TIPOS[k] === "string" ? "" : [])]));
-        limpio.preguntas = (Array.isArray(limpio.preguntas) ? limpio.preguntas : []).filter((q) => q?.pregunta && q?.respuesta);
-        limpio.filas = (Array.isArray(limpio.filas) ? limpio.filas : []).filter(Array.isArray).map((f) => f.map(String));
-        for (const k of ["intro", "slugs", "nombres", "comoElegir"]) if (!Array.isArray(limpio[k])) limpio[k] = [];
-        return limpio;
-      } catch (e) {
-        console.log(`Gemini clave ${todas.indexOf(clave) + 1} ${modelo}: ${e.name}`);
-      }
-    }
-  }
-  throw Object.assign(new Error("Ninguna clave de Gemini ha respondido (¿cuota agotada en todas?)"), { sinCuota: true });
+  const claves = separarClaves(process.env.GEMINI_API_KEY);
+  if (!claves.length) throw new Error("Falta el secreto GEMINI_API_KEY en el repositorio.");
+  gemini ??= crearGemini({ claves });
+  const g = await gemini(texto);
+  const limpio = Object.fromEntries(ESQUEMA_CLAVES.map((k) => [k, g?.[k] ?? (TIPOS[k] === "boolean" ? false : TIPOS[k] === "string" ? "" : [])]));
+  limpio.preguntas = (Array.isArray(limpio.preguntas) ? limpio.preguntas : []).filter((q) => q?.pregunta && q?.respuesta);
+  limpio.filas = (Array.isArray(limpio.filas) ? limpio.filas : []).filter(Array.isArray).map((f) => f.map(String));
+  for (const k of ["intro", "slugs", "nombres", "comoElegir"]) if (!Array.isArray(limpio[k])) limpio[k] = [];
+  return limpio;
 }
 
 async function escribir(tipo, productos, auto, texto, tema = null) {
@@ -127,18 +126,20 @@ async function escribir(tipo, productos, auto, texto, tema = null) {
 async function main() {
   const auto = leer(AUTO);
   const descartes = leer(DESCARTES);
+  const reserva = leer(RESERVADAS);
   const catalogo = leer(new URL("datos/oficiales.json", SRC));
   const coches = leer(new URL("datos/coches-top.json", SRC)).modelos;
   const busquedas = leer(new URL("datos/busquedas-google.json", SRC)).modelos;
   const porSlug = new Map(catalogo.map((p) => [p.slug, p]));
-  const yaHoy = programadas().filter((p) => p.publicar === hoy).length + auto.filter((g) => g.publicar === hoy).length;
+  const yaHoy = programadasHoy() + auto.filter((g) => g.publicar === hoy).length;
   const cupo = PRUEBA ? 1 : Math.max(0, MAXIMO - yaHoy);
   console.log(`Hoy ${hoy}: ${yaHoy} ya publicados o programados; se escriben hasta ${cupo}.`);
   const nuevas = [];
+  let pendiente = false; // faltan artículos por culpa de Gemini: el workflow lo vuelve a intentar más tarde
   const intentadas = new Set();
-  while (nuevas.length < cupo) {
-    const texto = textoGuias(auto);
-    const hechas = new Set(auto.map((g) => g.busqueda).filter(Boolean));
+  while (nuevas.length < cupo || reserva.length < RESERVA) {
+    const texto = textoGuias([...auto, ...reserva]);
+    const hechas = new Set([...auto, ...reserva].map((g) => g.busqueda).filter(Boolean));
     const temas = temasDeBusquedas({ coches, busquedas, catalogo, hechas, escritas: comparativasEscritas(texto) });
     const p = [...temas, ...propuestasPropias(catalogo, texto)].find((x) => !descartes[clavePropuesta(x.slugs)] && !intentadas.has(clavePropuesta(x.slugs)));
     if (!p) break;
@@ -150,7 +151,7 @@ async function main() {
     try {
       r = await escribir(tipo, p.slugs.map((s) => porSlug.get(s)), auto, texto, p.busqueda ? p : null);
     } catch (e) {
-      if (e.sinCuota) { console.log(`::warning::${e.message} Se para aquí con ${nuevas.length} escritas.`); break; }
+      if (e.sinCuota) { pendiente = nuevas.length < cupo; console.log(`::warning::${e.message} Se para aquí con ${nuevas.length} escritas.`); break; }
       throw e;
     }
     if (r.descartar || r.fallo) {
@@ -159,15 +160,31 @@ async function main() {
       continue;
     }
     if (PRUEBA) { console.log(JSON.stringify(r.nueva, null, 2)); return; }
+    if (vaALaReserva(yaHoy + nuevas.length, reserva.length)) {
+      const { publicar, ...sinFecha } = r.nueva;
+      reserva.push(sinFecha);
+      console.log(`A la reserva (${reserva.length}): ${r.nueva.titulo}`);
+      continue;
+    }
     auto.push(r.nueva);
     nuevas.push(r.nueva);
     console.log(`::notice::Nueva guía: https://chollovoltio.es/guias/${r.nueva.slug}`);
   }
   if (PRUEBA) return;
+  if (!yaHoy && !nuevas.length) {
+    const g = sacarDeReserva(reserva, { enCatalogo: new Set(porSlug.keys()), slugsUsados: slugsUsados(textoGuias(auto)) });
+    if (g) {
+      const guia = { ...g, publicar: hoy };
+      auto.push(guia);
+      nuevas.push(guia);
+      console.log(`::notice::Sale un artículo de la reserva: ${g.titulo} (quedan ${reserva.length})`);
+    }
+  }
+  writeFileSync(RESERVADAS, `${JSON.stringify(reserva, null, 2)}\n`);
   writeFileSync(DESCARTES, `${JSON.stringify(descartes, null, 2)}\n`);
   writeFileSync(AUTO, `${JSON.stringify(auto, null, 2)}\n`);
   const titulo = nuevas.length === 1 ? nuevas[0].titulo : `${nuevas.length} artículos nuevos`;
-  writeFileSync(process.env.GITHUB_OUTPUT || "/dev/null", `n=${nuevas.length}\ntitulo=${titulo}\n`, { flag: "a" });
+  writeFileSync(process.env.GITHUB_OUTPUT || "/dev/null", `n=${nuevas.length}\ntitulo=${titulo}\npendiente=${pendiente ? "si" : ""}\n`, { flag: "a" });
   console.log(`Escritas hoy: ${nuevas.length}.`);
 }
 

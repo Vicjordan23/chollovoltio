@@ -5,6 +5,7 @@ name: Artículos automáticos
 # comparativas y análisis que faltan, hasta 5 contando lo que el calendario ya publica ese día; si la web compila y pasan
 # los tests, lo sube a main (Cloudflare lo publica). Sin tareas en el PC y sin cron nuevo: se engancha a «Publicar en
 # Telegram», que cron-job.org ya lanza cada 30 minutos; sitio/scripts/articulos-ultimo.txt evita repetir en el mismo día.
+# 22/12/2026: si Gemini está saturado o sin cuota, el día queda «pendiente» y se vuelve a intentar cada 4 horas.
 on:
   workflow_dispatch:
     inputs:
@@ -34,12 +35,15 @@ jobs:
           sparse-checkout: sitio/scripts
       - id: mirar
         run: |
-          hoy=$(TZ=Europe/Madrid date +%F); hora=$(TZ=Europe/Madrid date +%H)
-          ultimo=$(cat sitio/scripts/articulos-ultimo.txt 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = workflow_dispatch ] || { [ "$ultimo" != "$hoy" ] && [ "$hora" -ge 10 ]; }; then
+          hoy=$(TZ=Europe/Madrid date +%F); hora=$(TZ=Europe/Madrid date +%-H)
+          # «2026-12-22» = hecho; «2026-12-22 pendiente 10» = a las 10 h faltaron artículos por culpa de Gemini
+          read -r dia estado antes < sitio/scripts/articulos-ultimo.txt || true
+          if [ "${{ github.event_name }}" = workflow_dispatch ] ||
+             { [ "$hora" -ge 10 ] && [ "$dia" != "$hoy" ]; } ||
+             { [ "$hora" -ge 10 ] && [ "$estado" = pendiente ] && [ $((hora - antes)) -ge 4 ]; }; then
             echo "si=si" >> "$GITHUB_OUTPUT"
           else
-            echo "Hoy ya se ha hecho ($ultimo) o aún no son las 10 ($hora h)."
+            echo "Hoy ya se ha hecho ($dia $estado $antes) o aún no toca ($hora h)."
           fi
 
   escribir:
@@ -53,7 +57,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ inputs.prueba && github.ref_name || 'main' }}  # la prueba usa la rama desde la que se lanza
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -73,21 +77,23 @@ jobs:
         env:
           N: ${{ steps.guias.outputs.n }}
           TITULO: ${{ steps.guias.outputs.titulo }}
+          PENDIENTE: ${{ steps.guias.outputs.pendiente }}
         run: |
-          TZ=Europe/Madrid date +%F > scripts/articulos-ultimo.txt
+          TZ=Europe/Madrid date "+%F${PENDIENTE:+ pendiente %-H}" > scripts/articulos-ultimo.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/datos/guias-auto.json scripts/articulos-descartados.json scripts/articulos-ultimo.txt
+          git add src/datos/guias-auto.json scripts/articulos-descartados.json scripts/articulos-reserva.json scripts/articulos-ultimo.txt
           if [ "${N:-0}" -gt 0 ]; then MENSAJE="guías: $TITULO (automática)"; else MENSAJE="guías: nada nuevo hoy"; fi
-          git commit -qm "$MENSAJE"
+          git diff --cached --quiet || git commit -qm "$MENSAJE"
           for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done
           [ "${N:-0}" -gt 0 ] && echo "::notice::$N guías nuevas en https://chollovoltio.es/guias" || true
-      - name: Apuntar el día aunque algo falle (no se reintenta cada 30 minutos)
+      - name: Apuntar el intento aunque algo falle (se repite en 4 horas, no cada 30 minutos)
         if: failure() && !inputs.prueba
         run: |
           git checkout -- . && git clean -fdq
-          TZ=Europe/Madrid date +%F > scripts/articulos-ultimo.txt
+          TZ=Europe/Madrid date "+%F pendiente %-H" > scripts/articulos-ultimo.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/articulos-ultimo.txt && git commit -qm "guías: fallo hoy, se reintenta mañana"
+          git add scripts/articulos-ultimo.txt
+          git diff --cached --quiet || git commit -qm "guías: fallo, se reintenta en 4 horas"
           for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done

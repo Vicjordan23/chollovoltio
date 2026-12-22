@@ -24,6 +24,8 @@ import urllib.request
 from datetime import datetime
 from pathlib import Path
 
+import gemini_texto
+
 AQUI = Path(__file__).resolve().parent
 FABRICA = AQUI / "fabrica"
 RAW = "https://raw.githubusercontent.com/Vicjordan23/tesla-telegram/main/"
@@ -31,7 +33,6 @@ OFICIALES = "https://raw.githubusercontent.com/Vicjordan23/teslachollos/main/app
 CUANTOS = 6
 PRIMERA_HORA = 10
 GANCHO_EJEMPLO = {"tesla": "Tu Tesla es un horno al sol", "recetas": "Se te pega todo en la cesta", "voltio": "Siempre buscando el cable de carga"}
-MODELOS_TEXTO = ("gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest")
 
 SITIOS = {
     "tesla": {
@@ -190,8 +191,7 @@ def guion_por_reglas(puntos):
 
 def guion_con_ia(nombre, puntos, sitio):
     """Frases escritas por Gemini SOLO con datos de la ficha. None si no hay clave o no cumple las comprobaciones."""
-    clave = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not clave or not puntos:
+    if not puntos:
         return None
     fuente = nombre + "\n" + "\n".join(puntos)
     # 17/12 (métricas de TikTok 3-16/12): los vídeos que abren con el PROBLEMA concreto que resuelve el producto
@@ -203,14 +203,8 @@ def guion_con_ia(nombre, puntos, sitio):
               '"frases":[{"texto":"frase hablada de 7 a 12 palabras, como a un amigo","rotulo":"2 o 3 palabras"}]} '
               "con 2 frases (qué es y qué ventaja tiene); si hay un aviso de compatibilidad, añade una tercera "
               'que empiece por "Ojo".\n\nFICHA:\n' + fuente)
-    cuerpo = json.dumps({"contents": [{"parts": [{"text": pedido}]}],
-                         "generationConfig": {"responseMimeType": "application/json"}}).encode()
-    for modelo in MODELOS_TEXTO:
+    for intento, (modelo, d) in enumerate(gemini_texto.respuestas(pedido)):  # 22/12: todas las claves y modelos, con reintentos
         try:
-            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
-                                         cuerpo, {"Content-Type": "application/json", "x-goog-api-key": clave})
-            with urllib.request.urlopen(req, timeout=90) as r:
-                d = json.loads(json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"])
             frases = [{"texto": recortar(f["texto"]), "rotulo": limpiar(f.get("rotulo", ""))[:24]} for f in d["frases"][:3]]
             gancho = limpiar(d.get("gancho", "")).strip(" ¿?")
             gancho = f"¿{gancho[:1].upper()}{gancho[1:]}?" if 3 <= len(gancho.split()) <= 10 else ""
@@ -222,7 +216,9 @@ def guion_con_ia(nombre, puntos, sitio):
                 return frases
             print(f"guion: {modelo} no pasa la comprobación de datos")
         except Exception as e:
-            print(f"guion: {modelo} no ha podido ({type(e).__name__} {getattr(e, 'code', '')})")
+            print(f"guion: respuesta de {modelo} mal formada ({type(e).__name__})")
+        if intento == 3:
+            break
     return None
 
 

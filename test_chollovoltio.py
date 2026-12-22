@@ -100,6 +100,20 @@ class EnlaceEnReels(unittest.TestCase):
         self.assertIsNone(publicar_reels.pendiente([ayer, fecha_ajena], {}, ahora))
         self.assertEqual(publicar_reels.pendiente([ayer, fecha_ajena, hoy], {}, ahora)["id"], hoy["id"])
 
+    def test_reel_del_espacio_solo_si_es_el_de_hoy(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        import reels
+        with tempfile.TemporaryDirectory() as d:
+            carpeta = Path(d)
+            self.assertIsNone(reels.reel_espacio(carpeta, "2026-12-23"))  # sin él salen los reels de producto de siempre
+            for fecha, sale in (("2026-12-22", False), ("2026-12-23", True)):  # nunca el de otro día
+                (carpeta / "espacio.mp4").write_bytes(b"x")
+                (carpeta / "espacio.json").write_text(json.dumps({"fecha": fecha, "textos": {"facebook": "f"}}), encoding="utf-8")
+                self.assertEqual(bool(reels.reel_espacio(carpeta, "2026-12-23")), sale)
+                self.assertFalse((carpeta / "espacio.json").exists())
+
 
 if __name__ == "__main__":
     unittest.main()

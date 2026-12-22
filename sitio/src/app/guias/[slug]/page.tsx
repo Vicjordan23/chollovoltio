@@ -15,6 +15,7 @@ import { TiraChollos } from "@/components/TiraChollos";
 import { CHOLLOS, chollosDeVersion, formatoFecha, primeros, resumen, ULTIMA_REVISION } from "@/datos/chollos";
 import { listaDelBloque, MIN_BLOQUE, portadaDe, seleccion } from "@/lib/guias-fotos";
 import { CONSEJOS_CATEGORIA, HUBS } from "@/lib/contenido";
+import { hayPaginaDeModelo } from "@/lib/enlaces";
 import { GUIA_POR_SLUG, GUIAS, guiasRelacionadas, type BloqueGuia, type Guia } from "@/lib/guias";
 import { lecturasDe } from "@/lib/lecturas";
 import { metaPagina } from "@/lib/seo";
@@ -28,9 +29,9 @@ export function generateStaticParams() {
 
 function enlaceDelBloque(b: BloqueGuia, total: number): { href: string; texto: string } | null {
   const nombre = CATEGORIAS.find((c) => c.id === b.categoria)?.nombre.toLowerCase();
-  if (b.version && b.categoria && total >= 4) return { href: `/modelo/${b.version}/${b.categoria}`, texto: `Ver las ${total} opciones de ${nombre}` };
+  if (b.version && b.categoria && hayPaginaDeModelo(b.version, b.categoria)) return { href: `/modelo/${b.version}/${b.categoria}`, texto: `Ver las ${total} opciones de ${nombre}` };
   if (b.categoria) return { href: `/categoria/${b.categoria}`, texto: `Ver todas las opciones de ${nombre}` };
-  if (b.version) return { href: `/modelo/${b.version}`, texto: "Ver todos los accesorios" };
+  if (b.version && HUBS[b.version]) return { href: `/modelo/${b.version}`, texto: "Ver todos los accesorios" };
   return null;
 }
 
@@ -50,6 +51,8 @@ function JsonLdArticulo({ g }: { g: Guia }) {
         headline: g.h1,
         description: g.descripcion,
         inLanguage: "es-ES",
+        image: portadaDe(g.slug).slice(0, 3).map((x) => x.foto),
+        ...(g.publicar ? { datePublished: g.publicar } : {}),
         dateModified: ULTIMA_REVISION,
         mainEntityOfPage: `${SITIO}/guias/${g.slug}`,
         author: { "@type": "Organization", name: "Chollo Voltio", url: SITIO },
@@ -75,6 +78,7 @@ export default async function PaginaGuia({ params }: PageProps<"/guias/[slug]">)
   const hub = g.version ? HUBS[g.version] : undefined;
   const lecturas = lecturasDe(`/guias/${g.slug}`, g.lecturas);
   const otras = guiasRelacionadas(g).filter((o) => !lecturas.some((l) => l.ruta === `/guias/${o.slug}`));
+  const suCategoria = CATEGORIAS.find((c) => c.id === g.bloques[0]?.categoria);
   const categorias = COMPARATIVAS.filter((c) => GUIAS_CATEGORIA[c.id]?.guias.includes(g.slug));
 
   return (
@@ -168,6 +172,13 @@ export default async function PaginaGuia({ params }: PageProps<"/guias/[slug]">)
               </Link>
             </li>
           ))}
+          {suCategoria && (
+            <li>
+              <Link href={`/categoria/${suCategoria.id}`} className="font-medium text-verde-boton hover:underline">
+                Todos los productos de {suCategoria.nombre.toLowerCase()} con precio de hoy
+              </Link>
+            </li>
+          )}
           {categorias.map((c) => (
             <li key={c.id}>
               <Link href={`/comparativas/${c.id}`} className="font-medium text-verde-boton hover:underline">

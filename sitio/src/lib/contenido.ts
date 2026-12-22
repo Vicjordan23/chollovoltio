@@ -112,6 +112,171 @@ const ESCRITOS: Record<string, HubModelo> = {
     preguntas: [PRECIO_FINAL],
     nota: "Para el BYD Seal, comprueba que la ficha nombre el Seal (no el Seal U, que es otro modelo).",
   },
+  "xpeng-g6": {
+    modelo: "xpeng-g6",
+    nombre: "Xpeng G6",
+    completo: "Xpeng G6",
+    parrafos: [
+      "El Xpeng G6 es un SUV eléctrico de corte cupé. Lleva una pantalla central grande, consola amplia y un suelo bastante plano, así que lo más útil a medida son las alfombrillas, el protector de pantalla y los organizadores de consola.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Cambian los accesorios con la actualización del G6?", respuesta: "Puede ser. El coche se ha renovado y algunas piezas de consola y pantalla no coinciden. Compara el año de tu coche con el de la ficha." },
+      { pregunta: "¿Valen los accesorios del Xpeng G9?", respuesta: "Solo los universales. El G9 es más grande y tiene otras medidas." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Xpeng G6, comprueba que la ficha nombre el G6 y el año de tu coche, antes o después de la actualización.",
+  },
+  "volvo-ex30": {
+    modelo: "volvo-ex30",
+    nombre: "Volvo EX30",
+    completo: "Volvo EX30 (desde 2024)",
+    parrafos: [
+      "El Volvo EX30 es el SUV eléctrico más pequeño de Volvo. Lo controla todo desde una pantalla central vertical y tiene la guantera y los huecos en el centro, por eso se buscan tanto los protectores de pantalla y los organizadores de consola.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Valen los accesorios del EX30 Cross Country?", respuesta: "Casi todo el interior coincide, pero confírmalo en la ficha. Lo exterior puede cambiar." },
+      { pregunta: "¿Merece la pena proteger la pantalla?", respuesta: "Sí, porque la usas para todo. Elige un cristal cortado para el EX30 y mira si trae guía de colocación." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Volvo EX30, comprueba que la ficha nombre el EX30 y no el EX40 ni el XC40, que son otros coches.",
+  },
+  "leapmotor-t03": {
+    modelo: "leapmotor-t03",
+    nombre: "Leapmotor T03",
+    completo: "Leapmotor T03",
+    parrafos: [
+      "El Leapmotor T03 es un urbano eléctrico de cuatro plazas. En un coche tan pequeño ayudan mucho las alfombrillas a medida, los organizadores que aprovechan los huecos y un maletero bien recogido.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Cabe un organizador en el maletero del T03?", respuesta: "Uno plegable y pequeño, sí. Mide el hueco antes: el maletero es corto si no abates los asientos." },
+      { pregunta: "¿Valen los accesorios del B10 o el B05?", respuesta: "No los que van a medida. Son coches de otro tamaño." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Leapmotor T03, comprueba que la ficha nombre el T03 y que sea para volante a la izquierda.",
+  },
+  "skoda-elroq": {
+    modelo: "skoda-elroq",
+    nombre: "Skoda Elroq",
+    completo: "Skoda Elroq (desde 2025)",
+    parrafos: [
+      "El Skoda Elroq es el SUV eléctrico compacto de Skoda. Tiene un maletero amplio y mucho hueco en la consola, así que una bandeja de maletero a medida y un organizador son de lo primero que se nota.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Valen los accesorios del Skoda Enyaq?", respuesta: "Algunos de consola se anuncian para los dos, porque se parecen por dentro. Alfombrillas de maletero y bandejas no: el Enyaq es más largo." },
+      { pregunta: "¿La bandeja va en el piso alto o en el bajo?", respuesta: "Depende de tu maletero. Mira en la ficha para qué posición del suelo está hecha." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Skoda Elroq, comprueba que la ficha nombre el Elroq y no solo el Enyaq.",
+  },
+  "byd-atto-3": {
+    modelo: "byd-atto-3",
+    nombre: "BYD Atto 3",
+    completo: "BYD Atto 3",
+    parrafos: [
+      "El BYD Atto 3 es el SUV compacto eléctrico de BYD y uno de los primeros que llegó a España. En otros países se vende como Yuan Plus, un nombre que verás en muchas fichas. Su pantalla giratoria pide un protector cortado a su medida.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Es lo mismo que el Yuan Plus?", respuesta: "Es el mismo coche con otro nombre. Aun así, comprueba el año y que la pieza sea para volante a la izquierda." },
+      { pregunta: "¿Qué protector de pantalla necesito?", respuesta: "Uno hecho para el Atto 3 y para el tamaño de tu pantalla, que cambia según la versión." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el BYD Atto 3, comprueba el año y el tamaño de pantalla. Si la ficha dice Yuan Plus, confirma que sirve en Europa.",
+  },
+  "volkswagen-id-4": {
+    modelo: "volkswagen-id-4",
+    nombre: "Volkswagen ID.4",
+    completo: "Volkswagen ID.4",
+    parrafos: [
+      "El Volkswagen ID.4 es un SUV eléctrico familiar que se vende desde 2021. Hay mucha oferta a medida y ha tenido cambios en el interior, sobre todo en la pantalla, así que el año importa.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Valen los accesorios del ID.5?", respuesta: "Los del habitáculo suelen coincidir porque comparten base. Los del maletero no siempre: el ID.5 tiene otra trasera." },
+      { pregunta: "¿Qué pantalla tiene mi ID.4?", respuesta: "Depende del año. Mídela en diagonal o míralo en el manual antes de pedir el protector." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Volkswagen ID.4, comprueba el año: la pantalla y parte de la consola han cambiado.",
+  },
+  "geely-e2": {
+    modelo: "geely-e2",
+    nombre: "Geely E2",
+    completo: "Geely E2",
+    parrafos: [
+      "El Geely E2 es un urbano eléctrico recién llegado a España. En otros mercados se llama EX2 o Xingyuan, y muchos accesorios aparecen con esos nombres.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Valen los accesorios del Geely EX2 o Xingyuan?", respuesta: "Es el mismo modelo en otros mercados, pero confirma que la pieza sea para volante a la izquierda y para tu año." },
+      { pregunta: "Hay pocas opiniones, ¿me fío?", respuesta: "El coche es nuevo y es normal. Mira las fotos, quién vende y que la devolución sea gratuita." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Geely E2, comprueba que la ficha nombre el E2 (o EX2) y que sea para volante a la izquierda.",
+  },
+  "deepal-s05": {
+    modelo: "deepal-s05",
+    nombre: "Deepal S05",
+    completo: "Deepal S05",
+    parrafos: [
+      "El Deepal S05 es el SUV compacto de Deepal, la marca de eléctricos de Changan. Es un coche reciente en España y la mayoría de sus accesorios vienen de vendedores especializados en modelos chinos.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Valen los accesorios del Deepal S07?", respuesta: "Los que van a medida, no: es un coche más grande." },
+      { pregunta: "¿Qué miro en las alfombrillas?", respuesta: "Que nombren el S05, que sean para volante a la izquierda y qué piezas incluye el juego." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Deepal S05, comprueba que la ficha nombre el S05 y no el S07.",
+  },
+  "kia-ev2": {
+    modelo: "kia-ev2",
+    nombre: "Kia EV2",
+    completo: "Kia EV2 (desde 2026)",
+    parrafos: [
+      "El Kia EV2 es el SUV eléctrico más pequeño de Kia. Como lleva poco tiempo a la venta, cada mes salen accesorios nuevos a medida: conviene revisar el catálogo de vez en cuando.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Valen los accesorios del Kia EV3?", respuesta: "Los universales, sí. Alfombrillas, bandejas y protectores no: el EV3 es más grande." },
+      { pregunta: "¿Cambia algo entre la versión de cuatro y la de cinco plazas?", respuesta: "La parte trasera puede cambiar. Si compras alfombrillas o fundas para detrás, comprueba para cuál son." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Kia EV2, comprueba que la ficha nombre el EV2 y no el EV3.",
+  },
+  "leapmotor-b05": {
+    modelo: "leapmotor-b05",
+    nombre: "Leapmotor B05",
+    completo: "Leapmotor B05",
+    parrafos: [
+      "El Leapmotor B05 es el compacto eléctrico de Leapmotor, más bajo que el B10. Comparten marca y estilo de interior, pero no las medidas de alfombrillas ni de maletero.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Valen los accesorios del B10?", respuesta: "Algunos organizadores de consola se anuncian para los dos. Alfombrillas y bandejas, no." },
+      { pregunta: "¿Qué compro primero?", respuesta: "Alfombrillas a medida y protector de pantalla. Después, un organizador de consola." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Leapmotor B05, comprueba que la ficha nombre el B05 y que sea para volante a la izquierda.",
+  },
+  "cupra-raval": {
+    modelo: "cupra-raval",
+    nombre: "Cupra Raval",
+    completo: "Cupra Raval (desde 2026)",
+    parrafos: [
+      "El Cupra Raval es el urbano eléctrico de Cupra. Es un modelo muy reciente, así que el catálogo a medida todavía está creciendo.",
+      UNIVERSALES,
+    ],
+    preguntas: [
+      { pregunta: "¿Valen los accesorios del Cupra Born?", respuesta: "No los que van a medida. El Born es otro coche y más grande." },
+      { pregunta: "¿Comparte accesorios con el Volkswagen ID. Polo?", respuesta: "Son coches parecidos por debajo, pero el interior cambia. Compra solo lo que nombre el Raval." },
+      PRECIO_FINAL,
+    ],
+    nota: "Para el Cupra Raval, comprueba que la ficha nombre el Raval y no el Born.",
+  },
 };
 
 /** Página de un modelo sin texto escrito a mano: solo datos ciertos (ventas de ANFAC y lo que hay en el catálogo). */

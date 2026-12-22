@@ -34,8 +34,8 @@ export async function generateMetadata({ params }: PageProps<"/modelo/[modelo]">
   if (!hub) return {};
   const n = chollosSoloDeModelo(modelo).length;
   return metaPagina({
-    titulo: `Accesorios ${hub.nombre}: ${n} a medida y los mejores universales`,
-    descripcion: `Accesorios para el ${hub.completo} con el precio de Amazon.es revisado cada día: alfombrillas, maletero, consola, pantalla, cable Tipo 2 y más.`,
+    titulo: `Accesorios ${hub.nombre}: alfombrillas, pantalla y maletero`,
+    descripcion: `${n} accesorios para el ${hub.completo} con el precio de Amazon.es revisado cada día: alfombrillas, maletero, consola, pantalla, cable Tipo 2 y más.`,
     ruta: `/modelo/${modelo}`,
   });
 }

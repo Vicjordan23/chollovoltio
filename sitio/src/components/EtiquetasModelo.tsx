@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { etiquetasDe } from "@/core";
+import { MODELOS_WEB } from "@/core/modelos";
 
 // Un color por marca, para reconocerlas de un vistazo.
 const COLORES: Record<string, string> = {
@@ -21,7 +22,7 @@ export function EtiquetasModelo({ modelos, className = "" }: { modelos: string; 
         const clase = `block rounded px-2 py-1 text-xs font-bold leading-5 sm:text-sm ${COLORES[e.id] ?? "bg-[#3b4a66] text-white"}`;
         return (
           <li key={e.id}>
-            {e.modelo ? (
+            {e.modelo && MODELOS_WEB.some((m) => m.id === e.modelo) ? (
               <Link href={`/modelo/${e.modelo}`} className={`${clase} hover:brightness-110`}>
                 {e.texto}
               </Link>

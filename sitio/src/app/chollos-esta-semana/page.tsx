@@ -8,7 +8,7 @@ import { Rejilla } from "@/components/Rejilla";
 import { ahorroDe, CHOLLOS, finalDe, formatoFecha, primeros, ULTIMA_REVISION } from "@/datos/chollos";
 import { metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
-import { MODELOS } from "@/core";
+import { MODELOS_WEB } from "@/core";
 
 const DIAS = 7;
 const desde = new Date(Date.parse(ULTIMA_REVISION) - DIAS * 86_400_000).toISOString().slice(0, 10);
@@ -66,7 +66,7 @@ export default function ChollosSemana() {
         <p className="text-texto-suave">
           Solo aparecen productos con el precio revisado en los últimos {DIAS} días ({recientes.length.toLocaleString("es-ES")} de{" "}
           {CHOLLOS.length.toLocaleString("es-ES")}). Última revisión: {formatoFecha(ULTIMA_REVISION)}. Si buscas algo concreto, prueba por modelo:{" "}
-          {MODELOS.map((m, i) => (
+          {MODELOS_WEB.map((m, i) => (
             <span key={m.id}>
               {i > 0 && ", "}
               <Link href={`/modelo/${m.id}`} className="font-medium text-verde-boton hover:underline">

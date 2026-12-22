@@ -88,7 +88,13 @@ class EnlaceEnReels(unittest.TestCase):
 
     def test_ficha_desconocida_cae_a_la_portada(self):
         import reels
-        self.assertEqual(reels.ficha_web("NOEXISTE"), "https://chollovoltio.es")
+        self.assertEqual(reels.ficha_web("NOEXISTE"), "https://chollovoltio.es/")
+
+    def test_apodo_de_la_ficha_como_en_la_web(self):
+        import reels
+        titulo = "[2 pzs] Cable de carga Tipo 2 con funda y ganchó, 5 m | Compatible con todo"
+        self.assertEqual(reels.fichas_web([{"asin": "B0A", "titulo": titulo}, {"asin": "B0B", "titulo": titulo}]),
+                         {"B0A": "2-pzs-cable-de-carga-tipo-2-con-funda", "B0B": "2-pzs-cable-de-carga-tipo-2-con-funda-b0b"})
 
     def test_un_reel_solo_sale_el_dia_de_su_precio(self):
         import publicar_reels

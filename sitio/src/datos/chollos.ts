@@ -109,13 +109,13 @@ export type IdOrden = (typeof ORDENES)[number]["id"];
 
 const BAJADAS = bajadas as Record<string, { antes: number; fecha: string }>;
 
-/** Bajada de precio reciente (precio de tienda anterior y fecha del cambio), o undefined. */
+/** Rebaja que muestra Amazon: precio de referencia que da su API (savingBasis) y fecha de la revisión. Nunca un historial propio. */
 export function bajadaDe(c: CholloOficial): { antes: number; fecha: string } | undefined {
   const b = BAJADAS[c.id];
   return b && b.antes > c.precioTienda ? b : undefined;
 }
 
-/** Productos que han bajado de precio: primero los que más bajan en proporción. */
+/** Productos rebajados en Amazon: primero los de mayor rebaja en proporción. */
 export const CHOLLOS_BAJADOS: CholloOficial[] = CHOLLOS.filter((c) => bajadaDe(c)).sort(
   (a, b) => (bajadaDe(b)!.antes - b.precioTienda) / bajadaDe(b)!.antes - (bajadaDe(a)!.antes - a.precioTienda) / bajadaDe(a)!.antes,
 );
@@ -149,11 +149,11 @@ export function urgenciaDe(c: CholloOficial): Urgencia | undefined {
 export const finalDe = (c: CholloOficial) => precioFinal(c.precioTienda, c.tienda);
 const OFERTAS = ofertasAmazon as { f: string; items: { asin: string; ahora: number; antes: number; pct: number }[] };
 const OFERTA_DE = new Map(OFERTAS.items.map((o) => [o.asin, o]));
-/** Una bajada de precio cuenta como descuento durante una semana. */
+/** La rebaja de una revisión cuenta como descuento durante una semana. */
 const DIAS_REBAJA = 7;
 
 /**
- * Descuento real en Amazon: la oferta de hoy (precio anterior o PVPR) o, si no hay, la bajada de la última semana.
+ * Descuento real en Amazon: la oferta de hoy (precio anterior o PVPR) o, si no hay, la rebaja de la última revisión.
  * Con el código de tienda ya no hay descuento (Amazon no tiene), así que sin esto todo salía a 0 %.
  */
 export function rebajaDe(c: CholloOficial): { antes: number; pct: number } | undefined {

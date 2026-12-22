@@ -1,7 +1,7 @@
 import { CHOLLOS, ULTIMA_REVISION, type CholloOficial } from "@/datos/chollos";
 import datos from "@/datos/ofertas.json";
 
-/** Descuento real de hoy: precio anterior visto (por Amazon o por nosotros) o PVPR que indica Amazon. */
+/** Descuento real de hoy: precio anterior o PVPR que indica Amazon, nunca un historial propio. */
 export interface Oferta {
   asin: string;
   ahora: number;

@@ -38,7 +38,7 @@ const PREGUNTAS = [
   {
     pregunta: "¿Qué descuento es el que se muestra?",
     respuesta:
-      "La diferencia entre el precio actual y el precio anterior (o el PVPR) de Amazon.es, o la bajada que hemos visto en la última semana.",
+      "La diferencia entre el precio actual y el precio anterior (o el PVPR) que muestra Amazon.es.",
   },
   {
     pregunta: "¿Cada cuánto se actualiza esta página?",

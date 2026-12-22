@@ -33,11 +33,10 @@ export async function generateMetadata({ params }: PageProps<"/comparativas/[tip
 const BOTON = "rounded-full px-5 py-2.5 text-center font-bold";
 
 function Cambio({ x }: { x: Comparado }) {
-  if (!x.cambio) return <span className="text-sm text-texto-suave">Sin cambios recientes</span>;
-  const baja = x.cambio.diferencia < 0;
+  if (!x.cambio) return <span className="text-sm text-texto-suave">Sin rebaja en Amazon</span>;
   return (
-    <span className={`text-sm font-semibold ${baja ? "text-verde" : "text-ambar"}`}>
-      {baja ? "▼ Ha bajado" : "▲ Ha subido"} {formatoEuros(Math.abs(x.cambio.diferencia))} ({x.cambio.porcentaje} %)
+    <span className="text-sm font-semibold text-verde">
+      ▼ Rebajado {formatoEuros(x.cambio.diferencia)} ({x.cambio.porcentaje} %)
     </span>
   );
 }

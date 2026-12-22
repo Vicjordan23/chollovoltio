@@ -200,7 +200,7 @@ export default async function FichaChollo({ params }: PageProps<"/chollo/[slug]"
           </div>
           {bajada && (
             <p className="insignia-late w-fit rounded-md bg-[#15803d] px-3 py-1.5 text-sm font-bold text-white">
-              ↓ Ha bajado {formatoEuros(bajada.antes - c.precioTienda)}: antes costaba {formatoEuros(bajada.antes)} (cambio del {formatoFecha(bajada.fecha)})
+              ↓ {formatoEuros(bajada.antes - c.precioTienda)} menos que el precio de referencia de Amazon ({formatoEuros(bajada.antes)})
             </p>
           )}
           {urgencia && <AvisoUrgencia u={urgencia} grande />}

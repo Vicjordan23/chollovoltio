@@ -28,8 +28,8 @@ export default function ComoElegimos() {
 
       <h2>De dónde salen los precios</h2>
       <ul>
-        <li>Cada día revisamos el precio de cada producto en Amazon.es y guardamos el anterior.</li>
-        <li>Las «bajadas de precio» comparan con nuestra revisión anterior, no con un precio de referencia inflado.</li>
+        <li>Cada día revisamos el precio de cada producto en Amazon.es.</li>
+        <li>Las «bajadas de precio» comparan con el precio anterior o recomendado que muestra Amazon. No llevamos un historial de precios propio.</li>
         <li>El precio válido es siempre el que ves en Amazon al pagar: puede cambiar en cualquier momento.</li>
       </ul>
 

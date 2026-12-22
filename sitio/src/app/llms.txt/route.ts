@@ -18,7 +18,7 @@ export function GET() {
 
 ## Páginas principales
 - [Chollos de esta semana](${SITIO}/chollos-esta-semana): accesorios con más descuento, con precio revisado en los últimos 7 días.
-- [Bajadas de precio](${SITIO}/bajadas-de-precio): productos que cuestan menos que en la revisión anterior.
+- [Bajadas de precio](${SITIO}/bajadas-de-precio): productos rebajados en Amazon.es sobre el precio anterior o recomendado que muestra la tienda.
 - [Comparativas](${SITIO}/comparativas): cables Tipo 2, balizas V16, alfombrillas, cargadores USB y más, comparados por tipo.
 - [Guías](${SITIO}/guias): qué comprar primero, kit de emergencia, regalos y guías por modelo.
 - [Los mejores](${SITIO}/mejores): artículos «Los mejores…» con los productos ordenados por lo que anuncia cada ficha y el precio de hoy.

@@ -35,7 +35,7 @@ VIGENCIA = timedelta(hours=24)
 ESPERAS, PAUSA = 30, 10  # Instagram procesa el video: hasta 5 minutos
 # Prueba de una semana (Vic, 12/12/2026): el enlace de la ficha en el primer comentario del reel de Facebook
 # (en la descripción de un reel no se puede pulsar). Pasada esta fecha deja de comentar solo.
-COMENTAR_HASTA = "2027-01-09"  # 16/12: ampliado a la fecha de decisión de Chollo Voltio
+COMENTAR_HASTA = "9999-12-31"  # 22/12: fijo, como en Chollesla; es el único enlace pulsable del reel
 
 
 class Fallo(Exception):

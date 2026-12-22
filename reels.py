@@ -14,6 +14,7 @@ import re
 import shutil
 import subprocess
 import sys
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -59,14 +60,40 @@ def candidatos(catalogo, hechos, hoy, cuantos):
     return salida
 
 
+def titulo_web(t, maximo=78):
+    """El mismo recorte que «corto» en sitio/scripts/importar.mjs."""
+    t = re.sub(r"[\[\]]", "", re.sub(r"\s+", " ", t)).strip()
+    for sep in (" | ", " – ", " - ", ", ", " (", ": "):
+        i = t.find(sep, 25)
+        if 0 < i <= maximo:
+            t = t[:i]
+            break
+    if len(t) > maximo:
+        t = re.sub(r"\s+\S*$", "", t[:maximo])
+    return re.sub(r"[\s,;:\-(]+$", "", t)
+
+
+def fichas_web(catalogo):
+    """ASIN -> apodo de su ficha, calculado como la web (importar.mjs) con el catálogo de hoy.
+    22/12: antes se leía sitio/src/datos/oficiales.json, que solo se renueva al compilar la web: a los productos
+    nuevos les faltaba la ficha y el reel salía sin enlace en el primer comentario de Facebook."""
+    usados, fichas = set(), {}
+    for p in catalogo:
+        s = "".join(c for c in unicodedata.normalize("NFKD", titulo_web(p["titulo"])) if not "\u0300" <= c <= "\u036f")
+        s = "-".join(re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-").split("-")[:9])
+        if s in usados:
+            s += "-" + p["asin"].lower()
+        usados.add(s)
+        fichas[p["asin"]] = s
+    return fichas
+
+
 def ficha_web(asin):
-    """Dirección de la ficha del chollo en chollovoltio.es (el apodo sale del mismo listado que usa la web)."""
+    """Dirección de la ficha del chollo en chollovoltio.es; si no está en el catálogo, la portada."""
     try:
-        listado = json.loads((AQUI / "sitio" / "src" / "datos" / "oficiales.json").read_text(encoding="utf-8"))
-        apodo = next(o["slug"] for o in listado if o["id"] == asin)
-        return "https://chollovoltio.es/chollo/" + apodo
-    except (OSError, ValueError, StopIteration, KeyError):
-        return "https://chollovoltio.es"
+        return "https://chollovoltio.es/chollo/" + fichas_web(json.loads((AQUI / "catalogo.json").read_text(encoding="utf-8")))[asin]
+    except (OSError, ValueError, KeyError):
+        return "https://chollovoltio.es/"
 
 
 def montar(p, i, hoy, destino):
@@ -256,12 +283,12 @@ def montar_flash(p, hoy, destino, guardar_guion=False):
                    "planos": [plano(carpeta, 1, "aleja", rotulo=rot, sonido="caja_registradora")]
                    + ([plano(carpeta, foto_n(1), "acerca", rotulo=dict(rot, fijo=True), desde="barato#1")] if pct >= 5 else [])})
     quien = f"tenga un {p['grupo']}" if not p["general"] else "tenga un eléctrico"
-    lineas.append({"id": "cierre", "voz": "narra", "texto": f"Enlace en la bio. Mándaselo a quien {quien}.",
+    lineas.append({"id": "cierre", "voz": "narra", "texto": f"Lo tienes en {{chollovoltio.es|chollo voltio punto es}}. Mándaselo a quien {quien}.",
                    "planos": [plano(carpeta, 1, "acerca", modo="cierre")]})
     fecha = f"{hoy[8:10]}/{hoy[5:7]}/{hoy[:4]}"
     g = {"titulo": f"{corto} | {precio}", "estilo": "viral", "marca": "voltio", "fecha": hoy, "sin_telegram": True,
          "producto": {"asin": p["asin"], "nombre": corto, "corto": corto, "precio": precio, "fecha_precio": fecha,
-                      "ficha_web": ficha_web(p["asin"]), "campana": "voltio-" + nombre, "cierre_titulo": "Enlace en la bio",
+                      "ficha_web": ficha_web(p["asin"]), "campana": "voltio-" + nombre, "cierre_titulo": "Lo tienes en",
                       "etiqueta_extra": "#" + p["grupo"].replace(" ", "").replace("-", ""), "frase": gu["gancho"]},
          "resumen": f"{gu['gancho']}\n👉 {corto}: {precio}" + (f" (-{pct} %)" if pct >= 5 else ""),
          "fotos_origen": f"Fotos de la ficha de Amazon.es {p['asin']}.",

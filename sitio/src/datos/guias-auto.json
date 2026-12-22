@@ -1167,5 +1167,85 @@
     "version": "xpeng-g6",
     "busqueda": "protector pantalla xpeng g6",
     "publicar": "2026-12-20"
+  },
+  {
+    "slug": "funda-llave-geely-e2-guia",
+    "titulo": "Funda llave Geely E2: guía de compra y opciones",
+    "h1": "Funda para llave de Geely E2: guía de compra",
+    "descripcion": "Guía de compra de funda para llave de Geely E2. Comparamos opciones de silicona TPU y cuero para proteger tu mando de 4 botones sin perder señal.",
+    "resumen": "Comparativa de fundas para la llave inteligente del Geely E2 en acabados de silicona y cuero.",
+    "intro": [
+      "Proteger la llave inteligente de tu coche ayuda a prevenir arañazos, suciedad y golpes derivados del uso diario. Contar con una funda a medida conserva el mando en buen estado sin interferir en su manejo.",
+      "En corto: elige la funda de silicona si buscas una carcasa flexible antideslizante con membrana para las teclas, o la opción de cuero si prefieres acabado repelente al agua con cordón cosido a mano."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 22 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "ysbxitu-funda-de-silicona-para-llave-de-coche-compatible",
+        "ysbxitu-funda-para-llave-de-coche-de-cuero-compatible"
+      ],
+      "nombres": [
+        "Ysbxitu Funda Silicona",
+        "Ysbxitu Funda Cuero"
+      ],
+      "filas": [
+        [
+          "Compatibilidad declarada",
+          "Geely EX2 2025 2026 (4 botones)",
+          "Geely EX2 2025 2026 (4 teclas)"
+        ],
+        [
+          "Material declarado",
+          "Silicona de alta calidad / TPU",
+          "Cuero importado"
+        ],
+        [
+          "Detalles de fabricación",
+          "Membrana sobre las teclas, antideslizante y antirrotura",
+          "Revestimiento repelente al agua y cordón cosido a mano"
+        ],
+        [
+          "Impacto en la señal",
+          "Señal sin pérdidas",
+          "Señal sin pérdidas"
+        ],
+        [
+          "Color declarado",
+          "Rojo brillante",
+          "Rojo"
+        ],
+        [
+          "Para quién",
+          "Para quien busca una funda flexible de silicona con membrana protectora en los botones",
+          "Para quien prefiere el tacto del cuero tratado y cordón llavero cosido a mano"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Verifica los botones de tu mando: ambos modelos están indicados para mandos inteligentes de 4 botones o teclas de Geely EX2 2025 y 2026.",
+      "Elige el material según tu preferencia: la versión de silicona ofrece funciones antideslizantes, mientras que la de cuero destaca por su revestimiento repelente al agua.",
+      "Considera los accesorios: el modelo de cuero incluye un cordón cosido a mano para el llavero, detalle que no consta en la ficha de silicona.",
+      "Revisa la transmisión de señal: las dos opciones declaran una carcasa delgada que mantiene la señal sin pérdidas entre el coche y la llave."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más fundas de llave para Geely E2",
+        "version": "geely-e2",
+        "categoria": "llaves"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Afectan estas fundas a la señal del mando de Geely E2?",
+        "respuesta": "Según declaran los fabricantes de ambas fundas, su diseño delgado permite una señal sin pérdidas y no bloquea la conexión remota con el vehículo."
+      },
+      {
+        "pregunta": "¿Para qué tipo de mando son compatibles estas fundas?",
+        "respuesta": "Las fichas indican compatibilidad con el mando inteligente Geely EX2 2025 y 2026 de 4 botones o teclas."
+      }
+    ],
+    "version": "geely-e2",
+    "busqueda": "funda llave geely e2",
+    "publicar": "2026-12-22"
   }
 ]

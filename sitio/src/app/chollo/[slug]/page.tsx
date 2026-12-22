@@ -5,7 +5,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { acortarSinPuntos, aplicarAfiliado, esUniversal, formatoEuros, jsonLdMigas, modelosDe, nombreCategoria, nombreModelo, porcentajeAhorro, precioFinal, TIENDAS } from "@/core";
 import { CompartirFicha, CopiarCodigo } from "@/components/AccionesChollo";
-import { AvisameSiBaja } from "@/components/AvisameSiBaja";
 import { AvisoPrecio } from "@/components/AvisoPrecio";
 import { ofertaDe } from "@/lib/ofertas";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
@@ -241,7 +240,6 @@ export default async function FichaChollo({ params }: PageProps<"/chollo/[slug]"
               Añadir a la cesta de Amazon (y decidir después)
             </a>
           )}
-          {c.tienda === "amazon" && <AvisameSiBaja asin={c.id} precio={final} />}
           <a
             href={TELEGRAM}
             target="_blank"

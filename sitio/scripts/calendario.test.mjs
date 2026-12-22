@@ -15,7 +15,8 @@ test("no hay dos piezas con la misma ruta", () => {
 
 test("las lecturas apuntan a guías o artículos que existen", () => {
   const rutas = todasLasRutas();
-  const conModelo = (r) => r.includes("${m.id}");
+  // Las de modelo, comparativas y categorías salen del catálogo, no de estos ficheros.
+  const conModelo = (r) => r.includes("${m.id}") || !/^\/(guias|mejores)\//.test(r);
   for (const p of programadas())
     for (const l of p.lecturas) {
       if (conModelo(l)) continue;

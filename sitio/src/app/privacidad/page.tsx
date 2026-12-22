@@ -10,8 +10,8 @@ export default function Privacidad() {
   return (
     <Legal titulo="Política de privacidad">
       <p>
-        Chollo Voltio se usa <strong>sin cuenta y sin dar ningún dato personal</strong>. No hay registro, formularios ni
-        boletín por email.
+        Chollo Voltio se usa <strong>sin cuenta y sin dar ningún dato personal</strong>. No hay registro ni
+        boletín por email. Solo tratamos tu email si pides una alerta de precio, como se explica abajo.
       </p>
 
       <h2>Responsable</h2>
@@ -38,6 +38,14 @@ export default function Privacidad() {
           mostrarlas, como en cualquier imagen enlazada.
         </li>
         <li>
+          <strong>Alertas «Avísame si baja»</strong>: si pides una, guardamos tu email (o el identificador de tu chat con
+          nuestro bot, si eliges Telegram), el producto, el precio de ese momento y la fecha, solo para enviarte ese aviso.
+          Base legal: tu consentimiento (art. 6.1.a del RGPD). Las gestiona Chollesla
+          (chollesla.es), otra web del mismo responsable. La alerta se cierra al enviarte el aviso y se borra 90 días
+          después, o al año si el precio no baja. Puedes borrarla antes con el enlace de cada correo o escribiendo /borrar
+          al bot.
+        </li>
+        <li>
           <strong>Google Analytics</strong>, solo si aceptas las cookies: páginas vistas, de dónde vienes, tipo de
           dispositivo y ubicación aproximada, con un identificador de cookie. Lo trata Google Ireland Ltd. como encargado,
           con la IP anonimizada. Base legal: tu consentimiento (art. 6.1.a del RGPD), que puedes retirar en la{" "}
@@ -60,6 +68,7 @@ export default function Privacidad() {
           Cloudflare, Inc. aloja la web y sus estadísticas. Es una empresa de EE. UU. adherida al Marco de Privacidad de Datos UE-EE. UU. y
           que ofrece cláusulas contractuales tipo de la Comisión Europea.
         </li>
+        <li>Los correos de las alertas de precio se envían con un proveedor de envío de correo con contrato de encargo y garantías del RGPD, y los mensajes, a través de Telegram.</li>
         <li>Las estadísticas propias se guardan en la base de datos de Cloudflare (D1), dentro de la misma cuenta.</li>
         <li>
           Google Ireland Ltd. (Google Analytics), solo con tu consentimiento. Google LLC puede tratar datos en EE. UU.; está

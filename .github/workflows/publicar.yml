@@ -73,6 +73,10 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-montserrat
           pip install --quiet pillow numpy edge-tts imageio-ffmpeg
+          # el reel de la web («del espacio a la tienda»), con el código de recetas-telegram; si falla, salen los de producto
+          (git clone -q --depth 1 --filter=blob:none --sparse https://github.com/Vicjordan23/recetas-telegram "$RUNNER_TEMP/plantilla" &&
+           git -C "$RUNNER_TEMP/plantilla" sparse-checkout set fabrica/espacio fabrica/motor &&
+           bash "$RUNNER_TEMP/plantilla/fabrica/espacio/diario.sh" voltio "$RUNNER_TEMP/medios") || echo "::warning::Hoy no hay reel del espacio"
           python3 reels.py --medios "$RUNNER_TEMP/medios"
           URL="$(git remote get-url origin)"
           AUTH="$(git config --get http.https://github.com/.extraheader)"

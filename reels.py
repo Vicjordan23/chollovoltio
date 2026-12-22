@@ -327,6 +327,17 @@ def prueba_flash(carpeta, asin=None):
     print("hecho:", video.name, p["grupo"], f"-{publicar.rebaja(p):.0f} %")
 
 
+def reel_espacio(carpeta, hoy):
+    """22/12 (vic): el primer reel del día es el de la web («del espacio a la tienda») y sustituye a uno de producto.
+    Lo deja hecho fabrica/espacio/diario.sh (recetas-telegram) en la carpeta; si no está, salen los de producto de siempre."""
+    ficha = carpeta / "espacio.json"
+    if not ficha.exists():
+        return None
+    e = json.loads(ficha.read_text(encoding="utf-8"))
+    ficha.unlink()
+    return e if e["fecha"] == hoy and (carpeta / "espacio.mp4").exists() else None
+
+
 def main(args):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -364,6 +375,13 @@ def main(args):
         catalogo = leer(AQUI / "catalogo.json", [])
     hechos = {e["id"].rsplit("-", 1)[-1] for e in cola}
     cupo, nuevas = 1 if prueba else len(HORAS), []
+    espacio = None if prueba else reel_espacio(carpeta, hoy)
+    if espacio:
+        id_ = f"dia-{hoy}-1-ESPACIO"
+        video = (carpeta / "espacio.mp4").rename(carpeta / f"{id_}.mp4")
+        nuevas.append(dict({"id": id_, "desde": f"{hoy} {max(HORAS[0], ahora.hour):02d}:00",
+                            "video": f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', '')}/medios/{video.name}"}, **espacio["textos"]))
+        print("hecho:", video.name, nuevas[0]["desde"])
     for p in candidatos_flash(catalogo, hechos, hoy, cupo + 4):  # de reserva, por si alguno falla
         if len(nuevas) == cupo:
             break

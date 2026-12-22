@@ -19,6 +19,7 @@ import urllib.request
 from pathlib import Path
 
 import buscar
+import gemini_texto
 import publicar
 from publicar_reels import leer, peticion, seccion
 from reels_dia import (ahora_madrid, guion_con_ia, guion_por_reglas, letras, limpiar, nombre_corto, plano, precio_dicho,
@@ -184,10 +185,6 @@ CATEGORIAS_EV = ("Carga", "Cargador", "Cable", "Adaptador", "Wallbox")
 
 def guion_flash(p):
     """Gancho + 2 frases cortas (Gemini, solo con datos de la ficha). None si no hay clave o no pasa la comprobación."""
-    clave = (re.split(r"[\s,]+", os.environ.get("GEMINI_API_KEY", "").strip()) or [""])[0]
-    if not clave:
-        return None
-    from reels_dia import MODELOS_TEXTO
     fuente = p["titulo"] + "\n" + "\n".join(p["puntos"])
     para = f"dueños de un {p['grupo']}" if not p["general"] else "conductores de coche eléctrico"
     pedido = ("Eres guionista de vídeos cortos virales de chollos para " + para + ", en español de España. Escribe un "
@@ -198,15 +195,9 @@ def guion_flash(p):
               '"gancho_pantalla":"el gancho en 2 líneas cortas separadas por \\n, máximo 18 caracteres por línea",'
               '"frases":[{"texto":"de 6 a 10 palabras, como a un amigo","rotulo":"2 o 3 palabras"}]} con 2 frases: '
               "la solución (qué hace) y el dato más útil de la ficha.\n\nFICHA:\n" + fuente)
-    cuerpo = json.dumps({"contents": [{"parts": [{"text": pedido}]}],
-                         "generationConfig": {"responseMimeType": "application/json"}}).encode()
     numeros = set(re.findall(r"\d+", fuente))
-    for modelo in MODELOS_TEXTO:
+    for intento, (modelo, d) in enumerate(gemini_texto.respuestas(pedido)):  # 22/12: todas las claves y modelos, con reintentos
         try:
-            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
-                                         cuerpo, {"Content-Type": "application/json", "x-goog-api-key": clave})
-            with urllib.request.urlopen(req, timeout=90) as r:
-                d = json.loads(json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"])
             gancho = limpiar(d["gancho"]).rstrip(".")
             pantalla = "\n".join(limpiar(x).upper() for x in d.get("gancho_pantalla", "").split("\n") if limpiar(x))[:44]
             frases = [{"texto": limpiar(x["texto"]).rstrip(".") + ".", "rotulo": limpiar(x.get("rotulo", ""))[:22]}
@@ -220,7 +211,9 @@ def guion_flash(p):
                 return {"gancho": gancho, "pantalla": pantalla, "frases": frases}
             print(f"guion flash: {modelo} no pasa la comprobación")
         except Exception as e:
-            print(f"guion flash: {modelo} no ha podido ({type(e).__name__} {getattr(e, 'code', '')})")
+            print(f"guion flash: respuesta de {modelo} mal formada ({type(e).__name__})")
+        if intento == 3:
+            break
     return None
 
 

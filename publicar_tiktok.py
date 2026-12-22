@@ -26,7 +26,8 @@ def pedir(consulta, variables=None):
         with urllib.request.urlopen(urllib.request.Request("https://api.buffer.com", cuerpo, cabeceras), timeout=120) as r:
             datos = json.loads(r.read().decode())
     except urllib.error.HTTPError as e:
-        raise Fallo(f"Buffer devolvio {e.code}: {e.read().decode(errors='replace')[:300]}")
+        limites = {k: v for k, v in e.headers.items() if "limit" in k.lower() or k.lower() == "retry-after"}  # qué límite y hasta cuándo
+        raise Fallo(f"Buffer devolvio {e.code} {limites}: {e.read().decode(errors='replace')[:1200]}")
     except (OSError, ValueError) as e:
         raise Fallo(f"Sin respuesta valida de Buffer: {e}")
     if datos.get("errors"):

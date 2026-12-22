@@ -15,7 +15,7 @@ export function TiraChollos({ titulo, etiqueta, lista, prioridad = 0 }: { titulo
           const ahorro = ahorroDe(c);
           return (
             <li key={c.id} className="w-40 shrink-0 sm:w-auto">
-              <Link href={`/chollo/${c.slug}`} className="flex h-full flex-col gap-2 rounded-xl border border-tarjeta-borde bg-tarjeta p-2 hover:border-verde-boton">
+              <Link href={`/chollo/${c.slug}`} className="tarjeta-viva flex h-full flex-col gap-2 rounded-xl border border-tarjeta-borde bg-tarjeta p-2 hover:border-verde-boton">
                 <span className="relative aspect-square w-full overflow-hidden rounded-lg bg-white">
                   {foto && <Image src={foto} alt={c.titulo} fill priority={i < prioridad} sizes="(max-width: 640px) 160px, 200px" className="object-contain p-2" />}
                   {ahorro > 0 && (

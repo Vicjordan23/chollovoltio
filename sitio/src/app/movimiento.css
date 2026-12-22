@@ -1,0 +1,139 @@
+/* Movimiento de la web (22/12/2026, pedido de Vic: más dinamismo que anime a comprar).
+   Solo transform, translate y opacity: no mueve el resto de la página ni gasta batería.
+   Las entradas y el brillo van ligados al scroll sin JavaScript; donde no se puede, todo sale quieto y visible. */
+
+/* Tarjetas: se elevan, el borde se enciende y la foto se acerca. */
+.tarjeta-viva {
+  view-timeline: --tarjeta block;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.tarjeta-viva img {
+  transition: transform 0.4s ease;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tarjeta-viva:hover {
+    transform: translateY(-5px);
+    border-color: var(--verde-boton);
+    box-shadow: 0 14px 30px rgb(0 0 0 / 16%);
+  }
+  .tarjeta-viva:hover img {
+    transform: scale(1.07);
+  }
+  .btn-cesta:hover svg {
+    animation: carrito-salta 0.55s ease;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tarjeta-viva:active {
+    transform: scale(0.985);
+  }
+}
+@keyframes carrito-salta {
+  0%, 100% { transform: none; }
+  35% { transform: translateY(-5px) rotate(-12deg); }
+  70% { transform: translateY(1px) rotate(4deg); }
+}
+
+/* Brillo que cruza el botón de compra: al llegar a él con el scroll y al pasar el ratón. */
+.brillo {
+  position: relative;
+  overflow: clip;
+}
+.brillo::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 45%;
+  background: linear-gradient(100deg, transparent, rgb(255 255 255 / 50%), transparent);
+  transform: translateX(-130%) skewX(-20deg);
+  pointer-events: none;
+}
+@keyframes brillo-cruza {
+  from { transform: translateX(-130%) skewX(-20deg); }
+  to { transform: translateX(330%) skewX(-20deg); }
+}
+@keyframes brillo-descansa {
+  0%, 65% { transform: translateX(-130%) skewX(-20deg); }
+  100% { transform: translateX(330%) skewX(-20deg); }
+}
+@keyframes entra-tarjeta {
+  from { opacity: 0; translate: 0 34px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .brillo-fijo::after {
+    animation: brillo-descansa 5s ease-in-out infinite;
+  }
+  @supports (animation-timeline: view()) {
+    .tarjeta-viva {
+      animation: entra-tarjeta ease-out backwards;
+      animation-timeline: --tarjeta;
+      animation-range: entry 0% entry 55%;
+    }
+    /* Las columnas entran una detrás de otra. */
+    .tarjeta-viva:nth-child(2n) { animation-range: entry 8% entry 70%; }
+    .tarjeta-viva:nth-child(3n) { animation-range: entry 14% entry 80%; }
+    .tarjeta-viva .brillo::after {
+      animation: brillo-cruza linear both;
+      animation-timeline: --tarjeta;
+      animation-range: cover 35% cover 60%;
+    }
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .brillo:hover::after {
+    animation: brillo-cruza 0.7s ease-out;
+    animation-timeline: auto;
+    animation-range: normal;
+  }
+}
+
+/* Escaparate: cinta con los mayores descuentos de hoy. Se para al pasar el ratón, al enfocar y con su botón. */
+.escaparate {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--tarjeta-borde);
+  border-radius: 14px;
+  background: var(--tarjeta);
+}
+.escaparate-pista {
+  display: flex;
+  width: max-content;
+  animation: escaparate-pasa var(--duracion, 60s) linear infinite;
+}
+.escaparate-tira {
+  display: flex;
+  flex-shrink: 0;
+}
+.escaparate:hover .escaparate-pista,
+.escaparate:focus-within .escaparate-pista,
+.escaparate:has(input:checked) .escaparate-pista {
+  animation-play-state: paused;
+}
+@keyframes escaparate-pasa {
+  to { transform: translateX(-50%); }
+}
+.escaparate-pausa {
+  position: absolute;
+  inset: 0 0 0 auto;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  border-left: 1px solid var(--tarjeta-borde);
+  background: var(--tarjeta);
+  cursor: pointer;
+}
+.escaparate-pausa:has(:focus-visible) {
+  outline: 2px solid var(--verde-boton);
+  outline-offset: -3px;
+}
+.escaparate-pausa svg:last-child,
+.escaparate-pausa:has(input:checked) svg:first-of-type { display: none; }
+.escaparate-pausa:has(input:checked) svg:last-child { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .escaparate { overflow-x: auto; }
+  .escaparate-pista { animation: none; }
+  .escaparate-tira[aria-hidden],
+  .escaparate-pausa { display: none; }
+}

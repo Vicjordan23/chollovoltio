@@ -28,7 +28,7 @@ export function MasClicados({ inicial }: { inicial: Popular[] }) {
       <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
         {lista.map((p) => (
           <li key={p.slug}>
-            <Link href={`/chollo/${p.slug}`} className="flex h-full flex-col gap-2 rounded-2xl border border-tarjeta-borde bg-tarjeta p-3 hover:border-verde-boton">
+            <Link href={`/chollo/${p.slug}`} className="tarjeta-viva flex h-full flex-col gap-2 rounded-2xl border border-tarjeta-borde bg-tarjeta p-3 hover:border-verde-boton">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={p.foto} alt="" loading="lazy" className="aspect-square w-full rounded-lg bg-white object-contain p-1" />
               <span className="line-clamp-2 text-sm">{p.titulo}</span>

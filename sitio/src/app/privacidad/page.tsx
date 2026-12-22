@@ -11,7 +11,7 @@ export default function Privacidad() {
     <Legal titulo="Política de privacidad">
       <p>
         Chollo Voltio se usa <strong>sin cuenta y sin dar ningún dato personal</strong>. No hay registro ni
-        boletín por email. Solo tratamos tu email si pides una alerta de precio, como se explica abajo.
+        boletín por email. Solo conservamos tu email si pediste una de las alertas ya retiradas, como se explica abajo.
       </p>
 
       <h2>Responsable</h2>
@@ -38,12 +38,12 @@ export default function Privacidad() {
           mostrarlas, como en cualquier imagen enlazada.
         </li>
         <li>
-          <strong>Alertas «Avísame si baja»</strong>: si pides una, guardamos tu email (o el identificador de tu chat con
-          nuestro bot, si eliges Telegram), el producto, el precio de ese momento y la fecha, solo para enviarte ese aviso.
-          Base legal: tu consentimiento (art. 6.1.a del RGPD). Las gestiona Chollesla
-          (chollesla.es), otra web del mismo responsable. La alerta se cierra al enviarte el aviso y se borra 90 días
-          después, o al año si el precio no baja. Puedes borrarla antes con el enlace de cada correo o escribiendo /borrar
-          al bot.
+          <strong>Alertas «Avísame si baja»</strong>: retiradas el 22/12/2026. Ya no guardamos alertas nuevas ni enviamos
+          avisos. Si pediste una, conservamos tu email (o el identificador de tu chat con nuestro bot de Telegram), el
+          producto, el precio de ese momento y la fecha hasta 90 días después de enviarte el aviso, o un año como máximo. Las guarda Chollesla
+          (chollesla.es), otra web del mismo responsable.
+          Puedes borrarlo antes con el enlace del correo que recibiste, escribiendo /borrar al bot o pidiéndolo al
+          contacto de arriba.
         </li>
         <li>
           <strong>Google Analytics</strong>, solo si aceptas las cookies: páginas vistas, de dónde vienes, tipo de
@@ -68,7 +68,6 @@ export default function Privacidad() {
           Cloudflare, Inc. aloja la web y sus estadísticas. Es una empresa de EE. UU. adherida al Marco de Privacidad de Datos UE-EE. UU. y
           que ofrece cláusulas contractuales tipo de la Comisión Europea.
         </li>
-        <li>Los correos de las alertas de precio se envían con un proveedor de envío de correo con contrato de encargo y garantías del RGPD, y los mensajes, a través de Telegram.</li>
         <li>Las estadísticas propias se guardan en la base de datos de Cloudflare (D1), dentro de la misma cuenta.</li>
         <li>
           Google Ireland Ltd. (Google Analytics), solo con tu consentimiento. Google LLC puede tratar datos en EE. UU.; está

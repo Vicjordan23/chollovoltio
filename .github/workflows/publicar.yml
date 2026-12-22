@@ -96,5 +96,4 @@ jobs:
         run: python3 publicar_reels.py
       - name: Publicar en TikTok
         if: ${{ !cancelled() }}
-        run: |
-          python3 reels.py --cuentas && python3 publicar_tiktok.py
+        run: python3 publicar_tiktok.py   # elige el canal por TIKTOK_CANAL

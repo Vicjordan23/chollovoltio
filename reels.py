@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reels diarios de Chollo Voltio (3 al dia) con el motor de Chollesla (fabrica/).
 
-    python3 reels.py --cuentas       dice a que pagina, Instagram y TikTok publican los secretos; falla si no son Voltio
+    python3 reels.py --cuentas       dice a que pagina e Instagram publican los secretos; falla si no son Voltio
     python3 reels.py --toca          dice si toca generar los de hoy
     python3 reels.py --medios DIR    genera los videos de hoy en DIR y los apunta en reels/cola.json
     python3 reels.py --prueba DIR    genera 1 video en DIR sin tocar la cola
@@ -32,13 +32,12 @@ GANCHOS = [("¿Tienes un coche eléctrico? Mira esto.", "MIRA ESTO"), ("¿Has vi
 
 
 def cuentas():
-    """{red: nombre} de las cuentas a las que dan acceso los secretos."""
-    import publicar_tiktok
+    """{red: nombre} de la página y el Instagram a los que da acceso el secreto. TikTok no se mira aquí: publicar_tiktok.py ya
+    elige el canal por su nombre, y preguntar a Buffer cada 30 min agotaba su límite diario y lo paraba todo (22/12)."""
     r = peticion("https://graph.facebook.com/v21.0/me?fields=name,instagram_business_account%7Busername%7D",
                  os.environ["FB_PAGE_TOKEN"])
     return {"facebook": r.get("name", ""),
-            "instagram": (r.get("instagram_business_account") or {}).get("username", ""),
-            "tiktok": publicar_tiktok.canal_tiktok()["name"]}
+            "instagram": (r.get("instagram_business_account") or {}).get("username", "")}
 
 
 def candidatos(catalogo, hechos, hoy, cuantos):

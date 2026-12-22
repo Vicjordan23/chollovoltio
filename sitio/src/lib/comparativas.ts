@@ -1,7 +1,6 @@
 import { aplicarAfiliado, precioFinal } from "@/core";
-import { CHOLLOS, cholloPorSlug } from "@/datos/chollos";
+import { bajadaDe, CHOLLOS, cholloPorSlug } from "@/datos/chollos";
 import type { CholloOficial } from "@/datos/chollos";
-import bajadas from "@/datos/bajadas.json";
 import datos from "@/datos/comparativas.json";
 import opinionesAmazon from "@/datos/opiniones.json";
 import { urlCestaAmazon } from "@/lib/amazon";
@@ -21,7 +20,6 @@ export const COMPARATIVAS = datos as Comparativa[];
 export const GRUPOS = [...new Set(COMPARATIVAS.map((c) => c.grupo))];
 
 const OPINIONES = opinionesAmazon as Record<string, string>;
-const CAMBIOS = bajadas as Record<string, { antes: number; fecha: string }>;
 
 export interface Comparado {
   chollo: CholloOficial;
@@ -30,7 +28,7 @@ export interface Comparado {
   final: number;
   /** Resumen de lo que cuentan los compradores (Amazon, que no permite copiar su nota). */
   resumen: string | null;
-  /** Cambio de precio reciente: céntimos respecto al precio anterior (negativo = ha bajado). */
+  /** Rebaja en Amazon: céntimos por debajo del precio de referencia que da la tienda. */
   cambio: { diferencia: number; porcentaje: number } | null;
   comprar: string | null;
   cesta: string | null;
@@ -38,11 +36,11 @@ export interface Comparado {
 }
 
 function cambioDe(c: CholloOficial): Comparado["cambio"] {
-  const b = CAMBIOS[c.id];
-  if (!b || b.antes === c.precioTienda) return null;
+  const b = bajadaDe(c);
+  if (!b) return null;
   const antes = precioFinal(b.antes, c.tienda);
-  const diferencia = precioFinal(c.precioTienda, c.tienda) - antes;
-  return { diferencia, porcentaje: Math.round((Math.abs(diferencia) / antes) * 100) };
+  const diferencia = antes - precioFinal(c.precioTienda, c.tienda);
+  return { diferencia, porcentaje: Math.round((diferencia / antes) * 100) };
 }
 
 const POR_COMPARATIVA = 4;

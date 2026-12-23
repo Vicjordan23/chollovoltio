@@ -437,6 +437,6 @@ input:focus-visible, textarea:focus-visible, select:focus-visible, a:focus-visib
 /* Texto sobre el amarillo voltio: oscuro (en el tema claro el acento es azul y el texto vuelve a blanco). */
 :root { --sobre-acento: #0a1120; }
 :root[data-tema="claro"] { --sobre-acento: #ffffff; }
-[class*="bg-verde-boton"], [class*="bg-ficha-boton"] { color: var(--sobre-acento) !important; }
+.bg-verde-boton, .bg-ficha-boton, .hover\:bg-verde-boton:hover { color: var(--sobre-acento) !important; }
 .zona-cabecera > nav a:hover { background: #ffc21a; color: #0a1120; }
 .rayo-voltio { color: #ffc21a; }

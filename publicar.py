@@ -15,6 +15,7 @@ from collections import Counter
 
 import buscar
 from buscar import AQUI, hoy_madrid, post_json
+from titulares import titular
 
 MINIMO_POR_MODELO = 6  # un modelo solo entra con 6 productos (plan de la prueba)
 REBAJA_MINIMA = 5  # menos no es una rebaja: salian mensajes con «-0 %»
@@ -65,17 +66,16 @@ def euros(c):
 
 
 def mensaje(p, tag):
-    titulo = p["titulo"] if len(p["titulo"]) <= 110 else p["titulo"][:110].rsplit(" ", 1)[0] + "…"
-    lineas = [f"⚡ <b>{html.escape(titulo, quote=False)}</b>", ""]
+    """23/12 (skill mensajes-telegram): la primera línea es la notificación, con el producto corto y la rebaja real."""
+    pct = round(rebaja(p))
+    lineas = [f"{'🏷' if pct else '⚡'} <b>{html.escape(titular(p['titulo'], pct), quote=False)}</b>"]
     if not p["general"]:
-        lineas.append(f"🚗 Para: <b>{p['grupo']}</b> (según el anuncio)")
-    precio = f"💶 <b>{euros(p['p'])}</b>"
-    if rebaja(p):
-        precio += f"  <s>{euros(p['antes'])}</s>  (-{round(rebaja(p))} %)"
-    lineas.append(precio)
-    lineas.append(f"<i>Precio de Amazon.es del {p['f'][8:]}/{p['f'][5:7]}{' a las ' + p['h'] if p.get('h') else ''}; puede cambiar.</i>")
+        lineas.append(html.escape(f"Para {p['grupo']}, según el anuncio", quote=False))
+    antes = f" (antes <s>{euros(p['antes'])}</s>)" if pct else ""
+    lineas += ["", f"<b>{euros(p['p'])}</b>{antes}"]
     if not p["general"]:
-        lineas.append("Comprueba que encaja con tu versión y año antes de pedirlo.")
+        lineas.append("Ojo: comprueba que encaja con tu versión y año antes de pedirlo.")
+    lineas += ["", f"<i>Precio de Amazon.es del {p['f'][8:]}/{p['f'][5:7]}{' a las ' + p['h'] if p.get('h') else ''}; puede cambiar.</i>"]
     return "\n".join(lineas), f"https://www.amazon.es/dp/{p['asin']}?tag={tag}"
 
 

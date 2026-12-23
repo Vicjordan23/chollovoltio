@@ -1,17 +1,18 @@
 import Link from "next/link";
 import { fotoConAncho, formatoEuros } from "@/core";
+import { Seccion } from "@/components/Seccion";
 import { SelloPrecio } from "@/components/SelloPrecio";
 import { COMPARATIVAS, comparados, GRUPOS } from "@/lib/comparativas";
+import { ASPECTO_GRUPO, COLORES } from "@/lib/secciones";
 
 /** Todas las comparativas, por grupos, con las fotos de sus productos y el precio de partida. */
 export function Comparativas() {
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-5">
       <SelloPrecio />
-      {GRUPOS.map((grupo) => (
-        <section key={grupo} className="flex flex-col gap-3">
-          <h2 className="text-xl font-semibold uppercase tracking-wide">{grupo}</h2>
-          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
+      {GRUPOS.map((grupo, i) => (
+        <Seccion key={grupo} icono={ASPECTO_GRUPO[grupo]?.icono ?? "🛒"} titulo={grupo} color={ASPECTO_GRUPO[grupo]?.color ?? COLORES[i % COLORES.length]!}>
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-[repeat(auto-fit,minmax(230px,1fr))]">
             {COMPARATIVAS.filter((c) => c.grupo === grupo).map((c) => {
               const lista = comparados(c);
               if (lista.length === 0) return null;
@@ -35,7 +36,7 @@ export function Comparativas() {
               );
             })}
           </ul>
-        </section>
+        </Seccion>
       ))}
     </div>
   );

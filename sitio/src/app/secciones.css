@@ -1,0 +1,116 @@
+/* Secciones en recuadro de color (23/12/2026, pedido de Vic: el mismo estilo que la portada de Recetas).
+   Igual en Chollesla, Voltio y Brico: cada sección pone su color en --c; el fondo sale de mezclarlo con el de la web. */
+.seccion {
+  --c: #1f4e79;
+  scroll-margin-top: 1rem;
+  margin-block: 18px;
+  padding: 0 18px 20px;
+  border: 2px solid var(--c);
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--c) 7%, var(--fondo));
+}
+:root:not([data-tema="claro"]) .seccion {
+  background: color-mix(in srgb, var(--c) 20%, var(--superficie));
+}
+.seccion-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 -18px 20px;
+  padding: 16px 22px;
+  border-radius: 17px 17px 0 0;
+  background: var(--c);
+}
+.seccion-cabecera h2 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #fff;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+.seccion-icono {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 32px;
+  line-height: 1;
+}
+.seccion-cabecera > a {
+  flex: none;
+  padding: 10px 18px;
+  border-radius: 99px;
+  background: #fff;
+  color: var(--c);
+  font-weight: 800;
+}
+.seccion-cabecera > a:not([class*="bg-"]):not([class*="border"]):hover {
+  background: #ffe9b8;
+  color: var(--c);
+}
+.seccion-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+@media (max-width: 767px) {
+  .seccion {
+    margin: 10px -8px;
+    padding: 0 10px 14px;
+    border-radius: 16px;
+  }
+  .seccion-cabecera {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 -10px 14px;
+    padding: 14px;
+    border-radius: 13px 13px 0 0;
+  }
+  .seccion-cabecera h2 {
+    gap: 12px;
+    font-size: 27px;
+  }
+  .seccion-icono {
+    width: 48px;
+    height: 48px;
+    font-size: 26px;
+  }
+  .seccion-cabecera > a {
+    padding: 7px 14px;
+    font-size: 15px;
+  }
+}
+
+/* Tarjetas de compra: tantas columnas como quepan sin que el botón de la cesta se corte (dos en el móvil). */
+.rejilla-compra {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+@media (min-width: 640px) {
+  .rejilla-compra {
+    grid-template-columns: repeat(auto-fill, minmax(182px, 1fr));
+    gap: 12px;
+  }
+}
+/* En una tarjeta muy estrecha el texto del botón baja a otra línea en vez de salirse. */
+.rejilla-compra .btn-cesta {
+  max-width: 100%;
+  white-space: normal;
+  line-height: 1.15;
+}
+
+/* Menú de la izquierda: el nombre de cada grupo, con su raya para separarlo del anterior. */
+.menu-grupo {
+  margin-bottom: 4px;
+  border-bottom: 2px solid var(--verde-boton);
+  color: var(--texto);
+}

@@ -1,0 +1,31 @@
+  voz: clave 1, gemini-3.8-flash-tts
+voz gemini · 21.7 s · 8 planos · 1 peticiones
+aviso: plano 1 (a01) dura 3.9 s
+aviso: plano 1 (a01) amplía la foto x2.02 (puede verse blanda)
+aviso: plano 2 (a03) dura 3.5 s
+aviso: plano 2 (a03) amplía la foto x2.02 (puede verse blanda)
+aviso: plano 3 (a05) dura 3.0 s
+aviso: plano 3 (a05) amplía la foto x2.02 (puede verse blanda)
+aviso: plano 4 (a02) amplía la foto x2.02 (puede verse blanda)
+aviso: plano 5 (a04) amplía la foto x2.02 (puede verse blanda)
+aviso: plano 6 (a06) dura 3.2 s
+aviso: plano 6 (a06) amplía la foto x2.02 (puede verse blanda)
+aviso: plano 7 (a01) amplía la foto x2.02 (puede verse blanda)
+aviso: plano 8 (a03) dura 3.3 s
+aviso: plano 8 (a03) amplía la foto x2.02 (puede verse blanda)
+sonidos: 12
+volumen: -16.4 -> -14.2 LUFS, pico -2.6 dB
+  fotograma 0/650
+  fotograma 150/650
+  fotograma 300/650
+  fotograma 450/650
+  fotograma 600/650
+{"duracion": 21.67, "tamano_mb": 4.2, "negros": 0, "quemados": 0, "lufs": -14.2, "pico": -2.2, "parecido_voz": 0.88, "claridad_voz_db": 11.9, "palabras_por_segundo": 3.45}
+PUBLICABLE: está en PUBLICAR/voltio-coche-byd-dolphin-surf.mp4
+⚡ ¿Acabas de estrenar un BYD Dolphin Surf? Empieza por aquí. Maletero, medidas, qué cable le vale y accesorios para el BYD Dolphin Surf, con el precio del día.
+
+🌐 Su ficha y sus accesorios: https://chollovoltio.es/coches/byd-dolphin-surf?utm_source=facebook&utm_medium=social&utm_campaign=voltio-coche-byd-dolphin-surf
+📢 Telegram: t.me/CholloVoltio
+
+Voz creada con IA.
+#CocheElectrico #AccesoriosCoche #BYDDolphinSurf

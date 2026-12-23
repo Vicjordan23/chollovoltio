@@ -19,6 +19,7 @@ import urllib.request
 from pathlib import Path
 
 import buscar
+import ganchos
 import gemini_texto
 import publicar
 from publicar_reels import leer, peticion, seccion
@@ -183,32 +184,27 @@ def montar(p, i, hoy, destino):
 CATEGORIAS_EV = ("Carga", "Cargador", "Cable", "Adaptador", "Wallbox")
 
 
-def guion_flash(p):
+def guion_flash(p, evitar=()):
     """Gancho + 2 frases cortas (Gemini, solo con datos de la ficha). None si no hay clave o no pasa la comprobación."""
     fuente = p["titulo"] + "\n" + "\n".join(p["puntos"])
     para = f"dueños de un {p['grupo']}" if not p["general"] else "conductores de coche eléctrico"
     pedido = ("Eres guionista de vídeos cortos virales de chollos para " + para + ", en español de España. Escribe un "
               "vídeo de 15 segundos sobre este producto usando SOLO datos de la ficha (no inventes, no digas que lo has "
-              "probado, sin precios ni marcas). Devuelve JSON: "
-              '{"gancho":"de 5 a 9 palabras: una situación o fastidio concreto que vive ese conductor y que este producto '
-              'resuelve, hablándole de tú; puede ser pregunta o frase («Tu cable de carga se queda corto»)",'
-              '"gancho_pantalla":"el gancho en 2 líneas cortas separadas por \\n, máximo 18 caracteres por línea",'
-              '"frases":[{"texto":"de 6 a 10 palabras, como a un amigo","rotulo":"2 o 3 palabras"}]} con 2 frases: '
+              "probado, sin precios ni marcas). Devuelve JSON con "
+              + ganchos.pedido(evitar) + '; y '
+              '"frases":[{"texto":"de 6 a 10 palabras, como a un amigo","rotulo":"2 o 3 palabras"}], con 2 frases que respondan al gancho: '
               "la solución (qué hace) y el dato más útil de la ficha.\n\nFICHA:\n" + fuente)
     numeros = set(re.findall(r"\d+", fuente))
     for intento, (modelo, d) in enumerate(gemini_texto.respuestas(pedido)):  # 22/12: todas las claves y modelos, con reintentos
         try:
-            gancho = limpiar(d["gancho"]).rstrip(".")
-            pantalla = "\n".join(limpiar(x).upper() for x in d.get("gancho_pantalla", "").split("\n") if limpiar(x))[:44]
+            gancho = ganchos.elegir(d.get("ganchos"), fuente, evitar)
             frases = [{"texto": limpiar(x["texto"]).rstrip(".") + ".", "rotulo": limpiar(x.get("rotulo", ""))[:22]}
                       for x in d["frases"][:2]]
-            todo = gancho + pantalla + "".join(x["texto"] + x["rotulo"] for x in frases)
-            if (3 <= len(gancho.split()) <= 11 and pantalla and len(frases) == 2
+            todo = "".join(x["texto"] + x["rotulo"] for x in frases)
+            if (gancho and len(frases) == 2
                     and all(len(x["texto"].split()) <= 14 for x in frases) and set(re.findall(r"\d+", todo)) <= numeros):
-                if "?" in gancho and not gancho.startswith("¿"):
-                    gancho = "¿" + gancho
                 print("guion flash: Gemini", modelo, "·", gancho)
-                return {"gancho": gancho, "pantalla": pantalla, "frases": frases}
+                return {"gancho": gancho, "frases": frases}
             print(f"guion flash: {modelo} no pasa la comprobación")
         except Exception as e:
             print(f"guion flash: respuesta de {modelo} mal formada ({type(e).__name__})")
@@ -217,11 +213,11 @@ def guion_flash(p):
     return None
 
 
-def guion_flash_reglas(p):
-    """Sin IA: gancho fijo por tipo de producto y las 2 primeras características."""
+def guion_flash_reglas(p, evitar=()):
+    """Sin IA: gancho por tipo de producto y las 2 primeras características."""
     frases = guion_por_reglas(p["puntos"])[:2]
-    quien = f"tu {p['grupo']}" if not p["general"] else "tu eléctrico"
-    return {"gancho": f"Lo que le falta a {quien}", "pantalla": f"LO QUE LE FALTA\nA {quien.upper()}"[:44], "frases": frases}
+    corto = limpiar(nombre_corto(p["titulo"]))
+    return {"gancho": ganchos.reserva("voltio", p["titulo"], corto, "" if p["general"] else p["grupo"], evitar), "frases": frases}
 
 
 def en_dos_lineas(txt, tope=18):
@@ -253,10 +249,12 @@ def montar_flash(p, hoy, destino, guardar_guion=False):
     foto_n = lambda k: k % n + 1
     corto, precio = limpiar(nombre_corto(p["titulo"])), precio_texto(p["p"])
     pct = round(publicar.rebaja(p))
-    gu = guion_flash(p) or guion_flash_reglas(p)
-    chip = f"-{pct} % HOY" if pct >= 5 else "CHOLLO HOY"
-    lineas = [{"id": "gancho", "voz": "narra", "pausa": 0.1, "texto": gu["gancho"],
-               "planos": [plano(carpeta, 1, "acerca", rotulo={"txt": en_dos_lineas(gu["pantalla"]), "estilo": "gancho",
+    evitar = ganchos.recientes(leer(AQUI / "reels" / "cola.json", []))
+    gu = guion_flash(p, evitar) or guion_flash_reglas(p, evitar)
+    gancho = gu["gancho"]  # 23/12 (skill ganchos-reels): uno hablado y otro más corto en pantalla
+    chip = f"-{pct} % HOY" if pct >= 5 else "PRECIO DE HOY"
+    lineas = [{"id": "gancho", "voz": "narra", "pausa": 0.1, "texto": gancho["hablado"],
+               "planos": [plano(carpeta, 1, "acerca", rotulo={"txt": en_dos_lineas(gancho["pantalla"]), "estilo": "gancho",
                                                               "chip": chip, "fijo": True, "y": 0.235})]}]
     movs = ["izq", "der", "sube"]
     for j, f in enumerate(gu["frases"]):
@@ -282,8 +280,8 @@ def montar_flash(p, hoy, destino, guardar_guion=False):
     g = {"titulo": f"{corto} | {precio}", "estilo": "viral", "marca": "voltio", "fecha": hoy, "sin_telegram": True,
          "producto": {"asin": p["asin"], "nombre": corto, "corto": corto, "precio": precio, "fecha_precio": fecha,
                       "ficha_web": ficha_web(p["asin"]), "campana": "voltio-" + nombre, "cierre_titulo": "Lo tienes en",
-                      "etiqueta_extra": "#" + p["grupo"].replace(" ", "").replace("-", ""), "frase": gu["gancho"]},
-         "resumen": f"{gu['gancho']}\n👉 {corto}: {precio}" + (f" (-{pct} %)" if pct >= 5 else ""),
+                      "etiqueta_extra": "#" + p["grupo"].replace(" ", "").replace("-", ""), "frase": gancho["hablado"]},
+         "resumen": f"{gancho['hablado']}\n👉 {corto}: {precio}" + (f" (-{pct} %)" if pct >= 5 else ""),
          "fotos_origen": f"Fotos de la ficha de Amazon.es {p['asin']}.",
          "datos": [{"dato": f"Precio {precio} en Amazon.es", "fuentes": [f"https://www.amazon.es/dp/{p['asin']} ({fecha})"]}],
          "voces": {"narra": {"gemini": "Fenrir", "ritmo": 1.0, "rate": "+12%", "edge": "es-ES-AlvaroNeural",
@@ -307,7 +305,7 @@ def montar_flash(p, hoy, destino, guardar_guion=False):
     texto = (FABRICA / "PUBLICAR" / f"{final}.txt").read_text(encoding="utf-8")
     if guardar_guion:
         shutil.copy2(str(carpeta / "guion.json"), str(Path(destino).with_suffix(".guion.json")))
-    return {red: seccion(texto, red) for red in ("facebook", "instagram", "tiktok")}
+    return dict({red: seccion(texto, red) for red in ("facebook", "instagram", "tiktok")}, gancho=ganchos.apuntar(gancho))
 
 
 def candidatos_flash(catalogo, hechos, hoy, cuantos):

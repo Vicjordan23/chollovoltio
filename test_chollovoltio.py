@@ -78,8 +78,8 @@ class Publicacion(unittest.TestCase):
     def test_mensaje_lleva_etiqueta_y_descuento(self):
         texto, url = publicar.mensaje(self.catalogo[0], "prueba-21")
         self.assertEqual(url, "https://www.amazon.es/dp/B000000001?tag=prueba-21")
-        self.assertIn("(-50 %)", texto)
-        self.assertTrue(texto.endswith("(-50 %)\n<i>Precio de Amazon.es del 12/12; puede cambiar.</i>"))
+        self.assertIn(", un 50 % menos</b>", texto.split("\n")[0])
+        self.assertTrue(texto.endswith("</s>)\n\n<i>Precio de Amazon.es del 12/12; puede cambiar.</i>"))
         self.assertIn("del 12/12 a las 9:04;", publicar.mensaje(dict(self.catalogo[0], h="9:04"), "prueba-21")[0])
 
     def test_rebaja_minima_no_se_ensena(self):

@@ -213,9 +213,15 @@ def guion_flash(p, evitar=()):
     return None
 
 
+RELLENO = ("En la web tienes las fotos y la ficha completa.", "El precio lo hemos mirado hoy mismo en Amazon.")
+
+
 def guion_flash_reglas(p, evitar=()):
     """Sin IA: gancho por tipo de producto y las 2 primeras características."""
     frases = guion_por_reglas(p["puntos"])[:2]
+    for texto in RELLENO:  # 23/12: con una ficha pobre el vídeo no llegaba a los 15 s mínimos y no salía
+        if sum(len(f["texto"].split()) for f in frases) < 14:
+            frases.append({"texto": texto, "rotulo": ""})
     corto = limpiar(nombre_corto(p["titulo"]))
     return {"gancho": ganchos.reserva("voltio", p["titulo"], corto, "" if p["general"] else p["grupo"], evitar), "frases": frases}
 

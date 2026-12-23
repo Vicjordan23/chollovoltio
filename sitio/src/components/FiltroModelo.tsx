@@ -21,9 +21,9 @@ export function FiltroModelo() {
   const [abierta, setAbierta] = useState<string | null>(null);
   const marca = MARCAS_WEB.find((m) => m.marca === abierta);
   return (
-    <nav id="tu-coche" aria-label="Filtrar por tu coche" className="flex w-full shrink-0 flex-col gap-3 rounded-2xl border border-borde bg-superficie p-4 lg:max-w-md">
+    <nav id="tu-coche" aria-label="Filtrar por tu coche" className="flex w-full shrink-0 flex-col gap-3 rounded-2xl border border-borde bg-superficie p-3">
       <span className="text-sm font-semibold">¿Qué eléctrico tienes? Elige la marca</span>
-      <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4">
+      <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-6">
         {MARCAS_WEB.map((m) => {
           const activa = m.marca === abierta;
           return (

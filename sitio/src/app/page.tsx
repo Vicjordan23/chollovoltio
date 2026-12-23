@@ -57,7 +57,7 @@ const destacados = () => COMPARATIVAS.slice(0, 8).flatMap((c) => comparados(c).s
 export default function Inicio() {
   return (
     <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
-      <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
+      <div className="flex flex-col gap-3">
         <section className="flex flex-col gap-1">
           <h1 className="text-3xl font-semibold">Accesorios para tu eléctrico, comparados</h1>
           <p className="text-texto-suave">Elige el tipo de accesorio o tu modelo: opciones de Amazon.es con su precio revisado cada día.</p>

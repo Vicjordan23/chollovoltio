@@ -583,7 +583,7 @@
    ],
    "versiones": [
     {
-     "nombre": "60",
+     "nombre": "Elroq 60",
      "ref": 3565,
      "kwh": 58.0,
      "real": 345,
@@ -602,7 +602,7 @@
      "quimica": "LFP"
     },
     {
-     "nombre": "85",
+     "nombre": "Elroq 85",
      "ref": 3566,
      "kwh": 77.0,
      "real": 450,
@@ -763,7 +763,7 @@
    ],
    "versiones": [
     {
-     "nombre": "200",
+     "nombre": "CLA 200",
      "ref": 3370,
      "kwh": 58.0,
      "real": 400,
@@ -782,7 +782,7 @@
      "quimica": "LFP"
     },
     {
-     "nombre": "250+",
+     "nombre": "CLA 250+",
      "ref": 3139,
      "kwh": 85.0,
      "real": 585,

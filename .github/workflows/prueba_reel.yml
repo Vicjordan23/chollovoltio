@@ -4,10 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       formato:
-        description: "actual o flash (17/12, en prueba)"
+        description: "actual, flash o coche (23/12: el de un modelo)"
         default: actual
       asin:
         description: "Solo flash: ASIN concreto (vacío = el mejor chollo de coche eléctrico de hoy)"
+        default: ""
+      coche:
+        description: "Solo coche: su id (byd-dolphin-surf, kia-ev3…); vacío = el que toca hoy"
         default: ""
   push:
     branches: [main]
@@ -39,11 +42,14 @@ jobs:
       - name: Generar un video
         env:
           ASIN: ${{ inputs.asin }}
+          COCHE: ${{ inputs.coche }}
         run: |
           mkdir -p "$RUNNER_TEMP/prueba"
           python3 reels.py --cuentas 2>&1 | tee "$RUNNER_TEMP/prueba/cuentas.txt" || true
           if [ "${{ inputs.formato }}" = "flash" ]; then
             python3 reels.py --prueba-flash "$RUNNER_TEMP/prueba" $(echo "$ASIN" | tr -cd "A-Z0-9") 2>&1 | tee "$RUNNER_TEMP/prueba/registro.txt"
+          elif [ "${{ inputs.formato }}" = "coche" ]; then
+            python3 reel_coche.py --prueba "$RUNNER_TEMP/prueba" $(echo "$COCHE" | tr -cd "a-z0-9-") 2>&1 | tee "$RUNNER_TEMP/prueba/registro.txt"
           else
             python3 reels.py --prueba "$RUNNER_TEMP/prueba" 2>&1 | tee "$RUNNER_TEMP/prueba/registro.txt"
           fi

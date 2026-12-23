@@ -22,6 +22,7 @@ import buscar
 import ganchos
 import gemini_texto
 import publicar
+import reel_coche
 from publicar_reels import leer, peticion, seccion
 from reels_dia import (ahora_madrid, guion_con_ia, guion_por_reglas, letras, limpiar, nombre_corto, plano, precio_dicho,
                        precio_texto, segundo_plano, slug)
@@ -405,6 +406,16 @@ def main(args):
         nuevas.append(dict({"id": id_, "desde": f"{hoy} {max(HORAS[0], ahora.hour):02d}:00",
                             "video": f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', '')}/medios/{video.name}"}, **espacio["textos"]))
         print("hecho:", video.name, nuevas[0]["desde"])
+    if not prueba and len(nuevas) < cupo and reel_coche.toca(hoy):  # 23/12: martes, jueves y domingo, el de un coche
+        i = len(nuevas)
+        id_ = f"dia-{hoy}-{i + 1}-COCHE"
+        try:
+            textos = reel_coche.montar(hoy, carpeta / f"{id_}.mp4", catalogo)
+            nuevas.append(dict({"id": id_, "desde": f"{hoy} {max(HORAS[i], ahora.hour):02d}:00",
+                                "video": f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', '')}/medios/{id_}.mp4"}, **textos))
+            print("hecho:", id_, nuevas[-1]["desde"])
+        except Exception as e:  # si falla, sale uno de producto como siempre
+            print(f"ERROR con el reel de coche: {type(e).__name__}: {e}")
     for p in candidatos_flash(catalogo, hechos, hoy, cupo + 4):  # de reserva, por si alguno falla
         if len(nuevas) == cupo:
             break

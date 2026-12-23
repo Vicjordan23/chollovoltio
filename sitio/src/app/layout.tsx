@@ -49,6 +49,7 @@ const MENU = [
   { href: "/bajadas-de-precio", texto: "Bajadas" },
   { href: "/chollos-esta-semana", texto: "Esta semana" },
   { href: "/guias", texto: "Guías" },
+  { href: "/coches", texto: "Fichas de coches" },
   { href: "/calculadora-carga-coche-electrico", texto: "Calculadora" },
 ];
 
@@ -174,6 +175,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               ))}
               <Link href="/chollos-esta-semana" className="hover:text-texto hover:underline">Chollos de esta semana</Link>
               <Link href="/guias" className="hover:text-texto hover:underline">Guías de compra</Link>
+              <Link href="/coches" className="hover:text-texto hover:underline">Maletero y medidas de coches eléctricos</Link>
               <Link href="/calculadora-carga-coche-electrico" className="hover:text-texto hover:underline">Calculadora de carga</Link>
               <Link href="/comparativas/cables-tipo-2" className="hover:text-texto hover:underline">Cables Tipo 2</Link>
               <Link href="/comparativas/balizas-v16" className="hover:text-texto hover:underline">Balizas V16</Link>

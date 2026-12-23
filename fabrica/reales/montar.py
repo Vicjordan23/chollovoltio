@@ -344,7 +344,7 @@ class Plano:
         r = p.get("rotulo")
         self.rotulo = None
         if r:
-            r = dict(r, _fecha=extra["fecha_precio"][:5])
+            r = dict(r, _fecha=extra.get("fecha_precio", "")[:5])
             spr = rotulo_sprite(r)
             ry = r.get("y", 0.22 if r.get("estilo") in ("precio", "rebaja") else ROTULO_Y)
             self.rotulo = (spr, r, int(H * ry - spr.height / 2))
@@ -662,6 +662,12 @@ def textos_voltio(g, p):
     """Sin enlace de Amazon: los vídeos llevan a la ficha de chollovoltio.es y al Telegram (16/12: web en el texto;
     Instagram y TikTok no tienen enlace pulsable en la descripción: «enlace en la bio»; Facebook lo pone en el primer comentario)."""
     web = lambda red: "%s?utm_source=%s&utm_medium=social&utm_campaign=%s" % (p["ficha_web"], red, p["campana"])
+    if p.get("promo"):  # 23/12: reel de un coche (reel_coche.py): lleva a su ficha, sin producto ni precio
+        return "\n".join("\n".join(["## " + red, "TITULO: " + g["titulo"], "⚡ " + g["resumen"], "",
+                                     "🌐 Su ficha y sus accesorios: " + web("facebook") if red == "Facebook" else "🌐 Búscalo en chollovoltio.es (enlace en la bio)",
+                                     "📢 Telegram: t.me/CholloVoltio", "", "Voz creada con IA.",
+                                     "#CocheElectrico #AccesoriosCoche " + p["etiqueta_extra"], ""])
+                         for red in ("Facebook", "Instagram", "TikTok"))
     salida = []
     for red in ("Facebook", "Instagram", "TikTok"):
         enlace = web(red.lower())

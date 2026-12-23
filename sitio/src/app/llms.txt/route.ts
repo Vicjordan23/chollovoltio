@@ -1,4 +1,5 @@
 import { MODELOS } from "@/core";
+import { META_KITS } from "@/lib/kits-datos";
 import { GUIAS } from "@/lib/guias";
 import { publicables } from "@/lib/ranking-motor";
 import { RANKINGS } from "@/lib/rankings";
@@ -21,6 +22,7 @@ export function GET() {
 - [Chollos de esta semana](${SITIO}/chollos-esta-semana): accesorios con más descuento, con precio revisado en los últimos 7 días.
 - [Bajadas de precio](${SITIO}/bajadas-de-precio): productos rebajados en Amazon.es sobre el precio anterior o recomendado que muestra la tienda.
 - [Comparativas](${SITIO}/comparativas): cables Tipo 2, balizas V16, alfombrillas, cargadores USB y más, comparados por tipo.
+- [${META_KITS.h1}](${SITIO}/kits): ${META_KITS.descripcion}
 ${SECCIONES.map((x) => `- [${x.h1}](${SITIO}/para/${x.slug}): ${x.descripcion}`).join("\n")}
 - [Calculadora de carga](${SITIO}/calculadora-carga-coche-electrico): tiempo y coste de carga por modelo de coche, y qué cable necesita.
 - [Guías](${SITIO}/guias): qué comprar primero, kit de emergencia, regalos y guías por modelo.

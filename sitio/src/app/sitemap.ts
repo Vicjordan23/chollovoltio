@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITIO}/bajadas-de-precio`, lastModified: revision, changeFrequency: "daily", priority: 0.9 },
     { url: `${SITIO}/comparativas`, lastModified: revision, changeFrequency: "daily", priority: 0.9 },
     ...COMPARATIVAS.map((c) => ({ url: `${SITIO}/comparativas/${c.id}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.9 })),
+    { url: `${SITIO}/kits`, lastModified: revision, changeFrequency: "daily", priority: 0.9 },
     ...SECCIONES.map((s) => ({ url: `${SITIO}/para/${s.slug}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.8 })),
     { url: `${SITIO}/calculadora-carga-coche-electrico`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITIO}/guias`, lastModified: revision, changeFrequency: "weekly", priority: 0.8 },

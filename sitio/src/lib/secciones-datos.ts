@@ -242,6 +242,7 @@ export const MENU_LATERAL: EntradaMenu[] = [
   { grupo: "Hoy", icono: "⚡", nombre: "Chollos de hoy", href: "/#chollos-hoy", soloAncho: true },
   { grupo: "Hoy", icono: "🔥", nombre: "Lo más mirado", href: "/#mas-visto", soloAncho: true },
   { grupo: "Hoy", icono: "📉", nombre: "Bajadas de precio", href: "/bajadas-de-precio", soloAncho: true },
+  { grupo: "Hoy", icono: "🧺", nombre: "Kits en un clic", href: "/kits" },
   { grupo: "Hoy", icono: "📢", nombre: "Canal de Telegram", href: TELEGRAM, soloAncho: true },
   ...SECCIONES.map((s) => ({ grupo: "¿Qué necesitas?", icono: s.icono, nombre: s.nombre, href: `/para/${s.slug}` })),
   ...MODELOS_WEB.slice(0, 8).map((m) => ({ grupo: "Tu coche", icono: "🚗", nombre: m.nombre, href: `/modelo/${m.id}`, soloAncho: true })),

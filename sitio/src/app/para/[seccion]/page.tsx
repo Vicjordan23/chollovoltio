@@ -5,12 +5,14 @@ import { jsonLdColeccion } from "@/core";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { GuiasPortada } from "@/components/GuiasPortada";
 import { JsonLd } from "@/components/JsonLd";
+import { KitsWeb } from "@/components/KitsWeb";
 import { Migas } from "@/components/Migas";
 import { Seccion } from "@/components/Seccion";
 import { SelloPrecio } from "@/components/SelloPrecio";
 import { TarjetaCompra } from "@/components/TarjetaCompra";
 import { comparativaPorId } from "@/lib/comparativas";
 import { GUIA_POR_SLUG } from "@/lib/guias";
+import { kitsDe } from "@/lib/kits";
 import { ofertaDe } from "@/lib/ofertas";
 import { bloquesDe, COLORES, SECCION_POR_SLUG, SECCIONES, TITULO_SECCIONES } from "@/lib/secciones";
 import { metaPagina } from "@/lib/seo";
@@ -60,6 +62,7 @@ export default async function PaginaSeccion({ params }: PageProps<"/para/[seccio
         ))}
         <SelloPrecio />
       </section>
+      <KitsWeb kits={kitsDe(s.slug)} enlace />
       {bloques.map(({ b, lista }, i) => {
         const comparativa = b.comparativa ? comparativaPorId(b.comparativa) : undefined;
         return (

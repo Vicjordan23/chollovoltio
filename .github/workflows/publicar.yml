@@ -30,6 +30,12 @@ jobs:
           CREATORS_API_CREDENTIAL_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
           PROGRAMADO: ${{ github.event_name != 'push' && '1' || '' }}   # horario y 25 min entre mensajes
         run: python3 publicar.py ${{ inputs.prueba && '--prueba' || '' }}
+      - name: Destacados del mensaje fijado (una vez por semana, lo mira el script)
+        if: github.event_name == 'workflow_dispatch' && !inputs.prueba
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 bienvenida.py
       - name: Guardar historial
         run: |
           if [ -f publicados.json ]; then

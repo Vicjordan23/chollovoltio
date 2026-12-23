@@ -79,7 +79,17 @@ class Publicacion(unittest.TestCase):
         texto, url = publicar.mensaje(self.catalogo[0], "prueba-21")
         self.assertEqual(url, "https://www.amazon.es/dp/B000000001?tag=prueba-21")
         self.assertIn("(-50 %)", texto)
-        self.assertTrue(texto.endswith("(-50 %)"))
+        self.assertTrue(texto.endswith("(-50 %)\n<i>Precio de Amazon.es del 12/12; puede cambiar.</i>"))
+        self.assertIn("del 12/12 a las 9:04;", publicar.mensaje(dict(self.catalogo[0], h="9:04"), "prueba-21")[0])
+
+    def test_rebaja_minima_no_se_ensena(self):
+        self.assertNotIn("<s>", publicar.mensaje(dict(self.catalogo[0], p=998, antes=999), "prueba-21")[0])
+
+    def test_botones(self):
+        filas = publicar.botones(self.catalogo[0], "https://www.amazon.es/dp/B000000001?tag=prueba-21", "prueba-21")["inline_keyboard"]
+        self.assertEqual(len(filas), 4)
+        self.assertIn("AssociateTag=prueba-21&ASIN.1=B000000001", filas[1][0]["url"])
+        self.assertTrue(filas[3][0]["url"].startswith("https://t.me/share/url?url=https%3A%2F%2Ft.me%2F"))
 
     def test_descuento_exagerado_no_se_ensena(self):
         caro = dict(self.catalogo[0], p=2699, antes=9900)

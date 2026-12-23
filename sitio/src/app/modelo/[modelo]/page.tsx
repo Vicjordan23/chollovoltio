@@ -12,6 +12,7 @@ import { CHOLLOS, chollosSoloDeModelo, primeros, resumen, TEXTO_REVISION } from 
 import { CargaDelModelo } from "@/components/CargaDelModelo";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
 import { GUIAS, guiasMejores } from "@/lib/guias";
+import { FICHA_POR_ID } from "@/lib/fichas";
 import { metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
 
@@ -69,6 +70,11 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
             {p}
           </p>
         ))}
+        {FICHA_POR_ID.has(modelo) && (
+          <Link href={`/coches/${modelo}`} className="w-fit font-medium text-verde-boton hover:underline">
+            Maletero, medidas y autonomía real del {hub.nombre} →
+          </Link>
+        )}
         {propios.length > 0 && (
           <p>
             Hoy hay <strong>{r.total}</strong> accesorios a medida del {hub.nombre}, desde <strong>{formatoEuros(r.minimo)}</strong> hasta{" "}

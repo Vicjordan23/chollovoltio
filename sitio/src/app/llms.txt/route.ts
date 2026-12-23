@@ -23,6 +23,7 @@ export function GET() {
 - [Comparativas](${SITIO}/comparativas): cables Tipo 2, balizas V16, alfombrillas, cargadores USB y más, comparados por tipo.
 ${SECCIONES.map((x) => `- [${x.h1}](${SITIO}/para/${x.slug}): ${x.descripcion}`).join("\n")}
 - [Kits en un clic](${SITIO}/kits): listas de productos que se compran juntos, con un botón que los añade todos a la cesta de Amazon.
+- [Fichas de coches](${SITIO}/coches): maletero, medidas, autonomía real, bomba de calor y V2L de los 20 eléctricos más vendidos en España sin contar Tesla, y comparativas entre ellos.
 - [Calculadora de carga](${SITIO}/calculadora-carga-coche-electrico): tiempo y coste de carga por modelo de coche, y qué cable necesita.
 - [Guías](${SITIO}/guias): qué comprar primero, kit de emergencia, regalos y guías por modelo.
 - [Los mejores](${SITIO}/mejores): artículos «Los mejores…» con los productos ordenados por lo que anuncia cada ficha y el precio de hoy.

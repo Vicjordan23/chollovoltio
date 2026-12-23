@@ -10,12 +10,14 @@ import os
 import sys
 import time
 import urllib.error
+import urllib.parse
 from collections import Counter
 
 import buscar
 from buscar import AQUI, hoy_madrid, post_json
 
 MINIMO_POR_MODELO = 6  # un modelo solo entra con 6 productos (plan de la prueba)
+REBAJA_MINIMA = 5  # menos no es una rebaja: salian mensajes con «-0 %»
 REBAJA_MAXIMA = 60  # por encima, el precio anterior que da Amazon no es creible y no se ensena
 HORAS = range(8, 24)  # hora de Madrid, para las publicaciones programadas
 
@@ -26,9 +28,9 @@ def leer(nombre, vacio):
 
 
 def rebaja(p):
-    """Descuento en %, o 0 si no hay o es exagerado."""
+    """Descuento en %, o 0 si no hay, es minimo o es exagerado."""
     pct = (p["antes"] - p["p"]) * 100 / p["antes"] if p["antes"] else 0
-    return pct if pct <= REBAJA_MAXIMA else 0
+    return pct if REBAJA_MINIMA <= pct <= REBAJA_MAXIMA else 0
 
 
 def hora_madrid():
@@ -71,9 +73,23 @@ def mensaje(p, tag):
     if rebaja(p):
         precio += f"  <s>{euros(p['antes'])}</s>  (-{round(rebaja(p))} %)"
     lineas.append(precio)
+    lineas.append(f"<i>Precio de Amazon.es del {p['f'][8:]}/{p['f'][5:7]}{' a las ' + p['h'] if p.get('h') else ''}; puede cambiar.</i>")
     if not p["general"]:
         lineas.append("Comprueba que encaja con tu versión y año antes de pedirlo.")
     return "\n".join(lineas), f"https://www.amazon.es/dp/{p['asin']}?tag={tag}"
+
+
+def botones(p, url, tag):
+    """Amazon, cesta, la web y reenviar el canal (23/12/2026)."""
+    cesta = f"https://www.amazon.es/gp/aws/cart/add.html?AssociateTag={tag}&ASIN.1={p['asin']}&Quantity.1=1"
+    canal = json.loads((AQUI / "bienvenida.json").read_text(encoding="utf-8"))
+    compartir = "https://t.me/share/url?" + urllib.parse.urlencode({"url": canal["canal"], "text": canal["compartir"]}, quote_via=urllib.parse.quote)
+    return {"inline_keyboard": [
+        [{"text": "🛒 Ver en Amazon", "url": url}],
+        [{"text": "➕ Añadir a la cesta", "url": cesta}],
+        [{"text": "🌐 Más en chollovoltio.es", "url": "https://chollovoltio.es/?utm_source=telegram&utm_medium=social&utm_campaign=canal"}],
+        [{"text": canal["boton_compartir"], "url": compartir}],
+    ]}
 
 
 def descargar(url):
@@ -152,7 +168,7 @@ def main():
     if not token:
         sys.exit("Falta TELEGRAM_BOT_TOKEN")
     chat = os.environ.get("TELEGRAM_CHAT") or "@CholloVoltio"
-    boton = {"inline_keyboard": [[{"text": "🛒 Ver en Amazon", "url": url}]]}
+    boton = botones(p, url, tag)
     try:
         enviar(token, chat, p, texto, boton)
     except urllib.error.HTTPError as e:  # el mensaje de Telegram no lleva el token

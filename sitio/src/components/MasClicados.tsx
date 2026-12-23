@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Seccion } from "@/components/Seccion";
 import { useEffect, useState, type ReactNode } from "react";
 
 interface Popular {
@@ -23,8 +24,7 @@ export function MasClicados({ inicial, sello }: { inicial: Popular[]; sello?: Re
       .catch(() => {});
   }, [inicial]);
   return (
-    <section className="flex flex-col gap-3">
-      <h2 className="text-xl font-semibold uppercase tracking-wide">🔥 Lo que más se está mirando</h2>
+    <Seccion id="mas-visto" icono="🔥" titulo="Lo que más se está mirando" color="#a34a00">
       <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
         {lista.map((p) => (
           <li key={p.slug}>
@@ -41,6 +41,6 @@ export function MasClicados({ inicial, sello }: { inicial: Popular[]; sello?: Re
         ))}
       </ul>
       {sello}
-    </section>
+    </Seccion>
   );
 }

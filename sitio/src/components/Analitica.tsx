@@ -79,6 +79,8 @@ export function Analitica() {
   useEffect(() => {
     // Clic en «Ver en Amazon» o «Añadir a la cesta»: se anota en el recuento propio (sin cookies).
     const alPulsar = (e: MouseEvent) => {
+      const canal = (e.target as Element | null)?.closest?.("a[data-telegram]") as HTMLAnchorElement | null;
+      if (canal && e.isTrusted && e.type === "click") avisar("/api/visita", `/telegram/${canal.dataset.telegram}\n`);
       const enlace = (e.target as Element | null)?.closest?.("a[data-ir-slug]") as HTMLAnchorElement | null;
       // Pulsado de verdad (no por un programa) con el botón principal o, en auxclick, con el central.
       if (!enlace || !e.isTrusted || e.button !== (e.type === "auxclick" ? 1 : 0)) return;

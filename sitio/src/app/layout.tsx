@@ -6,6 +6,7 @@ import { TEXTO_REVISION } from "@/datos/chollos";
 import { AVISO_AMAZON, MODELOS_WEB } from "@/core";
 import { BuscadorInstantaneo } from "@/components/BuscadorInstantaneo";
 import { Analitica } from "@/components/Analitica";
+import { AvisoSalida } from "@/components/AvisoSalida";
 import { CambiarCookies, GoogleAnalytics, SCRIPT_CONSENTIMIENTO } from "@/components/GoogleAnalytics";
 import { Suspense } from "react";
 import { CierraMenus } from "@/components/CierraMenus";
@@ -83,9 +84,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           href={TELEGRAM}
           target="_blank"
           rel="noopener"
+          data-telegram="barra"
           className="flex items-center justify-center gap-3 bg-[#229ED9] px-3 py-2 text-center text-sm font-bold text-white hover:bg-[#1b8bc0] sm:text-base"
         >
-          <span>📢 Chollos para tu eléctrico cada día en nuestro canal de Telegram</span>
+          <span>🎁 PDF con los tiempos de carga de tu eléctrico y chollos cada día en Telegram</span>
           <span className="shrink-0 rounded-full bg-white px-3 py-1 text-[#1b6f99]">Unirme gratis</span>
         </a>
         <header className="zona-cabecera relative z-30 border-b-2 border-b-verde-boton bg-superficie">
@@ -162,7 +164,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </p>
             <p>
               Más chollos en nuestro canal de Telegram:{" "}
-              <a href={TELEGRAM} target="_blank" rel="noopener" className="font-medium text-texto hover:underline">
+              <a href={TELEGRAM} target="_blank" rel="noopener" data-telegram="pie" className="font-medium text-texto hover:underline">
                 {TELEGRAM_NOMBRE}
               </a>
             </p>
@@ -187,6 +189,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </div>
         </footer>
         <Analitica />
+        <AvisoSalida />
         <GoogleAnalytics />
         </SoloSitio>
         <Suspense fallback={null}>

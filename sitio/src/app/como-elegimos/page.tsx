@@ -48,7 +48,7 @@ export default function ComoElegimos() {
 
       <h2>Avisos de nuevos chollos</h2>
       <p>
-        Publicamos los chollos del día en nuestro <a href={TELEGRAM}>canal de Telegram</a>. Si ves un precio que no cuadra,
+        Publicamos los chollos del día en nuestro <a href={TELEGRAM} data-telegram="como-elegimos">canal de Telegram</a>. Si ves un precio que no cuadra,
         escríbenos al contacto del <Link href="/aviso-legal">aviso legal</Link>.
       </p>
     </Legal>

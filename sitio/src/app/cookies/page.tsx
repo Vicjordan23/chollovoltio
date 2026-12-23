@@ -35,6 +35,11 @@ export default function Cookies() {
         sobre las cookies. Se queda en tu dispositivo, no se envía a ningún sitio y puedes borrarlo cuando quieras.
       </p>
       <p>
+        Para no repetir la invitación a nuestro canal de Telegram, tu navegador recuerda durante la visita que ya la has
+        visto (sessionStorage) y, si pulsas «Unirme» o «Ya estoy dentro», que no hay que enseñártela más (localStorage). No
+        se envía a ningún sitio. También contamos cuántas veces se pulsan los botones del canal, sin saber quién lo hace.
+      </p>
+      <p>
         Cloudflare, que aloja la web, puede usar cookies técnicas de seguridad (por ejemplo, para frenar bots) cuando
         detecta tráfico sospechoso. Son necesarias para el servicio y están exentas de consentimiento (art. 22.2 de la
         LSSI).

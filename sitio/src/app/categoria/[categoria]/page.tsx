@@ -170,7 +170,7 @@ export default async function PaginaCategoria({ params }: PageProps<"/categoria/
       <Filtros filtro={{ categoria: id }} />
       <Rejilla chollos={pagina(lista, 1)} prioridad={3} />
       <Paginacion actual={1} total={totalPaginas(lista)} base={`/categoria/${id}`} prefijo={`/categoria/${id}`} />
-      <AvisoTelegram />
+      <AvisoTelegram pos="categoria" />
       <div className="flex flex-col gap-5 max-sm:order-2">
         <ListaGuias titulo="Guías para elegir bien" guias={guias} />
         {PREGUNTAS_CATEGORIA[id] && <Faq preguntas={PREGUNTAS_CATEGORIA[id]!} />}

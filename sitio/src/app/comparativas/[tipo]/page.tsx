@@ -289,7 +289,7 @@ export default async function PaginaComparativa({ params }: PageProps<"/comparat
       </section>
       {g && <Relacionado g={g} />}
       <Volver />
-      <AvisoTelegram />
+      <AvisoTelegram pos="comparativas" />
     </main>
   );
 }

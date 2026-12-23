@@ -384,7 +384,7 @@
    ],
    "versiones": [
     {
-     "nombre": "40 kWh, 120 CV",
+     "nombre": "40 kWh",
      "ref": 3709,
      "kwh": 40.0,
      "real": 270,
@@ -403,7 +403,7 @@
      "quimica": "NMC"
     },
     {
-     "nombre": "52 kWh, 150 CV",
+     "nombre": "52 kWh",
      "ref": 3710,
      "kwh": 52.0,
      "real": 345,
@@ -444,7 +444,7 @@
    ],
    "versiones": [
     {
-     "nombre": "60,5 kWh (2025)",
+     "nombre": "modelo 2025",
      "ref": 3192,
      "kwh": 60.5,
      "real": 340,
@@ -463,7 +463,7 @@
      "quimica": "LFP"
     },
     {
-     "nombre": "Evo RWD Design",
+     "nombre": "Evo",
      "ref": 3474,
      "kwh": 74.8,
      "real": 405,
@@ -523,7 +523,7 @@
      "quimica": "LFP"
     },
     {
-     "nombre": "67,1 kWh (2025)",
+     "nombre": "67,1 kWh de 2025",
      "ref": 3233,
      "kwh": 65.0,
      "real": 360,
@@ -943,7 +943,7 @@
    ],
    "versiones": [
     {
-     "nombre": "99 kW, 37 kWh",
+     "nombre": "135 CV",
      "ref": 3508,
      "kwh": 37.5,
      "real": 250,
@@ -962,7 +962,7 @@
      "quimica": "LFP"
     },
     {
-     "nombre": "155 kW, 52 kWh",
+     "nombre": "211 CV",
      "ref": 3509,
      "kwh": 51.7,
      "real": 345,

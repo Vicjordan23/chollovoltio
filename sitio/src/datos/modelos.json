@@ -1,122 +1,122 @@
 [
  {
-  "id": "xpeng-g6",
-  "nombre": "Xpeng G6",
-  "marca": "Xpeng",
-  "n": 44
- },
- {
   "id": "leapmotor-b10",
   "nombre": "Leapmotor B10",
   "marca": "Leapmotor",
-  "n": 40
- },
- {
-  "id": "volvo-ex30",
-  "nombre": "Volvo EX30",
-  "marca": "Volvo",
-  "n": 38
- },
- {
-  "id": "kia-ev3",
-  "nombre": "Kia EV3",
-  "marca": "Kia",
-  "n": 35
+  "n": 58
  },
  {
   "id": "leapmotor-t03",
   "nombre": "Leapmotor T03",
   "marca": "Leapmotor",
-  "n": 31
- },
- {
-  "id": "skoda-elroq",
-  "nombre": "Skoda Elroq",
-  "marca": "Skoda",
-  "n": 26
- },
- {
-  "id": "byd-dolphin-surf",
-  "nombre": "BYD Dolphin Surf",
-  "marca": "BYD",
-  "n": 25
- },
- {
-  "id": "byd-atto-3",
-  "nombre": "BYD Atto 3",
-  "marca": "BYD",
-  "n": 24
- },
- {
-  "id": "byd-atto-2",
-  "nombre": "BYD Atto 2",
-  "marca": "BYD",
-  "n": 19
- },
- {
-  "id": "volkswagen-id-4",
-  "nombre": "Volkswagen ID.4",
-  "marca": "Volkswagen",
-  "n": 17
- },
- {
-  "id": "geely-e2",
-  "nombre": "Geely E2",
-  "marca": "Geely",
-  "n": 16
- },
- {
-  "id": "byd-seal",
-  "nombre": "BYD Seal",
-  "marca": "BYD",
-  "n": 15
- },
- {
-  "id": "deepal-s05",
-  "nombre": "Deepal S05",
-  "marca": "Deepal",
-  "n": 15
- },
- {
-  "id": "kia-ev2",
-  "nombre": "Kia EV2",
-  "marca": "Kia",
-  "n": 14
+  "n": 56
  },
  {
   "id": "leapmotor-b05",
   "nombre": "Leapmotor B05",
   "marca": "Leapmotor",
-  "n": 14
+  "n": 54
  },
  {
-  "id": "renault-5-e-tech",
-  "nombre": "Renault 5 E-Tech",
-  "marca": "Renault",
-  "n": 11
+  "id": "xpeng-g6",
+  "nombre": "Xpeng G6",
+  "marca": "Xpeng",
+  "n": 54
+ },
+ {
+  "id": "byd-atto-3",
+  "nombre": "BYD Atto 3",
+  "marca": "BYD",
+  "n": 53
+ },
+ {
+  "id": "kia-ev3",
+  "nombre": "Kia EV3",
+  "marca": "Kia",
+  "n": 52
+ },
+ {
+  "id": "volvo-ex30",
+  "nombre": "Volvo EX30",
+  "marca": "Volvo",
+  "n": 48
+ },
+ {
+  "id": "byd-dolphin-surf",
+  "nombre": "BYD Dolphin Surf",
+  "marca": "BYD",
+  "n": 47
+ },
+ {
+  "id": "volkswagen-id-4",
+  "nombre": "Volkswagen ID.4",
+  "marca": "Volkswagen",
+  "n": 46
+ },
+ {
+  "id": "skoda-elroq",
+  "nombre": "Skoda Elroq",
+  "marca": "Skoda",
+  "n": 45
+ },
+ {
+  "id": "deepal-s05",
+  "nombre": "Deepal S05",
+  "marca": "Deepal",
+  "n": 44
  },
  {
   "id": "cupra-raval",
   "nombre": "Cupra Raval",
   "marca": "Cupra",
-  "n": 10
+  "n": 43
+ },
+ {
+  "id": "byd-atto-2",
+  "nombre": "BYD Atto 2",
+  "marca": "BYD",
+  "n": 42
+ },
+ {
+  "id": "kia-ev2",
+  "nombre": "Kia EV2",
+  "marca": "Kia",
+  "n": 42
+ },
+ {
+  "id": "renault-5-e-tech",
+  "nombre": "Renault 5 E-Tech",
+  "marca": "Renault",
+  "n": 37
+ },
+ {
+  "id": "geely-e2",
+  "nombre": "Geely E2",
+  "marca": "Geely",
+  "n": 36
+ },
+ {
+  "id": "byd-seal",
+  "nombre": "BYD Seal",
+  "marca": "BYD",
+  "n": 28
  },
  {
   "id": "citroen-e-c3",
   "nombre": "Citroën ë-C3",
   "marca": "Citroën",
-  "n": 8
- },
- {
-  "id": "toyota-c-hr",
-  "nombre": "Toyota C-HR+",
-  "marca": "Toyota",
-  "n": 3
+  "n": 14
  },
  {
   "id": "mercedes-cla",
   "nombre": "Mercedes CLA",
   "marca": "Mercedes",
-  "n": 1
+  "n": 14
+ },
+ {
+  "id": "toyota-c-hr",
+  "nombre": "Toyota C-HR+",
+  "marca": "Toyota",
+  "n": 9
  }
 ]

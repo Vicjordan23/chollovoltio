@@ -75,7 +75,7 @@ export function porVersion(f: FichaCoche, dato: (v: VersionCoche) => number | nu
   if (l.length === f.versiones.length && new Set(l.map((x) => x.n)).size === 1) return `${num(l[0]!.n)} ${unidad}`;
   const grupos = new Map<number, string[]>();
   for (const { v, n } of l) grupos.set(n, [...(grupos.get(n) ?? []), v.nombre]);
-  return [...grupos].map(([n, nombres]) => `${num(n)} ${unidad} (${lista(nombres)})`).join(", ");
+  return lista([...grupos].map(([n, nombres]) => `${num(n)} ${unidad} (${lista(nombres)})`));
 }
 
 /** La versión con más batería: es la que se compara y la que sale en la tabla general. */
@@ -165,7 +165,7 @@ export function preguntasDe(f: FichaCoche): PreguntaFrecuente[] {
   const bomba = textoBomba(f);
   if (bomba) p.push({ pregunta: `¿El ${n} tiene bomba de calor?`, respuesta: `${bomba}. La bomba de calor gasta menos batería que una resistencia para calentar el habitáculo.${bomba.startsWith("Sí, de") || bomba === "No" ? "" : " Confírmalo en la ficha de tu unidad."}` });
   if (f.id === "cupra-raval")
-    p.push({ pregunta: `¿Se pueden poner barras de techo al ${n}?`, respuesta: "Depende de la versión: la fuente da 75 kg de carga en el techo para la de 155 kW y ninguna para la de 99 kW. Compruébalo en el manual antes de comprarlas." });
+    p.push({ pregunta: `¿Se pueden poner barras de techo al ${n}?`, respuesta: "Depende de la versión: la fuente da 75 kg de carga en el techo para la de 211 CV y ninguna para la de 135 CV. Compruébalo en el manual antes de comprarlas." });
   else if (f.techoKg !== null)
     p.push({
       pregunta: `¿Se pueden poner barras de techo al ${n}?`,

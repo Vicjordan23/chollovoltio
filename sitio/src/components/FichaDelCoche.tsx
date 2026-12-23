@@ -33,7 +33,7 @@ export function FichaDelCoche({ f }: { f: FichaCoche }) {
     ["Ancho con espejos", f.anchoEspejos ? `${num(f.anchoEspejos)} cm` : null],
     ["Maletero", porVersion(f, (x) => x.maletero, "litros")],
     ["Maletero con asientos abatidos", porVersion(f, (x) => x.maleteroMax, "litros")],
-    ["Batería útil", porVersion(f, (x) => x.kwh, "kWh")],
+    ["Batería útil", `${segunVersion(f, (x) => x.kwh)} kWh`],
     ["Autonomía homologada (WLTP)", porVersion(f, (x) => x.wltp, "km")],
     ["Autonomía real estimada", porVersion(f, (x) => x.real, "km")],
     ["Carga rápida, pico", porVersion(f, (x) => x.dc, "kW")],

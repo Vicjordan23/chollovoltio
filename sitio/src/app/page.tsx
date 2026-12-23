@@ -77,7 +77,7 @@ export default function Inicio() {
           Buscar en todo el catálogo ({CHOLLOS.length.toLocaleString("es-ES")} accesorios) →
         </Link>
       </p>
-      <AvisoTelegram />
+      <AvisoTelegram pos="portada" />
       <section className="flex max-w-3xl flex-col gap-3 text-texto-suave">
         <h2 className="text-2xl font-semibold text-texto">Accesorios para coche eléctrico, con su precio real</h2>
         <p>

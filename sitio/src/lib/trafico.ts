@@ -50,6 +50,9 @@ const SECCIONES: [RegExp, string][] = [
 ];
 export const seccionDe = (slug: string) => SECCIONES.find(([r]) => r.test(slug))?.[1] ?? "Otras";
 
+/** Pulsaciones en los botones del canal (/telegram/<sitio>): no son páginas vistas. */
+const A_TELEGRAM = "/telegram/";
+
 export const DIAS_SEMANA = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
 const APARATOS: Record<string, string> = { m: "Móvil", o: "Ordenador" };
 
@@ -72,7 +75,7 @@ export function totales(filas: Fila[], tiendaVisita: string) {
   const t = { paginas: 0, entradas: 0, clics: 0, cestas: 0 };
   for (const f of limpias(filas, tiendaVisita).buenas) {
     if (f.tienda === tiendaVisita) {
-      if (f.slug.startsWith("/buscar/")) continue;
+      if (f.slug.startsWith("/buscar/") || f.slug.startsWith(A_TELEGRAM)) continue;
       t.paginas++;
       if (f.titulo?.startsWith("entrada")) t.entradas++;
     } else if (f.tienda !== FILTRO_MODELO) {
@@ -111,6 +114,10 @@ export function resumirTrafico(filas: Fila[], fechaDesde: string, fechaHasta: st
         } catch {
           /* texto mal codificado: se ignora */
         }
+        continue;
+      }
+      if (f.slug.startsWith(A_TELEGRAM)) {
+        sumar(m.campanas, `Clics hacia Telegram · ${f.slug.slice(A_TELEGRAM.length)}`);
         continue;
       }
       if (dia) dia.paginas++;

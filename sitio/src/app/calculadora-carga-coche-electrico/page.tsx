@@ -111,7 +111,7 @@ export default function PaginaCalculadora() {
         ))}
       </p>
       <Faq preguntas={PREGUNTAS} />
-      <AvisoTelegram />
+      <AvisoTelegram pos="calculadora-carga-coche-electrico" />
     </main>
   );
 }

@@ -44,7 +44,7 @@ export function FichaRetirada({ r }: { r: Retirado }) {
           <Rejilla chollos={lista} />
         </section>
       )}
-      <AvisoTelegram />
+      <AvisoTelegram pos="ficha-retirada" />
     </main>
   );
 }

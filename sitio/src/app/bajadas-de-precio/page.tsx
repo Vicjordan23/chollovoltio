@@ -47,8 +47,8 @@ export default function BajadasDePrecio() {
           Revisamos los precios cada día. Aquí están los {CHOLLOS_BAJADOS.length} productos que Amazon.es vende por debajo del precio anterior o recomendado que muestra, primero los de mayor rebaja. Última
           revisión: {TEXTO_REVISION}.
         </p>
-        <a href={TELEGRAM} className="w-fit rounded-full border border-verde/40 bg-verde-claro px-4 py-1.5 text-sm font-medium text-verde">
-          Recibe las bajadas en Telegram
+        <a href={TELEGRAM} data-telegram="bajadas" className="w-fit rounded-full border border-verde/40 bg-verde-claro px-4 py-1.5 text-sm font-medium text-verde">
+          Productos rebajados cada día en Telegram
         </a>
       </section>
       {AMAZON.length > 0 && (

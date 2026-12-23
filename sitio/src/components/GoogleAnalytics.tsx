@@ -69,6 +69,7 @@ export function GoogleAnalytics() {
       {ver && (
         <div
           role="dialog"
+          data-aviso-cookies
           aria-label="Aviso de cookies"
           className="fixed inset-x-3 bottom-3 z-50 mx-auto flex max-w-xl flex-col gap-3 rounded-xl border border-borde bg-superficie p-4 text-sm shadow-lg sm:flex-row sm:items-center"
         >

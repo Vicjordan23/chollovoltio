@@ -120,6 +120,8 @@ export default async function PaginaGuia({ params }: PageProps<"/guias/[slug]">)
         )}
       </section>
 
+      <AvisoTelegram pos="guia-arriba" texto="¿Prefieres que los accesorios para tu eléctrico te lleguen al móvil?" />
+
       {g.comparativa && <Comparativa datos={g.comparativa} />}
 
       <section className="flex max-w-3xl flex-col gap-2">
@@ -208,7 +210,7 @@ export default async function PaginaGuia({ params }: PageProps<"/guias/[slug]">)
         </ul>
       </section>
 
-      <AvisoTelegram texto="Te avisamos de los mejores chollos para tu eléctrico, con su precio y enlace directo a Amazon." />
+      <AvisoTelegram pos="guia-final" />
 
       <Faq preguntas={g.preguntas} />
       <Volver />

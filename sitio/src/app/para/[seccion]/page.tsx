@@ -80,7 +80,7 @@ export default async function PaginaSeccion({ params }: PageProps<"/para/[seccio
         );
       })}
       <GuiasPortada titulo="Para leer antes de comprar" guias={guias} />
-      <AvisoTelegram />
+      <AvisoTelegram pos="para" />
       <nav aria-label={TITULO_SECCIONES} className="flex flex-col gap-3">
         <h2 className="text-2xl font-semibold">{TITULO_SECCIONES}</h2>
         <ul className="flex flex-wrap gap-2">

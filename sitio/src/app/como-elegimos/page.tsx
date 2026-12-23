@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Legal } from "@/components/Legal";
-import { CHOLLOS, formatoFecha, ULTIMA_REVISION } from "@/datos/chollos";
+import { CHOLLOS, TEXTO_REVISION } from "@/datos/chollos";
 import { metaPagina } from "@/lib/seo";
 import { TELEGRAM } from "@/lib/telegram";
 
@@ -16,7 +16,7 @@ export default function ComoElegimos() {
     <Legal titulo="Cómo elegimos los chollos">
       <p>
         Chollo Voltio sigue {CHOLLOS.length.toLocaleString("es-ES")} accesorios para coches eléctricos que se venden en
-        Amazon.es. Última revisión de precios: {formatoFecha(ULTIMA_REVISION)}.
+        Amazon.es. Última revisión de precios: {TEXTO_REVISION}.
       </p>
 
       <h2>Qué es un chollo aquí</h2>

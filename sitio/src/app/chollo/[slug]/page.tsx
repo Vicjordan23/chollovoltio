@@ -9,7 +9,7 @@ import { AvisoPrecio } from "@/components/AvisoPrecio";
 import { ofertaDe } from "@/lib/ofertas";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { TELEGRAM } from "@/lib/telegram";
-import { bajadaDe, urgenciaDe, CHOLLOS, cholloPorSlug, chollosDeCategoria, formatoFecha, type CholloOficial } from "@/datos/chollos";
+import { bajadaDe, urgenciaDe, CHOLLOS, cholloPorSlug, chollosDeCategoria, formatoFecha, formatoRevision, type CholloOficial } from "@/datos/chollos";
 import { fichaIndexable, textoDe, textoPropio } from "@/datos/textos";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -214,7 +214,7 @@ export default async function FichaChollo({ params }: PageProps<"/chollo/[slug]"
               </div>
             </div>
           )}
-          <p className="text-sm text-texto-suave">Precio revisado el {formatoFecha(c.fecha)}; puede variar.</p>
+          <p className="text-sm text-texto-suave">Precio consultado el {formatoRevision(c.fecha, c.hora)} (hora peninsular); puede variar. <a href="#aviso-precios" className="underline hover:text-texto">Detalles</a></p>
           <AvisoPrecio fecha={c.fecha} className="w-fit" />
 
           {salida && (

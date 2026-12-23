@@ -29,6 +29,7 @@ export interface DatosChollo {
   desde?: boolean;
   /** Fecha del precio, ISO (aaaa-mm-dd). */
   fecha: string;
+  hora?: string;
   oficial?: boolean;
   /** Enlace de afiliado generado por la tienda (si la tienda lo da). */
   enlaceAfiliado?: string;
@@ -158,7 +159,7 @@ export function TarjetaChollo({ chollo, prioridad = false }: { chollo: DatosChol
                 A la cesta
               </a>
             )}
-            {asin && <span className="order-first w-full text-center text-xs text-ficha-suave sm:order-none sm:w-auto sm:text-left">Precio de Amazon revisado el {fechaRevision(chollo.fecha)}</span>}
+            {asin && <span className="order-first w-full text-center text-xs text-ficha-suave sm:order-none sm:w-auto sm:text-left">Precio de Amazon del {fechaRevision(chollo.fecha)}{chollo.hora && ` a las ${chollo.hora}`} · <a href="#aviso-precios" className="underline">Detalles</a></span>}
             {salida && (
               <a
                 href={salida}

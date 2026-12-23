@@ -8,7 +8,8 @@ import { JsonLd } from "@/components/JsonLd";
 import { ListaGuias } from "@/components/ListaGuias";
 import { Migas } from "@/components/Migas";
 import { TiraChollos } from "@/components/TiraChollos";
-import { CHOLLOS, chollosSoloDeModelo, formatoFecha, primeros, resumen, ULTIMA_REVISION } from "@/datos/chollos";
+import { CHOLLOS, chollosSoloDeModelo, primeros, resumen, TEXTO_REVISION } from "@/datos/chollos";
+import { CargaDelModelo } from "@/components/CargaDelModelo";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
 import { GUIAS, guiasMejores } from "@/lib/guias";
 import { metaPagina } from "@/lib/seo";
@@ -71,7 +72,7 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
         {propios.length > 0 && (
           <p>
             Hoy hay <strong>{r.total}</strong> accesorios a medida del {hub.nombre}, desde <strong>{formatoEuros(r.minimo)}</strong> hasta{" "}
-            <strong>{formatoEuros(r.maximo)}</strong> en Amazon.es. Precios revisados el {formatoFecha(ULTIMA_REVISION)}.
+            <strong>{formatoEuros(r.maximo)}</strong> en Amazon.es. Precios revisados el {TEXTO_REVISION}.
           </p>
         )}
       </section>
@@ -97,6 +98,8 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
         </div>
       ))}
       {otros.length > 0 && <TiraChollos titulo={`Más accesorios para ${hub.nombre}`} etiqueta={`Más para ${hub.nombre}`} lista={otros} />}
+
+      <CargaDelModelo modelo={modelo} nombre={hub.nombre} />
 
       <section className="flex flex-col gap-4">
         <h2 className="text-2xl font-semibold">Universales que también valen para tu {hub.nombre}</h2>

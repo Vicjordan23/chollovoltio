@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { fotoConAncho, formatoEuros } from "@/core";
+import { SelloPrecio } from "@/components/SelloPrecio";
 import { COMPARATIVAS, comparados, GRUPOS } from "@/lib/comparativas";
 
 /** Todas las comparativas, por grupos, con las fotos de sus productos y el precio de partida. */
 export function Comparativas() {
   return (
     <div className="flex flex-col gap-6">
+      <SelloPrecio />
       {GRUPOS.map((grupo) => (
         <section key={grupo} className="flex flex-col gap-3">
           <h2 className="text-xl font-semibold uppercase tracking-wide">{grupo}</h2>

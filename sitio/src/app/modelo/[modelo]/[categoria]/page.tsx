@@ -6,7 +6,7 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { Migas } from "@/components/Migas";
 import { Rejilla } from "@/components/Rejilla";
-import { chollosSoloDeModelo, formatoFecha, primeros, resumen, ULTIMA_REVISION } from "@/datos/chollos";
+import { chollosSoloDeModelo, formatoFecha, primeros, resumen, TEXTO_REVISION, ULTIMA_REVISION } from "@/datos/chollos";
 import { A_MEDIDA, CONSEJOS_CATEGORIA, HUBS } from "@/lib/contenido";
 import { metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
@@ -91,7 +91,7 @@ export default async function PaginaVersionCategoria({ params }: PageProps<"/mod
         <p className="text-texto-suave">{hub.nota}</p>
         <p>
           Hoy hay <strong>{lista.length}</strong> opciones, desde <strong>{formatoEuros(res.minimo)}</strong> hasta{" "}
-          <strong>{formatoEuros(res.maximo)}</strong> según Amazon.es. Precios revisados el {formatoFecha(ULTIMA_REVISION)}.
+          <strong>{formatoEuros(res.maximo)}</strong> según Amazon.es. Precios revisados el {TEXTO_REVISION}.
         </p>
       </section>
       <Rejilla chollos={mostrados} prioridad={3} />

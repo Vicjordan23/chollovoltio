@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { formatoEuros } from "@/core";
 import { Migas } from "@/components/Migas";
-import { finalDe, formatoFecha, ULTIMA_REVISION } from "@/datos/chollos";
+import { finalDe, TEXTO_REVISION } from "@/datos/chollos";
 import { publicables, ranking } from "@/lib/ranking-motor";
 import { RANKINGS } from "@/lib/rankings";
 import { metaPagina } from "@/lib/seo";
@@ -25,7 +25,7 @@ export default function IndiceMejores() {
         <h1 className="text-3xl font-semibold">Los mejores accesorios para tu eléctrico</h1>
         <p className="text-texto-suave">
           {lista.length} comparativas con los productos de Amazon.es ordenados por lo que anuncia cada ficha y el precio de hoy (
-          {formatoFecha(ULTIMA_REVISION)}). Sin notas inventadas: lo que no consta, lo decimos.
+          {TEXTO_REVISION}). Sin notas inventadas: lo que no consta, lo decimos.
         </p>
       </section>
       {GRUPOS.map((g) => {

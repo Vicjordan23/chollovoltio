@@ -10,6 +10,7 @@ import { MasClicados } from "@/components/MasClicados";
 import { Comparativas } from "@/components/RejillaComparativas";
 import { COMPARATIVAS, comparados } from "@/lib/comparativas";
 import { popular } from "@/lib/populares";
+import { SelloPrecio } from "@/components/SelloPrecio";
 import { Faq } from "@/components/Faq";
 import { LoMasBuscado } from "@/components/LoMasBuscado";
 import { ListaGuias } from "@/components/ListaGuias";
@@ -63,7 +64,14 @@ export default function Inicio() {
       <Escaparate />
       <ChollosDelDia />
       <LoMasBuscado grande />
-      <MasClicados inicial={destacados()} />
+      <Link href="/calculadora-carga-coche-electrico" className="tarjeta-viva flex items-center gap-3 rounded-2xl border border-tarjeta-borde bg-tarjeta p-4 hover:border-verde-boton">
+        <span aria-hidden className="text-3xl">🔌</span>
+        <span className="flex flex-col">
+          <span className="text-lg font-semibold">¿Cuánto tarda y cuánto cuesta cargar tu coche?</span>
+          <span className="text-sm text-texto-suave">Elige tu modelo y tu enchufe. También te dice qué cable necesitas.</span>
+        </span>
+      </Link>
+      <MasClicados inicial={destacados()} sello={<SelloPrecio />} />
       <Comparativas />
       <p>
         <Link href="/buscar" className="font-medium text-verde-boton hover:underline">

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
 interface Popular {
   slug: string;
@@ -12,7 +12,7 @@ interface Popular {
 }
 
 /** Productos con más clics en los últimos 30 días (recuento propio de la web). */
-export function MasClicados({ inicial }: { inicial: Popular[] }) {
+export function MasClicados({ inicial, sello }: { inicial: Popular[]; sello?: ReactNode }) {
   const [lista, setLista] = useState(inicial);
   useEffect(() => {
     fetch("/api/populares")
@@ -40,6 +40,7 @@ export function MasClicados({ inicial }: { inicial: Popular[] }) {
           </li>
         ))}
       </ul>
+      {sello}
     </section>
   );
 }

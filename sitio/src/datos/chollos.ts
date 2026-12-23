@@ -21,6 +21,8 @@ export interface CholloOficial {
   desde: boolean;
   /** Fecha del precio, ISO (aaaa-mm-dd). */
   fecha: string;
+  /** Hora de Madrid a la que se consultó el precio (H:MM), si se sabe. */
+  hora?: string;
   /** Enlace de afiliado propio (si no, se construye con el tag). */
   enlaceAfiliado?: string;
   /** Tipo de comparativa y ventajas que anuncia el vendedor (11/12/2026). */
@@ -190,6 +192,14 @@ export function formatoFecha(iso: string): string {
   const [a, m, d] = iso.split("-");
   return `${d}/${m}/${a}`;
 }
+
+/** Sello de fecha y hora que pide Amazon junto a los precios (licencia 2.i): «23/12/2026 a las 9:10». */
+export function formatoRevision(fecha: string, hora?: string): string {
+  return hora ? `${formatoFecha(fecha)} a las ${hora}` : formatoFecha(fecha);
+}
+
+/** Sello de la última consulta de precios, para las listas. */
+export const TEXTO_REVISION = formatoRevision(ULTIMA_REVISION, TODOS.find((c) => c.fecha === ULTIMA_REVISION && c.hora)?.hora);
 
 /** Precio máximo (€) y descuento mínimo (%). Lo que no viene informado no filtra. */
 export function filtrarExtra(lista: CholloOficial[], f: { max?: number; dto?: number }): CholloOficial[] {

@@ -12,7 +12,7 @@ import { Volver } from "@/components/Volver";
 import { COMPARATIVAS } from "@/lib/comparativas";
 import { GUIAS_CATEGORIA } from "@/lib/guias-categoria";
 import { TiraChollos } from "@/components/TiraChollos";
-import { CHOLLOS, chollosDeVersion, formatoFecha, primeros, resumen, ULTIMA_REVISION } from "@/datos/chollos";
+import { CHOLLOS, chollosDeVersion, primeros, resumen, TEXTO_REVISION, ULTIMA_REVISION } from "@/datos/chollos";
 import { listaDelBloque, MIN_BLOQUE, portadaDe, seleccion } from "@/lib/guias-fotos";
 import { CONSEJOS_CATEGORIA, HUBS } from "@/lib/contenido";
 import { hayPaginaDeModelo } from "@/lib/enlaces";
@@ -115,7 +115,7 @@ export default async function PaginaGuia({ params }: PageProps<"/guias/[slug]">)
           <p>
             En el catálogo hay ahora <strong>{r.total.toLocaleString("es-ES")}</strong> productos relacionados, desde{" "}
             <strong>{formatoEuros(r.minimo)}</strong> hasta <strong>{formatoEuros(r.maximo)}</strong> en Amazon.es. Precios revisados el{" "}
-            {formatoFecha(ULTIMA_REVISION)}.
+            {TEXTO_REVISION}.
           </p>
         )}
       </section>

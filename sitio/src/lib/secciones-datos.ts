@@ -247,6 +247,7 @@ export const MENU_LATERAL: EntradaMenu[] = [
   ...MODELOS_WEB.slice(0, 8).map((m) => ({ grupo: "Tu coche", icono: "🚗", nombre: m.nombre, href: `/modelo/${m.id}`, soloAncho: true })),
   { grupo: "Tu coche", icono: "🔎", nombre: "Elegir otro coche", href: "/#tu-coche", soloAncho: true },
   ...COMPARATIVAS.map((c) => ({ grupo: c.grupo, icono: c.icono, nombre: c.nombre, href: `/comparativas/${c.id}` })),
+  { grupo: "Ayuda", icono: "🧺", nombre: "Kits en un clic", href: "/kits" },
   { grupo: "Ayuda", icono: "🧮", nombre: "Calculadora de carga", href: "/calculadora-carga-coche-electrico" },
   { grupo: "Ayuda", icono: "📚", nombre: "Guías de compra", href: "/guias" },
   { grupo: "Ayuda", icono: "🏆", nombre: "Los mejores…", href: "/mejores" },

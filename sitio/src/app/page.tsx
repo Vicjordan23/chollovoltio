@@ -13,6 +13,7 @@ import { Comparativas } from "@/components/RejillaComparativas";
 import { COMPARATIVAS, comparados } from "@/lib/comparativas";
 import { popular } from "@/lib/populares";
 import { HerramientasPortada } from "@/components/HerramientasPortada";
+import { KitsPortada } from "@/components/KitsPortada";
 import { SelloPrecio } from "@/components/SelloPrecio";
 import { Faq } from "@/components/Faq";
 import { LoMasBuscado } from "@/components/LoMasBuscado";
@@ -68,6 +69,7 @@ export default function Inicio() {
       <ChollosDelDia />
       <LoMasBuscado grande />
       <SeccionesPortada />
+      <KitsPortada />
       <HerramientasPortada />
       <MasClicados inicial={destacados()} sello={<SelloPrecio />} />
       <GuiasPortada titulo="Guías para elegir" guias={masRecientes(GUIAS).filter((g) => portadaDe(g.slug).length > 0).slice(0, 4)} todas />

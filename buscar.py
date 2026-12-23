@@ -87,6 +87,9 @@ GENERALES = {
     "Inflador": (r"inflador|compresor.{0,30}(aire|neum)", "inflador neumaticos coche portatil"),
     "Aspirador": (r"aspirador", "aspirador coche sin cable"),
     "Carga": (r"(cable|cargador).{0,60}(tipo ?2|coche el[eé]ctrico)", "cable carga coche electrico tipo 2"),
+    # 23/12/2026: para las guías de cargador portátil y de cargador de pared
+    "Wallbox": (r"^(?!.*(soporte|funda|bolsa)).*(wallbox|(cargador|estaci[oó]n).{0,60}(de pared|mural))", "wallbox cargador pared coche electrico"),
+    "Cargador portátil": (r"^(?=.*cargador)(?=.*(schuko|port[aá]til|\bcee\b))(?=.*(tipo ?2|coches? el[eé]ctrico|veh[ií]culos? el[eé]ctrico))", "cargador portatil coche electrico schuko tipo 2"),
     "Cámara": (r"dash ?cam|c[aá]mara.{0,20}coche", "dashcam coche"),
     "Soporte móvil": (r"soporte.{0,30}(m[oó]vil|tel[eé]fono|magsafe)", "soporte movil coche"),
     "Cargador USB": (r"cargador.{0,40}(mechero|usb.?c)", "cargador usb c mechero coche"),

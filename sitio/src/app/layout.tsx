@@ -47,6 +47,7 @@ const MENU = [
   { href: "/bajadas-de-precio", texto: "Bajadas" },
   { href: "/chollos-esta-semana", texto: "Esta semana" },
   { href: "/guias", texto: "Guías" },
+  { href: "/calculadora-carga-coche-electrico", texto: "Calculadora" },
 ];
 
 const DESPLEGABLE =
@@ -120,7 +121,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </div>
           <nav aria-label="Menú principal" className="font-menu mx-auto flex max-w-[1250px] gap-5 overflow-x-auto px-4 pb-2 text-sm font-medium text-texto-suave max-sm:hidden">
             <LoMasBuscado />
-            {MENU.slice(0, 6).map((m) => (
+            {MENU.map((m) => (
               <Link key={m.href} href={m.href} className="shrink-0 hover:text-texto">
                 {m.texto}
               </Link>
@@ -162,6 +163,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               ))}
               <Link href="/chollos-esta-semana" className="hover:text-texto hover:underline">Chollos de esta semana</Link>
               <Link href="/guias" className="hover:text-texto hover:underline">Guías de compra</Link>
+              <Link href="/calculadora-carga-coche-electrico" className="hover:text-texto hover:underline">Calculadora de carga</Link>
               <Link href="/comparativas/cables-tipo-2" className="hover:text-texto hover:underline">Cables Tipo 2</Link>
               <Link href="/comparativas/balizas-v16" className="hover:text-texto hover:underline">Balizas V16</Link>
               <Link href="/guias/regalos-para-coche-electrico" className="hover:text-texto hover:underline">Regalos para un eléctrico</Link>

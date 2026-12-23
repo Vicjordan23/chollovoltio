@@ -60,6 +60,8 @@ export const CATEGORIAS: Categoria[] = [
 /** Grupo general del catálogo (buscar.txt) → tipo de producto. */
 export const CATEGORIA_DE_GRUPO: Record<string, IdCategoria> = {
   Carga: "carga",
+  Wallbox: "carga",
+  "Cargador portátil": "carga",
   "Cargador USB": "cargadores-usb",
   Maletero: "maletero",
   "Soporte móvil": "soportes",

@@ -42,6 +42,8 @@ export function corto(t, maximo = 78) {
 
 const CATEGORIA_DE_GRUPO = {
   Carga: "carga",
+  Wallbox: "carga",
+  "Cargador portátil": "carga",
   "Cargador USB": "cargadores-usb",
   Maletero: "maletero",
   "Soporte móvil": "soportes",

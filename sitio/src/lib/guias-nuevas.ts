@@ -110,7 +110,7 @@ export const GUIAS_NUEVAS: Guia[] = [
       { titulo: "Cables Tipo 2 para cargar fuera de casa", categoria: "carga", buscar: "tipo 2" },
       { titulo: "Bolsas para guardar el cable", categoria: "accesorios-carga" },
     ],
-    lecturas: ["/guias/cuanto-tarda-en-cargar-un-coche-electrico", "/guias/cable-tipo-2-cual-comprar", "/mejores/mejores-cables-de-carga-tipo-2", "/mejores/mejores-bolsas-para-cable-de-carga"],
+    lecturas: ["/calculadora-carga-coche-electrico", "/guias/cuanto-tarda-en-cargar-un-coche-electrico", "/guias/cable-tipo-2-cual-comprar", "/mejores/mejores-cables-de-carga-tipo-2", "/mejores/mejores-bolsas-para-cable-de-carga"],
     preguntas: [
       { pregunta: "¿Cuánto tarda en cargar un coche eléctrico en un enchufe normal?", respuesta: "Divide los kWh que quieres meter entre la potencia: a unos 2,3 kW, recargar 30 kWh lleva unas 13 horas. En la práctica tarda algo más por las pérdidas de la carga." },
       { pregunta: "¿Es peligroso cargar en un Schuko?", respuesta: "Con un cargador homologado, sin alargadores y en una instalación en buen estado, se usa a diario. El riesgo está en enchufes viejos, líneas finas o regletas: si dudas, que lo revise un electricista." },
@@ -141,7 +141,7 @@ export const GUIAS_NUEVAS: Guia[] = [
       { titulo: "Cables Tipo 2 para postes y wallbox", categoria: "carga" },
       { titulo: "Para tener el cable siempre ordenado", categoria: "accesorios-carga" },
     ],
-    lecturas: ["/guias/cargar-coche-electrico-en-enchufe-normal", "/guias/cable-tipo-2-cual-comprar", "/mejores/mejores-cables-tipo-2-22-kw", "/guias/coche-electrico-en-invierno"],
+    lecturas: ["/calculadora-carga-coche-electrico", "/guias/cargar-coche-electrico-en-enchufe-normal", "/guias/cable-tipo-2-cual-comprar", "/mejores/mejores-cables-tipo-2-22-kw", "/guias/coche-electrico-en-invierno"],
     preguntas: [
       { pregunta: "¿Cuánto tarda en cargar un coche eléctrico en casa?", respuesta: "Con un wallbox de 7,4 kW, una batería de 50 kWh pasa de casi vacía a llena en unas 7-8 horas. En un enchufe normal, más del doble." },
       { pregunta: "¿Por qué la carga rápida se vuelve lenta al final?", respuesta: "El coche reduce la potencia a medida que la batería se llena para no dañarla. Del 80 % al 100 % puede tardar casi lo mismo que del 10 % al 80 %." },

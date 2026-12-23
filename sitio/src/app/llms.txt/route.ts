@@ -20,6 +20,7 @@ export function GET() {
 - [Chollos de esta semana](${SITIO}/chollos-esta-semana): accesorios con más descuento, con precio revisado en los últimos 7 días.
 - [Bajadas de precio](${SITIO}/bajadas-de-precio): productos rebajados en Amazon.es sobre el precio anterior o recomendado que muestra la tienda.
 - [Comparativas](${SITIO}/comparativas): cables Tipo 2, balizas V16, alfombrillas, cargadores USB y más, comparados por tipo.
+- [Calculadora de carga](${SITIO}/calculadora-carga-coche-electrico): tiempo y coste de carga por modelo de coche, y qué cable necesita.
 - [Guías](${SITIO}/guias): qué comprar primero, kit de emergencia, regalos y guías por modelo.
 - [Los mejores](${SITIO}/mejores): artículos «Los mejores…» con los productos ordenados por lo que anuncia cada ficha y el precio de hoy.
 - [Cómo elegimos](${SITIO}/como-elegimos): de dónde salen los precios y qué es un chollo aquí.

@@ -45,6 +45,13 @@ class Filtros(unittest.TestCase):
         self.assertIn("funda llave byd atto 2", buscar.consultas_de_modelo("BYD Atto 2"))
         self.assertTrue(buscar.modelo_vale("Kia EV3", "Alfombrillas de goma para Kia EV3 2025"))
 
+    def test_cargadores_portatiles_y_de_pared(self):
+        self.assertTrue(buscar.general_vale("Cargador portátil", "Cargador Coche Electrico Schuko 3,7kW 6m Tipo 2"))
+        self.assertFalse(buscar.general_vale("Cargador portátil", "Cargador portátil USB C 20000 mAh para móvil"))
+        self.assertFalse(buscar.general_vale("Cargador portátil", "Cable de carga Tipo 2 a Tipo 2 22 kW"))
+        self.assertTrue(buscar.general_vale("Wallbox", "Cargador de coche eléctrico de pared 7,4 kW"))
+        self.assertFalse(buscar.general_vale("Wallbox", "Soporte de pared para cable wallbox"))
+
     def test_sin_stock_no_entra(self):
         sin = item("B000000001", "Alfombrillas Kia EV3", stock="OUT_OF_STOCK")
         self.assertIsNone(buscar.producto_de(sin, "Kia EV3", False, HOY))

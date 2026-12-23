@@ -1247,5 +1247,89 @@
     "version": "geely-e2",
     "busqueda": "funda llave geely e2",
     "publicar": "2026-12-22"
+  },
+  {
+    "slug": "protector-pantalla-leapmotor-b05-guia",
+    "titulo": "Protector pantalla Leapmotor B05: guía de compra",
+    "h1": "Protector de pantalla para Leapmotor B05: guía de compra",
+    "descripcion": "Guía de compra de protector de pantalla para Leapmotor B05 de 14,6 pulgadas. Comparamos cristal templado HD 9H y lámina mate antirreflejos con hidrogel.",
+    "resumen": "Comparamos un cristal templado HD 9H y una lámina mate antirreflejos para la pantalla de 14,6 pulgadas del Leapmotor B05.",
+    "intro": [
+      "La pantalla táctil de 14,6 pulgadas del Leapmotor B05 está expuesta a huellas, polvo y arañazos en el uso diario. Contar con un protector específico ayuda a conservarla limpia y cuidada según prefieras máxima transparencia o menos brillos con luz solar.",
+      "En corto: elige el vidrio GAFAT si buscas cristal templado HD de 0,23 mm con dureza 9H y juego de accesorios de instalación, o la película mate si prefieres reducir huellas y reflejos bajo el sol con adhesivo hidrogel."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 23 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "gafat-14-6-vidrio-protector-de-pantalla-para-leapmotor",
+        "protector-de-pantalla-mate-para-leapmotor-b05-2026-2032"
+      ],
+      "nombres": [
+        "GAFAT Cristal Templado HD",
+        "Protector Mate Hidrogel"
+      ],
+      "filas": [
+        [
+          "Compatibilidad declarada",
+          "Leapmotor B05 EV Electric BEV / Design 2026 2027 y Leapmotor B10 (2025 2026 2027), 14,6 pulgadas",
+          "Leapmotor B05 2026-2032 Compact, pantalla de 14,6 pulgadas"
+        ],
+        [
+          "Tipo y acabado",
+          "Cristal templado HD, alta transparencia (tratamiento antideslumbrante: No consta)",
+          "Película / lámina de alto rendimiento con superficie mate, antideslumbrante y antirreflectante"
+        ],
+        [
+          "Protección declarada",
+          "9H antiarañazos, a prueba de roturas, resistente al agua y al aceite, antibacteriana y reduce huellas",
+          "Contra arañazos, polvo y desgaste; reduce huellas y manchas de grasa"
+        ],
+        [
+          "Grosor declarado",
+          "0,23 mm",
+          "No consta"
+        ],
+        [
+          "Instalación y contenido",
+          "Absorción automática; 1 protector y 1 juego de accesorios (paño de limpieza, adhesivo de posicionamiento, eliminador de polvo e instrucciones)",
+          "Adhesivo hidrogel sin burbujas (se aspira por sí sola); accesorios incluidos: No consta"
+        ],
+        [
+          "Para quién",
+          "Para quien busca cristal templado transparente de 0,23 mm con dureza 9H y accesorios de instalación incluidos",
+          "Para quien prioriza una superficie mate antirreflejos contra la luz solar intensa y las huellas"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Elige el acabado según la luz en el habitáculo: si te molestan los brillos del sol, la película mate incluye revestimiento antideslumbrante y antirreflectante; si buscas una vista clara de la pantalla original, el GAFAT declara acabado HD de alta transparencia.",
+      "Decide entre cristal templado o lámina con hidrogel: el GAFAT es vidrio templado de 0,23 mm con dureza 9H y protección a prueba de roturas, mientras que la opción mate es una lámina de alto rendimiento con adhesivo hidrogel.",
+      "Revisa la versión y el año de tu coche: el GAFAT indica compatibilidad con Leapmotor B05 2026 2027 (EV Electric BEV / Design) y B10, y el modelo mate señala Leapmotor B05 2026-2032 Compact, ambos para pantalla de 14,6 pulgadas.",
+      "Ten en cuenta qué trae la caja: la ficha de GAFAT especifica 1 juego de accesorios de instalación con paño de limpieza, adhesivo de posicionamiento, eliminador de polvo e instrucciones; en la ficha del protector mate ese dato no consta."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más protectores de pantalla para Leapmotor B05",
+        "version": "leapmotor-b05",
+        "categoria": "pantalla"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué tamaño de pantalla cubren estos protectores para Leapmotor B05?",
+        "respuesta": "Ambos protectores están indicados para la pantalla táctil de 14,6 pulgadas del Leapmotor B05."
+      },
+      {
+        "pregunta": "¿Qué opción reduce los reflejos del sol?",
+        "respuesta": "El protector de pantalla mate incorpora un revestimiento antirreflectante diseñado para reducir los reflejos incluso con luz solar intensa. En la ficha del cristal templado GAFAT no consta tratamiento antideslumbrante, aunque sí alta transparencia HD."
+      },
+      {
+        "pregunta": "¿Qué accesorios de instalación incluyen?",
+        "respuesta": "Según la ficha de GAFAT, el envío incluye 1 protector de cristal templado y 1 juego de accesorios con paño de limpieza, adhesivo de posicionamiento, eliminador de polvo e instrucciones. En la ficha del protector mate no constan accesorios incluidos."
+      }
+    ],
+    "version": "leapmotor-b05",
+    "busqueda": "protector pantalla leapmotor b05",
+    "publicar": "2026-12-23"
   }
 ]

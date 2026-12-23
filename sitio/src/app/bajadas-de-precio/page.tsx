@@ -4,7 +4,7 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { Migas } from "@/components/Migas";
 import { Rejilla } from "@/components/Rejilla";
-import { CHOLLOS_BAJADOS, formatoFecha, ULTIMA_REVISION } from "@/datos/chollos";
+import { CHOLLOS_BAJADOS, formatoFecha, TEXTO_REVISION, ULTIMA_REVISION } from "@/datos/chollos";
 import { metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
 import { TELEGRAM } from "@/lib/telegram";
@@ -45,7 +45,7 @@ export default function BajadasDePrecio() {
         <h1 className="text-2xl font-semibold sm:text-3xl">Accesorios para eléctricos rebajados en Amazon</h1>
         <p className="text-texto-suave">
           Revisamos los precios cada día. Aquí están los {CHOLLOS_BAJADOS.length} productos que Amazon.es vende por debajo del precio anterior o recomendado que muestra, primero los de mayor rebaja. Última
-          revisión: {formatoFecha(ULTIMA_REVISION)}.
+          revisión: {TEXTO_REVISION}.
         </p>
         <a href={TELEGRAM} className="w-fit rounded-full border border-verde/40 bg-verde-claro px-4 py-1.5 text-sm font-medium text-verde">
           Recibe las bajadas en Telegram

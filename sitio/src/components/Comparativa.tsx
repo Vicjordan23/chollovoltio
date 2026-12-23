@@ -1,6 +1,7 @@
 import { BotonCesta } from "@/components/BotonCesta";
 import Link from "next/link";
 import { formatoEuros } from "@/core";
+import { SelloPrecio } from "@/components/SelloPrecio";
 import { cholloPorSlug, finalDe } from "@/datos/chollos";
 import type { Guia } from "@/lib/guias";
 import { urlCestaAmazon } from "@/lib/amazon";
@@ -29,6 +30,7 @@ export function Comparativa({ datos }: { datos: NonNullable<Guia["comparativa"]>
           </li>
         ))}
       </ul>
+      <SelloPrecio />
       {datos.suma && columnas.length === datos.slugs.length && (
         <p className="text-lg">
           Total: <strong>{formatoEuros(columnas.reduce((t, x) => t + finalDe(x.c), 0))}</strong>

@@ -141,6 +141,7 @@ export function convertir(catalogo) {
       precioTienda: p.p,
       desde: false,
       fecha: p.f,
+      hora: p.h,
       tipo: COMPARATIVA_DE[categoria] ?? categoria,
       puntos: (p.puntos ?? []).map(limpio).filter(Boolean).slice(0, 5),
     };

@@ -7,7 +7,7 @@ import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { Migas } from "@/components/Migas";
-import { finalDe, formatoFecha, rebajaDe, ULTIMA_REVISION, type CholloOficial } from "@/datos/chollos";
+import { finalDe, rebajaDe, TEXTO_REVISION, ULTIMA_REVISION, type CholloOficial } from "@/datos/chollos";
 import { COMPARATIVAS } from "@/lib/comparativas";
 import { casosDe, MINIMO_RANKING, publicables, ranking } from "@/lib/ranking-motor";
 import { lecturasDe } from "@/lib/lecturas";
@@ -105,7 +105,7 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
           <h1 className="text-3xl font-semibold leading-tight sm:text-4xl">{h1}</h1>
           <p className="text-lg text-texto-suave">{r.descripcion}</p>
           <p className="text-sm text-texto-suave">
-            Por el equipo de Chollo Voltio · Precios revisados el {formatoFecha(ULTIMA_REVISION)}
+            Por el equipo de Chollo Voltio · Precios revisados el {TEXTO_REVISION}
           </p>
           <ul className="flex flex-wrap gap-2 text-sm">
             <li className="rounded-full bg-fondo px-3 py-1">🔎 {puestos.length} productos comparados</li>
@@ -151,7 +151,7 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
         ))}
         <p className="rounded-lg border border-current/20 p-3 text-sm text-texto-suave">
           <strong className="text-texto">Antes de empezar:</strong> esta lista se basa en lo que anuncia cada vendedor en Amazon.es y en el
-          precio revisado el {formatoFecha(ULTIMA_REVISION)}. No hemos probado los productos, así que lo que contamos de cada uno va «según la
+          precio revisado el {TEXTO_REVISION}. No hemos probado los productos, así que lo que contamos de cada uno va «según la
           ficha», y cuando un dato no aparece lo marcamos como «No consta». El orden premia las fichas que anuncian más de lo que importa en
           este tipo de producto y, a igualdad, las rebajas reales y el precio. <Link href="/como-elegimos" className="text-verde-boton hover:underline">Cómo elegimos</Link>.
         </p>

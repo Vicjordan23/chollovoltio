@@ -1,4 +1,4 @@
-/** Banda informativa: en Voltio los precios se revisan a lo largo del día (cada 30 min, de 8 a 23 h). */
+/** Banda informativa: el catálogo de Amazon se consulta una vez al día, sobre las 8:00 (actualizar.yml). */
 export function CuentaAtrasPrecios() {
   return (
     <div className="cuenta-banda">
@@ -7,7 +7,7 @@ export function CuentaAtrasPrecios() {
           <span aria-hidden>⏱</span>
           Revisamos los precios
         </span>
-        <span className="cuenta-fomo-reloj">varias veces al día</span>
+        <span className="cuenta-fomo-reloj">cada día, sobre las 8:00</span>
       </div>
     </div>
   );

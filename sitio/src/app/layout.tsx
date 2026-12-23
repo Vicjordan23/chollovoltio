@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Barlow, Inter, Rajdhani } from "next/font/google";
-import { formatoFecha, ULTIMA_REVISION } from "@/datos/chollos";
+import { TEXTO_REVISION } from "@/datos/chollos";
 import { AVISO_AMAZON, MODELOS_WEB } from "@/core";
 import { BuscadorInstantaneo } from "@/components/BuscadorInstantaneo";
 import { Analitica } from "@/components/Analitica";
@@ -146,7 +146,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <footer className="border-t border-borde bg-superficie px-4 py-6 text-sm text-texto-suave">
           <div className="mx-auto flex max-w-[1250px] flex-col gap-2">
             <p>Chollo Voltio no es una web oficial de ninguna marca de coches. Las marcas y modelos se citan solo para indicar la compatibilidad.</p>
-            <p>Precios de Amazon.es revisados cada día. Última revisión: {formatoFecha(ULTIMA_REVISION)}. Pueden cambiar sin aviso.</p>
+            <p id="aviso-precios" className="scroll-mt-28">
+              Precios de Amazon.es consultados el {TEXTO_REVISION} (hora peninsular). Los precios y la disponibilidad del producto son precisos en la fecha y hora indicadas y están sujetos a cambios. Se aplicará a la compra el precio y la disponibilidad que aparezcan en Amazon.es en el momento de la compra.
+            </p>
             <p>
               Los enlaces a Amazon son de afiliado: Chollo Voltio puede ganar una comisión si compras, sin coste extra para
               ti. {AVISO_AMAZON}

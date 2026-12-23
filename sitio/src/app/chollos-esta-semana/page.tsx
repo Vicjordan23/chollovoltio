@@ -5,7 +5,7 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { Migas } from "@/components/Migas";
 import { Rejilla } from "@/components/Rejilla";
-import { ahorroDe, CHOLLOS, finalDe, formatoFecha, primeros, ULTIMA_REVISION } from "@/datos/chollos";
+import { ahorroDe, CHOLLOS, finalDe, formatoFecha, primeros, TEXTO_REVISION, ULTIMA_REVISION } from "@/datos/chollos";
 import { metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
 import { MODELOS_WEB } from "@/core";
@@ -65,7 +65,7 @@ export default function ChollosSemana() {
         </p>
         <p className="text-texto-suave">
           Solo aparecen productos con el precio revisado en los últimos {DIAS} días ({recientes.length.toLocaleString("es-ES")} de{" "}
-          {CHOLLOS.length.toLocaleString("es-ES")}). Última revisión: {formatoFecha(ULTIMA_REVISION)}. Si buscas algo concreto, prueba por modelo:{" "}
+          {CHOLLOS.length.toLocaleString("es-ES")}). Última revisión: {TEXTO_REVISION}. Si buscas algo concreto, prueba por modelo:{" "}
           {MODELOS_WEB.map((m, i) => (
             <span key={m.id}>
               {i > 0 && ", "}

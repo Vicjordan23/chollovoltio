@@ -154,7 +154,7 @@ def fotos_de(item, primera):
     return [primera] + [u for u in otras if u and u != primera][:5]
 
 
-def producto_de(item, grupo, general, hoy):
+def producto_de(item, grupo, general, hoy, hora=None):
     titulo = ((item.get("itemInfo") or {}).get("title") or {}).get("displayValue", "")
     foto = (((item.get("images") or {}).get("primary") or {}).get("large") or {}).get("url", "")
     asin, oferta = item.get("asin", ""), oferta_de(item)
@@ -162,7 +162,8 @@ def producto_de(item, grupo, general, hoy):
     if not re.fullmatch(r"[A-Z0-9]{10}", asin) or not foto or not oferta or not vale(grupo, titulo):
         return None
     return {"asin": asin, "titulo": titulo, "grupo": grupo, "general": general,
-            "p": oferta[0], "antes": oferta[1], "foto": foto, "f": hoy, "fotos": fotos_de(item, foto), "puntos": puntos_de(item)}
+            "p": oferta[0], "antes": oferta[1], "foto": foto, "f": hoy, "fotos": fotos_de(item, foto), "puntos": puntos_de(item),
+            **({"h": hora} if hora else {})}
 
 
 def hoy_madrid():
@@ -171,6 +172,16 @@ def hoy_madrid():
         return datetime.datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
     except ImportError:  # Python antiguo en el PC: la hora del equipo
         return datetime.date.today().isoformat()
+
+
+def hora_madrid():
+    """Hora H:MM que la web enseña junto al precio (la pide Amazon). Sin zona horaria no se inventa: None."""
+    try:
+        from zoneinfo import ZoneInfo
+        d = datetime.datetime.now(ZoneInfo("Europe/Madrid"))
+        return f"{d.hour}:{d.minute:02d}"
+    except ImportError:
+        return None
 
 
 def post_json(url, cuerpo, cabeceras):
@@ -218,7 +229,7 @@ def main():
     tag = os.environ.get("AMAZON_TAG")
     if not tag:
         sys.exit("Falta AMAZON_TAG (etiqueta de afiliado de Chollo Voltio)")
-    hoy = hoy_madrid()
+    hoy, hora = hoy_madrid(), hora_madrid()  # la hora de inicio: ningún precio es más viejo que ella
     token = obtener_token()
     catalogo = {}
     consultas = [(m, False, q) for m in MODELOS for q in consultas_de_modelo(m)]
@@ -228,7 +239,7 @@ def main():
         for item in buscar(token, tag, consulta, general):
             if not general and nuevos >= POR_CONSULTA:
                 break  # variedad: el resto de tipos de accesorio del coche cuenta mas que el quinto juego de alfombrillas
-            p = producto_de(item, grupo, general, hoy)
+            p = producto_de(item, grupo, general, hoy, hora)
             if p and p["asin"] not in catalogo:
                 catalogo[p["asin"]] = p
                 nuevos += 1

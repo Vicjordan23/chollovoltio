@@ -1,7 +1,7 @@
 import { BotonCesta } from "@/components/BotonCesta";
 import Link from "next/link";
 import { aplicarAfiliado, fotoConAncho, formatoEuros } from "@/core";
-import { formatoFecha } from "@/datos/chollos";
+import { formatoFecha, TEXTO_REVISION } from "@/datos/chollos";
 import { FECHA_OFERTAS, OFERTAS_HOY } from "@/lib/ofertas";
 import { atributosSalida, enlaceSalida } from "@/lib/salida";
 import { TELEGRAM } from "@/lib/telegram";
@@ -47,7 +47,7 @@ export function ChollosDelDia() {
         })}
       </ul>
       <p className="text-xs text-texto-suave">
-        Precios y descuentos de Amazon.es del {formatoFecha(FECHA_OFERTAS)}, revisados cada día; pueden cambiar. Solo entran rebajas de al menos un 10 % y 2 €. En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.
+        Precios y descuentos de Amazon.es del {TEXTO_REVISION} (hora peninsular); pueden cambiar. <a href="#aviso-precios" className="underline">Detalles</a>. Solo entran rebajas de al menos un 10 % y 2 €. En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos.
       </p>
     </section>
   );

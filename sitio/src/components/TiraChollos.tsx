@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { formatoEuros, urlFoto } from "@/core";
+import { SelloPrecio } from "@/components/SelloPrecio";
 import { ahorroDe, finalDe, type CholloOficial } from "@/datos/chollos";
 
 /** Fila de chollos pequeños con foto, precio final y descuento (últimos chollos, relacionados…). */
@@ -31,6 +32,7 @@ export function TiraChollos({ titulo, etiqueta, lista, prioridad = 0 }: { titulo
           );
         })}
       </ul>
+      <SelloPrecio />
     </section>
   );
 }

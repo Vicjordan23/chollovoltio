@@ -10,6 +10,10 @@
 - Deshacer: revertir el PR.
 
 ## 24/12/2026 - La web a todo el ancho en ordenador
-- `app/ancho.css` (igual en Chollesla, Chollo Voltio y Chollobrico): desde 1500 px el contenido ocupa todo el ancho. `ancho-web` es el marco de cada página, `ancho-texto` los bloques de lectura (de dos en dos), `rejilla-ancha` las tarjetas y `ancho-doble` los listados (dos columnas desde 2200 px). En el móvil no cambia nada; en portátil, comparativas y fichas llegan a 1250 px.
+- `app/ancho.css` (igual en Chollesla, Chollo Voltio y Chollobrico): desde 1500 px el contenido ocupa todo el ancho. `ancho-web` es el marco de cada página, `ancho-texto` los bloques de lectura (de dos en dos), `rejilla-ancha` las tarjetas. En el móvil no cambia nada; en portátil, comparativas y fichas llegan a 1250 px.
 - Página nueva: usar `ancho-web` en el `main` en vez de `max-w-[1250px]`.
+- Deshacer: revertir el PR.
+
+## 24/12/2026 - Tope de 1900 px en monitores grandes (pedido de Vic)
+- A todo el ancho se quedaba demasiado abierto en su pantalla de 2560 px. Desde 1950 px, menú y contenido se centran en 1900 px, los lados van en gris azulado y los párrafos no pasan de 56rem (`app/ancho.css`, igual en las tres webs). Por debajo de 1950 px no cambia nada.
 - Deshacer: revertir el PR.

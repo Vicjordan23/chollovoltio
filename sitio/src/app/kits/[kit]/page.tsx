@@ -32,7 +32,7 @@ export default async function PaginaKit({ params }: PageProps<"/kits/[kit]">) {
   const i = KITS.indexOf(k);
   const otros = [...KITS.slice(i + 1), ...KITS.slice(0, i)].slice(0, 3);
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <Migas migas={[{ nombre: "Kits en un clic", ruta: "/kits" }, { nombre: kit.nombre, ruta: `/kits/${kit.slug}` }]} />
       <JsonLd
         datos={jsonLdColeccion({
@@ -42,7 +42,7 @@ export default async function PaginaKit({ params }: PageProps<"/kits/[kit]">) {
           elementos: piezas.map(({ chollo }) => ({ nombre: chollo.titulo, url: `${SITIO}/chollo/${chollo.slug}` })),
         })}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-3xl font-semibold">
           <span aria-hidden>{kit.icono}</span> {kit.titulo}
         </h1>
@@ -67,7 +67,7 @@ export default async function PaginaKit({ params }: PageProps<"/kits/[kit]">) {
         />
         <SelloPrecio />
       </Seccion>
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h2 className="text-2xl font-semibold">Antes de comprar</h2>
         <ul className="list-disc space-y-1 pl-5">
           {kit.ojo.map((t) => (
@@ -81,7 +81,7 @@ export default async function PaginaKit({ params }: PageProps<"/kits/[kit]">) {
       <AvisoTelegram pos="kits" />
       <section className="flex flex-col gap-3">
         <h2 className="text-2xl font-semibold">Otros kits</h2>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-4 rejilla-ancha sm:grid-cols-2 lg:grid-cols-3">
           {otros.map((o) => (
             <TarjetaKit key={o.kit.slug} k={o} />
           ))}

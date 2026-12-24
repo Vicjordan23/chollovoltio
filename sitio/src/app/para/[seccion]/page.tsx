@@ -33,7 +33,7 @@ export default async function PaginaSeccion({ params }: PageProps<"/para/[seccio
   const bloques = bloquesDe(s);
   const guias = s.guias.flatMap((g) => GUIA_POR_SLUG.get(g) ?? []);
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <Migas migas={[{ nombre: s.nombre, ruta: `/para/${s.slug}` }]} />
       <JsonLd
         datos={jsonLdColeccion({
@@ -43,7 +43,7 @@ export default async function PaginaSeccion({ params }: PageProps<"/para/[seccio
           elementos: bloques.flatMap((x) => x.lista.slice(0, 3)).map((c) => ({ nombre: c.titulo, url: `${SITIO}/chollo/${c.slug}` })),
         })}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-3xl font-semibold">
           <span aria-hidden>{s.icono}</span> {s.h1}
         </h1>
@@ -70,7 +70,7 @@ export default async function PaginaSeccion({ params }: PageProps<"/para/[seccio
             color={COLORES[i % COLORES.length]!}
             enlace={comparativa && { href: `/comparativas/${comparativa.id}`, texto: "Comparar →" }}
           >
-            {b.texto && <p className="max-w-3xl">{b.texto}</p>}
+            {b.texto && <p className="ancho-texto">{b.texto}</p>}
             <ul className="rejilla-compra">
               {lista.map((c, j) => (
                 <TarjetaCompra key={c.id} chollo={c} oferta={ofertaDe(c.id)} prioridad={i === 0 && j < 2} />

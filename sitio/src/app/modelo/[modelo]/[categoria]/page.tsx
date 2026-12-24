@@ -68,7 +68,7 @@ export default async function PaginaVersionCategoria({ params }: PageProps<"/mod
     },
   ];
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas
         migas={[
           { nombre: hub.nombre, ruta: `/modelo/${hub.modelo}` },
@@ -83,7 +83,7 @@ export default async function PaginaVersionCategoria({ params }: PageProps<"/mod
           elementos: mostrados.slice(0, 24).map((c) => ({ nombre: c.titulo, url: `${SITIO}/chollo/${c.slug}` })),
         })}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">
           {cat.nombre} para {hub.completo}
         </h1>

@@ -13,7 +13,7 @@ export const metadata = metaPagina({ titulo: PAGINA_KITS.titulo, descripcion: PA
 
 export default function PaginaKits() {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "Kits en un clic", ruta: "/kits" }]} />
       <JsonLd
         datos={jsonLdColeccion({
@@ -23,12 +23,12 @@ export default function PaginaKits() {
           elementos: KITS.map(({ kit }) => ({ nombre: kit.nombre, url: `${SITIO}/kits/${kit.slug}` })),
         })}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-3xl font-semibold">{PAGINA_KITS.h1}</h1>
         <p className="text-texto-suave">{PAGINA_KITS.intro}</p>
         <SelloPrecio />
       </section>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid gap-4 rejilla-ancha sm:grid-cols-2 lg:grid-cols-3">
         {KITS.map((k) => (
           <TarjetaKit key={k.kit.slug} k={k} />
         ))}

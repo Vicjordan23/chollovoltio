@@ -108,7 +108,7 @@ const H2 = "scroll-mt-4 text-2xl font-semibold";
 
 function Parrafos({ id, titulo, children }: { id: string; titulo: string; children: React.ReactNode }) {
   return (
-    <section className="flex max-w-3xl flex-col gap-3">
+    <section className="flex ancho-texto flex-col gap-3">
       <h2 id={id} className={H2}>{titulo}</h2>
       {children}
     </section>
@@ -156,7 +156,7 @@ export default async function PaginaComparativa({ params }: PageProps<"/comparat
     ["preguntas", "Preguntas"],
   ];
   return (
-    <main className="mx-auto flex w-full max-w-[1100px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <JsonLd
         datos={{
           "@context": "https://schema.org",
@@ -184,7 +184,7 @@ export default async function PaginaComparativa({ params }: PageProps<"/comparat
       <Volver />
       <header className="flex flex-col gap-2">
         <h1 className="text-3xl font-semibold">{c.icono} {c.nombre}: guía y comparativa</h1>
-        <p className="max-w-3xl text-texto-suave">{c.intro}</p>
+        <p className="ancho-texto text-texto-suave">{c.intro}</p>
       </header>
 
       {g && (
@@ -262,11 +262,11 @@ export default async function PaginaComparativa({ params }: PageProps<"/comparat
               ))}
             </ul>
           </Parrafos>
-          <div id="preguntas" className="max-w-3xl scroll-mt-4">
+          <div id="preguntas" className="ancho-texto scroll-mt-4">
             <Faq preguntas={g.preguntas} titulo={`Preguntas sobre ${c.nombre.toLowerCase()}`} />
           </div>
           {g.fuentes && (
-            <p className="max-w-3xl text-sm text-texto-suave">
+            <p className="ancho-texto text-sm text-texto-suave">
               Fuentes consultadas:{" "}
               {g.fuentes.map((f, i) => (
                 <span key={f.url}>
@@ -279,7 +279,7 @@ export default async function PaginaComparativa({ params }: PageProps<"/comparat
         </>
       )}
 
-      <section className="flex max-w-3xl flex-col gap-2 text-sm text-texto-suave">
+      <section className="flex ancho-texto flex-col gap-2 text-sm text-texto-suave">
         <h2 className="text-lg font-semibold text-texto">Cómo comparamos</h2>
         <p>
           Todos los productos se venden en Amazon.es y los ordenamos para que haya opciones de distinto precio. No hemos probado los productos: los puntos a favor salen de lo que anuncia cada vendedor en Amazon, y el único contra que

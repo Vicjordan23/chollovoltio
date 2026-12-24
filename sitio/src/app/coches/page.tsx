@@ -26,10 +26,10 @@ export default function PaginaCoches() {
   const corto = [...FICHAS].sort((a, b) => a.largo - b.largo)[0]!;
   const lejos = [...FICHAS].sort((a, b) => mayor(b).real - mayor(a).real)[0]!;
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <Migas migas={[{ nombre: "Coches", ruta: "/coches" }]} />
       <JsonLd datos={jsonLdColeccion({ url: `${SITIO}/coches`, nombre: TITULO, descripcion: DESCRIPCION, elementos: FICHAS.map((f) => ({ nombre: f.nombre, url: `${SITIO}/coches/${f.id}` })) })} />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-3xl font-semibold">Maletero, medidas y autonomía de los 20 eléctricos más vendidos</h1>
         <p className="text-texto-suave">
           De los eléctricos que más se venden en España, sin contar los Tesla, el {grande.nombre} es el que tiene más maletero ({maleteroMayor(grande)} litros), el {corto.nombre} es el más corto ({Math.round(corto.largo)} cm) y el {lejos.nombre} el que más lejos llega (
@@ -41,7 +41,7 @@ export default function PaginaCoches() {
         <p className="text-sm">Datos de la versión con más batería de cada coche. «Autopista con frío» es a 10 grados bajo cero y con calefacción.</p>
       </Seccion>
       <Seccion icono="⚔️" titulo="¿Dudas entre dos?" color="#1d4e89">
-        <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-2 rejilla-ancha sm:grid-cols-2 lg:grid-cols-3">
           {DUELOS.map((d) => (
             <li key={slugDuelo(d)}>
               <Link href={`/coches/${slugDuelo(d)}`} className="tarjeta-viva block h-full rounded-xl border border-tarjeta-borde bg-tarjeta p-3 font-medium hover:border-verde-boton">{nombreDuelo(d)}</Link>

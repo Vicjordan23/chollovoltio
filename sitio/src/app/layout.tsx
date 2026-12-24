@@ -16,6 +16,7 @@ import { OG_POR_DEFECTO } from "@/lib/seo";
 import "./globals.css";
 import "./movimiento.css";
 import "./secciones.css";
+import "./ancho.css";
 import { TELEGRAM, TELEGRAM_NOMBRE } from "@/lib/telegram";
 import { SoloSitio } from "@/components/SoloSitio";
 import { MenuLateral } from "@/components/MenuLateral";
@@ -92,7 +93,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <span className="shrink-0 rounded-full bg-white px-3 py-1 text-[#1b6f99]">Unirme gratis</span>
         </a>
         <header className="zona-cabecera relative z-30 border-b-2 border-b-verde-boton bg-superficie">
-          <div className="mx-auto flex max-w-[1250px] items-center gap-2 px-3 py-2 sm:gap-3 sm:px-4">
+          <div className="mx-auto flex ancho-web items-center gap-2 px-3 py-2 sm:gap-3 sm:px-4">
             <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="Chollo Voltio, inicio">
               <Image src="/logo-96.png" alt="" width={40} height={40} priority />
               <span className="font-display text-xl font-bold uppercase leading-none tracking-normal sm:text-3xl sm:tracking-[0.1em]">
@@ -126,10 +127,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <SelectorTema />
             </div>
           </div>
-          <div className="mx-auto max-w-[1250px] px-4 pb-3 sm:hidden">
+          <div className="mx-auto ancho-web px-4 pb-3 sm:hidden">
             <BuscadorInstantaneo />
           </div>
-          <nav aria-label="Menú principal" className="font-menu mx-auto flex max-w-[1250px] gap-5 overflow-x-auto px-4 pb-2 text-sm font-medium text-texto-suave max-sm:hidden">
+          <nav aria-label="Menú principal" className="font-menu mx-auto flex ancho-web gap-5 overflow-x-auto px-4 pb-2 text-sm font-medium text-texto-suave max-sm:hidden">
             <LoMasBuscado />
             {MENU.map((m) => (
               <Link key={m.href} href={m.href} className="shrink-0 hover:text-texto">
@@ -154,7 +155,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
         <SoloSitio>
         <footer className="border-t border-borde bg-superficie px-4 py-6 text-sm text-texto-suave">
-          <div className="mx-auto flex max-w-[1250px] flex-col gap-2">
+          <div className="mx-auto flex ancho-web flex-col gap-2">
             <p>Chollo Voltio no es una web oficial de ninguna marca de coches. Las marcas y modelos se citan solo para indicar la compatibilidad.</p>
             <p id="aviso-precios" className="scroll-mt-28">
               Precios de Amazon.es consultados el {TEXTO_REVISION} (hora peninsular). Los precios y la disponibilidad del producto son precisos en la fecha y hora indicadas y están sujetos a cambios. Se aplicará a la compra el precio y la disponibilidad que aparezcan en Amazon.es en el momento de la compra.

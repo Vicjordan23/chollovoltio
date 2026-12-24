@@ -9,7 +9,7 @@ export const metadata = metaPagina({
 
 export default function PaginaComparativas() {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <h1 className="text-3xl font-semibold">Comparativas de accesorios para coche eléctrico</h1>
       <Comparativas />
     </main>

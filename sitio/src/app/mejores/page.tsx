@@ -19,9 +19,9 @@ const GRUPOS = ["Carga y energía", "Seguridad y viaje", "Interior", "Por modelo
 export default function IndiceMejores() {
   const lista = publicables(RANKINGS);
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-7 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-7 px-4 py-6">
       <Migas migas={[{ nombre: "Los mejores", ruta: "/mejores" }]} />
-      <section className="flex max-w-3xl flex-col gap-2">
+      <section className="flex ancho-texto flex-col gap-2">
         <h1 className="text-3xl font-semibold">Los mejores accesorios para tu eléctrico</h1>
         <p className="text-texto-suave">
           {lista.length} comparativas con los productos de Amazon.es ordenados por lo que anuncia cada ficha y el precio de hoy (
@@ -34,7 +34,7 @@ export default function IndiceMejores() {
         return (
           <section key={g} className="flex flex-col gap-3">
             <h2 className="text-2xl font-semibold">{g}</h2>
-            <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="grid gap-4 rejilla-ancha sm:grid-cols-2 lg:grid-cols-3">
               {delGrupo.map((r) => {
                 const puestos = ranking(r);
                 const primero = puestos[0]!;

@@ -18,7 +18,7 @@ export function CargaDelModelo({ modelo, nombre }: { modelo: string; nombre: str
   return (
     <section id="tiempo-de-carga" className="flex scroll-mt-28 flex-col gap-3">
       <h2 className="text-2xl font-semibold">Cuánto tarda en cargar el {nombre}</h2>
-      <p className="max-w-3xl text-texto-suave">
+      <p className="ancho-texto text-texto-suave">
         Tiempo para pasar del 20 al 80 %.{" "}
         {mono
           ? "Este coche carga con una sola fase, así que un punto trifásico no lo acelera. Con un cable Tipo 2 de 32 A sacas todo lo que admite."
@@ -46,7 +46,7 @@ export function CargaDelModelo({ modelo, nombre }: { modelo: string; nombre: str
           </tbody>
         </table>
       </div>
-      <p className="max-w-3xl text-sm text-texto-suave">
+      <p className="ancho-texto text-sm text-texto-suave">
         Cálculo nuestro con un 10 % de pérdidas, no una prueba. Batería útil y potencia de{" "}
         <a href={FUENTE_COCHES} target="_blank" rel="noopener" className="text-verde-boton hover:underline">EV Database</a>, {FECHA_COCHES}.{" "}
         <Link href="/calculadora-carga-coche-electrico" className="font-medium text-verde-boton hover:underline">Calcula también lo que te cuesta</Link>.

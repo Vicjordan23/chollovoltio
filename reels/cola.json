@@ -289,5 +289,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-hasta-voltio",
+    "desde": "2026-12-27 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-hasta-voltio.mp4",
+    "facebook": "«Lo enchufo aquí, y en un rato nos vamos» 🎅🔌\n\nLo ha enchufado el 24. Adivina quién ha pasado antes de que terminara.\n\n🌐 Cargadores de pared en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-hasta-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien carga en un enchufe normal.\n\nAnimación 3D con voces creadas con IA.\n#cargador #ReyesMagos #cocheselectricos #cocheelectrico #humor",
+    "instagram": "«Lo enchufo aquí, y en un rato nos vamos» 🎅🔌\n\nLo ha enchufado el 24. Adivina quién ha pasado antes de que terminara.\n\n🌐 Cargadores de pared en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien carga en un enchufe normal.\n\nAnimación 3D con voces creadas con IA.\n#cargador #ReyesMagos #cocheselectricos #cocheelectrico #humor",
+    "tiktok": "«Lo enchufo aquí, y en un rato nos vamos» 🎅🔌\n\nLo ha enchufado el 24. Adivina quién ha pasado antes de que terminara.\n\n🌐 Cargadores de pared en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien carga en un enchufe normal.\n\nAnimación 3D con voces creadas con IA.\n#cargador #ReyesMagos #cocheselectricos #cocheelectrico #humor",
+    "telegram": {
+      "texto": "🔌 «Lo enchufo aquí, y en un rato nos vamos»\n\nEso fue el 24. Adivina quién ha pasado antes de que terminara de cargar.\n\nMándaselo a quien carga en un enchufe normal.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%F0%9F%94%8C%20%C2%ABLo%20enchufo%20aqu%C3%AD%2C%20y%20en%20un%20rato%20nos%20vamos%C2%BB"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-hasta-voltio"
+        ]
+      ]
+    }
   }
 ]

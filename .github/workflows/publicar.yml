@@ -98,7 +98,10 @@ jobs:
         run: |
           git pull -q --rebase
           python3 reels.py --cuentas
-      - name: Publicar en Facebook e Instagram
+      - name: Publicar en Facebook e Instagram (y Telegram los especiales)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}   # solo para los vídeos especiales: los del día no llevan texto de Telegram
+          TELEGRAM_CHAT_ID: "@CholloVoltio"
         run: python3 publicar_reels.py
       - name: Publicar en TikTok
         if: ${{ !cancelled() }}

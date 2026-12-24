@@ -5,6 +5,7 @@ import { RETIRADOS } from "@/datos/retirados";
 import { fichaIndexable } from "@/datos/textos";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
 import { DUELOS, slugDuelo } from "@/lib/duelos";
+import { rutaCargador } from "@/lib/cargador";
 import { FICHAS } from "@/lib/fichas";
 import { COMPARATIVAS } from "@/lib/comparativas";
 import { GUIAS } from "@/lib/guias";
@@ -32,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...KITS.map(({ kit }) => ({ url: `${SITIO}/kits/${kit.slug}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.8 })),
     { url: `${SITIO}/coches`, changeFrequency: "monthly", priority: 0.9 },
     ...[...FICHAS.map((f) => f.id), ...DUELOS.map(slugDuelo)].map((s) => ({ url: `${SITIO}/coches/${s}`, changeFrequency: "monthly" as const, priority: 0.9 })),
+    ...FICHAS.map((f) => ({ url: `${SITIO}${rutaCargador(f.id)}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITIO}/calculadora-carga-coche-electrico`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITIO}/guias`, lastModified: revision, changeFrequency: "weekly", priority: 0.8 },
     ...GUIAS.map((g) => ({ url: `${SITIO}/guias/${g.slug}`, lastModified: revision, changeFrequency: "weekly" as const, priority: 0.8 })),

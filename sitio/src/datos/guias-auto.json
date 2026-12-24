@@ -1331,5 +1331,89 @@
     "version": "leapmotor-b05",
     "busqueda": "protector pantalla leapmotor b05",
     "publicar": "2026-12-23"
+  },
+  {
+    "slug": "protector-pantalla-leapmotor-b10-guia",
+    "titulo": "Protector pantalla Leapmotor B10: guía de compra",
+    "h1": "Protector de pantalla para Leapmotor B10: guía de compra",
+    "descripcion": "Guía para elegir protector de pantalla para el cuadro de instrumentos de 8,8 pulgadas del Leapmotor B10. Comparamos los cristales templados 9H de GAFAT y LUWU.",
+    "resumen": "Comparamos opciones de cristal templado 9H para el cuadro de instrumentos de 8,8 pulgadas del Leapmotor B10.",
+    "intro": [
+      "El cuadro de instrumentos digital de 8,8 pulgadas del Leapmotor B10 muestra los datos de conducción principales. Instalar un protector de vidrio templado ayuda a mantener esta superficie a salvo de arañazos, polvo y rozaduras del día a día.",
+      "En corto: elige GAFAT si buscas un grosor declarado de 0,23 mm con absorción automática y detalle de accesorios (paño, adhesivo y eliminador de polvo), o LUWU si buscas un cristal templado 9H con kit de instalación para reducir burbujas."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 24 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "gafat-8-8-cockpit-protector-de-pantalla-para-leapmotor",
+        "luwu-compatible-con-leapmotor-b10-2025-2026-2027-protector-b0gywjq49x"
+      ],
+      "nombres": [
+        "GAFAT Cockpit 8,8\"",
+        "LUWU Instrumentos 8,8\""
+      ],
+      "filas": [
+        [
+          "Compatibilidad declarada",
+          "Leapmotor B10 (EV Electric BEV / Pro Pro Max | REEV Hybrid EV / Life Design / 2025 2026 2027) y B05 (2026 2027), 8,8 pulgadas",
+          "Leapmotor B10 (2025 2026 2027), cuadro de instrumentos de 8,8 pulgadas"
+        ],
+        [
+          "Material y dureza",
+          "Cristal templado con dureza 9H anti arañazos y a prueba de roturas",
+          "Vidrio templado con dureza 9H de alta dureza frente a arañazos"
+        ],
+        [
+          "Grosor declarado",
+          "0,23 mm",
+          "No consta"
+        ],
+        [
+          "Propiedades declaradas",
+          "Tecnología antibacteriana, reduce huellas dactilares, resistente al agua y al aceite, absorción automática",
+          "Conserva colores originales, alta transparencia y ayuda a reducir la formación de burbujas"
+        ],
+        [
+          "Contenido del envío",
+          "1 protector de cristal templado y 1 juego de accesorios (paño de limpieza, adhesivo de posicionamiento, eliminador de polvo e instrucciones)",
+          "Completo kit de instalación (desglose de componentes: No consta)"
+        ],
+        [
+          "Para quién",
+          "Para quien busca un grosor fino de 0,23 mm y el contenido exacto de los accesorios de limpieza y montaje",
+          "Para quien busca un vidrio templado 9H centrado en el cuadro de instrumentos del B10 con kit de instalación"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Comprueba la pantalla exacta que quieres cubrir: ambas opciones están pensadas para el cuadro de instrumentos o instrument cockpit de 8,8 pulgadas del Leapmotor B10 (2025 2026 2027).",
+      "Revisa el grosor del material: GAFAT declara una lámina de 0,23 mm para preservar la sensación táctil original, mientras que en la ficha de LUWU este dato no consta.",
+      "Compara los accesorios para la colocación: GAFAT desglosa 1 juego con paño de limpieza, adhesivo de posicionamiento, eliminador de polvo e instrucciones; LUWU indica que incluye un kit completo sin detallar las piezas.",
+      "Ten en cuenta los tratamientos específicos: GAFAT menciona resistencia al agua, al aceite y tecnología antibacteriana, mientras que LUWU resalta la conservación de colores y la ayuda para evitar burbujas."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más protectores de pantalla para Leapmotor B10",
+        "version": "leapmotor-b10",
+        "categoria": "pantalla"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué pantalla del Leapmotor B10 protegen estos cristales?",
+        "respuesta": "Ambos modelos están diseñados para el cuadro de instrumentos (cockpit) de 8,8 pulgadas del Leapmotor B10."
+      },
+      {
+        "pregunta": "¿Qué dureza declaran frente a arañazos?",
+        "respuesta": "Tanto GAFAT como LUWU declaran una dureza de vidrio templado 9H para proteger el cuadro frente a rozaduras y desgaste."
+      },
+      {
+        "pregunta": "¿Vienen con accesorios para poner el protector?",
+        "respuesta": "GAFAT incluye 1 juego de accesorios con paño de limpieza, adhesivo de posicionamiento, eliminador de polvo e instrucciones. LUWU indica que incluye un completo kit de instalación, sin detallar sus piezas en la ficha."
+      }
+    ],
+    "version": "leapmotor-b10",
+    "busqueda": "protector pantalla leapmotor b10",
+    "publicar": "2026-12-24"
   }
 ]

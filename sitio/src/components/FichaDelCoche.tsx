@@ -9,6 +9,7 @@ import { Seccion } from "@/components/Seccion";
 import { TiraChollos } from "@/components/TiraChollos";
 import { chollosSoloDeModelo, primeros } from "@/datos/chollos";
 import { HUBS } from "@/lib/contenido";
+import { rutaCargador } from "@/lib/cargador";
 import { duelosDe, nombreDuelo, slugDuelo } from "@/lib/duelos";
 import { consejosDe, FICHAS, mayor, maleteroMayor, num, porVersion, preguntasDe, puestoMaletero, segunVersion, textoBomba, type FichaCoche } from "@/lib/fichas";
 import { GUIA_POR_SLUG } from "@/lib/guias";
@@ -97,6 +98,7 @@ export function FichaDelCoche({ f }: { f: FichaCoche }) {
         </div>
       </Seccion>
       <CargaDelModelo modelo={f.id} nombre={f.nombre} />
+      <Link href={rutaCargador(f.id)} className="w-fit font-medium text-verde-boton hover:underline">Qué cargador y qué cable necesita el {f.nombre} →</Link>
       <Seccion icono="❓" titulo={`Lo que más se pregunta del ${f.nombre}`} color="#7a3b8f">
         <dl className="grid gap-3 md:grid-cols-2">
           {preguntas.map((p) => (

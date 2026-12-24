@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { Migas } from "@/components/Migas";
 import { Seccion } from "@/components/Seccion";
 import { TablaCoches } from "@/components/TablaCoches";
+import { rutaCargador } from "@/lib/cargador";
 import { DUELOS, nombreDuelo, slugDuelo } from "@/lib/duelos";
 import { FICHAS, maleteroMayor, mayor } from "@/lib/fichas";
 import { metaPagina } from "@/lib/seo";
@@ -44,6 +45,15 @@ export default function PaginaCoches() {
           {DUELOS.map((d) => (
             <li key={slugDuelo(d)}>
               <Link href={`/coches/${slugDuelo(d)}`} className="tarjeta-viva block h-full rounded-xl border border-tarjeta-borde bg-tarjeta p-3 font-medium hover:border-verde-boton">{nombreDuelo(d)}</Link>
+            </li>
+          ))}
+        </ul>
+      </Seccion>
+      <Seccion icono="🔌" titulo="Qué cargador y qué cable necesita cada uno" color="#7a3b8f">
+        <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          {FICHAS.map((f) => (
+            <li key={f.id}>
+              <Link href={rutaCargador(f.id)} className="tarjeta-viva block h-full rounded-xl border border-tarjeta-borde bg-tarjeta p-3 font-medium hover:border-verde-boton">Cargador para {f.nombre}</Link>
             </li>
           ))}
         </ul>

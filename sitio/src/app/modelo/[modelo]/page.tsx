@@ -9,6 +9,7 @@ import { ListaGuias } from "@/components/ListaGuias";
 import { Migas } from "@/components/Migas";
 import { TiraChollos } from "@/components/TiraChollos";
 import { CHOLLOS, chollosSoloDeModelo, primeros, resumen, TEXTO_REVISION } from "@/datos/chollos";
+import { rutaCargador } from "@/lib/cargador";
 import { CargaDelModelo } from "@/components/CargaDelModelo";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
 import { GUIAS, guiasMejores } from "@/lib/guias";
@@ -106,6 +107,7 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
       {otros.length > 0 && <TiraChollos titulo={`Más accesorios para ${hub.nombre}`} etiqueta={`Más para ${hub.nombre}`} lista={otros} />}
 
       <CargaDelModelo modelo={modelo} nombre={hub.nombre} />
+      {FICHA_POR_ID.has(modelo) && <Link href={rutaCargador(modelo)} className="w-fit font-medium text-verde-boton hover:underline">Qué cargador y qué cable necesita el {hub.nombre} →</Link>}
 
       <section className="flex flex-col gap-4">
         <h2 className="text-2xl font-semibold">Universales que también valen para tu {hub.nombre}</h2>

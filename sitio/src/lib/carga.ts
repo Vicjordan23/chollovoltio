@@ -52,7 +52,7 @@ export const COCHES_CARGA: CocheCarga[] = [
   tri("skoda-elroq-85", "Skoda Elroq 85 (77 kWh)", 77, "skoda-elroq"),
   tri("toyota-c-hr-58", "Toyota C-HR+ (54 kWh)", 54, "toyota-c-hr"),
   tri("toyota-c-hr-77", "Toyota C-HR+ (72 kWh)", 72, "toyota-c-hr"),
-  tri("volkswagen-id-4-pure", "Volkswagen ID.4 Pure (52 kWh)", 52, "volkswagen-id-4"),
+  tri("volkswagen-id-4-pure", "Volkswagen ID.4 Pure (58 kWh)", 58, "volkswagen-id-4"),
   tri("volkswagen-id-4-pro", "Volkswagen ID.4 Pro (77 kWh)", 77, "volkswagen-id-4"),
   tri("volvo-ex30-49", "Volvo EX30 (49 kWh)", 49, "volvo-ex30"),
   tri("volvo-ex30-65", "Volvo EX30 Long Range (65 kWh)", 65, "volvo-ex30"),

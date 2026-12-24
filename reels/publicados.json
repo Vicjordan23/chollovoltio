@@ -354,8 +354,9 @@
   },
   "dia-2026-12-24-2-COCHE": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2026-12-24 20:02 UTC"
+      "estado": "publicado",
+      "fecha": "2026-12-24 20:02 UTC",
+      "id": "1484398433806555"
     }
   }
 }

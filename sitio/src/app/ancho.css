@@ -33,8 +33,11 @@
   main.ancho-columnas > h2 { break-after: avoid; }
 }
 
-/* En monitores grandes: fichas de los listados de dos en dos y tarjetas de compra algo mayores. */
-@media (min-width: 2200px) {
-  .ancho-doble { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .rejilla-compra { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+/* Monitores grandes (24/12/2026, Vic: tope de 1900 px con lados de color): menú y contenido centrados, y líneas de texto cómodas de leer. */
+@media (min-width: 1950px) {
+  body > div:has(> .menu-lateral) { width: 100%; max-width: 1900px; margin-inline: auto; border-inline: 1px solid var(--borde); }
+  :root[data-tema="claro"] body:has(> div > .menu-lateral) { background-color: #eef2f7; }
+  :root[data-tema="claro"] body > div:has(> .menu-lateral) { background-color: #ffffff; }
+  .ancho-web:not(main) { max-width: 1900px; }
+  main.ancho-web :is(p, .ancho-texto li):not(.text-center) { max-width: 56rem; }
 }

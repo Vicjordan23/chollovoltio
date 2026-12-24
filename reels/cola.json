@@ -268,5 +268,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-uno-voltio",
+    "desde": "2026-12-26 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-uno-voltio.mp4",
+    "facebook": "Un 1 % de batería y todavía queda camino. Fuera calefacción, fuera radio, fuera luces… y la nariz de Rudolph 🔴🔋\n\n¿Con cuánto has llegado tú?\n\n🌐 Carga en casa y ahorra: https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-uno-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien siempre apura la batería.\n\nAnimación 3D con voces creadas con IA.\n#autonomia #cargador #cocheselectricos #cocheelectrico #humor",
+    "instagram": "Un 1 % de batería y todavía queda camino. Fuera calefacción, fuera radio, fuera luces… y la nariz de Rudolph 🔴🔋\n\n¿Con cuánto has llegado tú?\n\n🌐 Carga en casa y ahorra: chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien siempre apura la batería.\n\nAnimación 3D con voces creadas con IA.\n#autonomia #cargador #cocheselectricos #cocheelectrico #humor",
+    "tiktok": "Un 1 % de batería y todavía queda camino. Fuera calefacción, fuera radio, fuera luces… y la nariz de Rudolph 🔴🔋\n\n¿Con cuánto has llegado tú?\n\n🌐 Carga en casa y ahorra: chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien siempre apura la batería.\n\nAnimación 3D con voces creadas con IA.\n#autonomia #cargador #cocheselectricos #cocheelectrico #humor",
+    "telegram": {
+      "texto": "🔋 Con un 1 % se apaga todo. También la nariz del reno\n\n¿Con cuánto has llegado tú a casa? Cuéntanoslo.\n\nMándaselo a quien siempre apura la batería.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%F0%9F%94%8B%20Con%20un%201%20%25%20se%20apaga%20todo.%20Tambi%C3%A9n%20la%20nariz%20del%20reno"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-uno-voltio"
+        ]
+      ]
+    }
   }
 ]

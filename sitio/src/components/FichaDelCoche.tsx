@@ -43,10 +43,10 @@ export function FichaDelCoche({ f }: { f: FichaCoche }) {
     ["0 a 100 km/h", porVersion(f, (x) => x.acel, "s")],
   ];
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <Migas migas={[{ nombre: "Coches", ruta: "/coches" }, { nombre: f.nombre, ruta: `/coches/${f.id}` }]} />
       <JsonLd datos={jsonLdFaq(preguntas)} />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-3xl font-semibold">{f.nombre}: maletero, medidas, autonomía y carga</h1>
         <p className="text-texto-suave">
           El {f.nombre} tiene {segunVersion(f, (x) => x.maletero)} litros de maletero y mide {num(f.largo)} cm de largo. De los {FICHAS.length} eléctricos más vendidos que comparamos, {puesto === 1 ? "es el que más maletero tiene" : `es el n.º ${puesto} por maletero`}

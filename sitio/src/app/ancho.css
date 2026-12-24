@@ -1,0 +1,40 @@
+/* Ancho de la web (24/12/2026, pedido de Vic: sin tanto blanco a los lados en ordenador).
+   Igual en Chollesla, Voltio y Brico. Por debajo de 1500 px todo queda como antes, salvo comparativas y fichas, que llegan a 1250 px.
+   .ancho-web: marco de cada página. .ancho-texto: bloques de lectura. .rejilla-ancha: tarjetas, las que quepan. */
+.ancho-web { max-width: 1250px; }
+.ancho-web.ancho-columnas { max-width: 42rem; }
+.ancho-texto { max-width: 48rem; }
+
+@media (min-width: 1500px) {
+  .ancho-web, .ancho-web.ancho-columnas { max-width: none; }
+  main.ancho-web { padding-inline: 32px; }
+
+  /* Dentro de la página los bloques van en filas: uno por fila, y los de lectura de dos en dos (si queda uno suelto, ocupa la fila). */
+  main.ancho-web {
+    flex-flow: row wrap;
+    align-content: flex-start;
+    align-items: flex-start;
+    column-gap: 48px;
+  }
+  main.ancho-web > * { flex: 1 1 100%; min-width: 0; }
+  main.ancho-web > :is(section, aside, div).ancho-texto { flex: 1 1 calc(50% - 24px); max-width: none; }
+  main.ancho-web .ancho-texto { max-width: 72rem; }
+  main.ancho-web > .ancho-texto { max-width: none; }
+  main.ancho-web > p.ancho-texto { max-width: 72rem; }
+  main.ancho-web :is(section, div).ancho-texto :is(p, li) { max-width: 72rem; }
+
+  .rejilla-ancha { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .rejilla-compra { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+
+  /* Páginas legales: en dos columnas de lectura. */
+  main.ancho-columnas { display: block; columns: 2; column-gap: 56px; }
+  main.ancho-columnas > * { margin-bottom: 1rem; }
+  main.ancho-columnas > h1 { column-span: all; }
+  main.ancho-columnas > h2 { break-after: avoid; }
+}
+
+/* En monitores grandes: fichas de los listados de dos en dos y tarjetas de compra algo mayores. */
+@media (min-width: 2200px) {
+  .ancho-doble { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rejilla-compra { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+}

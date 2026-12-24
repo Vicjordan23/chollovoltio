@@ -17,7 +17,7 @@ export const metadata: Metadata = metaPagina({
 
 export default function IndiceGuias() {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "Guías de compra", ruta: "/guias" }]} />
       <JsonLd
         datos={jsonLdColeccion({
@@ -27,14 +27,14 @@ export default function IndiceGuias() {
           elementos: GUIAS.map((g) => ({ nombre: g.h1, url: `${SITIO}/guias/${g.slug}` })),
         })}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">Guías de compra de accesorios para coche eléctrico</h1>
         <p className="text-texto-suave">
           Qué mirar antes de comprar, qué encaja con tu modelo y opciones con su precio en Amazon.es. Sin
           puntuaciones inventadas: solo consejos de compra y productos reales del catálogo.
         </p>
       </section>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid gap-4 rejilla-ancha sm:grid-cols-2 lg:grid-cols-3">
         {GUIAS.map((g, i) => (
           <li key={g.slug}>
             <Link href={`/guias/${g.slug}`} className="flex h-full flex-col gap-2 rounded-xl border border-tarjeta-borde bg-tarjeta p-4 hover:border-verde-boton">

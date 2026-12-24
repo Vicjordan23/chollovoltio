@@ -54,7 +54,7 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
   const otros = propios.filter((p) => !(A_MEDIDA as readonly string[]).includes(p.categoria));
   const universales = UNIVERSALES.map((u) => ({ ...u, lista: primeros(CHOLLOS.filter((c) => !c.modelos && c.categoria === u.categoria), 6) })).filter((u) => u.lista.length > 0);
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: hub.nombre, ruta }]} />
       <JsonLd
         datos={jsonLdColeccion({
@@ -64,7 +64,7 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
           elementos: primeros(propios, 24).map((c) => ({ nombre: c.titulo, url: `${SITIO}/chollo/${c.slug}` })),
         })}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">Accesorios para {hub.completo}</h1>
         {hub.parrafos.map((p) => (
           <p key={p.slice(0, 30)} className="text-texto-suave">

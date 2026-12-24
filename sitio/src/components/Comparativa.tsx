@@ -15,7 +15,7 @@ export function Comparativa({ datos }: { datos: NonNullable<Guia["comparativa"]>
   if (columnas.length === 0) return null;
   const boton = "inline-block rounded-lg bg-verde-boton px-3 py-2 text-sm font-semibold text-white hover:opacity-90";
   return (
-    <section className="flex max-w-3xl flex-col gap-3">
+    <section className="flex ancho-texto flex-col gap-3">
       <ul className="flex flex-col gap-2">
         {columnas.map(({ c, nombre }) => (
           <li key={c.slug} className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-tarjeta-borde bg-tarjeta p-4">

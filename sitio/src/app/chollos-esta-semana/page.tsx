@@ -48,7 +48,7 @@ const PREGUNTAS = [
 
 export default function ChollosSemana() {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "Chollos de esta semana", ruta: "/chollos-esta-semana" }]} />
       <JsonLd
         datos={jsonLdColeccion({
@@ -58,7 +58,7 @@ export default function ChollosSemana() {
           elementos: [...MAS_DESCUENTO, ...BARATOS].map((c) => ({ nombre: c.titulo, url: `${SITIO}/chollo/${c.slug}` })),
         })}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">Chollos de esta semana para tu eléctrico</h1>
         <p className="text-texto-suave">
           Aquí tienes los accesorios para coche eléctrico con más descuento esta semana. El descuento que ves es real: sale del precio anterior o del PVPR que indica Amazon.es.{MAX_DTO > 0 && ` Hoy el mayor llega al ${MAX_DTO} %.`}

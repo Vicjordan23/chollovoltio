@@ -37,9 +37,9 @@ export default async function PaginaCargador({ params }: PageProps<"/coches/[slu
   const v = mayor(f);
   const { cables, cargadores } = productosDeCarga(f);
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "Coches", ruta: "/coches" }, { nombre: f.nombre, ruta: `/coches/${f.id}` }, { nombre: "Cargador y cable", ruta: rutaCargador(f.id) }]} />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-3xl font-semibold">Qué cargador y qué cable necesita el {f.nombre}</h1>
         <div className="flex flex-col gap-2 rounded-xl border-l-4 border-verde-boton bg-superficie p-4 text-lg">
           {respuestaCargador(f).map((p) => (

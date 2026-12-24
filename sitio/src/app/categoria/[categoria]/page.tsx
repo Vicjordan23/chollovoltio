@@ -115,7 +115,7 @@ export default async function PaginaCategoria({ params }: PageProps<"/categoria/
   const guias = guiasDeCategoria(id);
   const comparativas = comparativasDeCategoria(id);
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <Migas migas={[{ nombre: nombreCategoria(id), ruta: `/categoria/${id}` }]} />
       <JsonLd
         datos={jsonLdColeccion({
@@ -131,8 +131,8 @@ export default async function PaginaCategoria({ params }: PageProps<"/categoria/
         <p className="text-texto-suave">
           {lista.length.toLocaleString("es-ES")} productos de {nombreCategoria(id).toLowerCase()} con el precio de Amazon.es revisado cada día.
         </p>
-        <p className="max-w-3xl text-texto-suave">{CONSEJOS_CATEGORIA[id]}</p>
-        <p className="max-w-3xl text-texto-suave">
+        <p className="ancho-texto text-texto-suave">{CONSEJOS_CATEGORIA[id]}</p>
+        <p className="ancho-texto text-texto-suave">
           Por modelo:{" "}
           {Object.values(HUBS)
             .filter((h) => hayPaginaDeModelo(h.modelo, id))
@@ -146,7 +146,7 @@ export default async function PaginaCategoria({ params }: PageProps<"/categoria/
             ))}
         </p>
         {comparativas.length > 0 && (
-          <p className="max-w-3xl text-texto-suave">
+          <p className="ancho-texto text-texto-suave">
             Cómo elegir:{" "}
             {comparativas.map((c, i) => (
               <span key={c.id}>

@@ -35,7 +35,7 @@ export function CalculadoraCarga({ modelos, guiaPortatil }: { modelos: string[];
   const monoEnTri = coche.fases === 1 && punto.fases === 3;
 
   return (
-    <section aria-label="Calculadora de carga" className="flex max-w-3xl flex-col gap-4 rounded-xl border border-borde bg-superficie p-4">
+    <section aria-label="Calculadora de carga" className="flex ancho-texto flex-col gap-4 rounded-xl border border-borde bg-superficie p-4">
       <div className="grid gap-3 sm:grid-cols-2">
         <label className="flex flex-col gap-1 text-sm font-medium">
           Tu coche

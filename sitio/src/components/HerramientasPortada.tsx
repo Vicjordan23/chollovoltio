@@ -11,7 +11,7 @@ const HERRAMIENTAS = [
 export function HerramientasPortada() {
   return (
     <Seccion id="herramientas" icono="🧮" titulo="Antes de comprar" color="#4a4f57">
-      <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid gap-3 rejilla-ancha sm:grid-cols-2 lg:grid-cols-3">
         {HERRAMIENTAS.map((h) => (
           <li key={h.ruta}>
             <Link href={h.ruta} className="tarjeta-viva flex h-full items-start gap-3 rounded-2xl border border-tarjeta-borde bg-tarjeta p-4 hover:border-verde-boton">

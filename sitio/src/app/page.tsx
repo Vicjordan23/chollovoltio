@@ -57,7 +57,7 @@ const destacados = () => COMPARATIVAS.slice(0, 8).flatMap((c) => comparados(c).s
 
 export default function Inicio() {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <div className="flex flex-col gap-3">
         <section className="flex flex-col gap-1">
           <h1 className="text-3xl font-semibold">Accesorios para tu eléctrico, comparados</h1>
@@ -80,7 +80,7 @@ export default function Inicio() {
         </Link>
       </p>
       <AvisoTelegram pos="portada" />
-      <section className="flex max-w-3xl flex-col gap-3 text-texto-suave">
+      <section className="flex ancho-texto flex-col gap-3 text-texto-suave">
         <h2 className="text-2xl font-semibold text-texto">Accesorios para coche eléctrico, con su precio real</h2>
         <p>
           Chollo Voltio reúne accesorios para coches eléctricos que se venden en Amazon.es: lo que va a medida de cada modelo y lo

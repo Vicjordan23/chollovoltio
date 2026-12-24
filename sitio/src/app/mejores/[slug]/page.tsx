@@ -75,7 +75,7 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
   const h1 = r.h1.replace(/^(Los|Las) mejores/, `$1 ${puestos.length} mejores`);
 
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-7 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-7 px-4 py-6">
       <Migas migas={[{ nombre: "Los mejores", ruta: "/mejores" }, { nombre: r.h1, ruta: `/mejores/${r.slug}` }]} />
       <JsonLd
         datos={{
@@ -121,7 +121,7 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
       </header>
 
       {/* Respuesta rápida */}
-      <section className="flex max-w-3xl flex-col gap-2 rounded-2xl border-l-4 border-verde-boton bg-tarjeta p-5">
+      <section className="flex ancho-texto flex-col gap-2 rounded-2xl border-l-4 border-verde-boton bg-tarjeta p-5">
         <h2 className="text-xl font-semibold">⚡ Respuesta rápida</h2>
         <p>{r.respuesta}</p>
         <p className="text-texto-suave">
@@ -143,7 +143,7 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
         </p>
       </section>
 
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         {r.intro.map((p) => (
           <p key={p.slice(0, 40)} className="text-texto-suave">
             {p}
@@ -239,7 +239,7 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
       </section>
 
       {/* Qué mirar */}
-      <section className="flex max-w-3xl flex-col gap-2">
+      <section className="flex ancho-texto flex-col gap-2">
         <h2 className="text-2xl font-semibold">Qué mirar antes de comprar</h2>
         <ul className="list-disc space-y-1 pl-5 text-texto-suave">
           {r.queMirar.map((t) => (
@@ -317,7 +317,7 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
       </section>
 
       {/* Errores */}
-      <section className="flex max-w-3xl flex-col gap-2">
+      <section className="flex ancho-texto flex-col gap-2">
         <h2 className="text-2xl font-semibold">✅ Errores habituales</h2>
         <ul className="list-disc space-y-1 pl-5 text-texto-suave">
           {r.errores.map((t) => (
@@ -328,11 +328,11 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
 
       <AvisoTelegram pos="mejores-final" />
 
-      <div className="max-w-3xl">
+      <div className="ancho-texto">
         <Faq preguntas={r.preguntas} />
       </div>
 
-      <section className="flex max-w-3xl flex-col gap-2 text-texto-suave">
+      <section className="flex ancho-texto flex-col gap-2 text-texto-suave">
         <h2 className="text-2xl font-semibold text-texto">Sigue leyendo</h2>
         <ul className="list-disc space-y-1 pl-5">
           {comparativa && (

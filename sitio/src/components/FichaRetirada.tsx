@@ -11,7 +11,7 @@ export function FichaRetirada({ r }: { r: Retirado }) {
   const lista = alternativas(r);
   const categoria = nombreCategoria(r.categoria);
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <nav className="text-sm text-texto-suave">
         <Link href="/" className="hover:underline">
           Inicio

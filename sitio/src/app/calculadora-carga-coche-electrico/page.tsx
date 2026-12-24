@@ -49,7 +49,7 @@ export default function PaginaCalculadora() {
   const carga = primeros(ordenar(chollosDeCategoria("carga"), "descuento"), 6);
   const columnas = [punto("schuko"), punto("mono32"), punto("tri16")];
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "Guías", ruta: "/guias" }, { nombre: "Calculadora de carga", ruta: RUTA }]} />
       <JsonLd
         datos={{
@@ -63,7 +63,7 @@ export default function PaginaCalculadora() {
           offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
         }}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">¿Cuánto tarda y cuánto cuesta cargar tu coche eléctrico?</h1>
         <p className="text-texto-suave">Elige tu coche y dónde lo enchufas. Verás el tiempo, el coste con tu precio de la luz y qué cable o cargador te hace falta.</p>
       </section>
@@ -95,13 +95,13 @@ export default function PaginaCalculadora() {
             </tbody>
           </table>
         </div>
-        <p className="max-w-3xl text-sm text-texto-suave">
+        <p className="ancho-texto text-sm text-texto-suave">
           Batería útil y potencia de serie consultadas en{" "}
           <a href={FUENTE_COCHES} target="_blank" rel="noopener" className="text-verde-boton hover:underline">EV Database</a> el {FECHA_COCHES}. Los tiempos son un cálculo nuestro con un 10 % de pérdidas, no una prueba. Tu versión puede
           llevar otra batería u otro cargador de a bordo, y algunos coches limitan más la carga en una sola fase: compruébalo en su ficha técnica.
         </p>
       </section>
-      <p className="max-w-3xl text-sm text-texto-suave">
+      <p className="ancho-texto text-sm text-texto-suave">
         Para elegir:{" "}
         {GUIAS_DE_CARGA.map((g, i) => (
           <span key={g.slug}>

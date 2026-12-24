@@ -30,7 +30,7 @@ export function AvisoTelegram({ pos, texto }: { pos: string; texto?: string }) {
   return (
     <aside
       aria-label="Canal de Telegram"
-      className="flex w-full max-w-3xl flex-wrap items-center justify-between gap-x-5 gap-y-3 rounded-2xl border-2 border-[#229ED9] bg-superficie p-4 sm:p-5"
+      className="flex w-full ancho-texto flex-wrap items-center justify-between gap-x-5 gap-y-3 rounded-2xl border-2 border-[#229ED9] bg-superficie p-4 sm:p-5"
     >
       <div className="min-w-0 flex-1 basis-72">
         <p className="text-lg font-bold">{texto ?? TELEGRAM_FRASE}</p>

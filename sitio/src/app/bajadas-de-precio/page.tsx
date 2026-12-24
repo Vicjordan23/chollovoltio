@@ -31,7 +31,7 @@ const PREGUNTAS = [
 
 export default function BajadasDePrecio() {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "Bajadas de precio", ruta: "/bajadas-de-precio" }]} />
       <JsonLd
         datos={jsonLdColeccion({
@@ -41,7 +41,7 @@ export default function BajadasDePrecio() {
           elementos: CHOLLOS_BAJADOS.slice(0, 30).map((c) => ({ nombre: c.titulo, url: `${SITIO}/chollo/${c.slug}` })),
         })}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">Accesorios para eléctricos rebajados en Amazon</h1>
         <p className="text-texto-suave">
           Revisamos los precios cada día. Aquí están los {CHOLLOS_BAJADOS.length} productos que Amazon.es vende por debajo del precio anterior o recomendado que muestra, primero los de mayor rebaja. Última

@@ -14,9 +14,9 @@ export function DueloCoches({ d }: { d: Duelo }) {
   const otros = [...new Set([...duelosDe(d.a), ...duelosDe(d.b)])].filter((o) => o !== d);
   const celda = (gana: boolean) => `p-3 ${gana ? "bg-verde-boton/10 font-bold" : ""}`;
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-5 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-5 px-4 py-6">
       <Migas migas={[{ nombre: "Coches", ruta: "/coches" }, { nombre: nombreDuelo(d), ruta: `/coches/${slugDuelo(d)}` }]} />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-3xl font-semibold">{x.nombre} o {y.nombre}: ¿cuál te encaja?</h1>
         <p className="text-lg">{d.veredicto}</p>
       </section>

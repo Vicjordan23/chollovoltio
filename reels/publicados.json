@@ -323,8 +323,9 @@
   },
   "dia-2026-12-24-1-ESPACIO": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2026-12-24 13:01 UTC"
+      "estado": "publicado",
+      "fecha": "2026-12-24 13:01 UTC",
+      "id": "1459644193038137"
     }
   }
 }

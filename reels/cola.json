@@ -352,5 +352,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-cafes-voltio",
+    "desde": "2026-12-30 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-cafes-voltio.mp4",
+    "facebook": "«Un café mientras carga, y nos vamos» ☕\n\nHan sido veinticuatro.\n\n🌐 Carga en casa y ahorra: https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-cafes-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien para a cargar y pide otro café.\n\nAnimación 3D con voces creadas con IA.\n#cafe #viaje #cocheselectricos #cocheelectrico #humor",
+    "instagram": "«Un café mientras carga, y nos vamos» ☕\n\nHan sido veinticuatro.\n\n🌐 Carga en casa y ahorra: chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien para a cargar y pide otro café.\n\nAnimación 3D con voces creadas con IA.\n#cafe #viaje #cocheselectricos #cocheelectrico #humor",
+    "tiktok": "«Un café mientras carga, y nos vamos» ☕\n\nHan sido veinticuatro.\n\n🌐 Carga en casa y ahorra: chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien para a cargar y pide otro café.\n\nAnimación 3D con voces creadas con IA.\n#cafe #viaje #cocheselectricos #cocheelectrico #humor",
+    "telegram": {
+      "texto": "☕ «Un café mientras carga, y nos vamos»\n\nHan sido veinticuatro. Al 100 % ha llegado el trineo, y también Papá Noel.\n\nMándaselo a quien para a cargar y pide otro café.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%E2%98%95%20%C2%ABUn%20caf%C3%A9%20mientras%20carga%2C%20y%20nos%20vamos%C2%BB"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-cafes-voltio"
+        ]
+      ]
+    }
   }
 ]

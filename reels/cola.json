@@ -415,5 +415,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-tarifa-voltio",
+    "desde": "2027-01-01 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-tarifa-voltio.mp4",
+    "facebook": "Un año entero levantándose a las tres de la mañana para enchufar el trineo 😴🔌\n\n«Jefe, eso se programa».\n\n🌐 Todo para tu eléctrico en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-tarifa-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien aún se levanta a enchufar.\n\nAnimación 3D con voces creadas con IA.\n#añonuevo #tarifadelaluz #cocheselectricos #cocheelectrico #humor",
+    "instagram": "Un año entero levantándose a las tres de la mañana para enchufar el trineo 😴🔌\n\n«Jefe, eso se programa».\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien aún se levanta a enchufar.\n\nAnimación 3D con voces creadas con IA.\n#añonuevo #tarifadelaluz #cocheselectricos #cocheelectrico #humor",
+    "tiktok": "Un año entero levantándose a las tres de la mañana para enchufar el trineo 😴🔌\n\n«Jefe, eso se programa».\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien aún se levanta a enchufar.\n\nAnimación 3D con voces creadas con IA.\n#añonuevo #tarifadelaluz #cocheselectricos #cocheelectrico #humor",
+    "telegram": {
+      "texto": "😴 Un año levantándose a las tres para cargar\n\n«Jefe, eso se programa». «¿Cómo que se programa?»\n\nMándaselo a quien aún se levanta a enchufar.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%F0%9F%98%B4%20Un%20a%C3%B1o%20levant%C3%A1ndose%20a%20las%20tres%20para%20cargar"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-tarifa-voltio"
+        ]
+      ]
+    }
   }
 ]

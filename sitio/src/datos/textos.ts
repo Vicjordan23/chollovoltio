@@ -46,8 +46,8 @@ const duplicadas: Set<string> = (() => {
 })();
 
 /**
- * Oleada de indexación (progresiva). 1 = solo fichas con algún dato propio además del precio (descripción real, datos
- * citados en el título o opiniones de compradores). 2 = todas las que superan la puerta de calidad. Pasar a 2 cuando
+ * Oleada de indexación (progresiva). 1 = solo fichas con texto propio escrito a mano o que Google ya ha enseñado en
+ * resultados; con un dato suelto del título no basta. 2 = todas las que superan la puerta de calidad. Pasar a 2 cuando
  * Search Console confirme que Google indexa bien la oleada 1 (sin «Rastreada, actualmente sin indexar» en masa).
  */
 export const OLEADA_INDEXACION: 1 | 2 = 1;
@@ -70,19 +70,16 @@ export function fichaIndexable(c: CholloOficial): boolean {
   if (duplicadas.has(c.slug)) return false;
   if (validarTextoFicha(textoDe(c)).length > 0) return false;
   if (c.categoria === "otros" && c.descripcion.trim().length < MIN_DESCRIPCION) return false;
-  return OLEADA_INDEXACION >= 2 || tieneContenidoReal(c) || CON_IMPRESIONES.has(c.slug);
+  return OLEADA_INDEXACION >= 2 || textoPropio(c.slug).length > 0 || CON_IMPRESIONES.has(c.slug);
 }
-
-/** Fichas que Google ya mostró (Search Console, 20/11-02/12/2026): se mantienen indexables aunque su texto sea plantilla. */
-const CON_IMPRESIONES = new Set<string>(IMPRESIONES as string[]);
 
 /**
- * Contenido real (04/12/2026, recorte por Search Console): descripción escrita por la tienda, opiniones de compradores
- * o texto propio. Datos sueltos del título (medidas, potencia) ya no bastan: Google bajó el sitio con ~1.500 fichas plantilla.
+ * Fichas que Google ya mostró (Search Console, 15-23/12/2026): se mantienen indexables aunque su texto sea plantilla.
+ * El resto sale del índice y del sitemap desde el 25/12/2026: la descripción es la de Amazon, y el 21/12 Google había
+ * dejado 93 páginas indexadas de 270 y rechazaba también guías y comparativas. Para añadir una ficha: su slug en
+ * slugs-con-impresiones.json o un texto escrito a mano en textos-propios.json.
  */
-export function tieneContenidoReal(c: CholloOficial): boolean {
-  return textoPropio(c.slug).length > 0 || c.descripcion.trim().length >= MIN_DESCRIPCION || (c.tienda === "amazon" && Boolean(OPINIONES[c.id]));
-}
+const CON_IMPRESIONES = new Set<string>(IMPRESIONES as string[]);
 
 /** Cuántas fichas pasan la puerta (para informes). */
 export const totalIndexables = () => CHOLLOS.filter(fichaIndexable).length;

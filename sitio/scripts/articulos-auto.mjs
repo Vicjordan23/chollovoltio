@@ -22,7 +22,8 @@ const AUTO = new URL("datos/guias-auto.json", SRC);
 const DESCARTES = new URL("./articulos-descartados.json", import.meta.url);
 const RESERVADAS = new URL("./articulos-reserva.json", import.meta.url);
 const PRUEBA = process.argv.includes("--prueba");
-const MAXIMO = Number(process.env.MAXIMO || 5);
+/** 1 al día desde el 25/12/2026 (antes 5): Google estaba rechazando páginas nuevas. */
+const MAXIMO = Number(process.env.MAXIMO || 1);
 const hoy = process.env.HOY || new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Madrid" }).format(new Date());
 
 const leer = (url) => JSON.parse(readFileSync(url, "utf8"));

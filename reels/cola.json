@@ -331,5 +331,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-corto-voltio",
+    "desde": "2026-12-29 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-corto-voltio.mp4",
+    "facebook": "Un palmo. Al cable siempre le falta un palmo 🔌\n\nLa solución del reno no viene en ningún manual (y no se debe copiar).\n\n🌐 Cables de carga más largos en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-corto-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien siempre aparca al revés.\n\nAnimación 3D con voces creadas con IA.\n#cargador #cochesenchufables #cocheselectricos #cocheelectrico #humor",
+    "instagram": "Un palmo. Al cable siempre le falta un palmo 🔌\n\nLa solución del reno no viene en ningún manual (y no se debe copiar).\n\n🌐 Cables de carga más largos en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien siempre aparca al revés.\n\nAnimación 3D con voces creadas con IA.\n#cargador #cochesenchufables #cocheselectricos #cocheelectrico #humor",
+    "tiktok": "Un palmo. Al cable siempre le falta un palmo 🔌\n\nLa solución del reno no viene en ningún manual (y no se debe copiar).\n\n🌐 Cables de carga más largos en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien siempre aparca al revés.\n\nAnimación 3D con voces creadas con IA.\n#cargador #cochesenchufables #cocheselectricos #cocheelectrico #humor",
+    "telegram": {
+      "texto": "🔌 Al cable le falta un palmo\n\nLa solución del reno no viene en ningún manual.\n\nMándaselo a quien siempre aparca al revés.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%F0%9F%94%8C%20Al%20cable%20le%20falta%20un%20palmo"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-corto-voltio"
+        ]
+      ]
+    }
   }
 ]

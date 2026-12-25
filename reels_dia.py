@@ -36,7 +36,7 @@ GANCHO_EJEMPLO = {"tesla": "Tu Tesla es un horno al sol", "recetas": "Se te pega
 
 SITIOS = {
     "tesla": {
-        "marca": "tesla", "url": "https://chollesla.es", "campana": "real-", "canal": "t.me/teslaaccesorios",
+        "marca": "tesla", "url": "https://chollesla.es", "campana": "real-", "canal": "t.me/chollesla",
         "tag_telegram": "teslaaccesorios-21", "color": "#E31937",
         "voces": ["Fenrir", "Orus", "Charon", "Puck", "Algenib", "Iapetus"], "edge": ["es-ES-AlvaroNeural"],
         "locutor": "Creador joven de vídeos de coches eléctricos hablando a cámara a un amigo",

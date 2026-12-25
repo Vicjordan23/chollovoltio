@@ -310,5 +310,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-gasoil-voltio",
+    "desde": "2026-12-28 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-gasoil-voltio.mp4",
+    "facebook": "«Tranquilo, jefe, ya lo he llenado». De diésel. A un trineo eléctrico 😱\n\nMenos mal que hoy es 28 de diciembre.\n\n🌐 Todo para tu eléctrico en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-gasoil-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien aún pregunta por dónde se le echa.\n\nAnimación 3D con voces creadas con IA.\n#SantosInocentes #28dediciembre #cocheselectricos #cocheelectrico #humor",
+    "instagram": "«Tranquilo, jefe, ya lo he llenado». De diésel. A un trineo eléctrico 😱\n\nMenos mal que hoy es 28 de diciembre.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien aún pregunta por dónde se le echa.\n\nAnimación 3D con voces creadas con IA.\n#SantosInocentes #28dediciembre #cocheselectricos #cocheelectrico #humor",
+    "tiktok": "«Tranquilo, jefe, ya lo he llenado». De diésel. A un trineo eléctrico 😱\n\nMenos mal que hoy es 28 de diciembre.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien aún pregunta por dónde se le echa.\n\nAnimación 3D con voces creadas con IA.\n#SantosInocentes #28dediciembre #cocheselectricos #cocheelectrico #humor",
+    "telegram": {
+      "texto": "⛽ Le ha echado diésel al trineo eléctrico\n\nO eso parecía. Feliz Día de los Inocentes.\n\nMándaselo a quien aún pregunta por dónde se le echa.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%E2%9B%BD%20Le%20ha%20echado%20di%C3%A9sel%20al%20trineo%20el%C3%A9ctrico"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-gasoil-voltio"
+        ]
+      ]
+    }
   }
 ]

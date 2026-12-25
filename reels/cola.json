@@ -394,5 +394,26 @@
       "hablado": "Deja de trasnochar para enchufar el coche eléctrico más barato.",
       "pantalla": "DEJA DE TRASNOCHAR PARA CARGAR"
     }
+  },
+  {
+    "id": "video-llevas-voltio",
+    "desde": "2026-12-31 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-llevas-voltio.mp4",
+    "facebook": "«Yo os llevo, que no bebo» 🛷🎉\n\nDijo que llevaba a uno.\n\n🌐 Todo para tu eléctrico en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-llevas-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien hoy le toca conducir.\n\nAnimación 3D con voces creadas con IA.\n#nochevieja #sialvolante #cocheselectricos #cocheelectrico #humor",
+    "instagram": "«Yo os llevo, que no bebo» 🛷🎉\n\nDijo que llevaba a uno.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien hoy le toca conducir.\n\nAnimación 3D con voces creadas con IA.\n#nochevieja #sialvolante #cocheselectricos #cocheelectrico #humor",
+    "tiktok": "«Yo os llevo, que no bebo» 🛷🎉\n\nDijo que llevaba a uno.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien hoy le toca conducir.\n\nAnimación 3D con voces creadas con IA.\n#nochevieja #sialvolante #cocheselectricos #cocheelectrico #humor",
+    "telegram": {
+      "texto": "🛷 «Yo os llevo, que no bebo»\n\nDijo que llevaba a uno. Gracias a quien hoy conduce sin beber.\n\nMándaselo a quien hoy le toca conducir.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%F0%9F%9B%B7%20%C2%ABYo%20os%20llevo%2C%20que%20no%20bebo%C2%BB"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-llevas-voltio"
+        ]
+      ]
+    }
   }
 ]

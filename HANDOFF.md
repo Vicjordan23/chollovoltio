@@ -17,3 +17,9 @@
 ## 24/12/2026 - Tope de 1900 px en monitores grandes (pedido de Vic)
 - A todo el ancho se quedaba demasiado abierto en su pantalla de 2560 px. Desde 1950 px, menú y contenido se centran en 1900 px, los lados van en gris azulado y los párrafos no pasan de 56rem (`app/ancho.css`, igual en las tres webs). Por debajo de 1950 px no cambia nada.
 - Deshacer: revertir el PR.
+
+## 25/12/2026 - Menos páginas flojas para Google
+- Search Console (datos del 21/12): 93 páginas indexadas (antes 270), 373 descubiertas y 180 rastreadas sin indexar; entre estas, 14 comparativas, 22 de «Los mejores» y 15 guías. Las fichas de producto eran la mayor parte del sitemap con texto de Amazon.
+- `fichaIndexable` (`datos/textos.ts`): solo se indexan las fichas que Google ya enseñó (`slugs-con-impresiones.json`) o con texto escrito a mano. El resto sigue en la web con `noindex, follow` y fuera del sitemap.
+- Artículos automáticos: de 5 a 1 al día (`MAXIMO` en `scripts/articulos-auto.mjs`).
+- Medir hacia el 25/1: páginas indexadas e impresiones de `/coches`. Deshacer: revertir el PR.

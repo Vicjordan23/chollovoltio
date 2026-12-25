@@ -25,7 +25,7 @@ CANALES = {
                         "¿Vale tu batería para otra herramienta? Pregúntaselo al bot", "¿Herramienta nueva por Reyes? Mira si le vale tu batería"),
     "@CholloVoltio": ("🔌", "coche", "Kia EV3 con wallbox de 7,4 kW", "Te dice qué cable le vale a tu coche y cuánto tarda en cargar.",
                       "¿Qué cargador le vale a tu coche? Pregúntaselo al bot", "¿Coche o cargador nuevo por Reyes? Mira cuánto tarda en cargar"),
-    "@teslaaccesorios": ("🚗", "tesla", "alfombrillas Model Y Juniper", "Te dice en qué fijarte según la versión de tu Model 3 o Model Y.",
+    "@chollesla": ("🚗", "tesla", "alfombrillas Model Y Juniper", "Te dice en qué fijarte según la versión de tu Model 3 o Model Y.",
                          "¿Le vale ese accesorio a tu Tesla? Pregúntaselo al bot", "¿Accesorios para el Tesla por Reyes? Mira si son de tu versión"),
 }
 FECHAS = {"2026-12-26": 4, "2027-01-07": 5}

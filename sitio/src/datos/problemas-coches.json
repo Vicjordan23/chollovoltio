@@ -927,5 +927,698 @@
         ]
       }
     ]
+  },
+  {
+    "claves": [
+      "Llamadas de China (2024), Australia (2022) y Japón (2026): son de esos mercados.[^1][^2][^3]",
+      "Asistencia a la conducción: los anteriores a 2025 deben llevar la última actualización.[^4]",
+      "Queja repetida de dueños: batería de 12 V débil en coches de 2022 a 2024.[^5][^6]",
+      "En España: bastidor en la DGT y confirmación en un servicio oficial BYD.[^7]"
+    ],
+    "descripcion": "Qué comprobar en un BYD Atto 3: llamadas a revisión por bastidor en España, software de asistencia en anteriores a 2025 y batería de 12 V.",
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "CnEVPost, llamada BYD en China de 96.714 Dolphin y Yuan Plus desde el 30/09/2024, publicada el 29/09/2024, consultada el 26/12/2026",
+        "urls": [
+          "https://cnevpost.com/2024/09/29/byd-recalls-evs-fire-risk/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "Vehicle Recalls Australia, campaña REC-005579 BYD Atto 3 2022, publicada el 22/12/2022, consultada el 26/12/2026",
+        "urls": [
+          "https://www.vehiclerecalls.gov.au/recalls/rec-005579"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "MLIT Japón, campaña Gai-4134 BYD Atto 3, 12/02/2026, consultada el 26/12/2026",
+        "urls": [
+          "https://www.mlit.go.jp/en/jidosha/content/001990685.pdf"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "Euro NCAP, mejora del sistema de asistencia del Atto 3 tras la calificación de octubre de 2024, consultada el 26/12/2026",
+        "urls": [
+          "https://www.euroncap.com/press-media/byd-improves-assisted-driving-system-in-response-to-euro-ncap-s-atto-3-grading/"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "Foros de propietarios, relatos de batería de 12 V y actualización OTA V 1.1 en Nueva Zelanda, consultados el 26/12/2026",
+        "urls": [
+          "https://www.geekzone.co.nz/forums.asp?forumid=162&topicid=303207&page_no=3",
+          "https://forum.cleanenergyreviews.info/t/byd-atto-3-12v-starter-battery-failure/2940"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "AustralianCar.Reviews, recopilación de llamadas y fallos del BYD Atto 3, consultada el 26/12/2026",
+        "urls": [
+          "https://australiancar.reviews/recalls-faults-byd-atto-3-2022/"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ],
+    "id": "byd-atto-3",
+    "preguntas": [
+      {
+        "pregunta": "¿Las llamadas de China, Australia y Japón afectan a mi coche en España?",
+        "respuesta": "No se puede dar por hecho: son campañas de esos mercados. Lo que manda es el número de bastidor, consultable en la DGT y en un servicio oficial BYD."
+      },
+      {
+        "pregunta": "¿Qué hago si mi Atto 3 es anterior a 2025?",
+        "respuesta": "Instala la última actualización del software de asistencia o pregunta en tu concesionario BYD cómo hacerlo."
+      },
+      {
+        "pregunta": "¿La batería de 12 V es una llamada oficial?",
+        "respuesta": "No: es una queja repetida de propietarios, sobre todo en coches de 2022 a 2024. Pregunta si se ha sustituido y prueba el arranque tras estar parado."
+      },
+      {
+        "pregunta": "¿Cómo sé si tiene una llamada pendiente?",
+        "respuesta": "En la DGT, con certificado digital o Cl@ve. Si el coche no está a tu nombre, introduces su bastidor. Solo aparecen las llamadas pendientes."
+      }
+    ],
+    "respuesta": [
+      "Si miras un BYD Atto 3, comprueba tres cosas en ese coche: que no tenga una llamada a revisión pendiente en España, que lleve actualizado el software de asistencia si es anterior a 2025[^4] y que la batería de 12 V no esté débil.[^5][^6] Las llamadas oficiales recogidas aquí son de China, Australia y Japón, así que no demuestran que un coche español esté afectado: manda el número de bastidor, consultable en la DGT.[^7]"
+    ],
+    "secciones": [
+      {
+        "bloques": [
+          "En China, BYD llamó a revisión 96.714 Dolphin y Yuan Plus desde el 30 de septiembre de 2024.[^1] Un condensador de la placa del controlador de la dirección asistida podía agrietarse, provocar un cortocircuito y sobrecalentarse o arder.[^1] La solución era montar juntas aislantes en un concesionario autorizado.[^1] Eran dos grupos: 87.762 coches fabricados del 4 de febrero al 26 de diciembre de 2023 y 8.952 Yuan Plus del 2 de noviembre de 2022 al 19 de junio de 2023, todos para el mercado chino.[^1]",
+          "En Australia, la campaña REC-005579 se publicó el 22 de diciembre de 2022 para 703 Atto 3 de 2022.[^2] Pedía no usar una silla infantil en la plaza central trasera ni en la del acompañante delantero hasta hacer una modificación conforme a las normas australianas.[^2] También advertía de que el interruptor del airbag del acompañante podía desactivarse sin querer y dejarlo sin desplegar en una colisión.[^2]",
+          "En Japón, la campaña Gai-4134, del 12 de febrero de 2026, afectó a 1.097 Atto 3 de 2022 y 2023.[^3] El desecante del piloto trasero interfería con la placa electrónica y podía causar un cortocircuito o una desconexión, con intermitentes rápidos, de parpadeo irregular o apagados.[^3]"
+        ],
+        "titulo": "Llamadas oficiales a revisión"
+      },
+      {
+        "bloques": [
+          "Para un coche europeo, el punto claro es el software de asistencia. En octubre de 2024, Euro NCAP calificó como «no recomendado» el sistema del año modelo 2022: el control de crucero adaptativo no respondía bien ante otros coches o motos ni si el conductor no respondía.[^4] Obtuvo un 55 % en competencia de asistencia y un 35 % en respaldo de seguridad.[^4]",
+          "BYD envió después una actualización por internet para los del año modelo 2022. Con ella alcanzarían la calificación «moderada», con un 60 % y un 72 %.[^4] Los de 2025 llevan un sistema nuevo «bueno», con un 67 % y un 80 %.[^4] Euro NCAP pide a los propietarios de anteriores a 2025 que instalen la última actualización o pregunten en su concesionario BYD.[^4]"
+        ],
+        "titulo": "Asistencia a la conducción y actualización"
+      },
+      {
+        "bloques": [
+          "No es una llamada oficial: es una queja repetida por varios propietarios. Cuentan coches que no respondían o quedaban bloqueados en P y acababan en grúa.[^5] Una recopilación australiana recoge relatos de coches de 2022 a 2024 sin respuesta, con arranque con ayuda o grúa, atribuidos a que la batería de 12 V no mantenía carga suficiente para conectar la batería principal.[^6] También recoge mediciones de carga de unos 13,8 V.[^6] Un propietario registró ese mismo máximo de 13,8 V y lo relacionó con un envejecimiento prematuro de la batería.[^5]",
+          "Si la batería pequeña falla, el coche puede no arrancar aunque la grande tenga carga. En Nueva Zelanda, una actualización OTA V 1.1 cambió su alimentación y un propietario contó que después ya no bajaba de 12 V.[^5] En España, pregunta por el bastidor si hay software pendiente y si esa batería se ha cambiado."
+        ],
+        "titulo": "Queja de propietarios: la batería de 12 V"
+      },
+      {
+        "bloques": [
+          "Entra en el servicio de la DGT con certificado digital o Cl@ve.[^7] Si el coche está a tu nombre, verás los avisos pendientes y podrás descargar la carta del fabricante.[^7] Si aún no es tuyo, introduce su número de bastidor: sabrás si tiene un aviso pendiente y, para más información, tendrás que pedir un informe detallado del vehículo.[^7] La DGT solo muestra las llamadas pendientes; las ya subsanadas no aparecen.[^7]",
+          "Pide al vendedor o a un servicio oficial BYD, con el bastidor delante, confirmación de campañas o actualizaciones pendientes, incluida la de asistencia si es anterior a 2025, y guarda el justificante. En la prueba, comprueba el arranque tras estar parado, los intermitentes traseros y los avisos de asistencia."
+        ],
+        "titulo": "Cómo comprobar tu coche en España"
+      }
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Condensador del controlador de la dirección, riesgo de fuego",
+          "30/09/2024",
+          "96.714 Dolphin y Yuan Plus en China",
+          "Juntas aislantes en un concesionario autorizado"
+        ],
+        [
+          "Silla infantil y airbag del acompañante",
+          "22/12/2022",
+          "703 Atto 3 de 2022 para Australia",
+          "No usar esas plazas con silla infantil hasta la modificación"
+        ],
+        [
+          "Intermitentes traseros",
+          "12/02/2026",
+          "1.097 Atto 3 de 2022-2023 para Japón",
+          "Consultar la campaña Gai-4134 por bastidor"
+        ]
+      ]
+    },
+    "titulo": "Problemas del BYD Atto 3: revisión, 12 V y software"
+  },
+  {
+    "id": "byd-seal",
+    "titulo": "Problemas del BYD Seal: llamada en India y software",
+    "descripcion": "Qué comprobar en un BYD Seal: la llamada de India por la batería, la pantalla lenta, la batería de 12 V y la vibración al acelerar fuerte.",
+    "respuesta": [
+      "Si miras un BYD Seal, comprueba el bastidor en España, el estado del software y dos síntomas en la prueba: que abra y arranque tras estar parado y que no vibre al acelerar fuerte. La llamada por la batería principal es de India, de enero de 2026, y no convierte en afectado a un coche español.[^1] La queja europea mejor apoyada es la pantalla lenta o sin respuesta.[^3]"
+    ],
+    "claves": [
+      "India, enero de 2026: inspección voluntaria de la batería Blade; si hay fallo, paquete nuevo sin coste.[^1]",
+      "Pantalla lenta o sin respuesta: queja repetida de dueños en Irlanda y Reino Unido.[^3]",
+      "Australia: batería de 12 V en coches de 2023-2024 y vibración de palieres traseros en 2023-2025.[^2]",
+      "En España manda el bastidor: consúltalo en la DGT y en un servicio oficial BYD.[^5]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Qué mirar",
+        "Dónde se ha visto",
+        "Qué hacer"
+      ],
+      "filas": [
+        [
+          "Batería principal Blade",
+          "Seal vendidos en India, enero de 2026",
+          "Comprobar el bastidor en la DGT y en BYD"
+        ],
+        [
+          "Pantalla lenta o sin respuesta",
+          "Dueños de Irlanda y Reino Unido",
+          "Probar pantalla y móvil; pedir software al día"
+        ],
+        [
+          "Batería de 12 V",
+          "Australia, coches de 2023-2024",
+          "Preguntar si se cambió y probar tras estar parado"
+        ],
+        [
+          "Vibración al acelerar fuerte",
+          "Australia, Premium y Performance de 2023-2025",
+          "Acelerar fuerte en la prueba y pedir inspección si vibra"
+        ],
+        [
+          "Asistentes demasiado sensibles",
+          "Relatos de dueños en Australia",
+          "Probar avisos con los sistemas activos"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "La llamada de India, separada por mercado",
+        "bloques": [
+          "En enero de 2026 BYD puso en marcha en India una inspección voluntaria del Seal por un posible defecto en celdas de la batería principal Blade.[^1] Pidió a los dueños de ese país llevar el coche a un servicio autorizado para una diagnosis; si aparecía el fallo, se sustituía el paquete completo sin coste.[^1] El programa cubría las variantes y tamaños de batería vendidos allí y no se publicó el número de coches.[^1]",
+          "Eso no hace afectado a un Seal español. La recopilación australiana de llamadas tampoco recoge una llamada para los Seal entregados en Australia.[^2] Para un coche de España, lo que manda es consultar su bastidor concreto.[^5]"
+        ]
+      },
+      {
+        "titulo": "Pantalla y software",
+        "bloques": [
+          "La queja mejor apoyada en Europa es el sistema multimedia lento o que no responde: se repite de forma independiente entre dueños de Irlanda y Reino Unido.[^3] También se han descrito reinicios inesperados y funciones inestables que a menudo se resuelven con actualizaciones de software.[^4]",
+          "En Australia se describen además perfiles que el sistema olvida, como la posición de espejos, la climatización o los asientos, y audio que se queda en silencio, incluidos los clics de los intermitentes.[^2] El reinicio temporal descrito allí es mantener pulsada la rueda de volumen de la consola entre 10 y 15 segundos.[^2] En la prueba cambia entre navegación, climatización y conexión del móvil, comprueba que guarda tu perfil y pide por escrito que el software está al día."
+        ]
+      },
+      {
+        "titulo": "Batería de 12 V y vibración al acelerar",
+        "bloques": [
+          "En Seal de 2023 y 2024 se han descrito en Australia coches que no se podían abrir ni arrancar pese a tener carga en la batería principal, a menudo tras varios días parado o conectado a un cargador doméstico.[^2] La causa señalada es la batería auxiliar de 12 V de origen y una tensión de carga que a menudo llegaba solo a 13,8 V.[^2] Dos dueños contaron además un fallo a los pocos días de la entrega, uno con aviso de fallo del sistema de protección de baja tensión.[^4] La solución descrita combina sustituir la batería débil y actualizar el software que regula cómo la batería principal recarga la de 12 V en reposo.[^2]",
+          "También en Australia, en Seal Premium y Performance de 2023 a 2025, se ha descrito una vibración o temblor al acelerar fuerte, en torno a 55-70 km/h o entre 100 y 120 km/h, atribuida a los palieres traseros.[^2] Hubo un boletín técnico para los concesionarios y la reparación descrita era sustituir ambos palieres traseros, descartando antes el equilibrado de neumáticos.[^2] Si aparece en la prueba, pide inspección y constancia escrita por bastidor."
+        ]
+      },
+      {
+        "titulo": "Asistentes sensibles",
+        "bloques": [
+          "Los asistentes aparecen como demasiado sensibles en relatos de dueños en Australia: avisos de colisión, correcciones de carril y frenadas automáticas sin motivo claro.[^2] Allí BYD envió actualizaciones OTA para reducir esa sensibilidad, aunque algunos ajustes volvían al valor por defecto al reiniciar el coche.[^2] No desactives sistemas de seguridad para probar el coche: conduce con ellos activos, observa si intervienen sin razón y pide la última versión disponible para ese bastidor."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Consigue el número de bastidor y entra en el servicio de la DGT con certificado digital o Cl@ve.[^5] Si el coche está a tu nombre, ves los avisos pendientes y puedes descargar la carta del fabricante; si aún no es tuyo, introduces el bastidor y la DGT dice si hay una llamada pendiente.[^5] Solo aparecen las pendientes: las ya subsanadas no se muestran.[^5]",
+          "Pide al vendedor o a un servicio oficial BYD confirmación escrita, por bastidor, de campañas, boletines y actualizaciones pendientes, y guarda los justificantes. Deja constancia en la prueba de pantalla, arranque tras estar parado, vibración al acelerar y avisos de asistencia."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿La llamada de India afecta a mi Seal de España?",
+        "respuesta": "No por sí sola: es un programa para coches vendidos en India. En España manda consultar el bastidor de tu coche en la DGT y en BYD."
+      },
+      {
+        "pregunta": "¿Qué síntoma debo probar primero?",
+        "respuesta": "La pantalla: cambia entre navegación, climatización y conexión del móvil y mira si responde sin quedarse bloqueada o reiniciarse."
+      },
+      {
+        "pregunta": "¿Qué pasa si el coche no abre tras estar parado?",
+        "respuesta": "En coches de 2023-2024 descritos en Australia se señaló la batería de 12 V. Pregunta si se ha cambiado y si el software está actualizado."
+      },
+      {
+        "pregunta": "¿La vibración al acelerar es una llamada oficial?",
+        "respuesta": "En Australia se trató con un boletín técnico para concesionarios y sustitución de ambos palieres traseros. Pide inspección si la notas en la prueba."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "DriveSpark, 28/01/2026, y Overdrive, inspección voluntaria del BYD Seal en India por la batería Blade, consultados el 26/12/2026",
+        "urls": [
+          "https://www.drivespark.com/four-wheelers/2026/byd-seal-recalled-over-battery-issue-081497.html",
+          "https://www.overdrive.in/news-cars-auto/byd-seal-recalled-in-india/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "AustralianCar.Reviews, llamadas y averías del BYD Seal 2023 en adelante en Australia, consultado el 26/12/2026",
+        "urls": [
+          "https://australiancar.reviews/recalls-faults-byd-seal-2023/"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Showfer, septiembre de 2026, revisión de foros de dueños de Irlanda y Reino Unido, consultado el 26/12/2026",
+        "urls": [
+          "https://showfer.ie/cars/chinese-ev-common-problems-ireland"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "QuelleOccasion, guía del BYD Seal usado y averías descritas, consultada el 26/12/2026",
+        "urls": [
+          "https://quelleoccasion.com/en/guides/byd-seal"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leapmotor-b10",
+    "titulo": "Problemas del Leapmotor B10: V2L, carga y asistentes",
+    "descripcion": "Qué comprobar en un Leapmotor B10: el fallo V2L que impedía arrancar, la carga en alterna, el asistente de carril, la llave digital y el bastidor.",
+    "respuesta": [
+      "En un Leapmotor B10 comprueba tres cosas: que lleva la actualización que corrigió el falso aviso de V2L y arranca sin avisos de cable, que carga en alterna sin saltar fusibles y que la llave digital y la tarjeta NFC abren y arrancan el coche.[^1][^3][^4] Es muy reciente en Europa, así que el bastidor y sus actualizaciones valen más que una lista general.[^1][^5]"
+    ],
+    "claves": [
+      "Febrero de 2026, Bélgica: unos 800 propietarios de B10 y C10 no podían arrancar por un falso aviso de V2L; se corrigió por OTA.[^1]",
+      "Carga en alterna: un coche de prueba hacía saltar fusibles y acabó con el cargador de a bordo cambiado.[^1][^3]",
+      "Quejas de uso: asistente de carril demasiado ansioso en vías estrechas y cierres de sesión de la llave digital.[^1][^4]",
+      "En España: bastidor en la DGT y confirmación escrita del servicio oficial.[^5]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Qué mirar",
+        "Qué se sabe",
+        "Qué hacer"
+      ],
+      "filas": [
+        [
+          "Llamadas oficiales",
+          "ADAC no lista defectos ni llamadas del B10",
+          "Comprobar el bastidor en la DGT y en Leapmotor"
+        ],
+        [
+          "No arranca por el V2L",
+          "Unos 800 propietarios de B10 y C10 en Bélgica, en febrero de 2026",
+          "Pedir la OTA aplicada y probar el arranque"
+        ],
+        [
+          "Carga en alterna",
+          "Fusibles que saltan y un cargador de a bordo sustituido en un coche de prueba",
+          "Probar la carga en un wallbox antes de comprar"
+        ],
+        [
+          "Asistente de carril y llave",
+          "Correcciones molestas en vías estrechas y cierres de sesión de la app",
+          "Probarlo en carretera secundaria y con dos móviles y la tarjeta NFC"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "bloques": [
+          "El B10 llegó a Europa en otoño de 2025 y todavía es demasiado nuevo para las estadísticas de averías de ADAC o los informes TÜV.[^1] ADAC no lista defectos ni llamadas de este modelo.[^1] En Reino Unido, los datos de llamadas de seguridad de la DVSA actualizados el 20 de noviembre de 2026 tampoco recogen una llamada que nombre al B10.[^2]",
+          "Eso no sustituye a la comprobación de tu coche: puede haber acciones por bastidor en la red de la marca. Pide a un servicio oficial Leapmotor o Stellantis que confirme por bastidor, y por escrito, las campañas y actualizaciones aplicadas antes de reservar.[^1]"
+        ],
+        "titulo": "Un modelo muy nuevo, sin historial largo"
+      },
+      {
+        "bloques": [
+          "En febrero de 2026, unos 800 propietarios de B10 y C10 en Bélgica se encontraron con coches que no arrancaban porque el software creía por error que la toma V2L, la que permite alimentar aparatos desde el coche, estaba en uso.[^1] Leapmotor lo corrigió con una actualización por internet, sin pasar por el taller.[^1]",
+          "También hay quejas de detecciones falsas de cable o V2L que bloquean el freno de estacionamiento y no dejan meter marcha, con la humedad en el puerto como posible desencadenante.[^3] Pide la versión de software, comprueba que no sale aviso de cable sin estar enchufado y que entra en marcha tras cargar y tras estar parado. Si el vendedor no sabe la versión, que lo confirme el servicio oficial por bastidor."
+        ],
+        "titulo": "El coche cree que el V2L está en uso y no arranca"
+      },
+      {
+        "bloques": [
+          "Un B10 de prueba larga en Reino Unido hacía saltar los fusibles en cargadores de alterna.[^1] Leapmotor sustituyó en garantía el cargador de a bordo y también el controlador principal de alta tensión, y el coche estuvo casi tres meses parado, en parte por un error al pedir las piezas.[^1] Varios propietarios de primeras unidades cuentan el mismo síntoma al cargar en alterna, en casa o en cargadores públicos.[^3]",
+          "No es una avería segura en todos los coches, pero basta para probar la carga antes de comprar: en un wallbox trifásico, el B10 eléctrico debe acercarse a 11 kW sin saltos ni cortes.[^1] Si el cargador se cambió, pide la factura; si carga muy por debajo sin explicación, pide diagnóstico antes de pagar."
+        ],
+        "titulo": "Carga en alterna y cargador de a bordo"
+      },
+      {
+        "bloques": [
+          "El asistente de carril se ha descrito en pruebas europeas como demasiado ansioso en carreteras estrechas, y las ayudas se reactivan en cada arranque.[^1] Las actualizaciones han mejorado ese comportamiento, sin dejarlo fino para todos.[^1] Pruébalo en una carretera secundaria con marcas normales y observa si pelea con el volante; no lo desconectes todo, o no verás cómo se comporta.",
+          "Casi todo se maneja desde la pantalla, y se han descrito desconexiones de CarPlay y una apertura sin llave irregular.[^1] No hay llave metálica convencional: se entra con la app como llave digital y una tarjeta NFC de respaldo, y probadores en Reino Unido cuentan que la app cerraba la sesión de un usuario cuando entraba otro.[^4] CarPlay y Android Auto, además, no estaban al lanzamiento y llegaron después por actualización.[^1] Prueba dos móviles, la tarjeta NFC y la conexión del teléfono cambiando de menús."
+        ],
+        "titulo": "Asistentes, llave digital y pantalla"
+      },
+      {
+        "bloques": [
+          "Con el número de bastidor, entra en el servicio de llamadas a revisión de la DGT identificándote con certificado digital o Cl@ve.[^5] Si el coche está a tu nombre verás los avisos pendientes y podrás descargar la carta del fabricante; si aún no es tuyo, al introducir su bastidor solo sabrás si tiene una llamada pendiente.[^5] Las llamadas ya subsanadas no aparecen, así que un resultado vacío no cuenta toda la historia del coche.[^5]",
+          "Pide también al servicio oficial confirmación escrita por bastidor de campañas, software y garantía que le queda en España. En la prueba deja constancia de arranque sin avisos, carga en alterna, asistente en vía estrecha, llave digital con tarjeta y conexión del móvil."
+        ],
+        "titulo": "Cómo comprobar tu coche en España"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿El Leapmotor B10 tiene alguna llamada a revisión?",
+        "respuesta": "ADAC no lista llamadas de este modelo y en Reino Unido tampoco figura una con su nombre. Aun así, comprueba el bastidor en la DGT y en un servicio oficial."
+      },
+      {
+        "pregunta": "¿Cómo se arregló el fallo que impedía arrancar?",
+        "respuesta": "Con una actualización de software por internet. Pide la versión instalada y prueba que el coche arranca sin avisos de cable o V2L conectado."
+      },
+      {
+        "pregunta": "¿Qué debo probar de la carga en alterna?",
+        "respuesta": "Que en un wallbox trifásico se acerca a 11 kW sin saltar fusibles ni cortar la sesión. Si el cargador de a bordo se cambió, pide la factura del cambio."
+      },
+      {
+        "pregunta": "¿Funciona la llave sin la app del móvil?",
+        "respuesta": "Hay una tarjeta NFC de respaldo. Pruébala, y prueba también la app con dos móviles, porque se han contado cierres de sesión entre usuarios."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Carcose, Leapmotor B10 Problems & Reliability (2025-2026): llegada a Europa, ADAC, caso V2L de Bélgica, coche de prueba con fusibles, asistentes, CarPlay y carga en alterna a 11 kW, consultada el 26/12/2026",
+        "urls": [
+          "https://carcose.com/cars/leapmotor/b10"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "PlateScout, Leapmotor B10 en Reino Unido, con datos de llamadas de seguridad DVSA actualizados el 20/11/2026, consultada el 26/12/2026",
+        "urls": [
+          "https://platescout.uk/cars/leapmotor/b10"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "CarChecker, informe Leapmotor B10 BEV: quejas de cargador de a bordo con fusibles y de falsa detección de cable o V2L, consultada el 26/12/2026",
+        "urls": [
+          "https://www.carchecker.pro/reports/leapmotor_b10_bev.html"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "IsItAGoodCar, Leapmotor B10: llave digital por app sin llave metálica, tarjeta NFC y cierres de sesión entre usuarios, consultada el 26/12/2026",
+        "urls": [
+          "https://isitagoodcar.com/directory/leapmotor/b10"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ]
+  },
+  {
+    "claves": [
+      "Sin llamada en KBA ni Safety Gate a 23/12/2026; eso no sustituye la comprobación por bastidor.[^1][^4]",
+      "Queja seria: aviso eléctrico y de 12 V al arrancar, sin poder meter marcha en algunos casos.[^1][^2]",
+      "Pantalla central con rayas: boletín TPI 2077768 y software 5.6.3 en algunos coches.[^1][^2]",
+      "Climatización débil a menudo en los primeros 1.000 km, con pérdidas de refrigerante.[^1][^2]"
+    ],
+    "descripcion": "Qué comprobar en un Skoda Elroq: aviso del sistema eléctrico y de 12 V, pantalla central con rayas, software y climatización que enfría mal.",
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "ohmest, Skoda Elroq 50: problemas conocidos, llamadas en KBA y Safety Gate a 23/12/2026, aviso eléctrico, pantalla TPI 2077768 y climatización, consultada el 26/12/2026",
+        "urls": [
+          "https://ohmest.com/cars/skoda/elroq/50-52-rwd-2025/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "MotorFiable, fallos de pantalla y software del Skoda Elroq, con el resto de averías citadas y sus cifras de propietarios, consultada el 26/12/2026",
+        "urls": [
+          "https://www.motorfiable.com/en/cars/skoda/elroq/pantalla-infoentretenimiento-fallos-software"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Movilidad Eléctrica Hoy, software 6.x del grupo Volkswagen, publicado el 20/12/2026, consultada el 26/12/2026",
+        "urls": [
+          "https://www.movilidadelectrica.es/articles/software-6x-de-vw-se-notifican-graves-errores-de-actualizacion"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ],
+    "id": "skoda-elroq",
+    "preguntas": [
+      {
+        "pregunta": "¿Tiene el Skoda Elroq alguna llamada a revisión?",
+        "respuesta": "A 23 de diciembre de 2026 no aparecía ninguna en el KBA alemán ni en Safety Gate, pero lo que manda es el bastidor: consúltalo en la DGT y en un taller oficial Skoda."
+      },
+      {
+        "pregunta": "¿Qué pasa si salta el aviso del sistema eléctrico?",
+        "respuesta": "En los casos contados por propietarios el coche puede no dejar meter una marcha y acabar remolcado. Pide diagnóstico e historial de taller, no solo que borren el aviso."
+      },
+      {
+        "pregunta": "¿Cómo se arregla la pantalla con rayas?",
+        "respuesta": "Skoda lo trató como fallo de software en un boletín de mayo de 2025 y desde marzo de 2026 se instala la versión 5.6.3, que lo resolvió en algunos coches, no en todos."
+      },
+      {
+        "pregunta": "¿La climatización débil es un fallo conocido?",
+        "respuesta": "Es una queja repetida de propietarios, a menudo en los primeros 1.000 km, ligada a pérdidas de refrigerante por juntas o tuberías y a compresores sustituidos."
+      }
+    ],
+    "respuesta": [
+      "En un Skoda Elroq no hay una llamada general que mirar, sino el bastidor y el software de ese coche: a 23 de diciembre de 2026 ni el registro alemán KBA ni Safety Gate recogían una llamada a revisión del Elroq.[^1] Lo que sí repiten los propietarios es el aviso del sistema eléctrico al arrancar, que puede impedir meter una marcha,[^1][^2] la pantalla central con rayas,[^1][^2] y la climatización que deja de enfriar o calentar.[^1][^2] Comprueba el bastidor en la DGT y en un taller oficial Skoda antes de comprar.[^4]"
+    ],
+    "secciones": [
+      {
+        "bloques": [
+          "A 23 de diciembre de 2026, el KBA alemán y Safety Gate, el registro europeo de productos peligrosos, no recogían una llamada a revisión del Elroq.[^1] El propio KBA advierte de que su base no guarda todas las medidas del fabricante, así que un coche concreto puede tener acciones de servicio o boletines que solo se ven por bastidor en la red oficial.[^1]",
+          "Por eso no basta con que el modelo no salga en una lista. En España hay que consultar la DGT y pedir a Skoda, con el bastidor delante, las campañas, los boletines y las actualizaciones pendientes de ese coche.[^4]"
+        ],
+        "titulo": "Llamadas oficiales"
+      },
+      {
+        "bloques": [
+          "Es la queja más seria. Unos 20 propietarios citados desde mayo de 2025 cuentan que al arrancar salta el aviso de que el sistema eléctrico no funciona correctamente, a menudo junto al de la batería de 12 V, y que el coche no deja meter una marcha; algunos acabaron remolcados.[^2] A veces cerrar el coche y esperar unos minutos lo despeja, y en coches de 2026 también se cuentan varios sistemas fallando justo después de cargar.[^1]",
+          "No hay una sola reparación: en taller se ha cargado o sustituido la batería de 12 V, sustituido la unidad de control de la batería principal y su cableado o una unidad de control del motor, e instalado actualizaciones, a veces con esperas de semanas por piezas y sin encontrar la causa a la primera.[^1] Si miras un usado, pide el historial completo de taller, arranca el coche varias veces, también después de cargar, y comprueba que entra en marcha sin avisos. Si el aviso se borró sin factura ni diagnóstico, mala señal."
+        ],
+        "titulo": "Queja de propietarios: aviso eléctrico y no poder circular"
+      },
+      {
+        "bloques": [
+          "**Pantalla con rayas.** La pantalla central puede mostrar rayas, desplazar la imagen hacia arriba y dejar de responder hasta reiniciar o dejar el coche cerrado en reposo, mientras la pantalla del conductor y la proyección en el parabrisas suelen seguir funcionando.[^1] Skoda lo trató como fallo de software en el boletín técnico TPI 2077768, de mayo de 2025.[^2] Desde marzo de 2026 los talleres instalan la versión 5.6.3 y varios propietarios dejaron de verlo, aunque no se resolvió en todos los casos.[^1][^2] En coches fabricados desde la semana 34 de 2025, un propietario contó que le dijeron que había que sustituir una unidad de control.[^1]",
+          "**Software 6.x.** En diciembre de 2026 se describieron casos aislados en coches del grupo Volkswagen con el software 6.x; en el Elroq, una actualización fallida con mensaje de advertencia permanente y visita al taller.[^3] Son casos aislados, no un problema generalizado demostrado.[^3] Anota la versión instalada, prueba la pantalla y la conexión del móvil y mira que no quede un aviso permanente de actualización."
+        ],
+        "titulo": "Pantalla central y software"
+      },
+      {
+        "bloques": [
+          "Unos 20 propietarios citados cuentan que el Elroq enfría o calienta mal, a menudo en los primeros 1.000 km, con o sin aviso.[^2] En taller se ha encontrado refrigerante perdido por juntas mal asentadas, manguitos o tuberías con fugas, y se ha recargado el sistema o sustituido el compresor; algunos coches volvieron varias veces.[^1][^2]",
+          "Prueba el frío máximo y el calor máximo durante varios minutos, no solo que salga aire. Si el coche ya pasó por taller por esto, pide qué se sustituyó y si se comprobó la estanqueidad, no solo la recarga."
+        ],
+        "titulo": "Climatización"
+      },
+      {
+        "bloques": [
+          "La vía oficial es la DGT: desde mayo de 2024 su Registro incluye las campañas de los coches matriculados en España.[^4] Con certificado digital o Cl@ve ves los avisos pendientes de tus coches y descargas la carta del fabricante; si el coche no está a tu nombre, introduces su bastidor y solo sabrás si tiene una llamada pendiente.[^4] Las ya subsanadas no aparecen, así que un resultado vacío también puede significar que la campaña ya se hizo.[^4]",
+          "Pide además a Skoda la confirmación por bastidor de campañas, boletines y versión de software, y guarda el historial de taller con las facturas."
+        ],
+        "titulo": "Cómo comprobar tu coche en España"
+      }
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Cuándo",
+        "Alcance",
+        "Qué hacer"
+      ],
+      "filas": [
+        [
+          "Aviso del sistema eléctrico / 12 V",
+          "Desde mayo de 2025",
+          "Unos 20 propietarios citados",
+          "Arrancar varias veces y pedir el historial de taller"
+        ],
+        [
+          "Pantalla central con rayas y desplazamiento",
+          "Boletín de mayo de 2025",
+          "Queja repetida de propietarios",
+          "Probar la pantalla y pedir la versión de software"
+        ],
+        [
+          "Actualización 6.x fallida con aviso permanente",
+          "Diciembre de 2026",
+          "Casos aislados",
+          "Anotar la versión y los avisos que queden"
+        ],
+        [
+          "Climatización que enfría o calienta mal",
+          "A menudo antes de 1.000 km",
+          "Unos 20 propietarios citados",
+          "Probar frío y calor y pedir revisión de fugas"
+        ]
+      ]
+    },
+    "titulo": "Problemas del Skoda Elroq: aviso eléctrico y pantalla"
+  },
+  {
+    "claves": [
+      "Batería principal: campañas europeas 93MF y 93MV, con inicio el 26/10/2026.[^1]",
+      "En Reino Unido, límite provisional de carga al 80 % en los afectados.[^2]",
+      "Quejas en EE. UU.: pantalla que se apaga o se reinicia y batería de 12 V que se descarga.[^3]",
+      "En España manda el bastidor: consúltalo en la DGT y en un servicio oficial Volkswagen.[^5]"
+    ],
+    "descripcion": "Qué comprobar en un Volkswagen ID.4: campañas europeas 93MF y 93MV de batería, límite al 80 %, pantalla, batería de 12 V y tiradores por bastidor.",
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Safety Gate, alertas SR/03126/26 (campaña 93MF) y SR/03125/26 (campaña 93MV), notificadas por Alemania, consultadas el 26/12/2026",
+        "urls": [
+          "https://ec.europa.eu/safety-gate-alerts/api/download/notification/detail/pdf/10119519/en",
+          "https://ec.europa.eu/safety-gate-alerts/api/download/notification/detail/pdf/10119515/en"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "Volkswagen Reino Unido, campaña de seguridad 93MV y 93MF de la batería de alta tensión, consultada el 26/12/2026",
+        "urls": [
+          "https://www.volkswagen.co.uk/en/owners-and-services/my-car/battery-recall-campaign.html"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Recopilación de quejas ante la NHTSA y campañas del ID.4 en EE. UU., datos del cuarto trimestre de 2026, consultada el 26/12/2026",
+        "urls": [
+          "https://carsvw.com/vw/id-4/"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "Recopilación de campañas del ID.4 en EE. UU. (24V-344, 25V-125 y 24V-651), consultada el 26/12/2026",
+        "urls": [
+          "https://www.cheapcarfaxautocheck.com/blog/volkswagen-id-4-recall-used-check"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "Recopilación sobre las alertas europeas de batería de Volkswagen ID. y Cupra Born, publicada el 06/12/2026, consultada el 26/12/2026",
+        "urls": [
+          "https://cocheacertado.com/volkswagen-id-cupra-born-alerta-bateria/"
+        ]
+      }
+    ],
+    "id": "volkswagen-id-4",
+    "preguntas": [
+      {
+        "pregunta": "¿Mi ID.4 está afectado por la campaña de batería?",
+        "respuesta": "Lo decide el bastidor, no el año de matriculación. Pregunta en un servicio oficial Volkswagen por los códigos 93MF y 93MV si la fecha de fabricación encaja."
+      },
+      {
+        "pregunta": "¿El límite de carga al 80 % es la reparación?",
+        "respuesta": "No: en Reino Unido es una medida provisional hasta la inspección o la solución de software, con cambio de módulos si hace falta."
+      },
+      {
+        "pregunta": "¿Las quejas de pantalla y de 12 V son de España?",
+        "respuesta": "No: son quejas recogidas en Estados Unidos. Sirven para saber qué probar en el coche que miras, no para dar una frecuencia en España."
+      },
+      {
+        "pregunta": "¿Qué veo en la DGT si el coche no está a mi nombre?",
+        "respuesta": "Introduciendo su bastidor ves si tiene algún aviso de llamada pendiente. Las ya subsanadas no se muestran."
+      }
+    ],
+    "respuesta": [
+      "Lo primero en un Volkswagen ID.4 es comprobar el bastidor: en Europa hay dos campañas de 2026, 93MF y 93MV, porque con un nivel de carga elevado la batería de alta tensión puede sobrecalentarse y aumentar el riesgo de incendio.[^1] En Reino Unido, a los afectados se les ha limitado provisionalmente la carga al 80 %.[^2] Después prueba la pantalla, el arranque tras estar parado y los tiradores exteriores."
+    ],
+    "secciones": [
+      {
+        "bloques": [
+          "Safety Gate recoge dos campañas notificadas por Alemania, con entrada en vigor el 26 de octubre de 2026.[^1] La 93MF incluye determinadas unidades del ID.3, ID.4, ID.7 e ID. Buzz fabricadas entre el 13 de julio de 2022 y el 6 de junio de 2025.[^1] La 93MV enumera ID.4 e ID.7 fabricados entre el 18 de septiembre de 2023 y el 27 de junio de 2025.[^1] Son fechas de fabricación, no de matriculación, y un coche puede encajar en las dos: pregunta por ambos códigos.[^6]",
+          "En las dos fichas, los países donde consta el producto y se tomaron medidas son Francia, Grecia, Croacia, Hungría, Irlanda, Noruega, Portugal, Suecia y Eslovenia.[^1] Aun así, si el coche que miras encaja por fechas, no lo descartes ni lo des por afectado por el año: pide la comprobación de ese bastidor concreto.[^6]",
+          "Volkswagen Reino Unido explica que, en los afectados de ese mercado, la capacidad máxima de carga se ha limitado provisionalmente al 80 %, en la mayoría de los casos a distancia.[^2] El paso siguiente puede ser una inspección física de la batería o una solución de software, y si hace falta se cambian módulos.[^2] Un límite al 80 % no es la reparación terminada: si te dicen que ya se hizo, pide confirmación con bastidor, código de campaña y fecha, porque un certificado de salud de la batería no prueba el cierre.[^6]"
+        ],
+        "titulo": "Las campañas europeas de batería"
+      },
+      {
+        "bloques": [
+          "Son quejas de propietarios en Estados Unidos, no una frecuencia para España. Allí, los datos de quejas ante la NHTSA recogidos en el cuarto trimestre de 2026 dan 342 quejas para el año modelo 2021, con los grupos principales en la descarga de la batería de 12 V, el coche que no despierta o no mete marcha y la pantalla central que se apaga o se reinicia.[^3] Para 2023 son 477, encabezadas por la pantalla, la de 12 V y la carga.[^3] Son cifras sin ajustar por ventas, y los años más nuevos han tenido menos tiempo para acumular quejas.[^3]",
+          "**La pantalla.** En EE. UU., la campaña 24V-344 cubre 79.965 ID.4 de 2021 a 2023 cuyas pantallas central y de instrumentos podían no arrancar o reiniciarse, dejando sin velocímetro o sin cámara trasera; se arregla actualizando el software.[^4] Al probar un coche, arranca en frío y tras una parada y comprueba pantalla central, cuadro y cámara trasera.",
+          "**La batería de 12 V.** En EE. UU., la campaña 25V-125 cubre 13.769 vehículos, ID.4 de 2024 y algunos Audi Q4 e-tron, porque el cargador de a bordo podía dejar de cargar la batería de 12 V y eso podía cortar la propulsión.[^4] Deja el coche cerrado un rato y comprueba después que abre, despierta y arranca sin avisos."
+        ],
+        "titulo": "Pantalla y batería de 12 V"
+      },
+      {
+        "bloques": [
+          "En EE. UU., la campaña 24V-651 cubre 99.064 ID.4 de 2021 a 2024: el agua puede entrar en la placa del tirador exterior y una puerta puede abrirse de forma inesperada.[^4] En el taller se inspeccionan los tiradores, se sustituyen si hace falta y se actualiza el software.[^4] Es otro mercado, pero la prueba es fácil: abre y cierra cada puerta desde fuera varias veces y pide el historial de campañas cerradas de ese bastidor."
+        ],
+        "titulo": "Los tiradores exteriores"
+      },
+      {
+        "bloques": [
+          "Consigue el bastidor y comprueba que coincide con el de la tarjeta ITV.[^6] Desde mayo de 2024, el Registro de Vehículos de la DGT incluye las campañas de los coches matriculados en España.[^5] Identificándote con certificado digital o Cl@ve, ves los avisos pendientes de tus vehículos y descargas la carta del fabricante; si el coche no está a tu nombre, introduces su bastidor y solo ves si tiene algún aviso pendiente.[^5] Las llamadas ya subsanadas no se muestran: solo aparecen las pendientes.[^5]",
+          "Con el mismo bastidor, pide a un servicio oficial Volkswagen qué campañas están abiertas y cuáles cerradas, preguntando por 93MF y 93MV si la fecha de fabricación encaja.[^6] Si el coche es importado, pide también el historial del país de origen.[^6] Y si una campaña de batería sigue abierta, decide sabiendo si aceptas el límite provisional y la espera, o pide que se cierre antes de pagar."
+        ],
+        "titulo": "Cómo comprobar tu coche en España"
+      }
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Batería principal, campaña 93MF",
+          "26/10/2026",
+          "ID.4 fabricados del 13/07/2022 al 06/06/2025 (Europa)",
+          "Revisión en taller oficial; en Reino Unido, límite provisional al 80 %"
+        ],
+        [
+          "Batería principal, campaña 93MV",
+          "26/10/2026",
+          "ID.4 fabricados del 18/09/2023 al 27/06/2025 (Europa)",
+          "Revisión en taller oficial; en Reino Unido, límite provisional al 80 %"
+        ],
+        [
+          "Pantalla que no arranca o se reinicia",
+          "2024",
+          "ID.4 de 2021 a 2023 (EE. UU.)",
+          "Actualización de software"
+        ],
+        [
+          "Tiradores exteriores con entrada de agua",
+          "2024",
+          "ID.4 de 2021 a 2024 (EE. UU.)",
+          "Inspección, sustitución si hace falta y software"
+        ]
+      ]
+    },
+    "titulo": "Problemas del Volkswagen ID.4: batería, pantalla y 12 V"
   }
 ]

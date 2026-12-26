@@ -29,3 +29,7 @@
 - Coche nuevo: añadir su entrada al JSON; la página, el sitemap, llms.txt y el enlace desde su ficha salen solos. Prueba: `scripts/problemas.test.mjs`.
 - Al salir una llamada nueva, cambiar el texto y `FECHA_PROBLEMAS`.
 - Deshacer: revertir el PR.
+
+## 26/12/2026 - Problemas conocidos de otros 5 coches
+- `/coches/<modelo>/problemas` para BYD Atto 3, BYD Seal, Leapmotor B10, Skoda Elroq y Volkswagen ID.4. Los prepararon los agentes de Muse; aquí se han comprobado la alerta europea de la batería del ID.4 (93MF), Volkswagen Reino Unido, Euro NCAP y el arreglo del B10.
+- Deshacer: revertir el PR.

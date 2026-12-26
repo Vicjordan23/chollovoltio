@@ -23,3 +23,9 @@
 - `fichaIndexable` (`datos/textos.ts`): solo se indexan las fichas que Google ya enseñó (`slugs-con-impresiones.json`) o con texto escrito a mano. El resto sigue en la web con `noindex, follow` y fuera del sitemap.
 - Artículos automáticos: de 5 a 1 al día (`MAXIMO` en `scripts/articulos-auto.mjs`).
 - Medir hacia el 25/1: páginas indexadas e impresiones de `/coches`. Deshacer: revertir el PR.
+
+## 26/12/2026 - Problemas y llamadas a revisión de 5 coches
+- `/coches/<modelo>/problemas` para Volvo EX30, Kia EV3, Renault 5 E-Tech, BYD Dolphin Surf y Leapmotor T03. Textos y fuentes en `datos/problemas-coches.json`; las notas `[^n]` enlazan a la fuente n. Los preparan los agentes de Muse de Vic y se revisan aquí antes de publicar.
+- Coche nuevo: añadir su entrada al JSON; la página, el sitemap, llms.txt y el enlace desde su ficha salen solos. Prueba: `scripts/problemas.test.mjs`.
+- Al salir una llamada nueva, cambiar el texto y `FECHA_PROBLEMAS`.
+- Deshacer: revertir el PR.

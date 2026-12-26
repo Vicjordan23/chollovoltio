@@ -1,0 +1,204 @@
+{
+ "titulo": "Masterplug Cargador de Pared Inteligente | 348,86 €",
+ "estilo": "viral",
+ "marca": "voltio",
+ "fecha": "2026-12-26",
+ "sin_telegram": true,
+ "producto": {
+  "asin": "B0D2S4BW1B",
+  "nombre": "Masterplug Cargador de Pared Inteligente",
+  "corto": "Masterplug Cargador de Pared Inteligente",
+  "precio": "348,86 €",
+  "fecha_precio": "26/12/2026",
+  "ficha_web": "https://chollovoltio.es/chollo/masterplug-cargador-de-pared-inteligente-ve-para-vehiculos-electricos",
+  "campana": "voltio-flash-masterplug-cargador-de-pared-inteligente",
+  "cierre_titulo": "Lo tienes en",
+  "etiqueta_extra": "#Wallbox",
+  "frase": "Si viajas en eléctrico, piensa en esto antes de salir."
+ },
+ "resumen": "Si viajas en eléctrico, piensa en esto antes de salir.\n👉 Masterplug Cargador de Pared Inteligente: 348,86 € (-17 %)",
+ "fotos_origen": "Fotos de la ficha de Amazon.es B0D2S4BW1B.",
+ "datos": [
+  {
+   "dato": "Precio 348,86 € en Amazon.es",
+   "fuentes": [
+    "https://www.amazon.es/dp/B0D2S4BW1B (26/12/2026)"
+   ]
+  }
+ ],
+ "voces": {
+  "narra": {
+   "gemini": "Fenrir",
+   "ritmo": 1.0,
+   "rate": "+12%",
+   "edge": "es-ES-AlvaroNeural",
+   "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"
+  }
+ },
+ "musica": [
+  {
+   "estilo": "electronica"
+  },
+  {
+   "linea": "precio",
+   "desde": "Hoy",
+   "estilo": "epica"
+  }
+ ],
+ "cola": 0.5,
+ "lineas": [
+  {
+   "id": "gancho",
+   "voz": "narra",
+   "pausa": 0.1,
+   "texto": "Si viajas en eléctrico, piensa en esto antes de salir.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "ANTES DE VIAJAR\nEN ELÉCTRICO",
+      "estilo": "gancho",
+      "chip": "-17 % HOY",
+      "fijo": true,
+      "y": 0.235
+     }
+    }
+   ]
+  },
+  {
+   "id": "l0",
+   "voz": "narra",
+   "texto": "UN CARGADOR DE PARED PARA VE MODO 3 CON CABLE.",
+   "planos": [
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "izq",
+     "efecto": "destello",
+     "sonido": "golpe"
+    },
+    {
+     "foto": "a04",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "desde": "VE#1"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "voz": "narra",
+   "texto": "CARGA INTELIGENTE A TRAVÉS DE LA APLICACIÓN SYNC ENERGY: Con Wi-Fi, LAN y Bluetooth.",
+   "planos": [
+    {
+     "foto": "a03",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der"
+    },
+    {
+     "foto": "a05",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "sube",
+     "desde": "SYNC#1"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "voz": "narra",
+   "texto": "Hoy, un {17 %|diecisiete por ciento} más barato: {348,86 €|trescientos cuarenta y ocho euros con ochenta y seis}.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "aleja",
+     "rotulo": {
+      "txt": "348,86 €",
+      "estilo": "rebaja",
+      "antes": "421,21 €",
+      "pct": "-17 %",
+      "y": 0.24
+     },
+     "sonido": "caja_registradora"
+    },
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "348,86 €",
+      "estilo": "rebaja",
+      "antes": "421,21 €",
+      "pct": "-17 %",
+      "y": 0.24,
+      "fijo": true
+     },
+     "desde": "barato#1"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "voz": "narra",
+   "texto": "Lo tienes en {chollovoltio.es|chollo voltio punto es}. Mándaselo a quien tenga un eléctrico.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "modo": "cierre"
+    }
+   ]
+  }
+ ]
+}

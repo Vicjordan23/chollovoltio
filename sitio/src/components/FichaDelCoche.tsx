@@ -13,6 +13,7 @@ import { rutaCargador } from "@/lib/cargador";
 import { duelosDe, nombreDuelo, slugDuelo } from "@/lib/duelos";
 import { consejosDe, FICHAS, mayor, maleteroMayor, num, porVersion, preguntasDe, puestoMaletero, segunVersion, textoBomba, type FichaCoche } from "@/lib/fichas";
 import { GUIA_POR_SLUG } from "@/lib/guias";
+import { PROBLEMAS_POR_ID, rutaProblemas } from "@/lib/problemas";
 
 const existe = (ruta?: string) => !!ruta && (!ruta.startsWith("/guias/") || GUIA_POR_SLUG.has(ruta.slice(7)));
 
@@ -99,6 +100,7 @@ export function FichaDelCoche({ f }: { f: FichaCoche }) {
       </Seccion>
       <CargaDelModelo modelo={f.id} nombre={f.nombre} />
       <Link href={rutaCargador(f.id)} className="w-fit font-medium text-verde-boton hover:underline">Qué cargador y qué cable necesita el {f.nombre} →</Link>
+      {PROBLEMAS_POR_ID.has(f.id) && <Link href={rutaProblemas(f.id)} className="w-fit font-medium text-verde-boton hover:underline">Problemas conocidos y llamadas a revisión del {f.nombre} →</Link>}
       <Seccion icono="❓" titulo={`Lo que más se pregunta del ${f.nombre}`} color="#7a3b8f">
         <dl className="grid gap-3 md:grid-cols-2">
           {preguntas.map((p) => (

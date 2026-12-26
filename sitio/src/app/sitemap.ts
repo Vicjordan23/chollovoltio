@@ -9,6 +9,7 @@ import { rutaCargador } from "@/lib/cargador";
 import { FICHAS } from "@/lib/fichas";
 import { COMPARATIVAS } from "@/lib/comparativas";
 import { GUIAS } from "@/lib/guias";
+import { PROBLEMAS, rutaProblemas } from "@/lib/problemas";
 import { publicables } from "@/lib/ranking-motor";
 import { RANKINGS } from "@/lib/rankings";
 import { KITS } from "@/lib/kits";
@@ -32,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITIO}/kits`, lastModified: revision, changeFrequency: "daily", priority: 0.8 },
     ...KITS.map(({ kit }) => ({ url: `${SITIO}/kits/${kit.slug}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.8 })),
     { url: `${SITIO}/coches`, changeFrequency: "monthly", priority: 0.9 },
+    ...PROBLEMAS.map((p) => ({ url: `${SITIO}${rutaProblemas(p.id)}`, changeFrequency: "monthly" as const, priority: 0.9 })),
     ...[...FICHAS.map((f) => f.id), ...DUELOS.map(slugDuelo)].map((s) => ({ url: `${SITIO}/coches/${s}`, changeFrequency: "monthly" as const, priority: 0.9 })),
     ...FICHAS.map((f) => ({ url: `${SITIO}${rutaCargador(f.id)}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITIO}/calculadora-carga-coche-electrico`, changeFrequency: "monthly", priority: 0.8 },

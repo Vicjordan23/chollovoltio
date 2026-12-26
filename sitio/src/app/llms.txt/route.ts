@@ -1,5 +1,6 @@
 import { MODELOS } from "@/core";
 import { rutaCargador } from "@/lib/cargador";
+import { PROBLEMAS, rutaProblemas } from "@/lib/problemas";
 import { FICHAS } from "@/lib/fichas";
 import { GUIAS } from "@/lib/guias";
 import { publicables } from "@/lib/ranking-motor";
@@ -27,6 +28,7 @@ ${SECCIONES.map((x) => `- [${x.h1}](${SITIO}/para/${x.slug}): ${x.descripcion}`)
 - [Kits en un clic](${SITIO}/kits): listas de productos que se compran juntos, con un botón que los añade todos a la cesta de Amazon.
 - [Fichas de coches](${SITIO}/coches): maletero, medidas, autonomía real, bomba de calor y V2L de los 20 eléctricos más vendidos en España sin contar Tesla, y comparativas entre ellos.
 ${FICHAS.map((f) => `- [Cargador y cable para ${f.nombre}](${SITIO}${rutaCargador(f.id)}): qué cargador de casa y qué cable Tipo 2 necesita, y kilómetros por noche.`).join("\n")}
+${PROBLEMAS.map((p) => `- [${p.titulo}](${SITIO}${rutaProblemas(p.id)}): ${p.descripcion}`).join("\n")}
 - [Calculadora de carga](${SITIO}/calculadora-carga-coche-electrico): tiempo y coste de carga por modelo de coche, y qué cable necesita.
 - [Guías](${SITIO}/guias): qué comprar primero, kit de emergencia, regalos y guías por modelo.
 - [Los mejores](${SITIO}/mejores): artículos «Los mejores…» con los productos ordenados por lo que anuncia cada ficha y el precio de hoy.

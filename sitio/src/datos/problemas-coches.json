@@ -1,0 +1,931 @@
+[
+  {
+    "id": "volvo-ex30",
+    "titulo": "Problemas del Volvo EX30: 5 llamadas a revisión",
+    "descripcion": "Las cinco llamadas a revisión del Volvo EX30, a qué coches afectan y cómo se arreglan, las quejas de los dueños y cómo saber si el tuyo está incluido.",
+    "respuesta": [
+      "El Volvo EX30 tiene cinco llamadas a revisión oficiales hasta el 25/12/2026 y la que más importa es la de batería de 2026, por riesgo de incendio tras la carga. No todos los coches están en todas las campañas: comprueba tu bastidor en la DGT o con Volvo España y, si el tuyo está afectado por la batería, no cargues por encima del 70 % hasta la reparación.[^1][^13]"
+    ],
+    "claves": [
+      "Cinco llamadas: pantalla en 2024; batería, asientos, audio y reposacabezas en 2026.[^2][^1][^3][^4][^5]",
+      "La de batería es la más seria: límite provisional del 70 % e inspección y cambio de módulos.[^1]",
+      "Salvo la pantalla, ninguna se arregla con una actualización: requieren taller."
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Pantalla en modo test, sin velocímetro",
+          "17/05/2024",
+          "71.956 producidos 06/09/2023 a 30/04/2024, España incluida",
+          "Actualizar software de pantalla[^2]"
+        ],
+        [
+          "Batería: sobrecalentamiento e incendio",
+          "22/01/2026 (DVSA R/2025/559)",
+          "40.323 Single Motor Extended Range y Twin Motor Performance en el mundo",
+          "Máximo provisional 70 %; inspección y cambio de módulos[^1][^6]"
+        ],
+        [
+          "Soldadura de asientos manuales",
+          "10/02/2026 (DVSA R/2026/043)",
+          "1.493 en Reino Unido; producción 05/11/2024 a 02/04/2025",
+          "Dejar de usar el coche y llamar al concesionario; inspección y soportes adicionales si hace falta[^3][^7][^15]"
+        ],
+        [
+          "Mazo de audio y aviso del cinturón",
+          "19/03/2026",
+          "Producción 14/08/2025 a 04/11/2025; Cross Country 02/09/2025 a 03/11/2025",
+          "Cambiar terminales del conector de audio[^4][^7]"
+        ],
+        [
+          "Cojines de reposacabezas mal fijados",
+          "21/10/2026 (DVSA R/2026/386)",
+          "232.431 en el mundo, años modelo 2023-2026",
+          "Reforzar fijación con epoxi en tres puntos[^5][^8][^16]"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Detalle de cada fallo",
+        "bloques": [
+          "**Pantalla (2024).** En algunos EX30 2024-2025, al arrancar el sistema entraba en modo diagnóstico con pantallas de test y el velocímetro no se veía.[^2] La acción R10273 empezó a aplicarse el 08/05/2024 actualizando el software de la pantalla, sin informes de lesiones, muertes o accidentes relacionados.[^2]",
+          "**Batería (2026).** Tras la carga, una celda puede sobrecalentarse con riesgo de incendio; a los afectados se les indicó limitar la carga al 70 %, no cargar sin vigilancia en edificios o zonas cubiertas y buscar asistencia si hay avisos en el coche o la app al cargar.[^1] La causa descrita es una desviación de proceso que puede formar crecimiento de litio y cortocircuito interno de celda; la reparación es inspeccionar y sustituir los módulos necesarios.[^9][^1]",
+          "**Asientos manuales (2026).** La soldadura entre el reclinador y el soporte inferior del respaldo delantero puede ser insuficiente y comprometer la protección en una colisión.[^3] Referencia Volvo R10357, DVSA R/2026/043 de 10/02/2026: dejar de usar el coche y contactar con el concesionario; inspección de ambos asientos y soportes adicionales donde haga falta.[^3][^7][^15]",
+          "**Audio (2026).** Afecta a coches producidos del 14/08/2025 al 04/11/2025 (Cross Country, del 02/09/2025 al 03/11/2025), según la tabla oficial francesa.[^7] Conexiones defectuosas del mazo de audio pueden causar ruido y, si se pierde el sonido, fallar también el aviso sonoro del cinturón.[^4] La solución es sustituir los terminales afectados del conector de audio, gratis, contactando con el concesionario.[^10]",
+          "**Reposacabezas (2026).** Los cojines delanteros del EX30 y EX30 Cross Country pueden desprenderse en una colisión por fijación insuficiente.[^5] Campaña Volvo R10396: refuerzo con adhesivo epoxi de dos componentes en tres puntos, gratis, según el Part 573 26V671; la ficha francesa indica dejar de usar el coche y contactar con el concesionario.[^5][^8][^16]"
+        ]
+      },
+      {
+        "titulo": "Quejas de dueños",
+        "bloques": [
+          "Son quejas en foros, no hechos oficiales. Cinco propietarios describieron en mayo de 2025 un aviso de fallo del aviso de exceso de velocidad, a veces temporal y otras con el límite incorrecto o retenido.[^11] Tres describieron en febrero de 2026 el efecto de las restricciones de batería: cargar más a menudo o no guardarlo en el garaje.[^12]"
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "La DGT permite comprobar si un vehículo tiene una llamada pendiente; si ya fue subsanada no se muestra, y se puede descargar la carta del fabricante.[^13] También puedes acudir a Volvo España o su red.[^14] Hazlo por bastidor (VIN), como indica la DGT, si tienes un EX30 o vas a comprar uno usado.[^13]"
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Está mi EX30 afectado?",
+        "respuesta": "Depende de cada coche: compruébalo por bastidor en la DGT o con Volvo España."
+      },
+      {
+        "pregunta": "¿Puedo cargar por encima del 70 %?",
+        "respuesta": "El límite del 70 % es la medida provisional indicada a los afectados por la llamada de batería hasta la inspección o cambio de módulos."
+      },
+      {
+        "pregunta": "¿Se arregla con una actualización?",
+        "respuesta": "Solo la llamada de pantalla se resolvió actualizando software; batería, asientos, audio y reposacabezas requieren taller."
+      },
+      {
+        "pregunta": "¿Y si aparece un aviso de batería al cargar?",
+        "respuesta": "Busca asistencia y no lo cargues sin vigilancia en edificios o zonas cubiertas."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "DVSA/GOV.UK, batería EX30, consultada 25/12/2026",
+        "urls": [
+          "https://www.check-vehicle-recalls.service.gov.uk/recall-type/vehicle/make/VOLVO%20CAR/model/EX30/year/2024/recalls"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "Volvo/NHTSA, acción R10273, 17/05/2024",
+        "urls": [
+          "https://static.nhtsa.gov/odi/frcl/2024/FRCL-24F109-0001.pdf"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "DVSA R/2026/043, asientos delanteros manuales, 10/02/2026, reproducida del fichero DVSA",
+        "urls": [
+          "https://www.ukmotoring.co.uk/cars/volvo/ex30/"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "RappelConso, mazo de audio, 03/04/2026",
+        "urls": [
+          "https://rappel.conso.gouv.fr/affichettePDF/49876/Rapex"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "RappelConso sr/02940/26, 23/10/2026",
+        "urls": [
+          "https://rappel.conso.gouv.fr/static/fiches/e9c62110bc37b2f44ecd5fe0071c72ef68293af0.html"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "Reuters, batería Volvo, 23/02/2026",
+        "urls": [
+          "https://www.reuters.com/business/autos-transportation/volvo-cars-recall-40000-electric-suvs-over-battery-fire-risk-2026-02-23/"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "Ministerio francés, llamadas 2026, consultado 25/12/2026",
+        "urls": [
+          "http://ecologie.gouv.fr/sites/default/files/documents/rappels%202026v260707.pdf"
+        ]
+      },
+      {
+        "n": 8,
+        "texto": "car-recalls.eu, R10396, 04/11/2026",
+        "urls": [
+          "https://car-recalls.eu/safety-risks-for-occupants-cupra-volvo-43-26/"
+        ]
+      },
+      {
+        "n": 9,
+        "texto": "NHTSA/Volvo 26V103 (R10362), 06/05/2026",
+        "urls": [
+          "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V103-1451.pdf"
+        ]
+      },
+      {
+        "n": 10,
+        "texto": "NHTSA/Volvo 26V136 (R10365), 13/03/2026",
+        "urls": [
+          "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V136-8343.pdf"
+        ]
+      },
+      {
+        "n": 11,
+        "texto": "ex30forums.com, límite velocidad, mayo 2025",
+        "urls": [
+          "https://ex30forums.com/viewtopic.php?p=11184&sid=d9a49887831527142f1704ef6d22b5fe"
+        ]
+      },
+      {
+        "n": 12,
+        "texto": "ex30forums.com, seguridad batería, febrero 2026",
+        "urls": [
+          "https://mail.ex30forums.com/viewtopic.php?p=14914&sid=021d409d7a9d06ec92fc06e786df99d7"
+        ]
+      },
+      {
+        "n": 13,
+        "texto": "DGT, llamadas a revisión, consultada 25/12/2026",
+        "urls": [
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 14,
+        "texto": "Volvo España, contacto, consultado 25/12/2026",
+        "urls": [
+          "https://www.volvocars.com/es/v/legal/contactanos/"
+        ]
+      },
+      {
+        "n": 15,
+        "texto": "DVSA R/2026/043 asientos, 10/02/2026, reproducida del fichero DVSA",
+        "urls": [
+          "https://www.ukmotoring.co.uk/cars/volvo/ex30/"
+        ]
+      },
+      {
+        "n": 16,
+        "texto": "NHTSA/Volvo Part 573 enmendado 26V671 (R10396), 15/10/2026, epoxi en tres puntos, 9.930 EE. UU",
+        "urls": [
+          "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V671-8092.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kia-ev3",
+    "titulo": "Problemas del Kia EV3: cuadro en negro y otras quejas",
+    "descripcion": "Qué fallos tiene el Kia EV3: la llamada a revisión del cuadro digital, la carga en casa que baja de potencia y cómo comprobar el tuyo por bastidor.",
+    "respuesta": [
+      "El problema a comprobar en un Kia EV3 es el cuadro de instrumentos digital: en varios mercados Kia lo ha llamado a revisión en 2026 porque la pantalla puede responder con retraso, reiniciarse o quedarse en negro, y se arregla actualizando su software.[^1][^2] Que tu coche esté afectado lo decide el número de bastidor, consultable en España en la DGT o en un taller oficial Kia.[^3]"
+    ],
+    "claves": [
+      "Cuadro digital lento o en negro (producción de junio a octubre de 2025): se arregla por software.[^1][^2]",
+      "Quejas: caída de potencia al cargar en casa y avisos sonoros.[^5][^6]",
+      "En España: bastidor en la DGT o en un taller oficial Kia.[^3]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Cuadro digital lento o en negro",
+          "2026",
+          "EV3 de junio a octubre de 2025 (Reino Unido y Grecia)",
+          "Actualizar el software del cuadro (OTA o concesionario)"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "El cuadro de instrumentos",
+        "bloques": [
+          "La pantalla puede responder con retraso, reiniciarse con el intermitente, mostrar en verde el monitor de ángulo muerto o quedar en negro, ocultando velocidad y testigos.[^1] La causa es ruido eléctrico que genera lecturas de temperatura falsamente altas y activa la protección del chip.[^1] Se corrige actualizando el software del cuadro, por OTA o en concesionario.[^1][^4]",
+          "Es el mismo problema en mercados distintos, no fallos independientes por país.[^1][^2] En Reino Unido, el registro oficial (DVSA) recoge una llamada del 24/04/2026 (R/2026/139) sobre EV3 producidos del 24/06/2025 al 16/10/2025: 4.516 coches en ese mercado.[^1] En Grecia, la campaña 261026 cubre EV3 del 04/08/2025 al 25/09/2025: 24 vehículos.[^2] Australia también ha actuado sobre el mismo síntoma.[^4] Las cifras son de cada mercado, no un total mundial."
+        ]
+      },
+      {
+        "titulo": "Quejas repetidas de dueños",
+        "bloques": [
+          "No son llamadas oficiales ni prueba de un fallo general: son patrones que repiten varios propietarios en foros.",
+          "**Carga en casa que cae de potencia.** Cuatro propietarios cuentan entre mayo de 2025 y mayo de 2026 que la carga en alterna empezaba a unos 7 kW y caía a entre 1 y 2 kW.[^5] Coincide el síntoma, no una causa común: dos cuentan sustitución o espera de la unidad de carga integrada (ICCU), en otro no se encontró avería y en el cuarto el dueño sospechaba de su instalación.[^5] Hay actualizaciones OTA que mejoran la estabilidad de la carga en alterna, sin llamada oficial por la ICCU.[^4]",
+          "**Avisos sonoros de las ayudas a la conducción.** Tres propietarios describen esos avisos como molestos o confusos, incluido no saber qué aviso suena.[^5][^6] Es una queja de uso, no un fallo de seguridad demostrado, y en su mayoría se pueden silenciar.[^6]"
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "La vía oficial es la DGT: desde mayo de 2024 su Registro incluye las campañas de coches matriculados en España.[^3] Con certificado digital o Cl@ve ves tus avisos pendientes y descargas la carta del fabricante; si el coche no es tuyo, introduces su bastidor.[^3] Solo aparecen las pendientes: un resultado vacío también puede significar que la campaña ya se hizo.[^3] La otra vía es un taller oficial Kia con el bastidor, donde estas campañas se resuelven normalmente sin coste.[^3]"
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Tengo que preocuparme si mi EV3 es de 2025?",
+        "respuesta": "No por el año: lo que manda es el bastidor. Consúltalo en la DGT o en un taller oficial Kia."
+      },
+      {
+        "pregunta": "¿Cómo se arregla lo del cuadro?",
+        "respuesta": "Con una actualización de software del cuadro, por OTA o en concesionario según el mercado."
+      },
+      {
+        "pregunta": "¿La caída de potencia al cargar en casa es una llamada oficial?",
+        "respuesta": "No: es una queja de dueños, sin llamada oficial por la ICCU; sí hay OTA que mejoran la estabilidad de la carga."
+      },
+      {
+        "pregunta": "¿Cuesta algo la corrección de una llamada?",
+        "respuesta": "Estas campañas se resuelven normalmente en el taller oficial sin coste para el propietario."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Reproducción del registro DVSA R/2026/139 Kia EV3 (lanzamiento 24/04/2026, 4.516 coches, producción 24/06/2025 a 16/10/2025), consultada el 26/12/2026",
+        "urls": [
+          "https://www.ukmotoring.co.uk/cars/kia/ev3/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "Ministerio griego de Transportes, llamada Kia 261026 EV3, consultada el 26/12/2026",
+        "urls": [
+          "https://www.yme.gr/metafores/epopteia-elegxos-oximaton-kai-egkatastaseon/anakliseis-asfaleias-oximaton-sti-xora-mas/kia/item/download/7882_18ab5607c07fc61144a770b10d802abb"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 26/12/2026. y Sede Electrónica DGT, llamadas a revisión (resolución normalmente gratuita en taller oficial), consultad",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "Kia Australia, avisos OTA oficiales, incluido «Instrument Cluster Recall Update» de 12/05/2026, consultados el 26/12/2026",
+        "urls": [
+          "https://www.Kia.com/au/owners/kia-connect/over-the-air/notices.html"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "myenergi.info, hilos de propietarios EV3, mensajes de 07/05/2025 a 29/05/2026, consultados el 26/12/2026",
+        "urls": [
+          "https://myenergi.info/viewtopic.php?f=16&t=14908&view=print",
+          "https://myenergi.info/viewtopic.php?f=8&t=16379&view=print",
+          "https://myenergi.info/viewtopic.php?f=39&t=15537&view=print"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "PistonHeads y comunidad Naim Audio, hilos de propietarios, consultados el 26/12/2026",
+        "urls": [
+          "https://www.pistonheads.com/gassing/topic.asp?h=0&f=242&t=2134478&i=20",
+          "https://community.naimaudio.com/t/ev-experience-and-information/35702?page=57"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "renault-5-e-tech",
+    "titulo": "Problemas del Renault 5 E-Tech y llamadas a revisión",
+    "descripcion": "La llamada por la batería del Renault 5 E-Tech, la operación del inversor en coches de 2024, las quejas de los dueños y cómo comprobar el tuyo.",
+    "respuesta": [
+      "La llamada por la batería no afecta a unidades vendidas en España: 0 coches, según dijo Renault España en marzo de 2026.[^1] En coches de 2024, comprueba que tengan hecha la actualización del inversor.[^3][^13]"
+    ],
+    "claves": [
+      "Llamada de seguridad por la batería (0F49): coches producidos del 12/12/2025 al 28/01/2026, ninguno vendido en España.[^2][^1]",
+      "Operación técnica del inversor (0EN5): coches de septiembre a diciembre de 2024, reprogramación en taller.[^3]",
+      "Quejas: carga programada y rápida, software y app.[^6][^7][^8]",
+      "Comprueba tu bastidor en Renault España y en la DGT.[^13][^14]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Defecto en una celda de la batería, riesgo de incendio (0F49)",
+          "Marzo de 2026",
+          "Producción 12/12/2025 a 28/01/2026; 0 en España",
+          "Taller: diagnóstico y, si hace falta, cambio del módulo o de la batería completa, a cargo de Renault"
+        ],
+        [
+          "Software del inversor: podía impedir arrancar (0EN5)",
+          "Febrero de 2025",
+          "Producción septiembre a 23/12/2024, R5 y Alpine A290",
+          "Reprogramación en taller, unos 30 minutos"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "La llamada por la batería (0F49)",
+        "bloques": [
+          "Safety Gate publicó el 17/03/2026 la alerta SR/00796/26, notificada por Francia, para Renault 5 y 4 E-Tech, código 0F49, producción 12/12/2025 a 28/01/2026.[^2] Una anomalía puede delaminar el ánodo de una celda, con posible cortocircuito, pérdida de autonomía, imposibilidad de recargar o fuga térmica con riesgo de incendio.[^2]",
+          "Según prensa de marzo de 2026, batería de 52 kWh: Francia 19 coches (13 R5 y 6 R4), Alemania 4 entre ambos, España 0.[^4][^5][^1] La ficha oficial no detalla la solución. Según la prensa francesa, el coche pasa por el taller para un diagnóstico y, si hace falta, se cambia el módulo o la batería completa, a cargo de Renault.[^4]"
+        ]
+      },
+      {
+        "titulo": "La operación del inversor (0EN5)",
+        "bloques": [
+          "En febrero de 2025 Renault lanzó la operación 0EN5: el software del inversor podía impedir arrancar o seleccionar marcha.[^3] Afecta a coches producidos de septiembre al 23/12/2024 y se arregla en el taller en unos 30 minutos. No es llamada de seguridad.[^3]"
+        ]
+      },
+      {
+        "titulo": "Quejas repetidas de dueños",
+        "bloques": [
+          "Son relatos de propietarios, no hechos oficiales ni prueba de causa o frecuencia:",
+          [
+            "**Carga programada que no arranca** hasta desbloquear con la llave; a veces atribuido al cargador o cable.[^6]",
+            "**Carga rápida DC que no se inicia:** de cuatro relatos, dos apuntan al coche y dos a daños causados por un roedor.[^7]",
+            "**Mapa del cuadro congelado,** app y precalentamiento poco fiables y cámara trasera de baja calidad y con retardo.[^8]",
+            "**Autonomía invernal baja en el 40 kWh,** con relatos de 120 a 180 km en frío.[^9]",
+            "**Carga inalámbrica del móvil que se corta.**[^10]"
+          ],
+          "El coche recibe actualizaciones por aire y guarda su historial.[^11] Para la carga programada, algún dueño cita una actualización de taller (Actis 88626).[^12]"
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Renault España tiene un comprobador por bastidor, con cita sin coste si hay campaña.[^13] La DGT muestra las pendientes.[^14] Para el historial completo, pide confirmación por escrito en taller oficial, sobre todo la 0EN5 en coches de 2024.",
+          "Si vas a comprar uno usado, prueba antes la carga programada y la rápida. Si viene de otro país, comprueba el bastidor."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Afecta a coches vendidos en España?",
+        "respuesta": "No: 0 unidades según Renault España. Si viene de otro mercado y es de esas fechas, comprueba el bastidor."
+      },
+      {
+        "pregunta": "¿Qué reviso en uno de 2024?",
+        "respuesta": "Que tenga hecha la operación 0EN5 del inversor. Pide que te lo confirmen por escrito en un taller oficial."
+      },
+      {
+        "pregunta": "¿Dónde compruebo campañas?",
+        "respuesta": "En el comprobador por bastidor de Renault España y en la web de la DGT."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "ForoCochesEléctricos, 18/03/2026",
+        "urls": [
+          "https://forococheselectricos.com/noticias/renault-llama-revision-renault-5-riesgo-de-incendio-bateria-20260318-40280.html"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "Safety Gate UE, SR/00796/26, 17/03/2026",
+        "urls": [
+          "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098179"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Planète Dacia, operación 0EN5, 25/02/2025",
+        "urls": [
+          "https://www.planetedacia.com/1-gamme/1676-zero-emission-ze/1597-actualite-automobile/12581-renault-va-corriger-probleme-onduleur-sur-r5-e-tech/"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "MotorsActu, 21/03/2026 y posterior 14/05/2026",
+        "urls": [
+          "https://motorsactu.com/rappel-renault-5-et-r4-e-tech-19-vehicules-concernes-en-france-pour-un-risque-de-batterie/",
+          "https://motorsactu.com/rappel-renault-5-et-r4-e-tech-19-vehicules-concernes-en-france-pour-un-defaut-de-batterie/"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "electrive, 19/03/2026",
+        "urls": [
+          "https://www.electrive.com/2026/03/19/renault-recalls-r4-and-r5-over-potential-battery-issues/"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "Comunidad E-Tech Renault, enero de 2025",
+        "urls": [
+          "https://communaute-etech.renault.fr/forum/RENAULT/RENAULT-5-E-TECH-ELECTRIQUE/CHARGE-PROGRAMMEE-QUI-NE-SE-LANCE-PAS/5342441/608339"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "Comunidad E-Tech Renault, diciembre de 2026",
+        "urls": [
+          "https://communaute-etech.renault.fr/forum/RENAULT/RENAULT-5-E-TECH-ELECTRIQUE/PROBLEME-DE-CHARGE-DE-MA-R5-SUR-LES-CHARGEURS-RAPIDES-DC/5678243/608339"
+        ]
+      },
+      {
+        "n": 8,
+        "texto": "Mapa: PistonHeads i=1260, y Fiches-auto, App y precalentamiento: PistonHeads i=1280, Cámara trasera: PistonHeads i=1660,",
+        "urls": [
+          "https://www.pistonheads.com/gassing/topic.asp?h=0&f=247&t=2089428&i=1260",
+          "https://www.fiches-auto.fr/avis-renault/avis-unique-750-112907-renault-r5-e-tech-ev52-electrique-150-ch-1160km-11-2026-iconic.php",
+          "https://www.pistonheads.com/gassing/topic.asp?h=0&f=247&t=2089428&i=1280",
+          "https://www.pistonheads.com/gassing/topic.asp?h=0&f=247&t=2089428&i=1660"
+        ]
+      },
+      {
+        "n": 9,
+        "texto": "Comunidad E-Tech Renault, diciembre de 2025 a febrero de 2026",
+        "urls": [
+          "https://communaute-etech.renault.fr/forum/RENAULT/RENAULT-5-E-TECH-ELECTRIQUE/AUTONOMIE-DE-LA-R5-TECH-40KW/5521715/608339"
+        ]
+      },
+      {
+        "n": 10,
+        "texto": "Comunidad E-Tech Renault, 2024 a 2026",
+        "urls": [
+          "https://communaute-etech.renault.fr/forum/RENAULT/RENAULT-5-E-TECH-ELECTRIQUE/RECHARGE-TELEPHONE/5314791/608339"
+        ]
+      },
+      {
+        "n": 11,
+        "texto": "Renault, manual OpenR Link, consultado el 26/12/2026",
+        "urls": [
+          "https://www.user-manual.renault.com/en/content/openr-link-0/settings/update"
+        ]
+      },
+      {
+        "n": 12,
+        "texto": "MyEnergi, abril de 2026",
+        "urls": [
+          "https://myenergi.info/viewtopic.php?f=8&start=50&t=15682&view=print"
+        ]
+      },
+      {
+        "n": 13,
+        "texto": "Renault España, consultada el 26/12/2026",
+        "urls": [
+          "https://www.renault.es/rellamadas.html"
+        ]
+      },
+      {
+        "n": 14,
+        "texto": "DGT, consultada el 26/12/2026",
+        "urls": [
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "byd-dolphin-surf",
+    "titulo": "Problemas del BYD Dolphin Surf y llamadas a revisión",
+    "descripcion": "Qué se sabe de los fallos del BYD Dolphin Surf: sin llamadas a revisión en Europa, la actualización de la carga y las quejas que vienen de Brasil.",
+    "respuesta": [
+      "No hemos encontrado ninguna llamada a revisión europea a 26/12/2026 para el BYD Dolphin Surf, ni un patrón repetido de quejas de dueños europeos. La que sí existe es china, y las quejas repetidas vienen de Brasil. Comprueba el bastidor de tu coche en la DGT o en un concesionario BYD."
+    ],
+    "claves": [
+      "Sin llamada europea en Safety Gate, KBA ni RappelConso (26/12/2026).",
+      "China: llamada de 16.666 Seagull desde el 20/05/2024 por la cámara trasera; software gratuito.",
+      "Europa: actualización V2.3.0 del MY2026 para la carga; no figura como llamada de seguridad.",
+      "Brasil: quejas del Dolphin Mini, no problemas probados del Surf europeo."
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Sin llamada europea",
+          "Búsqueda del 26/12/2026",
+          "Dolphin Surf europeo",
+          "Ninguna; comprobar el bastidor"
+        ],
+        [
+          "Cámara trasera sin imagen al retroceder",
+          "Desde el 20/05/2024",
+          "16.666 Seagull de China, fabricados del 07/04/2023 al 31/05/2023",
+          "Actualización gratuita de software, por OTA o en taller"
+        ],
+        [
+          "Carga en alterna y carga programada",
+          "Noviembre de 2026 a enero de 2027",
+          "Dolphin Surf europeo MY2026",
+          "Actualización V2.3.0; no figura como llamada de seguridad"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Llamadas a revisión",
+        "bloques": [
+          "El Surf europeo (3,99 m; baterías de 30 o 43,2 kWh) se conoce en China como Seagull y en Latinoamérica como Dolphin Mini, con especificaciones no idénticas entre mercados.[^1] Las búsquedas del 26/12/2026 en Safety Gate de la UE, la KBA alemana y RappelConso de Francia no arrojaron ninguna llamada del Dolphin Surf.[^2] En Portugal, BYD no tiene campañas de recall activas.[^3]",
+          "La llamada oficial que hemos encontrado es la china del Seagull: SAMR abrió la campaña el 20/05/2024 porque un fallo de software de la cámara podía impedir la imagen de marcha atrás. Solución: actualización gratuita por OTA o contactando BYD.[^4] Eran coches chinos muy tempranos, anteriores al Surf europeo. Otra llamada china de 2024 por dirección es del Dolphin grande y el Yuan Plus.[^5]"
+        ]
+      },
+      {
+        "titulo": "Actualización de software en Europa",
+        "bloques": [
+          "La V2.3.0 del Surf MY2026 (paquetes Active/Boost y Comfort), desplegada entre noviembre de 2026 y enero de 2027, corrige la corriente de carga en alterna frente al límite seleccionado y una carga programada que no pausaba como se esperaba, además de CarPlay, menús y asistencia. No consta clasificada como llamada de seguridad.[^6][^7]"
+        ]
+      },
+      {
+        "titulo": "Quejas de dueños",
+        "bloques": [
+          "En Europa no hay patrón repetido con tres dueños distintos para carga, pantalla, llave, batería de 12 V, ayudas, ruidos, climatización, corrosión o autonomía. Un propietario alemán contó en mayo de 2026 que varios problemas del primer día se resolvieron tras una sesión OTA de unas dos horas; se quejó de mala recepción FM y de falta de luz interior trasera.[^8]",
+          "Las repetidas son del **Dolphin Mini de Brasil, otro mercado**, a menudo con kilometrajes altos y sin llamada oficial en Brasil.[^9] Son quejas, no defectos probados:",
+          [
+            "**Brazo de suspensión delantero derecho:** tres propietarios describieron roturas en el mismo lado y zona, entre unos 24.000 y 73.900 km, con disputas de garantía tras atribuirse casos a baches.[^10]",
+            "**Suspensión trasera blanda y batería de 12 V:** AUTOO recogió tres relatos de oscilación e inestabilidad tras badenes, con propietarios afirmando que la línea 2026 lo corrigió, y tres relatos de defecto temprano o descargas de la batería de 12 V.[^11]",
+            "**Aire acondicionado, potencia y dirección:** cuatro propietarios relataron que el aire dejaba de enfriar, al menos cinco pérdida de potencia con testigo de tortuga y dos ruido o defecto en la caja de dirección, durante 2026 y con causas distintas.[^12]"
+          ]
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche por bastidor en España",
+        "bloques": [
+          "La vía oficial es la DGT, en su sede electrónica: desde mayo de 2024 registra las campañas de vehículos matriculados en España transmitidas por los fabricantes. Con certificado digital o Cl@ve consultas los avisos pendientes de tus vehículos; para un coche ajeno, introduces su bastidor. Solo aparecen las pendientes, no las subsanadas.[^13] También puedes confirmarlo en un concesionario BYD, donde se resuelven normalmente sin coste.[^13]"
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Tiene el BYD Dolphin Surf alguna llamada a revisión en Europa?",
+        "respuesta": "No hemos encontrado ninguna llamada a revisión europea a 26/12/2026."
+      },
+      {
+        "pregunta": "¿Me afecta la llamada china del Seagull?",
+        "respuesta": "No: afecta a Seagull chinos fabricados entre el 07/04/2023 y el 31/05/2023, anteriores al Surf europeo."
+      },
+      {
+        "pregunta": "¿Cómo sé si mi coche concreto está afectado?",
+        "respuesta": "Consulta su bastidor en la DGT, con certificado digital o Cl@ve si es tuyo, o confirmándolo en un concesionario BYD."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "BYD España, consultada el 26/12/2026",
+        "urls": [
+          "https://www.byd.com/es-es/news-list/fabricacion-un-millon-dolphin-surf"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "Safety Gate UE, KBA y RappelConso, consultados el 26/12/2026",
+        "urls": [
+          "https://ec.europa.eu/safety-gate-alerts/screen/search",
+          "https://www.kba-online.de/rrdb/buerger/",
+          "https://rappel.conso.gouv.fr/"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "BYD Portugal, consultada el 26/12/2026",
+        "urls": [
+          "https://www.byd-auto.pt/byd-service/campanhas-tecnicas"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "SAMR China, campaña desde el 20/05/2024, consultada el 26/12/2026",
+        "urls": [
+          "https://www.samr.gov.cn/zw/zh/art/2024/art_340a5f5ace94401b8319cdcac0cc8175.html"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "SAMR China, campaña desde el 30/09/2024, consultada el 26/12/2026",
+        "urls": [
+          "https://www.samr.gov.cn/zw/zh/art/2024/art_32cccf03b3624afcb508c7453f1170fc.html"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "MyBYD, guía V2.3.0 Active/Boost revisada el 23/11/2026",
+        "urls": [
+          "https://www.mybyd.co.uk/byd-dolphin-surf-my2026-active-boost-update-2-3-0/"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "MyBYD, guía V2.3.0 Comfort del 21/11/2026; BYD Austria, 16/11/2026",
+        "urls": [
+          "https://www.mybyd.co.uk/byd-dolphin-surf-2026-comfort-software-update-2-3-0/",
+          "https://www.bydauto.at/software-updates/ota-update-byd-dolphin-surf-my26-comfort-v2-3-0"
+        ]
+      },
+      {
+        "n": 8,
+        "texto": "GoingElectric, mensajes del 04/05/2026 y 26/05/2026",
+        "urls": [
+          "https://www.goingelectric.de/forum/viewtopic.php?t=100827&lang=en&amp=true"
+        ]
+      },
+      {
+        "n": 9,
+        "texto": "Virgola Brasil, consultada el 26/12/2026",
+        "urls": [
+          "https://virgola.com.br/byd/dolphin-mini-2026"
+        ]
+      },
+      {
+        "n": 10,
+        "texto": "Autoevolution, 09/07/2025",
+        "urls": [
+          "https://www.autoevolution.com/news/byd-seagull-front-right-suspension-arm-is-breaking-by-the-dozens-in-brazil-254141.html"
+        ]
+      },
+      {
+        "n": 11,
+        "texto": "AUTOO Brasil, 14/02/2026",
+        "urls": [
+          "https://www.autoo.com.br/byd-dolphin-mini-eletrico-mais-vendido-tambem-tem-reclamacoes-dos-donos-confira/"
+        ]
+      },
+      {
+        "n": 12,
+        "texto": "Reclame Aqui Brasil, quejas de 2026, URL de cada queja. Aire acondicionado: Potencia: Dirección",
+        "urls": [
+          "https://www.reclameaqui.com.br/byd-do-brasil/defeito-persistente-no-ar-condicionado-do-byd-dolphin-mini-e-outros-problemas_7NAU0gkR8mv2_dlu/",
+          "https://www.reclameaqui.com.br/byd-do-brasil/defeito-no-ar-condicionado-e-demora-no-reparo-de-byd-dolphin-mini-impossibilitam-uso-para-trabalho-como-motorista-de-aplicativo_x_wYAtkMb-X1yA0O/",
+          "https://www.reclameaqui.com.br/byd-do-brasil/meu-byd-dolphin-mini-esta-sem-ar-condicionado-ha-40-dias-e-a-concessionaria-nao-resolve-carro-com-8-meses-de-uso-e-em-garantia-revisoes-todas-feitas-na-concessionaria_YgLCQJIsZ6U8l7rh",
+          "https://www.reclameaqui.com.br/byd-do-brasil/meu-byd-dolphin-mini-apresentou-defeito-no-ar-condicionado-e-desembacador-com-600km_tYFVsZFvgOtUHDLj",
+          "https://www.reclameaqui.com.br/byd-do-brasil/byd-dolphin-mini-falha-grave-recorrente-modo-de-potencia-limitada_5yC574TSApdGeXSa/",
+          "https://www.reclameaqui.com.br/via-sul-auto/meu-byd-dolphin-mini-perdeu-aceleracao-e-a-assistencia-foi-pessima_Cla6HJonik_v8A4B",
+          "https://www.reclameaqui.com.br/vitoria-motors-byd/meu-byd-dolphin-mini-novo-perdeu-potencia-e-a-concessionaria-so-agenda-diagnostico-para-dezembro_0-yYNKFXhRWP-0OD/",
+          "https://www.reclameaqui.com.br/byd-carmais/meu-byd-mini-dolphin-perdendo-potenciatartaruga-no-painel_SuviIYR1eMiEIVlq/",
+          "https://www.reclameaqui.com.br/byd-do-brasil/byd-dolphin-mini-na-garantia-guincho-recusado-na-concessionaria-e-sem-previsao-de-reparo-nem-carro-reserva_n3RxzzgIP65A8O_I/",
+          "https://www.reclameaqui.com.br/grupo-ab/titulo-quase-um-ano-com-problema-na-direcao-do-byd-dolphin-mini-sucessivos-diagnosticos-equivocados-troca-desnecessaria-de-pecas-e-falta-de-solucao-definitiva_GLIq-JSmV00tcZjx",
+          "https://www.reclameaqui.com.br/byd-do-brasil/problema-na-caixa-de-direcao-dolphin-mini_XroqVEaPrbJkZg1R/",
+          "https://www.reclameaqui.com.br/byd-do-brasil/caixa-de-direcao-do-meu-byd-dolphin-mini-apresentou-defeito-novamente_0I0xNaqRf04voaEG/"
+        ]
+      },
+      {
+        "n": 13,
+        "texto": "DGT, actualizada el 18/06/2025, y Sede Electrónica DGT, consultadas el 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leapmotor-t03",
+    "titulo": "Problemas del Leapmotor T03 y llamadas a revisión",
+    "descripcion": "El Leapmotor T03 no tiene llamadas a revisión en Europa. Qué arreglan sus dos actualizaciones, qué pasa con la calefacción y cómo comprobar el tuyo.",
+    "respuesta": [
+      "No hemos encontrado ninguna llamada oficial de seguridad del Leapmotor T03 en Europa ni en Reino Unido, ni un patrón claro de quejas repetidas de dueños.[^1][^2][^3][^4] Sí tiene dos oleadas europeas de actualizaciones por aire, y dos puntos a vigilar: calefacción y autonomía en frío.[^5][^6]"
+    ],
+    "claves": [
+      "Sin llamada oficial del T03 en Europa ni en Reino Unido.[^1][^2][^3]",
+      "Sin queja de dueños repetida que forme patrón.[^4]",
+      "Dos actualizaciones por aire en Europa: agosto de 2025 y septiembre de 2026.[^6]",
+      "Comprobación por bastidor en la DGT o en concesionario Leapmotor.[^7]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Qué",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Asistencias, alertas, batería de 12 V y pantalla del teléfono",
+          "Desde el 30/08/2025, v. 1.02.03",
+          "T03 europeo, por lotes de bastidor",
+          "Actualización por aire"
+        ],
+        [
+          "Cuadro, radio DAB, carga y calefacción",
+          "Desde el 30/09/2026",
+          "T03 europeo, por lotes de bastidor",
+          "Actualización por aire"
+        ]
+      ],
+      "nota": "El despliegue es gradual por lotes de bastidor y puede variar por país.[^6]"
+    },
+    "secciones": [
+      {
+        "titulo": "Llamadas oficiales: ninguna del T03",
+        "bloques": [
+          "En las búsquedas no apareció ficha de llamada del modelo: una recopilación secundaria registra cero campañas Leapmotor en Safety Gate y DVSA,[^1] en la base oficial de la KBA no se localizó ficha del T03[^2] y una guía británica tampoco recoge llamada confirmada.[^3]",
+          "La llamada de Leapmotor de 2026 es china y no afecta al T03: el 21/08/2026 el SAMR llamó a 371.200 C01 y C11 por las manillas mecánicas interiores de emergencia, difíciles de identificar por su color, con señal gratuita y actualización de ventanillas  como solución.[^8]",
+          "Euro NCAP, el 03/12/2026, calificó la protección en choque del T03 como débil en su campaña de coches pequeños asequibles. Es un ensayo, no una llamada.[^9]"
+        ]
+      },
+      {
+        "titulo": "Actualizaciones por aire en Europa",
+        "bloques": [
+          "El T03 europeo recibe parches y mejoras por aire; la instalación se inicia estacionado.[^5]",
+          [
+            "**Desde el 30/08/2025, v. 1.02.03:** optimiza carril, crucero adaptativo y asistente de velocidad; desactivación de alertas con el botón del volante; mejor recarga de la batería de 12 V en paradas largas; QDLINK para mostrar el teléfono en pantalla —no es Android Auto ni CarPlay—; navegación e idiomas.[^6]",
+            "**Desde el 30/09/2026:** la DAB deja de sonar tras apagar y salir, cuadro más estable al arrancar, ecualizador que guarda ajustes, mejor estabilidad en carga, menos alertas innecesarias y mejor calefacción.[^6]"
+          ]
+        ]
+      },
+      {
+        "titulo": "Quejas de dueños",
+        "bloques": [
+          "No hay una queja repetida que forme patrón. Lo más cercano es la calefacción: relatos en foros italiano y alemán y en la plataforma de propuestas describen aire tibio insuficiente con el ventilador entre 1 y 5, y más calor solo desde 6 y 7.[^4][^10] Ojo: un relato del 08/12/2026, posterior a la oleada de septiembre que mejora la calefacción, atribuye a la actualización un límite del 50 % con ventilador 1-5; conviene comprobarlo ya actualizado.[^6][^10]",
+          "El resto son casos aislados: fallo de ayudas con volante rojo relatado en un hilo alemán,[^11] dificultades de registro del coche en la app,[^15] app sin actualizar por la compartición de datos desactivada,[^12] precalentamiento desplazado 24 horas, corregido al actualizar,[^13] y frenada delicada en mojado en un caso francés del 09/11/2026.[^18]",
+          "Como observación de uso, no avería, relatos italianos registraron en diciembre de 2026 autonomías estimadas en frío de unos 165 a 200 km con calefacción y parte de autopista.[^14][^16][^17]"
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar un coche por bastidor en España",
+        "bloques": [
+          "Se comprueba en la DGT y en el concesionario con el bastidor. En la DGT, con certificado o Cl@ve se ven los avisos pendientes propios; para un coche ajeno se introduce el bastidor. Solo aparecen pendientes.[^7]"
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Tengo que llevar el T03 al taller por una llamada?",
+        "respuesta": "No por llamada oficial: no hemos encontrado ninguna en Europa ni en Reino Unido. Sí conviene instalar las actualizaciones europeas."
+      },
+      {
+        "pregunta": "¿La llamada china de Leapmotor afecta a mi T03?",
+        "respuesta": "No: la del 21/08/2026 es de los C01 y C11, por sus manillas interiores de emergencia; el T03 no figura en ella."
+      },
+      {
+        "pregunta": "¿Qué reviso antes de comprar un T03?",
+        "respuesta": "El bastidor en DGT o concesionario, el software actualizado y la calefacción con ventilador bajo, comprobada ya con la mejora instalada."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Recopilación secundaria Safety Gate/DVSA, corte 28/11/2026, consultada 26/12/2026",
+        "urls": [
+          "https://insidechinaai.com/europe-trust-matrix-chinese-car-brands/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "KBA, base oficial de llamadas, consultada 26/12/2026",
+        "urls": [
+          "https://www.kba.de/DE/Themen/Marktueberwachung/Rueckrufe/Rueckrufdatenbank/rueckrufdatenbank_node.html"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Guía británica secundaria T03, agosto 2026, consultada 26/12/2026",
+        "urls": [
+          "https://motorbeast.org/leapmotor-group/leapmotor-faults/leapmotor-t03-faults/"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "Foros, calefacción, consultados 26/12/2026",
+        "urls": [
+          "https://www.forumelettrico.it/forum/post548670.html",
+          "https://www.lpmff.de/user-post-list/421-cimanyd/",
+          "https://leapmotor-ota-features.sleekplan.app/feedback/318212"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "Leapmotor España, OTA, verificado 26/12/2026",
+        "urls": [
+          "https://www.leapmotor.net/es-es/tecnologias/actualizaciones-ota"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "Leapmotor International, OTA UE, consultado 26/12/2026",
+        "urls": [
+          "https://lpwebsite-prod-s3cdn.leapmotor-international.com/public/en-cms/1787041477455Leapmotor_OTA_Update_August_2026_PL.pdf"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "DGT, actualizado 18/06/2025, consultado 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 8,
+        "texto": "SAMR, C01/C11, 21/08/2026, consultado 26/12/2026",
+        "urls": [
+          "https://www.samr.gov.cn/xw/mtjj/art/2026/art_ee250421979e45c68501ba4d292d7cc3.html"
+        ]
+      },
+      {
+        "n": 9,
+        "texto": "Euro NCAP T03, 03/12/2026, consultado 26/12/2026",
+        "urls": [
+          "https://news.euroncap.com/safercars/choose-a-car/leapmotor-t03-2025-1284-sacc2026/s/eaed420f-2f2e-4f52-b68e-27934d8dcf6b"
+        ]
+      },
+      {
+        "n": 10,
+        "texto": "Propietarios Leapmotor, calefacción, 08/12/2026, consultado 26/12/2026",
+        "urls": [
+          "https://leapmotor-ota-features.sleekplan.app/feedback/318212"
+        ]
+      },
+      {
+        "n": 11,
+        "texto": "Foro alemán Leapmotor, asistencias, consultado 26/12/2026",
+        "urls": [
+          "https://www.lpmff.de/thread/91-adas-fault/"
+        ]
+      },
+      {
+        "n": 12,
+        "texto": "Foro italiano Leapmotor, app, 05/12/2026, consultado 26/12/2026",
+        "urls": [
+          "https://forum.leapmotoritalia.it/t/app-t03-bloccata-dal-28-ottobre-risolto-riattivando-la-condivisione-dati/1438?tl=en_GB"
+        ]
+      },
+      {
+        "n": 13,
+        "texto": "Foro italiano Leapmotor, precalentamiento, 16/12/2026, consultado 26/12/2026",
+        "urls": [
+          "https://forum.leapmotoritalia.it/t/dopo-l-aggiornamento-avvio-piu-rapido-e-preriscaldamento-puntuale/1494?tl=en_GB"
+        ]
+      },
+      {
+        "n": 14,
+        "texto": "Foro italiano Leapmotor, autonomía en frío, diciembre 2026, consultado 26/12/2026",
+        "urls": [
+          "https://forum.leapmotoritalia.it/t/t03-in-autostrada-a-6-c-138-km-dal-100-al-16/1408?tl=en_GB"
+        ]
+      },
+      {
+        "n": 15,
+        "texto": "Foro alemán, registro en app, consultado 26/12/2026",
+        "urls": [
+          "https://www.lpmff.de/thread/101-registering-the-car-as-an-owner-app/"
+        ]
+      },
+      {
+        "n": 16,
+        "texto": "Foro italiano, autonomía en frío, diciembre 2026",
+        "urls": [
+          "https://forum.leapmotoritalia.it/t/t03-199-km-dal-pieno-al-12-con-freddo-e-riscaldamento/1428"
+        ]
+      },
+      {
+        "n": 17,
+        "texto": "Foro italiano, autonomía en frío, diciembre 2026",
+        "urls": [
+          "https://forum.leapmotoritalia.it/t/t03-a-100-km-h-reali-con-5-gradi-circa-200-km-di-autonomia/1566?tl=en_GB"
+        ]
+      },
+      {
+        "n": 18,
+        "texto": "Fiches-auto, frenada en mojado, 09/11/2026",
+        "urls": [
+          "https://www.fiches-auto.fr/essai-leapmotor/essai-749-test-complet-leapmotor-t03.php"
+        ]
+      }
+    ]
+  }
+]

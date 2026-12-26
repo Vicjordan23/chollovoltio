@@ -499,5 +499,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-visita-voltio",
+    "desde": "2027-01-04 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-visita-voltio.mp4",
+    "facebook": "—¡Papá Noel! ¿Qué me has traído?\n—¿Tienes un enchufe? 🔌\n\nLa visita que solo viene a cargar.\n\n🌐 Todo para tu eléctrico en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-visita-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien llega a tu casa pidiendo enchufe.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #enchufe #humor #cocheelectrico #humor",
+    "instagram": "—¡Papá Noel! ¿Qué me has traído?\n—¿Tienes un enchufe? 🔌\n\nLa visita que solo viene a cargar.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien llega a tu casa pidiendo enchufe.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #enchufe #humor #cocheelectrico #humor",
+    "tiktok": "—¡Papá Noel! ¿Qué me has traído?\n—¿Tienes un enchufe? 🔌\n\nLa visita que solo viene a cargar.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien llega a tu casa pidiendo enchufe.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #enchufe #humor #cocheelectrico #humor",
+    "telegram": {
+      "texto": "🔌 «¡Papá Noel! ¿Qué me has traído?» «¿Tienes un enchufe?»\n\nEl regalo, cuando llegue al ochenta.\n\nMándaselo a quien llega a tu casa pidiendo enchufe.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%F0%9F%94%8C%20%C2%AB%C2%A1Pap%C3%A1%20Noel%21%20%C2%BFQu%C3%A9%20me%20has%20tra%C3%ADdo%3F%C2%BB%20%C2%AB%C2%BFTienes%20un%20enchufe%3F%C2%BB"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-visita-voltio"
+        ]
+      ]
+    }
   }
 ]

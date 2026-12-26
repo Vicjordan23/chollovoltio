@@ -478,5 +478,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-silencio-voltio",
+    "desde": "2027-01-03 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-silencio-voltio.mp4",
+    "facebook": "—No arranca.\n—Lleva diez minutos encendido 🤫\n\nY entonces ha empezado a hacer el ruido él.\n\n🌐 Todo para tu eléctrico en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-silencio-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien aún echa de menos el ruido.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #motor #silencio #cocheelectrico #humor",
+    "instagram": "—No arranca.\n—Lleva diez minutos encendido 🤫\n\nY entonces ha empezado a hacer el ruido él.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien aún echa de menos el ruido.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #motor #silencio #cocheelectrico #humor",
+    "tiktok": "—No arranca.\n—Lleva diez minutos encendido 🤫\n\nY entonces ha empezado a hacer el ruido él.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien aún echa de menos el ruido.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #motor #silencio #cocheelectrico #humor",
+    "telegram": {
+      "texto": "🤫 «No arranca». «Lleva diez minutos encendido»\n\nAsí que el ruido lo hace él.\n\nMándaselo a quien aún echa de menos el ruido.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%F0%9F%A4%AB%20%C2%ABNo%20arranca%C2%BB.%20%C2%ABLleva%20diez%20minutos%20encendido%C2%BB"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-silencio-voltio"
+        ]
+      ]
+    }
   }
 ]

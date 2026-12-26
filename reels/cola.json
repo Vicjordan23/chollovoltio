@@ -457,5 +457,26 @@
       "hablado": "Si viajas en eléctrico, piensa en esto antes de salir.",
       "pantalla": "ANTES DE VIAJAR EN ELÉCTRICO"
     }
+  },
+  {
+    "id": "video-dicho-voltio",
+    "desde": "2027-01-02 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-dicho-voltio.mp4",
+    "facebook": "—¿Cuánto tarda en decir que es eléctrico?\n—Un minuto.\n\nHan sido 0,9 segundos ⏱️\n\n🌐 Todo para tu eléctrico en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-dicho-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a ese amigo que siempre lo cuenta.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #cochelectrico #humor #cocheelectrico #humor",
+    "instagram": "—¿Cuánto tarda en decir que es eléctrico?\n—Un minuto.\n\nHan sido 0,9 segundos ⏱️\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a ese amigo que siempre lo cuenta.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #cochelectrico #humor #cocheelectrico #humor",
+    "tiktok": "—¿Cuánto tarda en decir que es eléctrico?\n—Un minuto.\n\nHan sido 0,9 segundos ⏱️\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a ese amigo que siempre lo cuenta.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #cochelectrico #humor #cocheelectrico #humor",
+    "telegram": {
+      "texto": "⏱️ ¿Cuánto tarda en decir que es eléctrico?\n\n0,9 segundos. Y entonces el vecino contesta: «El mío también».\n\nMándaselo a ese amigo que siempre lo cuenta.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%E2%8F%B1%EF%B8%8F%20%C2%BFCu%C3%A1nto%20tarda%20en%20decir%20que%20es%20el%C3%A9ctrico%3F"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-dicho-voltio"
+        ]
+      ]
+    }
   }
 ]

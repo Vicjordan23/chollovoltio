@@ -33,3 +33,7 @@
 ## 26/12/2026 - Problemas conocidos de otros 5 coches
 - `/coches/<modelo>/problemas` para BYD Atto 3, BYD Seal, Leapmotor B10, Skoda Elroq y Volkswagen ID.4. Los prepararon los agentes de Muse; aquí se han comprobado la alerta europea de la batería del ID.4 (93MF), Volkswagen Reino Unido, Euro NCAP y el arreglo del B10.
 - Deshacer: revertir el PR.
+
+## 27/12/2026 - Problemas conocidos del BYD Atto 2 y del Mercedes CLA
+- `/coches/byd-atto-2/problemas` y `/coches/mercedes-cla/problemas`, preparadas por los agentes de Muse. Comprobadas aquí las siete campañas del CLA (MotorFiable) y la reclamación del Atto 2 en la OCU.
+- Deshacer: revertir el PR.

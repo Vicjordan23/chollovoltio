@@ -26,6 +26,10 @@
       "database_name": "chollovoltio-estadisticas"
     }
   ],
+  // Para atar la copia de las páginas a cada despliegue (cache-paginas.mjs).
+  "version_metadata": {
+    "binding": "VERSION"
+  },
   "observability": {
     "enabled": true
   }

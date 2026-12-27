@@ -2,6 +2,7 @@
 // el navegador podía enseñar tras un despliegue un HTML antiguo que pide archivos que ya no existen (página en blanco).
 // El HTML y los datos de navegación se revalidan siempre; los archivos de /_next/static siguen cacheados (nombre con hash).
 import opennext from "./.open-next/worker.js";
+import { conCopia } from "./cache-paginas.mjs";
 
 // En el recuento propio, la red de la que llega la visita (para apartar centros de datos). Nunca la que mande el navegador.
 function conRed(peticion) {
@@ -29,7 +30,7 @@ const sinCacheVieja = {
     const unica = direccionUnica(original);
     if (unica) return unica;
     const peticion = conRed(original);
-    const res = await opennext.fetch(peticion, env, ctx);
+    const res = await conCopia(peticion, env.VERSION?.id, ctx, () => opennext.fetch(peticion, env, ctx));
     if (!/s-maxage|stale-while-revalidate/.test(res.headers.get("cache-control") ?? "")) return res;
     if (!/text\/(html|x-component)/.test(res.headers.get("content-type") ?? "")) return res;
     const cabeceras = new Headers(res.headers);

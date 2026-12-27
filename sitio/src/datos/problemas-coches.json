@@ -1912,5 +1912,819 @@
         ]
       }
     ]
+  },
+  {
+    "id": "citroen-e-c3",
+    "titulo": "Problemas del Citroën ë-C3: pedal, dirección y software",
+    "descripcion": "Qué fallos tiene el Citroën ë-C3 eléctrico: llamadas del pedal de freno, la dirección y el soporte de 12 V, quejas de software y cómo mirar tu bastidor.",
+    "respuesta": [
+      "En un Citroën ë-C3 hay que comprobar por bastidor varias llamadas europeas: el pasador del pedal de freno, el cableado de la dirección asistida y el soporte de la batería de 12 V, además de actualizaciones de software en las primeras unidades.[^1][^2] En España se mira en la DGT o en un taller oficial Citroën con el bastidor.[^3]"
+    ],
+    "claves": [
+      "Pedal de freno (mayo a noviembre de 2025): revisar la fijación del soporte.[^1]",
+      "Dirección asistida y soporte de 12 V: dos campañas más según fecha de fabricación.[^1][^2]",
+      "Quejas: software de las primeras unidades, carga rápida con frío y autonomía en autovía.[^1][^4]",
+      "En España: bastidor en la DGT o en un taller oficial Citroën.[^3]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Pasador del pedal de freno",
+          "2025",
+          "C3 fabricados del 15/05/2025 al 01/11/2025 (Europa)",
+          "Revisar y ajustar la fijación del pedal"
+        ],
+        [
+          "Cableado de la dirección asistida",
+          "2026",
+          "C3 fabricados del 21/02/2025 al 21/05/2025 (Europa)",
+          "Recolocar y proteger el cableado"
+        ],
+        [
+          "Soporte de la batería de 12 V",
+          "2026",
+          "C3 y C3 Aircross del 04/06/2025 al 30/03/2026",
+          "Sustituir el soporte por uno modificado"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Las llamadas a revisión europeas",
+        "bloques": [
+          "**Pedal de freno.** Un pasador ausente o mal montado puede aflojar el soporte del pedal y hacer que se suelte, de modo que no puedas frenar con él; el freno de estacionamiento eléctrico aún puede frenar el coche.[^1] La alerta europea SR/04252/25, código GQ8, cubre C3 fabricados del 15 de mayo al 1 de noviembre de 2025, y el taller revisa la fijación y la ajusta si hace falta.[^1]",
+          "**Dirección asistida.** El cableado puede rozar con piezas cercanas, dañarse y provocar un cortocircuito, con pérdida de asistencia e incluso riesgo de incendio.[^1] Cubre coches fabricados del 21 de febrero al 21 de mayo de 2025 y se arregla recolocando y protegiendo el cableado.[^1] En Países Bajos consta sobre ë-C3 de 44 kWh, así que también toca al eléctrico.[^1]",
+          "**Soporte de la batería de 12 V.** En un choque frontal, el soporte puede tocar el borne y cortar la corriente, dejando sin servicio sistemas posteriores al golpe y dificultando abrir las puertas desde fuera.[^1][^2] La campaña G4P cubre C3 y C3 Aircross fabricados del 4 de junio de 2025 al 30 de marzo de 2026, con 31.511 coches en todo el mundo según el registro alemán, y se cambia el soporte por uno rediseñado.[^2] Hay además campañas de software del asistente de velocidad en coches fabricados desde abril de 2024, que se resuelven actualizando módulos en el taller.[^1]"
+        ]
+      },
+      {
+        "titulo": "Quejas repetidas de dueños",
+        "bloques": [
+          "No son llamadas oficiales ni prueba de un fallo general: son patrones que se repiten en propietarios y pruebas.",
+          "**Software de las primeras unidades.** Varios dueños cuentan paradas repentinas con las ruedas bloqueadas unos minutos, el conector de carga que no se suelta, intermitentes o limpiaparabrisas que fallan y datos erróneos o ausentes en el cuadro.[^1] También hay relatos de todos los testigos encendidos y de coches que no arrancan o no dejan elegir Drive.[^1] Citroën actualizó el software en taller desde finales de noviembre de 2024, porque el coche no se actualiza por el aire, y algunos dueños siguieron contando fallos después.[^1]",
+          "**Carga rápida con frío.** La batería LFP acepta menos potencia si está fría y el coche no puede preacondicionarla antes de llegar al cargador, así que en invierno las paradas se alargan.[^4] Es un límite del diseño, no una avería: en casa, a 7,4 kW, la batería de 44 kWh se llena en una noche.[^4]",
+          "**Autonomía en autovía y acabados.** En uso mixto se han medido entre 250 y 280 km y en autopista entre 190 y 230 km con la batería de 44 kWh, lejos de la cifra homologada.[^4] Las críticas repetidas van también a los plásticos duros, al negro brillante que se raya y a un navegador con los cargadores desactualizados.[^4]"
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "La vía oficial es la DGT: desde mayo de 2024 su Registro incluye las campañas de coches matriculados en España.[^3] Con certificado digital o Cl@ve ves tus avisos pendientes y descargas la carta del fabricante; si el coche no es tuyo, introduces su bastidor.[^3] Solo aparecen las pendientes: un resultado vacío también puede significar que la campaña ya se hizo.[^3] La otra vía es un taller oficial Citroën con el bastidor, donde estas campañas se resuelven normalmente sin coste y donde conviene pedir también el historial de actualizaciones de software.[^1][^3]"
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Todos los ë-C3 están llamados a revisión?",
+        "respuesta": "No: cada campaña va por fecha de fabricación y bastidor. Consúltalo en la DGT o en un taller oficial Citroën."
+      },
+      {
+        "pregunta": "¿Lo del pedal afecta también al eléctrico?",
+        "respuesta": "La alerta europea cubre el C3 en general y su rango de bastidores empieza en un eléctrico, así que un ë-C3 de esas fechas debe comprobarse igual."
+      },
+      {
+        "pregunta": "¿El software se actualiza por el aire?",
+        "respuesta": "No: las actualizaciones de las primeras unidades se hicieron en el taller, así que pide el historial al comprar uno usado."
+      },
+      {
+        "pregunta": "¿Cuesta algo la corrección de una llamada?",
+        "respuesta": "Estas campañas se resuelven normalmente en el taller oficial sin coste para el propietario."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Recopilación de llamadas europeas del ë-C3 (Safety Gate SR/04252/25 y SR/00905/26, KBA y RDW) y quejas de software de primeras unidades, consultada el 27/12/2026",
+        "urls": [
+          "https://ohmest.com/cars/citroen/e-c3/comfort-range-44-fwd-2024/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "Llamada del soporte de batería de 12 V G4P, KBA 17269R y RDW, 31.511 coches, consultada el 27/12/2026",
+        "urls": [
+          "https://encuarta.com/motor-y-tecnologia/llamada-a-revision-c3-frontera-grande-panda/"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "DGT, llamadas a revisión de un vehículo, consultada el 27/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "Ficha y mediciones del ë-C3 en España: autonomía real, carga sin preacondicionamiento y críticas de acabados, consultada el 27/12/2026",
+        "urls": [
+          "https://testcoches.es/modelos/citroen-c3-2024/"
+        ]
+      }
+    ]
+  },
+  {
+    "claves": [
+      "Ayudas: centrado que frena en curvas y carril que corrige de más.[^2][^3]",
+      "Software: OTA 3.0.3 y 3.0.3.9.2 en Reino Unido pulen carril y crucero.[^1]",
+      "En España: bastidor en la DGT o en un taller oficial Changan.[^6]",
+      "Garantía en España: 7 años o 160.000 km, batería 8 años o 200.000 km.[^7]"
+    ],
+    "descripcion": "Qué fallos se conocen del Deepal S05 en Europa: ayudas que frenan o corrigen de más, pitidos confusos, actualizaciones OTA y cómo mirar tu bastidor.",
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Changan Reino Unido, notas oficiales de software del Deepal S05: 3.0.2 de 06/03/2026, 3.0.3 de 01/10/2026 y 3.0.3.9.2 del 02 al 16/12/2026, consultadas el 26/12/2026",
+        "urls": [
+          "https://www.changaneurope.com/uk/owners/software-and-updates/software-release-notes"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "ForoCochesEléctricos, prueba de autonomía a 120 km/h del Deepal S05 en España, 14/12/2026, consultada el 26/12/2026",
+        "urls": [
+          "https://forococheselectricos.com/pruebas/prueba-autonomia-120-km-h-deepal-s05-20261214-43058.html"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Auto Trader Reino Unido, prueba del Changan Deepal S05 2026, consultada el 26/12/2026",
+        "urls": [
+          "https://www.autotrader.co.uk/content/car-reviews/changan-deepal-s05-review-2026"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "CarGurus Reino Unido, prueba del Changan Deepal S05 2026, publicada el 12/06/2026 y actualizada el 10/12/2026, consultada el 26/12/2026",
+        "urls": [
+          "https://www.cargurus.co.uk/research/Changan-Deepal-S05-2026-mg787"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "The Car Expert, ficha del Changan Deepal S05 2026: llegada en primavera de 2026, fiabilidad y llamadas DVSA a junio de 2026, consultada el 26/12/2026",
+        "urls": [
+          "https://www.thecarexpert.co.uk/changan-deepal-s05-2026/"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "Changan España, preguntas frecuentes: garantía del vehículo, la batería y la unidad de tracción, consultada el 27/12/2026",
+        "urls": [
+          "https://www.changaneurope.com/es/contacto/preguntas-frecuentes"
+        ]
+      }
+    ],
+    "id": "deepal-s05",
+    "preguntas": [
+      {
+        "pregunta": "¿El Deepal S05 tiene alguna llamada a revisión?",
+        "respuesta": "En Reino Unido no había ninguna llamada de seguridad DVSA en junio de 2026. Para tu coche en España manda el bastidor: míralo en la DGT o en un taller oficial Changan."
+      },
+      {
+        "pregunta": "¿Por qué frena el centrado de carril en curvas?",
+        "respuesta": "En la prueba española bajaba de 120 a 90 km/h en curvas que a mano se hacían a 120. Es calibración del sistema, y la OTA de diciembre de 2026 en Reino Unido optimiza el crucero en curvas."
+      },
+      {
+        "pregunta": "¿Se pueden quitar los pitidos de avisos?",
+        "respuesta": "Puedes configurar dos atajos en el volante y desactivar avisos desde la pantalla, pero en la prueba española siempre quedaba alguno que saltaba sin identificar. Hazlo antes de salir, no en marcha."
+      },
+      {
+        "pregunta": "¿Qué garantía tiene en España?",
+        "respuesta": "7 años o 160.000 km para el vehículo y 8 años o 200.000 km para la batería, con las condiciones de la marca."
+      }
+    ],
+    "respuesta": [
+      "Lo que más se repite en el Deepal S05 europeo no es una avería mecánica, sino la calibración de las ayudas: el centrado de carril puede frenar mucho en curvas y la asistencia de carril corregir con demasiada fuerza, con pitidos que no siempre sabes qué anuncian.[^2][^3][^4] Changan lo está puliendo por actualizaciones OTA en Reino Unido, con mejoras de carril en octubre de 2026 y del control de crucero en curvas en diciembre de 2026.[^1] En España, si te preocupa una llamada a revisión, lo que manda es tu bastidor en la DGT o en un taller oficial Changan.[^6]"
+    ],
+    "secciones": [
+      {
+        "bloques": [
+          "El S05 es muy nuevo en Europa: llegó a los concesionarios británicos en primavera de 2026 y en junio de 2026 aún no había datos de fiabilidad suficientes para puntuarlo.[^5] En ese mismo mes, el registro británico no recogía ninguna llamada de seguridad DVSA para este modelo.[^5] Eso habla de Reino Unido y de esa fecha, no sustituye la comprobación de tu coche en España por bastidor.[^6]",
+          "Donde sí hay movimiento oficial es en el software. Las notas de Changan para Reino Unido recogen la versión 3.0.2 del 6 de marzo de 2026, con mejoras de calefacción y desempañado y memoria del último modo de conducción.[^1] La 3.0.3, del 1 de octubre de 2026, mejora la asistencia de carril, Android Auto, la calefacción del volante y la estabilidad general.[^1] Y la 3.0.3.9.2, repartida del 2 al 16 de diciembre de 2026, mejora las luces largas y el control de crucero adaptativo inteligente en curvas.[^1] El despliegue es gradual, así que dos coches pueden llevar versiones distintas unos días.[^1]"
+        ],
+        "titulo": "Llamadas oficiales y actualizaciones"
+      },
+      {
+        "bloques": [
+          "Es la queja que coinciden en señalar tres pruebas europeas, no una llamada oficial. En España, con el centrado de carril a 120 km/h, el coche frenaba al llegar a curvas y en tramos complejos bajaba hasta 90 km/h, aunque acelerando a mano pasaba esos mismos tramos a 120 km/h sin problema.[^2] En Reino Unido, otra prueba encontró la asistencia de carril demasiado agresiva en carreteras secundarias, hasta intentar llevar el coche hacia la cuneta varias veces.[^3]",
+          "**Avisos que se reactivan y pitidos confusos.** En una tercera prueba británica, aunque desactivaras la asistencia de carril, el mantenimiento de emergencia seguía activo, intervenía sin un peligro claro y se reactivaba al abrir la puerta del conductor.[^4] En España se suma el ruido: hay pitidos al superar la velocidad o acercarte al borde del carril y a veces suena uno sin saber qué te está indicando, incluso con los dos atajos del volante configurados para desactivar funciones.[^2] Antes de salir, deja los avisos como los quieres; hacerlo en marcha es justo lo que hay que evitar.[^2]"
+        ],
+        "titulo": "Las ayudas a la conducción"
+      },
+      {
+        "bloques": [
+          "**Respuesta con tirones.** La prueba española notó un pequeño retraso al pisar el acelerador, con conducción a pequeños tirones incluso en modo Sport.[^2] La británica de CarGurus describe lo mismo: respuesta tardía y dubitativa y luego la potencia llega de golpe, con un pedal de freno ligero en el que es fácil frenar de más.[^4] No es una avería demostrada, es calibración de pedales: pruébalo en ciudad y en rotondas antes de decidir.",
+          "**Casi todo pasa por la pantalla.** La práctica totalidad de las funciones está centralizada en la pantalla de 15,4 pulgadas y no hay guantera frente al acompañante.[^2] En Reino Unido también se critica tener que apartar la vista para mirar algo tan básico como la velocidad cuando la proyección en el parabrisas no siempre se ve bien.[^3] Si te molestan los menús en marcha, este coche te lo va a recordar cada día."
+        ],
+        "titulo": "Acelerador, freno y pantalla"
+      },
+      {
+        "bloques": [
+          "La vía oficial es la DGT: desde mayo de 2024 su Registro incluye las campañas de coches matriculados en España.[^6] Con certificado digital o Cl@ve ves tus avisos pendientes y descargas la carta del fabricante; si el coche no es tuyo, introduces su bastidor.[^6] Solo aparecen las pendientes, así que un resultado vacío también puede significar que la campaña ya se hizo.[^6] Pregunta además en un taller oficial Changan qué versión de software lleva tu unidad y si tiene alguna acción pendiente para ese bastidor.",
+          "La red de seguridad es larga: en España Changan anuncia garantía del vehículo de 7 años o 160.000 kilómetros y de la batería y la unidad de tracción de 8 años o 200.000 kilómetros, con condiciones.[^7] Guarda las facturas de mantenimiento y cualquier aviso que salga en pantalla, con fecha y foto si puedes: con un modelo tan nuevo, ese historial vale oro si un fallo se repite."
+        ],
+        "titulo": "Cómo comprobar tu coche en España"
+      }
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Centrado de carril frena en curvas de autovía",
+          "2026",
+          "Unidad probada en España",
+          "OTA 3.0.3.9.2 de diciembre de 2026 en Reino Unido optimiza el crucero en curvas"
+        ],
+        [
+          "Asistencia de carril demasiado agresiva",
+          "2026",
+          "Unidades probadas en Reino Unido",
+          "OTA 3.0.3 de octubre de 2026 en Reino Unido mejora la asistencia de carril"
+        ],
+        [
+          "Pitidos de avisos que no se identifican",
+          "2026",
+          "Unidad probada en España",
+          "Configurar los dos atajos del volante y desactivar avisos antes de salir"
+        ]
+      ]
+    },
+    "titulo": "Problemas del Deepal S05: ayudas, avisos y software"
+  },
+  {
+    "id": "kia-ev2",
+    "titulo": "Problemas del Kia EV2: rebote, maletero y batería pequeña",
+    "descripcion": "Qué comprobar en un Kia EV2: llamadas por bastidor, rebote en baches, maletero justo, autonomía de la batería pequeña y software.",
+    "respuesta": [
+      "El Kia EV2 es tan nuevo que apenas tiene fallos documentados ni campañas de revisión conocidas en España, así que lo primero es comprobar tu bastidor en la DGT y en un taller oficial Kia antes de darlo por libre.[^1][^2] Lo que sí repiten las pruebas europeas es de uso: rebota en carreteras bacheadas, el maletero es justo y la batería pequeña se queda corta fuera de ciudad.[^3]"
+    ],
+    "claves": [
+      "Llamadas oficiales: ninguna campaña conocida en España; manda el bastidor en la DGT y en Kia.[^1][^2]",
+      "Quejas de pruebas: rebote en baches y balanceo en curvas.[^3]",
+      "Maletero de 362 litros, borde alto y sin hueco delantero en la versión básica británica.[^3]",
+      "Baterías de 42,2 y 61,0 kWh, con hasta 317 y 453 km declarados según acabado y llanta.[^1][^6]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Qué mirar",
+        "Qué se sabe",
+        "Qué hacer"
+      ],
+      "filas": [
+        [
+          "Llamadas oficiales",
+          "Sin campañas conocidas en España",
+          "Consultar el bastidor en la DGT y en Kia"
+        ],
+        [
+          "Suspensión",
+          "Rebote en baches y balanceo en curvas",
+          "Probarlo en carretera secundaria bacheada"
+        ],
+        [
+          "Maletero",
+          "362 litros y borde de carga alto",
+          "Meter tu equipaje o carrito antes de decidir"
+        ],
+        [
+          "Batería pequeña",
+          "42,2 kWh y hasta 317 km declarados",
+          "Pensarla para ciudad y carga en casa"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Llamadas oficiales, separadas de las quejas",
+        "bloques": [
+          "El EV2 se lanzó en febrero de 2026 y se fabrica en la planta de Kia en Žilina, Eslovaquia.[^5] Con tan poco recorrido, un repaso español de sus fallos dice que apenas hay fallos documentados ni campañas de revisión conocidas, y que tampoco hay reclamaciones consolidadas en España.[^1] Eso es una foto de hoy, no una garantía para tu coche.",
+          "Por eso la respuesta útil es el bastidor. Desde mayo de 2024 el Registro de la DGT incluye las campañas de los coches matriculados en España.[^2] Si el coche es tuyo, con certificado digital o Cl@ve ves los avisos pendientes y descargas la carta del fabricante; si aún no es tuyo, introduces su bastidor.[^2] Solo aparecen las pendientes: una lista vacía también puede significar que una campaña ya se hizo.[^2]"
+        ]
+      },
+      {
+        "titulo": "Quejas repetidas en pruebas europeas",
+        "bloques": [
+          "No son llamadas oficiales ni averías probadas: son patrones de pruebas que conviene reproducir en el coche que vayas a comprar.",
+          "**Rebota en los baches.** En la prueba británica el EV2 se siente a gusto en ciudad, pero en carreteras secundarias con baches y ondulaciones tiende a botar arriba y abajo, con sensación de ir en un saltador, y apetece reducir la velocidad.[^3] También se nota balanceo al tomar curvas con ritmo.[^3] Si tus trayectos son de carretera comarcal, pruébalo justo ahí y no solo en el polígono del concesionario.",
+          "**Maletero justo y borde alto.** El maletero cubica 362 litros, una cifra media para su clase, con el borde de carga alto.[^3] En Reino Unido la versión básica ni siquiera lleva hueco bajo el capó delantero.[^3] La banqueta trasera deslizable es opcional y convierte el coche en un cuatro plazas; la de serie es fija, de cinco plazas y partida 60:40.[^4] La opcional puede dar más maletero o más piernas, pero no las dos cosas a la vez: con los asientos atrás del todo el maletero se encoge mucho.[^4]",
+          "**Software y navegador mejorables.** Una prueba larga europea encontró el software algo anticuado y enrevesado, con ajustes difíciles de encontrar y un navegador lejos de los mejores.[^4] En la prueba británica, la pantalla pequeña del climatizador queda en parte tapada por el volante, aunque hay mandos físicos de temperatura y ventilador.[^3] Siéntate, ajusta tu postura y comprueba si ves esa pantalla sin agacharte."
+        ]
+      },
+      {
+        "titulo": "Batería y carga: elige bien la versión",
+        "bloques": [
+          "Hay dos baterías: 42,2 kWh con hasta 317 km declarados y 61,0 kWh con hasta 453 km, según acabado y llanta, con carga rápida del 10 al 80 % en unos 29 o 30 minutos y 11 kW en alterna.[^1][^6] La pequeña es la que más críticas recibe por autonomía: en la prueba británica su cifra oficial quedaba por debajo de las 200 millas, frente a 275 millas de la grande básica.[^3]",
+          "En una prueba europea de más de 1.000 km con la batería grande, el consumo medio fue de 19,6 kWh/100 km con mucho uso de autopista y temperaturas de otoño, y la carga del 10 al 80 % confirmó los 30 minutos anunciados, con un pico de 112 kW.[^4] Ojo con el techo: unas fichas dan 118 kW para la batería pequeña y 110 kW para la grande, y otras dan 118 kW para las dos.[^6] Como la prueba con la grande vio 112 kW, no des por avería ver cifras en torno a 110 kW sin comparar antes la ficha exacta de tu versión.[^4][^6] Si haces viajes, la de 61,0 kWh es la que da margen; la de 42,2 kWh encaja mejor con ciudad y carga en casa o en el trabajo."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Pide a un taller oficial Kia confirmación por bastidor, y por escrito, de campañas, actualizaciones de software y garantía en España. Kia indica 7 años o 150.000 km, lo que ocurra antes, también para la batería de alto voltaje, con garantía del 70 % de capacidad en los eléctricos; confirma las condiciones exactas de tu contrato.[^7]",
+          "En la prueba deja constancia de cuatro cosas: cómo rebota en una carretera bacheada, si tu equipaje entra en los 362 litros, si ves la pantalla del climatizador con tu postura y una carga rápida cercana a su techo. Con eso y el bastidor limpio, el EV2 se compra por lo que es: un urbano nuevo sin historial largo, no un coche con un fallo conocido que haya que esquivar."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿El Kia EV2 tiene alguna llamada a revisión?",
+        "respuesta": "No hay campañas conocidas en España por su juventud. Comprueba tu bastidor en la DGT y en un taller oficial Kia, porque eso manda sobre cualquier resumen general."
+      },
+      {
+        "pregunta": "¿Es verdad que rebota en los baches?",
+        "respuesta": "Se ha descrito en pruebas europeas en carreteras secundarias bacheadas, con balanceo en curvas. Pruébalo en ese tipo de carretera antes de decidir."
+      },
+      {
+        "pregunta": "¿Qué batería conviene, la de 42,2 o la de 61,0 kWh?",
+        "respuesta": "La pequeña, con hasta 317 km declarados, encaja en ciudad con carga en casa. Para viajes, la de 61,0 kWh y hasta 453 km da mucho más margen."
+      },
+      {
+        "pregunta": "¿Cuánto tarda en cargar del 10 al 80 %?",
+        "respuesta": "Unos 29 minutos la batería pequeña y unos 30 la grande en carga rápida, con 11 kW en alterna."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Total Renting España, problemas del Kia EV2: baterías, autonomía, carga, garantía y ausencia de campañas conocidas en España, consultada el 27/12/2026",
+        "urls": [
+          "https://totalrenting.es/problemas/kia-problemas/kia-ev2-problemas/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 27/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Auto Express, prueba del Kia EV2 del 12/10/2026: rebote en baches, balanceo, maletero de 362 litros, pantalla del climatizador y autonomías británicas, consultada el 27/12/2026",
+        "urls": [
+          "https://www.autoexpress.co.uk/kia/ev2"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "electrive, prueba de dos semanas del Kia EV2 Earth del 05/11/2026: software, banqueta deslizable, consumo y carga, consultada el 27/12/2026",
+        "urls": [
+          "https://www.electrive.com/2026/11/05/kia-ev2-earth-two-weeks-with-kias-compact-range-marvel/"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "MotorHub, cinco estrellas Euro NCAP del Kia EV2 con nota de Kia: lanzamiento en febrero de 2026 y producción en Žilina, consultada el 27/12/2026",
+        "urls": [
+          "https://motorhub.news/en/reviews-tests/kia-ev2-awarded-five-star-euro-ncap-safety-rating/"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "km77, información del Kia EV2: autonomía según versión y carga máxima de 118 kW en la batería pequeña y 110 kW en la grande, consultada el 27/12/2026",
+        "urls": [
+          "https://www.km77.com/coches/kia/ev2/2026/estandar/estandar/informacion"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "Kia España, electrificación: garantía de coches eléctricos y batería de alto voltaje, consultada el 27/12/2026",
+        "urls": [
+          "https://www.kia.com/es/concesionarios/akimadrid/todo-sobre-kia/experiencias-kia/tecnologia/electrificacion/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leapmotor-b05",
+    "titulo": "Problemas del Leapmotor B05: asistentes que pelean contigo",
+    "descripcion": "Qué comprobar en un Leapmotor B05: asistentes intrusivos, pantalla sin botones, maletero de 345 litros, entregas y llamadas por bastidor.",
+    "respuesta": [
+      "Comprueba primero el bastidor: hasta septiembre de 2026 no había llamadas de seguridad de la DVSA británica para el B05, pero eso no sustituye a consultar tu coche en España en la DGT y en un servicio oficial Leapmotor.[^1][^2] La queja que más se repite en Europa es otra: los asistentes a la conducción son demasiado intrusivos y la asistencia de dirección puede corregir cuando no debe.[^3][^1]"
+    ],
+    "claves": [
+      "Llamadas oficiales: ninguna de la DVSA británica hasta septiembre de 2026; manda el bastidor.[^1][^2]",
+      "Asistentes muy sensibles: avisos sin motivo y correcciones de dirección en carreteras estrechas.[^3]",
+      "Todo por la pantalla central de 14,6 pulgadas, sin botones físicos para funciones frecuentes.[^4][^3][^7]",
+      "Maletero de 345 litros, suelo alto y sin hueco bajo el capó en Europa.[^4][^3]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Qué mirar",
+        "Qué se sabe",
+        "Qué hacer"
+      ],
+      "filas": [
+        [
+          "Llamadas oficiales",
+          "Ninguna de la DVSA hasta septiembre de 2026",
+          "Consultar el bastidor en la DGT y en Leapmotor"
+        ],
+        [
+          "Asistentes",
+          "Avisos e intervenciones demasiado sensibles",
+          "Probarlo en carretera estrecha y pedir la versión de software"
+        ],
+        [
+          "Pantalla",
+          "Sin botones físicos; ergonomía mejorable",
+          "Cambiar modos y clima parado y en marcha"
+        ],
+        [
+          "Maletero y asiento",
+          "345 litros, suelo alto, sin hueco delantero",
+          "Sentarte, ajustar y meter tu equipaje"
+        ],
+        [
+          "Entrega",
+          "Retrasos y fechas aplazadas en varios países europeos",
+          "Pedir fecha y estado del coche por escrito"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Llamadas oficiales, separadas de las quejas",
+        "bloques": [
+          "El B05 es el compacto eléctrico de Leapmotor para Europa, con dos baterías de 56,2 y 67,1 kWh, 401 y 482 km de autonomía declarada y carga rápida de 156 y 174 kW según la versión.[^4] Hasta septiembre de 2026 no se conocían llamadas de seguridad de la DVSA británica que lo afectaran, con el aviso de que esa información se actualiza.[^1]",
+          "En España la vía es la DGT: desde mayo de 2024 su Registro incluye las campañas de coches matriculados aquí.[^2] Con certificado digital o Cl@ve ves tus avisos pendientes y descargas la carta del fabricante; si el coche aún no es tuyo, introduces su bastidor.[^2] Solo aparecen las pendientes, así que una lista vacía también puede significar que una campaña ya se hizo.[^2] Pide además confirmación por bastidor en un servicio oficial Leapmotor de la red de Stellantis."
+        ]
+      },
+      {
+        "titulo": "La queja principal: asistentes demasiado intrusivos",
+        "bloques": [
+          "No es una llamada oficial: es el patrón que más repiten las pruebas europeas. Una prueba lo resume así: los sistemas de seguridad están ajustados de forma demasiado sensible, advierten con demasiada frecuencia sin motivo y son demasiado intrusivos, incluso desactivados siguen activos en segundo plano.[^3]",
+          "**La asistencia de dirección es lo más molesto.** En carreteras estrechas, al cruzarse con tráfico en sentido contrario a menudo hay que desviarse un poco hacia el arcén, y el B05 corrige activamente la dirección en ese momento.[^3] Según esa prueba, Leapmotor ya conocía el problema y se comprometió a buscar una solución dentro de los márgenes legales; el coche probado llevaba la versión 3.42.11 de LeapOS y la recomendación era asegurarse de que el software fuera más reciente.[^3]",
+          "El resumen británico de las primeras pruebas europeas de junio de 2026 coincide: elogiado por espacio, equipamiento y autonomía, pero frenado por un software frustrante y unos asistentes pobres.[^1] Antes de firmar, haz una ruta con carretera estrecha, cruces y tráfico en sentido contrario, y pide por escrito la versión de software instalada y si hay una más nueva para ese bastidor."
+        ]
+      },
+      {
+        "titulo": "Pantalla, maletero y postura de conducción",
+        "bloques": [
+          "**Casi todo vive en la pantalla.** La ergonomía es mejorable por la ausencia de botones físicos, aunque la pantalla táctil funciona con fluidez y su interfaz es ordenada.[^4] Los modos de conducción y los niveles de recuperación también se eligen solo desde la pantalla, pese a ser funciones muy utilizadas.[^3] Pruébalos parado y comprueba cuánto te distraen en marcha.",
+          "**Maletero justo para su tamaño.** Son 345 litros, un dato pobre para un coche de 4,43 metros, y no hay hueco de almacenamiento bajo el capó en Europa.[^4][^3] El suelo es inusualmente alto por compartir plataforma con un SUV, así que al principio la posición de conducción resulta un poco incómoda, aunque los asientos se ajustan bastante.[^3] La altura trasera también queda justa para personas de más de 1,8 metros.[^4]"
+        ]
+      },
+      {
+        "titulo": "Entregas en Europa y carga que parece lenta",
+        "bloques": [
+          "**Entregas con retrasos.** Clientes de varios países europeos cuentan fechas de entrega aplazadas, ubicaciones poco claras de los vehículos y algunos pedidos cancelados, sin que se sepa cuántos pedidos están afectados.[^5] No basta para hablar de un problema generalizado, pero sí para pedir por escrito la fecha de entrega, el estado del transporte y qué pasa si se incumple, sobre todo si ya has adelantado dinero.[^5]",
+          "**Carga rápida por debajo de lo esperado.** Hay casos contados de propietarios del Life Pro —la versión Pro con acabado Life— que describen potencias máximas observadas alrededor de 63 kW incluso en cargadores más potentes, y eso por sí solo no demuestra una avería: influyen el porcentaje inicial, la temperatura de la batería y la potencia real de la estación.[^6] El manual avisa de que por debajo de 0 °C o por encima de 45 °C la potencia puede ser baja al principio.[^6] Si te pasa de forma repetida en varios cargadores con la batería templada, guarda las sesiones y pide revisión."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Con el bastidor, pide en un servicio oficial Leapmotor campañas, versión de software y garantía en España, todo por escrito. En la prueba deja constancia de asistentes en carretera estrecha, cambios de modo desde la pantalla, postura con el suelo alto, equipaje en los 345 litros y una carga rápida con la batería templada y baja de porcentaje.",
+          "Si compras sobre pedido, añade la fecha de entrega y el estado del coche por escrito. El B05 se compra bien cuando sus asistentes ya llevan el software corregido y la entrega está atada; sin esas dos cosas, es donde más duele."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿El Leapmotor B05 tiene alguna llamada a revisión?",
+        "respuesta": "Hasta septiembre de 2026 no había ninguna de la DVSA británica. Comprueba tu bastidor en la DGT y en un servicio oficial Leapmotor en España."
+      },
+      {
+        "pregunta": "¿Qué es lo que más se critica del B05?",
+        "respuesta": "Los asistentes a la conducción: avisan demasiado y la asistencia de dirección puede corregir en carreteras estrechas cuando te apartas hacia el arcén."
+      },
+      {
+        "pregunta": "¿Se arregla lo de los asistentes con software?",
+        "respuesta": "Leapmotor conocía el problema y se comprometió a buscar solución. Pide la versión instalada y si hay una más nueva para tu bastidor; la probada era la 3.42.11 de LeapOS."
+      },
+      {
+        "pregunta": "¿Por qué mi B05 no pasa de unos 63 kW cargando?",
+        "respuesta": "Puede influir el porcentaje inicial, la temperatura de la batería o la estación. Si se repite en varios cargadores con la batería templada, guarda las sesiones y pide revisión."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "The Car Expert, Leapmotor B05 (2026): primeras pruebas europeas de junio de 2026 y ninguna llamada DVSA hasta septiembre de 2026, consultada el 27/12/2026",
+        "urls": [
+          "https://www.thecarexpert.co.uk/leapmotor-b05-2026/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 27/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Autozine España, prueba del Leapmotor B05 del 12/06/2026: asistentes, LeapOS 3.42.11, suelo alto y sin hueco delantero, consultada el 27/12/2026",
+        "urls": [
+          "https://www.autozine.es/leapmotor/b05/prueba"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "km77, comparativa Leapmotor B05 contra SEAT León del 18/12/2026: versiones, carga, pantalla, maletero de 345 litros y altura trasera, consultada el 27/12/2026",
+        "urls": [
+          "https://www.km77.com/revista/comparativas/leapmotor-b05-vs-seat-leon-cual-elijo/"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "Movilidad Eléctrica Hoy, retrasos de entrega del Leapmotor B05 en Europa, 18/12/2026, consultada el 27/12/2026",
+        "urls": [
+          "https://www.movilidadelectrica.es/articles/leapmotor-b05-los-clientes-denuncian-largos-retrasos-en-las-entregas"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "Leapmoteros B05, carga rápida lenta: propietarios del Life Pro en torno a 63 kW y avisos del manual por temperatura, consultada el 27/12/2026",
+        "urls": [
+          "https://leapmoteros.pages.dev/faq/22/"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "AutoScout24, Leapmotor B05 en España: acabados Life y Design y pantalla multimedia de 14,6 pulgadas, consultada el 27/12/2026",
+        "urls": [
+          "https://www.autoscout24.es/informacion/prueba/leapmotor/b05/leapmotor-b05-candidato-al-premio-abc-coche-del-ano-en-espana-2027/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toyota-c-hr",
+    "titulo": "Problemas del Toyota C-HR eléctrico: propulsión y 12 V",
+    "descripcion": "Qué fallos tiene el Toyota C-HR eléctrico (C-HR+ en Europa): la llamada por pérdida de propulsión, quejas de la batería de 12 V y cómo mirar tu bastidor.",
+    "respuesta": [
+      "Ojo con el nombre: esta página es del Toyota C-HR eléctrico, que en Europa se vende como C-HR+ y no es el C-HR híbrido.[^1] Su problema a comprobar es una llamada europea de 2026: con la batería muy cargada, la regeneración puede sobrecargarla y el sistema corta la propulsión; se arregla reprogramando la unidad de control en el taller.[^1] Que tu coche esté afectado lo decide el bastidor, consultable en España en la DGT o en un taller oficial Toyota.[^2]"
+    ],
+    "claves": [
+      "Eléctrico C-HR+ europeo, no el C-HR híbrido.[^1]",
+      "Pérdida de propulsión (fabricados del 17/06/2025 al 09/07/2026): reprogramar la EV-ECU.[^1]",
+      "Quejas: avisos de batería de 12 V baja, agendas de carga y faros que vibran en Estados Unidos.[^3][^4][^5]",
+      "En España: bastidor en la DGT o en un taller oficial Toyota.[^2]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Sobrecarga por regeneración y corte de propulsión",
+          "2026",
+          "C-HR+ eléctricos del 17/06/2025 al 09/07/2026 (Europa)",
+          "Reprogramar la EV-ECU en taller oficial"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "La llamada a revisión del eléctrico",
+        "bloques": [
+          "Con la batería muy cargada, la frenada regenerativa puede sobrecargarla por la programación de la unidad de control; el coche muestra avisos y, en el peor de los casos, el sistema de propulsión eléctrica se desconecta en marcha.[^1] El registro alemán KBA la recoge con unas 19.000 unidades en todo el mundo, 1.096 de ellas en Alemania, y sin accidentes ni daños personales conocidos por este fallo.[^1]",
+          "El criterio es la fecha de fabricación, del 17 de junio de 2025 al 9 de julio de 2026, y entran todas las versiones eléctricas de esa ventana.[^1] En España el C-HR+ empezó a entregarse en marzo de 2026, así que muchos de los primeros coches matriculados aquí salieron de fábrica dentro de esas fechas.[^1] La misma campaña existe en Norteamérica, donde el eléctrico se llama C-HR a secas, con 8.521 coches en Estados Unidos y 1.310 en Canadá; no está publicado si esos casi 10.000 ya están dentro de las 19.000 unidades del registro alemán o si el total mundial rondaría las 29.000.[^1] No la confundas con averías del C-HR híbrido, que es otro coche.",
+          "La solución es reprogramar la EV-ECU en un taller oficial Toyota, sin cambiar piezas y sin coste; no se puede resolver a distancia.[^1] Mientras llega la cita, cargar al 80 o 90 % en el día a día reduce el escenario de riesgo, sobre todo si empiezas el día con una bajada larga tras cargar al máximo.[^1]"
+        ]
+      },
+      {
+        "titulo": "Quejas repetidas de dueños",
+        "bloques": [
+          "No son llamadas oficiales ni prueba de un fallo general: son patrones que repiten varios propietarios.",
+          "**Avisos de batería de 12 V baja.** En España, varios dueños cuentan el aviso «Batería baja. Apague alimentación» a los pocos segundos de usar el modo accesorios, con mediciones de 11,9 a 12,2 V en reposo y talleres que cargan la batería sin dar una solución definitiva.[^3] Algunos cuentan también una alerta de fallo de la batería auxiliar que el taller describió como errónea y pendiente de corrección por software.[^3] En Estados Unidos hay quejas parecidas ante la NHTSA, con coches que no arrancaban tras días parados.[^5] Usar el modo Ready en vez de accesorios evita parte del problema.[^3]",
+          "**Agendas de carga que no arrancan (dos casos).** Dos dueños españoles cuentan que, con la programación de carga puesta en el coche, al enchufar dentro de la franja el coche no empieza a cargar; uno acabó borrando las agendas y programando en el cargador de casa.[^4] Son dos casos, no un patrón probado.",
+          "**Faros que vibran (Estados Unidos).** Tres quejas ante la NHTSA describen el haz de los faros temblando con la velocidad y los baches, como si estuvieran sueltos, hasta provocar ráfagas de otros conductores.[^5] Es un patrón norteamericano, sin campaña oficial por ello."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "La vía oficial es la DGT: desde mayo de 2024 su Registro incluye las campañas de coches matriculados en España.[^2] Con certificado digital o Cl@ve ves tus avisos pendientes y descargas la carta del fabricante; si el coche no es tuyo, introduces su bastidor.[^2] Solo aparecen las pendientes: un resultado vacío también puede significar que la campaña ya se hizo.[^2] La otra vía es un taller oficial Toyota con el bastidor, donde estas campañas se resuelven normalmente sin coste.[^2]"
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Esto afecta al Toyota C-HR híbrido?",
+        "respuesta": "No: la llamada y las quejas de esta página son del eléctrico, el C-HR+ europeo. El híbrido es otro coche."
+      },
+      {
+        "pregunta": "¿Tengo que preocuparme si mi C-HR+ es de 2026?",
+        "respuesta": "Lo que manda es el bastidor y la fecha de fabricación. Consúltalo en la DGT o en un taller oficial Toyota."
+      },
+      {
+        "pregunta": "¿Cómo se arregla la pérdida de propulsión?",
+        "respuesta": "Reprogramando la EV-ECU en un taller oficial, sin cambiar piezas y sin coste. No llega por el aire."
+      },
+      {
+        "pregunta": "¿Qué hago mientras espero la cita?",
+        "respuesta": "Carga al 80 o 90 % en el día a día y reserva el 100 % para viajes que no empiecen con una bajada larga."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Campaña KBA 17116R del C-HR+ eléctrico, 19.000 unidades, fabricación 17/06/2025 a 09/07/2026, consultada el 27/12/2026",
+        "urls": [
+          "https://testcoches.es/noticias/19-000-toyota-c-hr-a-revision-en-todo-el-mundo-las-fechas-afectadas-cubren-casi-todos-los-que-circulan-por-espana/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "DGT, llamadas a revisión de un vehículo, consultada el 27/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Foro español de propietarios del C-HR+ eléctrico, hilo de batería de 12 V baja, consultado el 27/12/2026",
+        "urls": [
+          "https://www.clubtoyotachrplus.com/threads/bateria-baja-apague-alimentacion.1144/",
+          "https://www.clubtoyotachrplus.com/threads/bateria-baja-apague-alimentacion.1144/page-2"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "Foro español de propietarios del C-HR+ eléctrico, hilo de agendas de carga, consultado el 27/12/2026",
+        "urls": [
+          "https://www.clubtoyotachrplus.com/threads/agendas-de-carga-en-el-c-hr.1101/#post-42868"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "Quejas de propietarios del C-HR eléctrico 2026 ante la NHTSA en Estados Unidos (12 V y faros), consultadas el 27/12/2026",
+        "urls": [
+          "https://carlemons.com/toyota/c-hr/2026/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xpeng-g6",
+    "titulo": "Problemas del XPeng G6: enganche que se pliega y quejas",
+    "descripcion": "Qué fallos tiene el XPeng G6: la llamada europea del enganche retráctil, la de China por las manillas de emergencia y cómo comprobar el tuyo por bastidor.",
+    "respuesta": [
+      "El problema a comprobar en un XPeng G6 es el enganche retráctil opcional: su pasador de bloqueo puede fallar en marcha y el enganche plegarse hacia abajo, sobre todo con un portabicicletas montado.[^1] La campaña europea 26OTCGN1 cubre G6 y G9 fabricados de febrero a noviembre de 2025 y se resuelve sustituyendo el enganche en el taller.[^1][^2] Si el tuyo lleva ese enganche, comprueba el bastidor en la DGT o en un taller oficial XPeng antes de cargar bicicletas.[^4]"
+    ],
+    "claves": [
+      "Enganche retráctil que puede plegarse (febrero a noviembre de 2025): sustitución en taller, campaña 26OTCGN1.[^1]",
+      "En China, 134.588 G6 llamados por las manillas mecánicas de emergencia poco visibles: etiquetas de aviso.[^3]",
+      "Quejas de dueños: resonancia en el habitáculo; casos contados de deformación prematura de asientos.[^5][^6]",
+      "En España: bastidor en la DGT o en un taller oficial XPeng.[^4]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "El enganche retráctil puede plegarse en marcha",
+          "2026",
+          "G6 y G9 de febrero a noviembre de 2025 con enganche retráctil (Europa)",
+          "Sustituir el enganche en el taller"
+        ],
+        [
+          "Manilla mecánica de emergencia poco visible",
+          "22/08/2026",
+          "134.588 G6 fabricados del 07/04/2023 al 22/12/2025 (China)",
+          "Etiquetas de aviso junto a las manillas"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "El enganche retráctil, la llamada europea",
+        "bloques": [
+          "El pasador que bloquea el enganche retráctil puede fallar circulando y el enganche cargado se pliega hacia abajo; el caso señalado es un portabicicletas montado sobre la bola.[^1] Solo afecta a coches pedidos con ese enganche opcional, no a todo G6.[^1] En Finlandia, el registro oficial de llamadas recoge la misma campaña 26OTCGN1 desde el 23/10/2026, con 88 vehículos entre G6 y G9 y la sustitución completa del enganche por una versión actualizada.[^1]",
+          "Las cifras europeas son del conjunto G6 y G9: 17.363 coches en todo el mundo según el KBA alemán, de ellos 2.695 en Alemania, fabricados de febrero a noviembre de 2025.[^1] Hasta que esté reparado, no montes portabicicletas ni otra carga vertical sobre la bola.[^1] XPeng, en su aviso de campaña, llegó a recomendar directamente no usar el enganche hasta disponer de los componentes actualizados, y anunció cita gratuita en el concesionario para los coches afectados.[^2] Ante la duda, lo prudente es no usarlo y pedir la comprobación por bastidor."
+        ]
+      },
+      {
+        "titulo": "La llamada de China por las manillas de emergencia",
+        "bloques": [
+          "En China, el regulador anunció una llamada desde el 22/08/2026 para 134.588 G6 fabricados entre el 07/04/2023 y el 22/12/2025.[^3] El motivo: las manillas mecánicas interiores de emergencia se parecen en color al guarnecido y cuesta identificarlas y accionarlas, algo grave si tras una colisión fuerte falla el sistema de baja tensión y hay que abrir las puertas para salir.[^3] La solución allí es pegar etiquetas de aviso junto a esas manillas, sin coste.[^3] Es una acción del mercado chino: que tu coche europeo esté incluido lo decide su bastidor, no esa cifra."
+        ]
+      },
+      {
+        "titulo": "Quejas repetidas de dueños",
+        "bloques": [
+          "No son llamadas oficiales ni prueba de un fallo general: son patrones que repiten varios propietarios.",
+          "**Resonancia en el habitáculo.** Decenas de propietarios en China se han quejado de vibraciones de baja frecuencia y resonancia en el interior, algunos con presión incómoda en los oídos en autopista.[^5] XPeng ha respondido con actualizaciones OTA, que según esos dueños no bastan.[^5] Es una queja del mercado chino y de coches de los primeros años; en una prueba de un G6 usado, escucha el coche a velocidad de autopista y valora si te molesta.",
+          "**Casos contados de asientos que se deforman pronto.** Una recopilación de 2025 y 2026 recoge testimonios de G6 con pliegues a los 500 km y nuevas deformaciones a los 3.000 km, sin dar un número de propietarios que permita hablar de patrón.[^6] Tampoco permite hablar de un defecto generalizado, y la causa —tapizado, espuma o montaje— no está aclarada.[^6] Al ver un coche, mira pliegues y hundimientos en la banqueta del conductor y fotografíalos si vas a reclamar en garantía."
+        ]
+      },
+      {
+        "titulo": "Software y actualizaciones OTA",
+        "bloques": [
+          "Buena parte del coche se corrige por software: XPeng lanzó en agosto de 2026 la actualización OTA XOS 5.9.5 para el G6, con mejoras en el control de crucero adaptativo, el mantenimiento de carril y la gestión de carga.[^7] Mantén el coche actualizado y, si un síntoma persiste tras actualizar, anota la versión instalada y la fecha antes de ir al taller: ayuda a que no te despachen con un «espera a la próxima actualización»."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "La vía oficial es la DGT: desde mayo de 2024 su Registro incluye las campañas de coches matriculados en España.[^4] Con certificado digital o Cl@ve ves tus avisos pendientes y descargas la carta del fabricante; si el coche no es tuyo, introduces su bastidor.[^4] Solo aparecen las pendientes: un resultado vacío también puede significar que la campaña ya se hizo.[^4] La otra vía es un taller oficial XPeng con el bastidor y el código de campaña 26OTCGN1; pregunta allí por el coste, porque la página de la DGT no lo dice.[^4]"
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Todos los G6 tienen el problema del enganche?",
+        "respuesta": "No: solo los fabricados de febrero a noviembre de 2025 que llevan el enganche retráctil opcional, y lo confirma el bastidor."
+      },
+      {
+        "pregunta": "¿Puedo llevar el portabicicletas mientras tanto?",
+        "respuesta": "No lo montes hasta comprobar el bastidor y, si tu coche está afectado, hasta que sustituyan el enganche."
+      },
+      {
+        "pregunta": "¿La llamada de las manillas afecta a coches europeos?",
+        "respuesta": "Esa acción es del mercado chino, con 134.588 G6. Para un coche europeo manda su bastidor en la DGT o en XPeng."
+      },
+      {
+        "pregunta": "¿La resonancia del habitáculo es una llamada oficial?",
+        "respuesta": "No: es una queja repetida de propietarios en China, con actualizaciones OTA como respuesta hasta ahora."
+      },
+      {
+        "pregunta": "¿Cuesta algo la corrección de una llamada?",
+        "respuesta": "XPeng anunció cita gratuita para la campaña del enganche. Para cualquier otra acción, confirma el coste con el taller oficial antes de autorizar el trabajo."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Car-Recalls.eu, resumen de la llamada del KBA alemán sobre G6 y G9 (11/11/2026); Traficom, registro finlandés, campaña 26OTCGN1 desde el 23/10/2026; AutoNext, detalle KBA/RDW de la misma campaña (13/11/2026), consultados el 26/12/2026",
+        "urls": [
+          "https://car-recalls.eu/volkswagen-cupra-battery-fire-maxus-brake-failure-44-26/",
+          "https://takaisinkutsut.traficom.fi/recall/18862",
+          "https://www.autonext.co/news/xpeng-g6-g9-recall-tow-bar-bike-carrier"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "XPeng, aviso oficial de campaña del enganche G6 y G9, consultado el 26/12/2026",
+        "urls": [
+          "https://www.xpeng.com/explore/towhook-service-campaign"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "AASTOCKS, anuncio del regulador chino SAMR, llamada S2026M0101V desde el 22/08/2026, consultado el 26/12/2026",
+        "urls": [
+          "https://www.aastocks.com/en/mobile/news.aspx?newsid=NOW.1540195&newssource=AAFN"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "Autohled.cz, recopilación de quejas de propietarios del G6, actualizada el 24/12/2026, consultada el 26/12/2026",
+        "urls": [
+          "https://www.autohled.cz/en/magazin/xpeng-g6-recenze-2026-nabijeci-rekordman-s-premiovou-kabinou-ale-bez-emoci-za-volantem/10981"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "AlongWalker, quejas de propietarios XPeng en China, publicado el 10/12/2026, consultado el 26/12/2026",
+        "urls": [
+          "https://es.alongwalker.co/z/15820.html"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "XPeng Newsroom, actualización OTA XOS 5.9.5 del 07/08/2026, consultada el 26/12/2026",
+        "urls": [
+          "https://xpengswitzerland.pr.co/269078-new-ota-update-for-xpeng-models-xos-5-9-5-expands-safety-charging-and-comfort-features/"
+        ]
+      }
+    ]
   }
 ]

@@ -37,3 +37,7 @@
 ## 27/12/2026 - Problemas conocidos del BYD Atto 2 y del Mercedes CLA
 - `/coches/byd-atto-2/problemas` y `/coches/mercedes-cla/problemas`, preparadas por los agentes de Muse. Comprobadas aquí las siete campañas del CLA (MotorFiable) y la reclamación del Atto 2 en la OCU.
 - Deshacer: revertir el PR.
+
+## 27/12/2026 - Problemas conocidos de seis coches más
+- `/coches/<id>/problemas` de Citroën ë-C3, Deepal S05, Kia EV2, Leapmotor B05, Toyota C-HR eléctrico y XPeng G6, preparadas por los agentes de Muse. Comprobadas aquí las llamadas del ë-C3, del C-HR+ y del G6 en sus fuentes.
+- Deshacer: revertir el PR.

@@ -520,5 +520,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-muneco-voltio",
+    "desde": "2027-01-05 16:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-muneco-voltio.mp4",
+    "facebook": "«Perdone, ¿va a tardar mucho?» ⛄\n\nPor fin un cargador libre. Bueno, casi.\n\n🌐 Todo para tu eléctrico en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-muneco-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien siempre encuentra el cargador ocupado.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #cargador #nieve #cocheelectrico #humor",
+    "instagram": "«Perdone, ¿va a tardar mucho?» ⛄\n\nPor fin un cargador libre. Bueno, casi.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien siempre encuentra el cargador ocupado.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #cargador #nieve #cocheelectrico #humor",
+    "tiktok": "«Perdone, ¿va a tardar mucho?» ⛄\n\nPor fin un cargador libre. Bueno, casi.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien siempre encuentra el cargador ocupado.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #cargador #nieve #cocheelectrico #humor",
+    "telegram": {
+      "texto": "⛄ «Perdone, ¿va a tardar mucho?»\n\nLleva horas esperando a que se vaya. Y cuando por fin queda libre…\n\nMándaselo a quien siempre encuentra el cargador ocupado.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%E2%9B%84%20%C2%ABPerdone%2C%20%C2%BFva%20a%20tardar%20mucho%3F%C2%BB"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-muneco-voltio"
+        ]
+      ]
+    }
   }
 ]

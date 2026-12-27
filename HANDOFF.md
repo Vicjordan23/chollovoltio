@@ -41,3 +41,7 @@
 ## 27/12/2026 - Problemas conocidos de seis coches más
 - `/coches/<id>/problemas` de Citroën ë-C3, Deepal S05, Kia EV2, Leapmotor B05, Toyota C-HR eléctrico y XPeng G6, preparadas por los agentes de Muse. Comprobadas aquí las llamadas del ë-C3, del C-HR+ y del G6 en sus fuentes.
 - Deshacer: revertir el PR.
+
+## 27/12/2026 - Copia de las páginas en Cloudflare para no agotar la CPU
+- El plan gratis corta a los 10 ms de CPU y algunas visitas recibían el error 1102 (503), también en páginas fijas. `cache-paginas.mjs` guarda un día cada página ya generada en el centro de datos de Cloudflare, atada a la versión desplegada (`VERSION` en `wrangler.jsonc`): con cada despliegue se empieza de cero. No entran panel, api ni navegación interna. Una respuesta que sale de la copia lleva `x-copia: si`.
+- Deshacer: revertir el PR.

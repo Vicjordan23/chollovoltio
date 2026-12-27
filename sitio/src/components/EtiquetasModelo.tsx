@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { etiquetasDe } from "@/core";
 import { MODELOS_WEB } from "@/core/modelos";
 

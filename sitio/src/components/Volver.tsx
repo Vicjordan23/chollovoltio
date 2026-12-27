@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { useRouter } from "next/navigation";
 
 const BOTON = "rounded-full border-2 border-verde-boton px-4 py-2 text-sm font-bold";

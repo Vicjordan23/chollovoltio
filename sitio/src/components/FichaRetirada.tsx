@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { nombreCategoria, TIENDAS } from "@/core";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { Rejilla } from "@/components/Rejilla";

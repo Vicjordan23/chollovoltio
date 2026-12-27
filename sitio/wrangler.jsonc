@@ -30,7 +30,9 @@
   "version_metadata": {
     "binding": "VERSION"
   },
+  // Una de cada 20 visitas en el registro: con todas se agota el cupo gratis del día (aviso del 27/12/2026).
   "observability": {
-    "enabled": true
+    "enabled": true,
+    "head_sampling_rate": 0.05
   }
 }

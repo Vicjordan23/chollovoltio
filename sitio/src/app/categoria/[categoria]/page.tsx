@@ -7,7 +7,7 @@ import { Filtros } from "@/components/Filtros";
 import { Paginacion } from "@/components/Paginacion";
 import { Rejilla } from "@/components/Rejilla";
 import { chollosDeCategoria, pagina, primeros, totalPaginas } from "@/datos/chollos";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { JsonLd } from "@/components/JsonLd";
 import { Migas } from "@/components/Migas";

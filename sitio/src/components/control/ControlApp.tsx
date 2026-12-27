@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { NO_MEDIR } from "@/lib/no-medir";
 import { TELEGRAM_NOMBRE } from "@/lib/telegram";
 import { SeccionAfiliados, SeccionRedes } from "./Secciones";

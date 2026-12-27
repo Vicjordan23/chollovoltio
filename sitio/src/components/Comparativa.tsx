@@ -1,5 +1,5 @@
 import { BotonCesta } from "@/components/BotonCesta";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { formatoEuros } from "@/core";
 import { SelloPrecio } from "@/components/SelloPrecio";
 import { cholloPorSlug, finalDe } from "@/datos/chollos";

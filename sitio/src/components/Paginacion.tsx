@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 
 /** base: ruta de la página 1 (p. ej. «/» o «/categoria/carga»); las demás cuelgan de `${prefijo}/pagina/N`. */
 export function Paginacion({ actual, total, base, prefijo }: { actual: number; total: number; base: string; prefijo: string }) {

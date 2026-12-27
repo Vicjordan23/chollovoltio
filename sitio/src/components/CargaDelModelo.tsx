@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { COCHES_CARGA, energiaDeRed, FECHA_COCHES, FUENTE_COCHES, potenciaReal, PUNTOS } from "@/lib/carga";
 
 const FILAS = ["schuko", "mono16", "mono32", "tri16"].map((id) => PUNTOS.find((p) => p.id === id)!);

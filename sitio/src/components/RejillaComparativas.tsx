@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { fotoConAncho, formatoEuros } from "@/core";
 import { Seccion } from "@/components/Seccion";
 import { SelloPrecio } from "@/components/SelloPrecio";

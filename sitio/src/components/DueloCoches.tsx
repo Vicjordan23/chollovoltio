@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { FuenteFicha } from "@/components/FuenteFicha";
 import { Migas } from "@/components/Migas";

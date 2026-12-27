@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { DESTACADO } from "@/lib/destacado";
 
 /** Llamada a la página destacada: pastilla en el menú de la cabecera o franja grande en la portada. */

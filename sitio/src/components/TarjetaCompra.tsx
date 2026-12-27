@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { BotonCesta } from "@/components/BotonCesta";
 import { aplicarAfiliado, fotoConAncho, formatoEuros } from "@/core";
 import { finalDe, type CholloOficial } from "@/datos/chollos";

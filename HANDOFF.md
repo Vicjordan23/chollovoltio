@@ -45,3 +45,8 @@
 ## 27/12/2026 - Copia de las páginas en Cloudflare para no agotar la CPU
 - El plan gratis corta a los 10 ms de CPU y algunas visitas recibían el error 1102 (503), también en páginas fijas. `cache-paginas.mjs` guarda un día cada página ya generada en el centro de datos de Cloudflare, atada a la versión desplegada (`VERSION` en `wrangler.jsonc`): con cada despliegue se empieza de cero. No entran panel, api ni navegación interna. Una respuesta que sale de la copia lleva `x-copia: si`.
 - Deshacer: revertir el PR.
+
+## 27/12/2026 - Menos peticiones a Cloudflare
+- Cada página vista hacía entre 50 y 75 peticiones: Next pedía por adelantado los datos de todos los enlaces visibles. Los enlaces usan ahora `components/Enlace.tsx`, que solo los pide al pulsar. No importar `next/link` directamente.
+- El registro de Cloudflare guarda una de cada 20 visitas (`head_sampling_rate` en `wrangler.jsonc`): con todas se agotaba el cupo gratis del día. No afecta a las visitas ni a las estadísticas del panel.
+- Deshacer: revertir el PR.

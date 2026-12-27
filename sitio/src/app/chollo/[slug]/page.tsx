@@ -1,7 +1,7 @@
 import { BotonCesta } from "@/components/BotonCesta";
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { notFound } from "next/navigation";
 import { acortarSinPuntos, aplicarAfiliado, esUniversal, formatoEuros, jsonLdMigas, modelosDe, nombreCategoria, nombreModelo, porcentajeAhorro, precioFinal, TIENDAS } from "@/core";
 import { CompartirFicha, CopiarCodigo } from "@/components/AccionesChollo";

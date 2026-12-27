@@ -1620,5 +1620,297 @@
       ]
     },
     "titulo": "Problemas del Volkswagen ID.4: batería, pantalla y 12 V"
+  },
+  {
+    "claves": [
+      "Llamadas oficiales: ninguna con el nombre Atto 2 en los registros DVSA de Reino Unido; manda el bastidor.[^1][^2]",
+      "Avisos: la vigilancia del conductor puede pitar al mirar el espejo o la pantalla, y el asistente de carril interviene con brusquedad.[^3][^4]",
+      "Pantalla y clima: menús de climatización en pantalla y climatizador irregular en prueba ADAC.[^3][^4]",
+      "Carga: Active y Boost eléctricos, 65 kW en continua; Comfort eléctrico, 155 kW; DM-i, solo alterna.[^6]"
+    ],
+    "descripcion": "Qué comprobar en un BYD Atto 2: llamadas a revisión por bastidor, avisos del conductor, pantallas, climatizador y carga según la versión.",
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "UK Motoring, BYD Atto 2: ninguna llamada en los registros DVSA y aviso de que pueden registrarse bajo gama o chasis, consultada el 26/12/2026",
+        "urls": [
+          "https://www.ukmotoring.co.uk/cars/byd/atto-2/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 26/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Auto Express, comparativa Frontera contra BYD Atto 2 del 10/01/2026: vigilancia del conductor, clima en pantalla y empañamiento, consultada el 26/12/2026",
+        "urls": [
+          "https://www.autoexpress.co.uk/car-group-tests/368680/vauxhall-frontera-vs-byd-atto-2-will-british-or-chinese-suv-reign-supreme"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "ADAC Autotest BYD Atto 2 Boost eléctrico: climatizador, asistente de carril, aviso de velocidad, autonomía y carga, consultada el 26/12/2026",
+        "urls": [
+          "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6544-byd-atto-2-boost/byd-atto-2-boost.pdf"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "OCU, reclamaciones públicas contra BYD Europe: Atto 2 Comfort con pantallas sin encender y unidad multimedia, y Atto 2 con carga en casa de 2,8 kW, consultadas el 26/12/2026",
+        "urls": [
+          "https://www.ocu.org/reclamar/lista-reclamaciones-publicas?companyId=5fb3f3121134236981"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "km77, BYD Atto 2 en España: versiones eléctricas y DM-i, baterías, autonomías y potencias de carga, consultada el 26/12/2026",
+        "urls": [
+          "https://www.km77.com/coches/byd/atto-2/informacion"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "CnEVPost, 06/02/2025: el Yuan Up se vende en Europa como Atto 2, consultada el 26/12/2026",
+        "urls": [
+          "https://cnevpost.com/2025/02/06/byd-launches-yuan-up-europe/"
+        ]
+      }
+    ],
+    "id": "byd-atto-2",
+    "preguntas": [
+      {
+        "pregunta": "¿El BYD Atto 2 tiene alguna llamada a revisión?",
+        "respuesta": "En Reino Unido no figura ninguna de la DVSA con su nombre. Comprueba tu bastidor en la DGT y en un servicio oficial BYD, porque una campaña puede ir por bastidor o bajo otro nombre de gama."
+      },
+      {
+        "pregunta": "¿Es normal que pite al mirar el espejo o la pantalla?",
+        "respuesta": "Se ha descrito en pruebas europeas como una vigilancia del conductor demasiado sensible. Pruébalo en cruces y rotondas y pide la versión de software."
+      },
+      {
+        "pregunta": "¿Por qué mi Atto 2 no pasa de 65 kW cargando?",
+        "respuesta": "Si es un eléctrico Active o Boost, 65 kW en continua es su máximo. El Comfort llega a 155 kW y el DM-i solo carga en alterna."
+      },
+      {
+        "pregunta": "¿Qué pasa si las pantallas no encienden?",
+        "respuesta": "No lo des por un simple reinicio: en un caso español hubo que sustituir la unidad multimedia. Pide diagnóstico y constancia escrita."
+      }
+    ],
+    "respuesta": [
+      "Comprueba primero el bastidor: en Reino Unido no figura ninguna llamada de seguridad de la DVSA con el nombre Atto 2, pero eso no sustituye a consultar tu coche en España en la DGT y en un servicio oficial BYD.[^1][^2] Lo que más se repite es de uso: vigilancia del conductor muy sensible, menús y climatizador mejorables y carga rápida modesta en los eléctricos Active y Boost.[^3][^4][^6]"
+    ],
+    "secciones": [
+      {
+        "titulo": "Llamadas oficiales, separadas de las quejas",
+        "bloques": [
+          "El Atto 2 es el nombre europeo del Yuan Up que BYD vende en China: una campaña china de un Yuan Up no se aplica por sí sola a un coche matriculado en España.[^7] Aquí conviven además el eléctrico y el híbrido enchufable DM-i, con baterías y carga muy distintas.[^6]",
+          "En Reino Unido, la revisión de los registros de la DVSA no encontró ninguna llamada de seguridad para el Atto 2.[^1] Esa revisión avisa de que la DVSA a veces registra una llamada bajo una gama o un chasis que no se puede casar con el modelo, y de que los datos pueden llegar con retraso.[^1] La respuesta útil no es dar el modelo por libre, sino comprobar tu bastidor."
+        ]
+      },
+      {
+        "titulo": "Quejas repetidas: avisos que distraen",
+        "bloques": [
+          "No son llamadas oficiales ni prueba de un fallo general: son patrones de pruebas europeas que conviene probar en el coche que vayas a comprar.",
+          "**Vigilancia del conductor demasiado sensible.** En una prueba británica, el sensor del pilar A pitaba cada vez que el conductor apartaba la vista en marcha, también al mirar la pantalla, a la derecha en una rotonda o al espejo del acompañante.[^3] Su conclusión fue que los sistemas pueden distraer en vez de ayudar.[^3]",
+          "**Asistente de carril y aviso de velocidad.** ADAC encontró un asistente de carril que interviene a veces demasiado pronto y solo se deja corregir con esfuerzo en el volante, y un aviso legal de velocidad engorroso de desactivar, sin acceso directo.[^4] Pruébalo en carretera secundaria y en un cruce; si pelea contigo en maniobras normales, pide la versión de software y si hay actualización para ese bastidor."
+        ]
+      },
+      {
+        "titulo": "Pantalla, climatizador y un caso en España",
+        "bloques": [
+          "**Clima desde la pantalla.** Parte de los mandos vive en la franja inferior de la pantalla o en menús, con el gesto de tres dedos como atajo.[^3] En la prueba británica el coche se empañaba y hubo que pasar demasiado tiempo en esos menús.[^3] ADAC fue más duro con el climatizador del Boost eléctrico: enfriaba incluso con temperaturas altas programadas y después calentaba de más.[^4]",
+          "**Un caso español de pantallas que no encienden.** Una reclamación pública de un Atto 2 Comfort recogido el 30/04/2026 cuenta que al día siguiente las pantallas no se encendían y que el 04/05/2026 la pequeña mostraba «comunicación anormal» sin velocidad, kilometraje ni batería.[^5] Según esa reclamación, tras intentar actualizaciones BYD decidió sustituir la unidad multimedia el 06/05/2026 y la pieza seguía sin llegar al reclamar el 07/07/2026.[^5] Es un caso, no una avería de todos los Atto 2, pero basta para encender el coche varias veces y pedir por escrito si esa unidad se ha cambiado."
+        ]
+      },
+      {
+        "titulo": "Carga: mira la versión antes de culpar al coche",
+        "bloques": [
+          "En España, los eléctricos Active y Boost llevan 45,1 kWh, 312 km WLTP y hasta 65 kW en continua, con 37 minutos del 10 al 80 %.[^6] El Comfort eléctrico sube a 64,8 kWh, 430 km WLTP y 155 kW.[^6] Ambos admiten 11 kW en alterna.[^6] El DM-i enchufable solo carga en alterna: 3,3 kW en Active y 6,6 kW en Boost.[^6]",
+          "ADAC midió en el Boost unos 250 km en su ciclo mixto y unos 36 minutos del 10 al 80 % en condiciones ideales, con un máximo de 65,7 kW.[^4] Ver unos 65 kW en un Active o Boost es su techo, no una avería. Otra reclamación en España cuenta un Atto 2 de noviembre de 2025 que en casa no pasaba de 2,8 kW y seguía en pruebas desde el 12/03/2026 al reclamar el 21/04/2026.[^5] Si el tuyo carga muy por debajo de tu punto de carga, prueba otro cable y otro cargador y guarda la sesión para el taller."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Entra en el servicio de llamadas a revisión de la DGT con certificado digital o Cl@ve.[^2] Si el coche está a tu nombre, verás los avisos pendientes y podrás descargar la carta del fabricante.[^2] Si aún no es tuyo, introduces su bastidor y sabrás si tiene un aviso pendiente.[^2] Solo aparecen las pendientes: una lista vacía también puede significar que la campaña ya se hizo.[^2]",
+          "Pide a un servicio oficial BYD confirmación por bastidor, y por escrito, de campañas, software y garantía en España. En la prueba deja constancia de arranque con velocidad y batería en pantalla, avisos en cruces, climatizador estable y una carga cercana al techo de su versión."
+        ]
+      }
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Qué mirar",
+        "Qué se sabe",
+        "Qué hacer"
+      ],
+      "filas": [
+        [
+          "Llamadas oficiales",
+          "Ninguna llamada DVSA con el nombre Atto 2 en Reino Unido",
+          "Consultar el bastidor en la DGT y en BYD"
+        ],
+        [
+          "Avisos al conductor",
+          "Pitidos al apartar la vista y asistente de carril brusco",
+          "Probarlo en cruces, rotondas y carretera secundaria"
+        ],
+        [
+          "Pantallas y climatizador",
+          "Menús en pantalla, clima irregular y un caso español de unidad multimedia",
+          "Encender varias veces y probar el clima"
+        ],
+        [
+          "Carga",
+          "65 kW en Active y Boost frente a 155 kW en Comfort; DM-i solo alterna",
+          "Confirmar versión y probar una carga"
+        ]
+      ]
+    },
+    "titulo": "Problemas del BYD Atto 2: avisos, pantalla y carga"
+  },
+  {
+    "id": "mercedes-cla",
+    "titulo": "Problemas del Mercedes CLA: llamadas y carga de 400 V",
+    "descripcion": "Qué comprobar en un Mercedes CLA eléctrico: campañas europeas de airbag, cinturones y asistentes, carga de 400 V y bastidor en España.",
+    "respuesta": [
+      "El Mercedes CLA actual acumula varias campañas europeas de pocas unidades: mazo del pilar D y airbag de cortina, hebillas de cinturón, software de asistentes y llamada de emergencia sin activar.[^1] Cada una afecta a un periodo de fabricación o a bastidores concretos, así que manda consultar el tuyo en la DGT y en un servicio oficial Mercedes-Benz.[^1][^2] Aparte, las primeras unidades eléctricas no cargan en postes rápidos de 400 V sin el convertidor.[^3]"
+    ],
+    "claves": [
+      "Campañas europeas: pilar D y airbag de cortina, cinturones, asistentes y llamada de emergencia.[^1]",
+      "El híbrido de 48 V tiene su propia campaña del mazo de cables, separada del eléctrico.[^1]",
+      "Primeras unidades eléctricas: sin convertidor no cargan en postes rápidos de 400 V.[^3]",
+      "En España: bastidor en la DGT y en un servicio oficial Mercedes-Benz.[^2]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Campaña",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Mazo del pilar D y airbag de cortina",
+          "Noviembre de 2025",
+          "CLA fabricados del 18/04/2024 al 06/10/2025",
+          "Revisar el mazo y retocarlo si hace falta"
+        ],
+        [
+          "Hebillas delanteras de cinturón",
+          "Noviembre y diciembre de 2025",
+          "Lotes de 2024 y 2025 según la campaña",
+          "Sustituir o revisar y apretar las hebillas"
+        ],
+        [
+          "Software de asistentes",
+          "Septiembre y octubre de 2025",
+          "112 y 3.088 coches según la campaña",
+          "Actualizar el software de los asistentes"
+        ],
+        [
+          "Llamada de emergencia sin activar",
+          "Octubre de 2026",
+          "374 coches entre CLA, GLB y GLC",
+          "Actualizar el módulo de comunicación"
+        ],
+        [
+          "Mazo de 48 V del híbrido",
+          "Enero de 2026",
+          "1.682 CLA híbridos de 48 V de noviembre a diciembre de 2025",
+          "Inspeccionar el mazo de 48 V"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Llamadas oficiales en Europa",
+        "bloques": [
+          "**Airbag de cortina y mazo del pilar D.** La alerta europea SR/04170/25, con referencia KBA 15743R, cubre CLA fabricados del 18 de abril de 2024 al 6 de octubre de 2025: se inspecciona el mazo de cables del pilar D y se retoca si hace falta en un servicio oficial.[^1] El riesgo es que piezas contiguas dañen ese mazo y dejen sin función el airbag de cortina, además de calentar la zona.[^1]",
+          "**Cinturones delanteros.** Hay dos actuaciones distintas: la alerta SR/04146/25 sustituye las hebillas del conductor y del acompañante en CLA fabricados del 16 de julio de 2024 al 22 de agosto de 2025, y otra campaña de diciembre de 2025 revisa y aprieta la fijación de esas hebillas en 191 coches en todo el mundo.[^1]",
+          "**Asistentes y llamada de emergencia.** Dos campañas de software de asistentes, de septiembre y octubre de 2025, afectan a 112 y a 3.088 coches respectivamente y se resuelven actualizando el software, porque los sistemas podían apagarse sin aviso.[^1] En octubre de 2026 se añadió otra: la llamada de emergencia no estaba activada en el módulo de comunicación de 374 coches entre CLA, GLB y GLC, y se corrige actualizando ese módulo.[^1]"
+        ]
+      },
+      {
+        "titulo": "Híbrido y Estados Unidos, separados del eléctrico europeo",
+        "bloques": [
+          "El CLA híbrido de 48 V tiene su propia campaña, la SR/00132/26 con referencia KBA 16007R: 1.682 híbridos fabricados del 17 de noviembre al 19 de diciembre de 2025 pasan a inspeccionar el mazo de 48 V, que podía no estar conectado según las especificaciones.[^1] No es una campaña del CLA eléctrico puro, pero si miras un híbrido es la primera que hay que comprobar.",
+          "En Estados Unidos, y solo allí, la NHTSA recoge otra llamada para CLA 250+ y CLA 350 4MATIC del año modelo 2027 fabricados entre el 8 y el 27 de mayo de 2026: el trinquete que bloquea la columna de dirección ajustable podía estar dañado desde la fabricación, sin aviso al conductor, y el concesionario lo inspecciona y lo sustituye si hace falta.[^5] Un coche matriculado en España se comprueba por la vía europea y la DGT, no por esa campaña estadounidense."
+        ]
+      },
+      {
+        "titulo": "Quejas repetidas: carga de 400 V y espacio",
+        "bloques": [
+          "No son llamadas oficiales: son los puntos que repiten las pruebas europeas y que debes probar en el coche concreto.",
+          "**Sin convertidor, nada de postes de 400 V.** Las primeras unidades eléctricas carecen de convertidor de corriente continua de 400 V, así que solo cargan rápido en estaciones de 800 V; Mercedes anunció el convertidor para más adelante en 2026 como opción.[^3] La carga en casa y en alterna no se ve afectada, y el navegador te lleva a cargadores compatibles.[^3] Antes de comprar una unidad temprana, pide por escrito si lleva ese convertidor: en España muchos postes rápidos son de 400 V.",
+          "**Plazas traseras estrechas.** Con 4,70 metros no es un coche pequeño, pero las plazas traseras resultan notablemente más estrechas, las puertas traseras no se abren tanto y entrar y salir es algo incómodo para adultos.[^4] El maletero cubica 405 litros con una tapa relativamente pequeña, con 101 litros bajo el capó en el eléctrico.[^4]",
+          "**Mandos táctiles poco convincentes.** Los mandos del volante siguen siendo superficies táctiles que atraen huellas y polvo, y las ventanillas se manejan con solo dos interruptores y un selector táctil para las traseras, más incómodo que práctico en el uso diario.[^4]"
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Desde mayo de 2024 el Registro de la DGT incluye las campañas de los coches matriculados en España.[^2] Con certificado digital o Cl@ve ves tus avisos pendientes y descargas la carta del fabricante; si el coche aún no es tuyo, introduces su bastidor.[^2] Solo aparecen las pendientes: una lista vacía también puede significar que la campaña ya se hizo.[^2]",
+          "Pide a un servicio oficial Mercedes-Benz confirmación por bastidor, y por escrito, de cada campaña que le toque a tu coche y de si lleva convertidor para cargar en postes de 400 V. Cada campaña afecta solo a un periodo de fabricación o a bastidores concretos, y si compraste de segunda mano o te mudaste, la carta puede no haberte llegado.[^1]"
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué llamadas a revisión tiene el Mercedes CLA actual?",
+        "respuesta": "En Europa: mazo del pilar D y airbag de cortina, hebillas de cinturón, dos de software de asistentes y llamada de emergencia sin activar. El híbrido de 48 V tiene además la suya del mazo de cables."
+      },
+      {
+        "pregunta": "¿Cómo sé si mi CLA está afectado?",
+        "respuesta": "Por el bastidor, en la DGT y en un servicio oficial Mercedes-Benz. Cada campaña cubre un periodo de fabricación o bastidores concretos, no todo el modelo."
+      },
+      {
+        "pregunta": "¿Puedo cargar un CLA eléctrico en un poste de 400 V?",
+        "respuesta": "Solo si lleva el convertidor de corriente continua. Las primeras unidades no lo llevaban y solo cargaban rápido en estaciones de 800 V; la carga en casa y en alterna no se ve afectada."
+      },
+      {
+        "pregunta": "¿La llamada de la columna de dirección afecta a España?",
+        "respuesta": "Esa campaña es de Estados Unidos, para CLA 250+ y 350 4MATIC fabricados en mayo de 2026. En España manda la comprobación por bastidor en la DGT y en Mercedes-Benz."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "MotorFiable, llamadas del Mercedes-Benz CLA actual recogiendo registros RDW, Safety Gate y KBA: pilar D, cinturones, asistentes, llamada de emergencia e híbrido de 48 V, consultada el 27/12/2026",
+        "urls": [
+          "https://www.motorfiable.com/en/cars/mercedes-benz/cla-c178/recalls"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "DGT, llamadas a revisión de un vehículo, actualizada el 18/06/2025, consultada el 27/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Parkers, Mercedes-Benz CLA eléctrico: primeras unidades sin convertidor de 400 V, convertidor como opción en 2026 y carga en alterna no afectada, consultada el 27/12/2026",
+        "urls": [
+          "https://www.parkers.co.uk/mercedes-benz/cla-electric/coupe/review/mpg-running-costs/"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "electrive España, prueba del Mercedes CLA 250+ del 16/04/2026: plazas traseras, maleteros de 405 y 101 litros y mandos táctiles, consultada el 27/12/2026",
+        "urls": [
+          "https://www.electrive.com/es/2026/04/16/mercedes-cla-250-review-es-realmente-bueno/"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "QuéAutoCompro, llamada NHTSA en Estados Unidos del CLA eléctrico por la columna de dirección, fabricados del 08/05/2026 al 27/05/2026, consultada el 27/12/2026",
+        "urls": [
+          "https://www.queautocompro.tv/nota/el-mercedes-cla-electrico-ya-tiene-su-primera-llamada-a-revision"
+        ]
+      }
+    ]
   }
 ]

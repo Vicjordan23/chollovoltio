@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { CATEGORIAS, MODELOS_WEB as MODELOS, versionesDeModelo } from "@/core";
 import { chollosDeCategoria, ORDENES } from "@/datos/chollos";
 import { DESCUENTOS_MIN, PRECIOS_MAX, urlFiltro, type Filtro } from "@/lib/explorar";

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { Barlow, Inter, Rajdhani } from "next/font/google";
 import { TEXTO_REVISION } from "@/datos/chollos";
 import { AVISO_AMAZON, MODELOS_WEB } from "@/core";

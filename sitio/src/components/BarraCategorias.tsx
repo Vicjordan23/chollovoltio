@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { CATEGORIAS, type IdCategoria } from "@/core";
 import { chollosDeCategoria } from "@/datos/chollos";
 

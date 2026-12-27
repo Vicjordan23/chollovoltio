@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { jsonLdColeccion } from "@/core";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { FuenteFicha } from "@/components/FuenteFicha";

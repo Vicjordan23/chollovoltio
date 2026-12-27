@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { useState } from "react";
 import { COCHES_CARGA, energiaDeRed, potenciaReal, PUNTOS } from "@/lib/carga";
 

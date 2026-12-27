@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { aplicarAfiliado, formatoEuros, porcentajeAhorro, precioFinal, TIENDAS, urlFoto } from "@/core";
 import { Compartir, CopiarCodigo } from "@/components/AccionesChollo";
 import { EtiquetasModelo } from "@/components/EtiquetasModelo";

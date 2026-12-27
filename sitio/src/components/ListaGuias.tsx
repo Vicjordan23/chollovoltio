@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import type { Guia } from "@/lib/guias";
 
 /** Enlaces a guías en rejilla compacta (cómoda de pulsar en el móvil). */

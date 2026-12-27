@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { formatoEuros } from "@/core";
 import { Migas } from "@/components/Migas";
 import { finalDe, TEXTO_REVISION } from "@/datos/chollos";

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { CambiarCookies } from "@/components/GoogleAnalytics";
 import { Legal } from "@/components/Legal";
 

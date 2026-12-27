@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { PortadaGuia } from "@/components/PortadaGuia";
 import { Seccion } from "@/components/Seccion";
 import type { Guia } from "@/lib/guias";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { jsonLdMigas } from "@/core";
 import { SITIO } from "@/lib/sitio";
 import { JsonLd } from "./JsonLd";

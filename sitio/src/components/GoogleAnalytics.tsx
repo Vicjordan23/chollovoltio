@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import Script from "next/script";
 import { useEffect, useState } from "react";
 import { NO_MEDIR } from "@/lib/no-medir";

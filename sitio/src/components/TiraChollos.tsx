@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { formatoEuros, urlFoto } from "@/core";
 import { SelloPrecio } from "@/components/SelloPrecio";
 import { ahorroDe, finalDe, type CholloOficial } from "@/datos/chollos";

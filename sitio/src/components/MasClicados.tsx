@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { Seccion } from "@/components/Seccion";
 import { useEffect, useState, type ReactNode } from "react";
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { Legal } from "@/components/Legal";
 import { CHOLLOS, TEXTO_REVISION } from "@/datos/chollos";
 import { metaPagina } from "@/lib/seo";

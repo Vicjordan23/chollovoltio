@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { Seccion } from "@/components/Seccion";
 import { SECCIONES, TITULO_SECCIONES } from "@/lib/secciones";
 

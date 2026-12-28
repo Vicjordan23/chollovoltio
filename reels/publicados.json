@@ -530,8 +530,9 @@
   },
   "video-gasoil-voltio": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2026-12-28 15:01 UTC"
+      "estado": "publicado",
+      "fecha": "2026-12-28 15:01 UTC",
+      "id": "1213530114342305"
     }
   }
 }

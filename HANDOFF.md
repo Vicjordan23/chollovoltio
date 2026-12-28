@@ -50,3 +50,7 @@
 - Cada página vista hacía entre 50 y 75 peticiones: Next pedía por adelantado los datos de todos los enlaces visibles. Los enlaces usan ahora `components/Enlace.tsx`, que solo los pide al pulsar. No importar `next/link` directamente.
 - El registro de Cloudflare guarda una de cada 20 visitas (`head_sampling_rate` en `wrangler.jsonc`): con todas se agotaba el cupo gratis del día. No afecta a las visitas ni a las estadísticas del panel.
 - Deshacer: revertir el PR.
+
+## 28/12/2026 - Datos falsos en «Los mejores…» (repaso de los agentes de Muse)
+- Balizas: «Datos hasta 59/2021» salía de leer «RD 159/2021» como una fecha; ahora solo valen años desde 2030. Cables: la lista ya no mezcla wallbox, bolsas ni soportes, y no dice «el más largo de la lista». Alfombrillas: fuera cajas y organizadores.
+- Deshacer: revertir el PR.

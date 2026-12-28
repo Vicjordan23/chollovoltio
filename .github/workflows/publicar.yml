@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     concurrency:
       group: datos
-    timeout-minutes: 12   # la primera del dia rehace el catalogo: ~130 busquedas en Amazon (17/12/2026)
+    timeout-minutes: 28   # la primera del dia rehace el catalogo: ~330 busquedas en Amazon, 11-15 min (28/12/2026: con 12 se cortaba y no publicaba nada)
     steps:
       - uses: actions/checkout@v4
       - name: Publicar
@@ -28,6 +28,7 @@ jobs:
           AMAZON_TAG: ${{ vars.AMAZON_TAG || secrets.AMAZON_TAG }}
           CREATORS_API_CREDENTIAL_ID: ${{ secrets.CREATORS_API_CREDENTIAL_ID }}
           CREATORS_API_CREDENTIAL_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
+          PYTHONUNBUFFERED: "1"
           PROGRAMADO: ${{ github.event_name != 'push' && '1' || '' }}   # horario y 25 min entre mensajes
         run: python3 publicar.py ${{ inputs.prueba && '--prueba' || '' }}
       - name: Destacados del mensaje fijado (una vez por semana, lo mira el script)

@@ -599,5 +599,47 @@
       "hablado": "Si tienes camper o furgoneta, esto es para ti.",
       "pantalla": "PARA DUEÑOS DE CAMPER O FURGONETA"
     }
+  },
+  {
+    "id": "video-apps-voltio",
+    "desde": "2026-12-29 12:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-apps-voltio.mp4",
+    "facebook": "—Ya tengo la aplicación.\n—Jefe, esa no vale aquí 📱\n\nVeinticuatro apps después…\n\n🌐 Todo para tu eléctrico en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-apps-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien tiene veinte apps para cargar.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #cargador #apps #cocheelectrico #humor",
+    "instagram": "—Ya tengo la aplicación.\n—Jefe, esa no vale aquí 📱\n\nVeinticuatro apps después…\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien tiene veinte apps para cargar.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #cargador #apps #cocheelectrico #humor",
+    "tiktok": "—Ya tengo la aplicación.\n—Jefe, esa no vale aquí 📱\n\nVeinticuatro apps después…\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien tiene veinte apps para cargar.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #cargador #apps #cocheelectrico #humor",
+    "telegram": {
+      "texto": "📱 «Ya tengo la aplicación». «Jefe, esa no vale aquí»\n\nVeinticuatro apps y una contraseña incorrecta después, el duende ha sacado la tarjeta.\n\nMándaselo a quien tiene veinte apps para cargar.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%F0%9F%93%B1%20%C2%ABYa%20tengo%20la%20aplicaci%C3%B3n%C2%BB.%20%C2%ABJefe%2C%20esa%20no%20vale%20aqu%C3%AD%C2%BB"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-apps-voltio"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "video-acaso-voltio",
+    "desde": "2026-12-30 12:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-acaso-voltio.mp4",
+    "facebook": "Batería al 98 %. «Por si acaso, paramos a cargar» 🔋\n\nY desde ahí ya se veía la casa.\n\n🌐 Todo para tu eléctrico en https://chollovoltio.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-acaso-voltio\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien para a cargar por si acaso.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #bateria #autonomia #cocheelectrico #humor",
+    "instagram": "Batería al 98 %. «Por si acaso, paramos a cargar» 🔋\n\nY desde ahí ya se veía la casa.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien para a cargar por si acaso.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #bateria #autonomia #cocheelectrico #humor",
+    "tiktok": "Batería al 98 %. «Por si acaso, paramos a cargar» 🔋\n\nY desde ahí ya se veía la casa.\n\n🌐 Todo para tu eléctrico en chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien para a cargar por si acaso.\n\nAnimación 3D con voces creadas con IA.\n#cocheselectricos #bateria #autonomia #cocheelectrico #humor",
+    "telegram": {
+      "texto": "🔋 Batería al 98 %. «Por si acaso, paramos a cargar»\n\nSeis paradas en seis kilómetros. Desde la última se ve su casa.\n\nMándaselo a quien para a cargar por si acaso.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=%F0%9F%94%8B%20Bater%C3%ADa%20al%2098%20%25.%20%C2%ABPor%20si%20acaso%2C%20paramos%20a%20cargar%C2%BB"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-acaso-voltio"
+        ]
+      ]
+    }
   }
 ]

@@ -141,7 +141,7 @@ const CABLES: Ranking = {
   descripcion: "Cables Tipo 2 a Tipo 2 y cargadores portátiles para coche eléctrico: potencia, fases, longitud y certificados, con precio de Amazon.es y cuál elegir.",
   resumen: "Potencia, fases, longitud y certificados.",
   grupo: "Carga y energía",
-  filtro: { categoria: "carga" },
+  filtro: { categoria: "carga", excluir: "wallbox|de pared|bolsa|soporte" },
   respuesta: "Elige la potencia de tu cargador de a bordo (7,4 kW monofásico o 11 kW trifásico en la mayoría) y 5 metros de cable; uno de 22 kW sirve en cualquier punto, pero tu coche no cargará más rápido.",
   intro: [
     "El cable Tipo 2 es el que usas en los puntos de carga públicos en corriente alterna que no llevan manguera propia. Muchos coches lo traen de serie, pero no todos, y tener uno de 5 o más metros evita problemas para llegar al conector.",
@@ -151,14 +151,14 @@ const CABLES: Ranking = {
     { etiqueta: "Potencia", re: "(\\d+(?:[.,]\\d)?)\\s?kw", formato: kw },
     { etiqueta: "Fases", re: "(trif[aá]sic|monof[aá]sic|1 fase)", formato: (v) => (/trif/i.test(v) ? "Trifásico" : "Monofásico") },
     { etiqueta: "Longitud", re: "(\\d+(?:[.,]\\d)?)\\s?(?:m\\b|metros)", formato: (v) => `${v} m` },
-    { etiqueta: "Certificado", re: "(t[uü]v|ce\\b|iec)" },
+    { etiqueta: "Certificado", re: "\\b(t[uü]v|ce|iec)\\b" },
   ],
   pros: [
     { re: "22\\s?kw", texto: "22 kW trifásico: vale para cualquier punto de carga en alterna." },
-    { re: "(t[uü]v)", texto: "Certificación TÜV según la ficha." },
+    { re: "\\bt[uü]v\\b", texto: "Certificación TÜV según la ficha." },
     { re: "ip\\s?(5[5-9]|6\\d)", texto: "Protección contra agua y polvo (IP) anunciada." },
     { re: "bolsa", texto: "Incluye bolsa de transporte." },
-    { re: "(6|7|8|10)\\s?(m\\b|metros)", texto: "Cable largo: llega aunque el punto esté lejos." },
+    { re: "(?<![\\d.,-])(6|7|8|10)\\s?(m\\b|metros)", texto: "Cable largo: llega aunque el punto esté lejos." },
     { re: "ajustable|6-16\\s?a", texto: "Permite ajustar los amperios (útil en enchufe doméstico)." },
   ],
   contras: [
@@ -169,7 +169,7 @@ const CABLES: Ranking = {
   casos: [
     { caso: "Cargar en casa en un enchufe normal", re: "schuko", porque: "Se enchufa a una toma doméstica." },
     { caso: "Coche con cargador monofásico", re: "monof[aá]sic|7[.,]4\\s?kw", porque: "Monofásico de 32 A: lo que aprovecha la mayoría de compactos." },
-    { caso: "Puntos de carga lejos de la plaza", re: "(6|7|8|10)\\s?(m\\b|metros)", porque: "El cable más largo de la lista." },
+    { caso: "Puntos de carga lejos de la plaza", re: "(?<![\\d.,-])(6|7|8|10)\\s?(m\\b|metros)", porque: "Cable de 6 metros o más, según la ficha." },
   ],
   queMirar: [
     "Conector: Tipo 2 en ambos extremos para los puntos públicos de Europa.",
@@ -397,12 +397,12 @@ const BALIZAS: Ranking = {
     "Todas las homologadas cumplen lo mismo en luz y conexión; lo que cambia es hasta cuándo incluye la tarjeta de datos, la sujeción (imán, ventosa) y si viene en pack de dos.",
   ],
   datos: [
-    { etiqueta: "Datos hasta", re: "(\\d{1,2}/20\\d\\d|20[3-4]\\d)" },
+    { etiqueta: "Datos hasta", re: "(?<!\\d)((?:0?[1-9]|1[0-2])/20[3-4]\\d|20[3-4]\\d)(?!\\d)" },
     { etiqueta: "Pack", re: "(pack de 2|2 unidades|pack 2)", formato: () => "2 unidades" },
     { etiqueta: "Homologada DGT", re: "homologad" },
   ],
   pros: [
-    { re: "(\\d{1,2}/20\\d\\d|20[3-4]\\d)", texto: "Conexión incluida hasta $1, según la ficha." },
+    { re: "(?<!\\d)((?:0?[1-9]|1[0-2])/20[3-4]\\d|20[3-4]\\d)(?!\\d)", texto: "Conexión incluida hasta $1, según la ficha." },
     { re: "pack de 2|2 unidades|pack 2", texto: "Pack de dos: una para cada coche de casa." },
     { re: "im[aá]n|imanes", texto: "Base imantada para el techo." },
     { re: "indicador de bater", texto: "Indicador de batería." },
@@ -460,7 +460,7 @@ const MODELOS: { id: IdModelo; nombre: string }[] = [
 ];
 
 const PROS_ALFOMBRILLAS = [
-  { re: "tpe", texto: "De TPE: no huele y se lava con agua." },
+  { re: "\\btpe\\b", texto: "De TPE: no huele y se lava con agua." },
   { re: "3d|bordes altos|borde elevado", texto: "Bordes altos que retienen agua y barro." },
   { re: "maletero", texto: "El juego incluye el maletero, según la ficha." },
   { re: "antidesliz", texto: "Base antideslizante." },
@@ -476,7 +476,7 @@ function alfombrillasDe(m: { id: IdModelo; nombre: string }): Ranking {
     descripcion: `Alfombrillas a medida para el ${m.nombre}: material, piezas incluidas, maletero y precio de Amazon.es. Cuál elegir según tu caso.`,
     resumen: `Juegos a medida del ${m.nombre}: material y piezas.`,
     grupo: "Por modelo",
-    filtro: { categoria: ["alfombrillas"], modelo: m.id, soloModelo: true },
+    filtro: { categoria: ["alfombrillas"], modelo: m.id, soloModelo: true, excluir: "reposabrazos|caja|organizador" },
     n: 7,
     respuesta: `Para el ${m.nombre}, un juego de TPE con bordes altos protege mejor que la moqueta de serie; si llevas el maletero lleno a menudo, elige uno que incluya también la bandeja del maletero.`,
     intro: [

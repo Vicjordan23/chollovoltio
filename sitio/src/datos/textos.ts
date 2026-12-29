@@ -63,10 +63,10 @@ export function tieneDatosPropios(c: CholloOficial): boolean {
 /**
  * Puerta de calidad para indexar fichas (index, follow y sitemap). Una ficha pasa si su texto propio es válido (120-250
  * palabras, sin valores rotos ni HTML, FAQ completas), no es casi duplicado de otra, no está en «Otros» (categoría sin
- * consejo propio) salvo que tenga descripción real escrita, y entra en la oleada de indexación vigente. El resto sigue
- * accesible con `noindex, follow`.
+ * consejo propio) salvo que tenga descripción real escrita, y entra en la oleada de indexación vigente. Desde el
+ * 29/12/2026 solo decide qué fichas se enseñan antes en las guías: ver TODAS_ABIERTAS.
  */
-export function fichaIndexable(c: CholloOficial): boolean {
+export function fichaConTexto(c: CholloOficial): boolean {
   if (duplicadas.has(c.slug)) return false;
   if (validarTextoFicha(textoDe(c)).length > 0) return false;
   if (c.categoria === "otros" && c.descripcion.trim().length < MIN_DESCRIPCION) return false;
@@ -80,6 +80,15 @@ export function fichaIndexable(c: CholloOficial): boolean {
  * slugs-con-impresiones.json o un texto escrito a mano en textos-propios.json.
  */
 const CON_IMPRESIONES = new Set<string>(IMPRESIONES as string[]);
+
+/**
+ * 29/12/2026, decisión de vic: todas las fichas se ofrecen a Google (index y sitemap). Con `false` vuelve la puerta de
+ * calidad de antes (`fichaConTexto`), por si Search Console vuelve a dejar muchas en «Rastreada, actualmente sin indexar».
+ */
+const TODAS_ABIERTAS: boolean = true;
+
+/** ¿Va la ficha a Google? */
+export const fichaIndexable = (c: CholloOficial): boolean => TODAS_ABIERTAS || fichaConTexto(c);
 
 /** Cuántas fichas pasan la puerta (para informes). */
 export const totalIndexables = () => CHOLLOS.filter(fichaIndexable).length;

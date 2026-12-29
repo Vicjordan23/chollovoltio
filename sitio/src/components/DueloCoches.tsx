@@ -6,7 +6,7 @@ import { Seccion } from "@/components/Seccion";
 import { TiraChollos } from "@/components/TiraChollos";
 import { chollosSoloDeModelo, primeros } from "@/datos/chollos";
 import { duelosDe, filasDuelo, nombreDuelo, slugDuelo, type Duelo } from "@/lib/duelos";
-import { FICHA_POR_ID, mayor } from "@/lib/fichas";
+import { FICHA_POR_ID, FICHAS, mayor } from "@/lib/fichas";
 
 export function DueloCoches({ d }: { d: Duelo }) {
   const [x, y] = [FICHA_POR_ID.get(d.a)!, FICHA_POR_ID.get(d.b)!];
@@ -56,7 +56,7 @@ export function DueloCoches({ d }: { d: Duelo }) {
           {[
             ...[x, y].map((f) => ({ ruta: `/coches/${f.id}`, texto: `Ficha del ${f.nombre}` })),
             ...otros.map((o) => ({ ruta: `/coches/${slugDuelo(o)}`, texto: nombreDuelo(o) })),
-            { ruta: "/coches", texto: "Los 20 coches en una tabla" },
+            { ruta: "/coches", texto: `Los ${FICHAS.length} coches en una tabla` },
           ].map((o) => (
             <li key={o.ruta}>
               <Link href={o.ruta} className="block rounded-full border border-borde bg-tarjeta px-4 py-2 text-sm font-semibold hover:border-verde-boton">{o.texto}</Link>

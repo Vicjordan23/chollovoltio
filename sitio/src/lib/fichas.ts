@@ -43,16 +43,23 @@ export interface FichaCoche {
   puerto: string;
   v2l: boolean;
   v2lAdaptador: boolean;
-  garantia: number[];
+  garantia: number[] | null;
+  /** Cargador de a bordo opcional (kW en alterna), si la fuente dice que en algunos países es de serie y en otros no. */
+  acOpcional?: number;
+  /** Cuántas versiones más se venden y no están en `versiones`. */
+  otras?: number;
   versiones: VersionCoche[];
 }
 
-export const FUENTE_FICHAS = { nombre: "EV Database", url: datos.url, fecha: "23 de diciembre de 2026" };
+export const FUENTE_FICHAS = { nombre: "EV Database", url: datos.url, fecha: "23 y el 29 de diciembre de 2026" };
 
 const PUESTO = new Map(top.modelos.map((m) => [m.id, m.puesto]));
 
 /** De más a menos vendido en España en 2026. */
-export const FICHAS: FichaCoche[] = [...datos.coches].sort((a, b) => (PUESTO.get(a.id) ?? 99) - (PUESTO.get(b.id) ?? 99));
+export const FICHAS: FichaCoche[] = [...(datos.coches as FichaCoche[])].sort((a, b) => (PUESTO.get(a.id) ?? 99) - (PUESTO.get(b.id) ?? 99));
+/** Los que están entre los más vendidos (coches-top.json). Solo estos llevan página de cargador: en el resto sería casi repetida. */
+export const FICHAS_TOP = FICHAS.filter((f) => PUESTO.has(f.id));
+export const esTop = (f: FichaCoche) => PUESTO.has(f.id);
 export const FICHA_POR_ID = new Map(FICHAS.map((f) => [f.id, f]));
 
 export const num = (n: number) => n.toLocaleString("es-ES", { maximumFractionDigits: 1, useGrouping: n >= 10000 ? "always" : false });
@@ -111,8 +118,12 @@ export function consejosDe(f: FichaCoche): Consejo[] {
   const salida: Consejo[] = [
     {
       icono: "🔌",
-      titulo: mono ? "Cable Tipo 2 monofásico de 32 A" : "Cable Tipo 2 trifásico",
-      texto: mono
+      titulo: mono && !f.acOpcional ? "Cable Tipo 2 monofásico de 32 A" : "Cable Tipo 2 trifásico",
+      texto: f.acOpcional
+        ? `Mira qué cargador de a bordo lleva tu unidad: el normal admite ${num(v.ac)} kW y hay uno opcional de ${num(f.acOpcional)} kW. Con un cable trifásico aciertas en los dos casos.`
+        : v.ac > 11
+        ? `Admite hasta ${num(v.ac)} kW en corriente alterna. Para llegar ahí necesitas un punto trifásico y un cable trifásico de 32 A (22 kW); con uno de 16 A te quedas en 11 kW.`
+        : mono
         ? `Carga como mucho a ${num(v.ac)} kW en corriente alterna y con una sola fase. Un cable trifásico de 22 kW funciona, pero no lo hace cargar más rápido.`
         : "Admite 11 kW en corriente alterna. Con un cable trifásico de 16 A (11 kW) ya sacas todo; uno de 32 A (22 kW) también vale, pero no lo hace cargar más rápido.",
       ruta: "/guias/cable-tipo-2-cual-comprar",
@@ -176,7 +187,7 @@ export function preguntasDe(f: FichaCoche): PreguntaFrecuente[] {
     });
   p.push({
     pregunta: `¿Qué cable de carga necesita el ${n}?`,
-    respuesta: `Un cable Tipo 2 para postes y wallbox con toma. Carga hasta a ${num(v.ac)} kW en corriente alterna${v.ac < 11 ? " con una sola fase, así que basta uno monofásico de 32 A" : ", y para llegar ahí hace falta un punto trifásico y un cable trifásico"}. En carga rápida usa CCS y admite ${porVersion(f, (x) => x.dc, "kW")} de pico.`,
+    respuesta: `Un cable Tipo 2 para postes y wallbox con toma. Carga hasta a ${num(v.ac)} kW en corriente alterna${f.acOpcional ? `, o a ${num(f.acOpcional)} kW con el cargador de a bordo opcional: con un cable trifásico aciertas en los dos casos` : v.ac < 11 ? " con una sola fase, así que basta uno monofásico de 32 A" : ", y para llegar ahí hace falta un punto trifásico y un cable trifásico"}. En carga rápida usa CCS y admite ${porVersion(f, (x) => x.dc, "kW")} de pico.`,
   });
   p.push({
     pregunta: `¿El ${n} tiene V2L?`,
@@ -190,7 +201,7 @@ export function preguntasDe(f: FichaCoche): PreguntaFrecuente[] {
     const nada = f.versiones.every((x) => x.remolque === 0);
     p.push({ pregunta: `¿Puede llevar remolque el ${n}?`, respuesta: nada ? "La ficha consultada no le da capacidad de remolque (0 kg). Pregunta al concesionario antes de montar una bola, aunque sea para un portabicicletas." : `Con freno puede remolcar ${porVersion(f, (x) => x.remolque, "kg")}.` });
   }
-  p.push({
+  if (f.garantia) p.push({
     pregunta: `¿Qué garantía tiene la batería del ${n}?`,
     respuesta: `${f.garantia[0]} años o ${num(f.garantia[1]!)} km, lo que llegue antes. Las condiciones exactas están en el contrato de la marca.`,
   });

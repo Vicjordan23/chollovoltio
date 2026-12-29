@@ -6,7 +6,7 @@ import { fichaIndexable } from "@/datos/textos";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
 import { DUELOS, slugDuelo } from "@/lib/duelos";
 import { rutaCargador } from "@/lib/cargador";
-import { FICHAS } from "@/lib/fichas";
+import { FICHAS, FICHAS_TOP } from "@/lib/fichas";
 import { COMPARATIVAS } from "@/lib/comparativas";
 import { GUIAS } from "@/lib/guias";
 import { PROBLEMAS, rutaProblemas } from "@/lib/problemas";
@@ -35,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITIO}/coches`, changeFrequency: "monthly", priority: 0.9 },
     ...PROBLEMAS.map((p) => ({ url: `${SITIO}${rutaProblemas(p.id)}`, changeFrequency: "monthly" as const, priority: 0.9 })),
     ...[...FICHAS.map((f) => f.id), ...DUELOS.map(slugDuelo)].map((s) => ({ url: `${SITIO}/coches/${s}`, changeFrequency: "monthly" as const, priority: 0.9 })),
-    ...FICHAS.map((f) => ({ url: `${SITIO}${rutaCargador(f.id)}`, changeFrequency: "monthly" as const, priority: 0.8 })),
+    ...FICHAS_TOP.map((f) => ({ url: `${SITIO}${rutaCargador(f.id)}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITIO}/calculadora-carga-coche-electrico`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITIO}/guias`, lastModified: revision, changeFrequency: "weekly", priority: 0.8 },
     ...GUIAS.map((g) => ({ url: `${SITIO}/guias/${g.slug}`, lastModified: revision, changeFrequency: "weekly" as const, priority: 0.8 })),

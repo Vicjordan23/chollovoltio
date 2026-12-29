@@ -11,7 +11,7 @@ import { chollosSoloDeModelo, primeros } from "@/datos/chollos";
 import { HUBS } from "@/lib/contenido";
 import { rutaCargador } from "@/lib/cargador";
 import { duelosDe, nombreDuelo, slugDuelo } from "@/lib/duelos";
-import { consejosDe, FICHAS, mayor, maleteroMayor, num, porVersion, preguntasDe, puestoMaletero, segunVersion, textoBomba, type FichaCoche } from "@/lib/fichas";
+import { consejosDe, esTop, FICHAS, mayor, maleteroMayor, num, porVersion, preguntasDe, puestoMaletero, segunVersion, textoBomba, type FichaCoche } from "@/lib/fichas";
 import { GUIA_POR_SLUG } from "@/lib/guias";
 import { PROBLEMAS_POR_ID, rutaProblemas } from "@/lib/problemas";
 
@@ -50,7 +50,7 @@ export function FichaDelCoche({ f }: { f: FichaCoche }) {
       <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-3xl font-semibold">{f.nombre}: maletero, medidas, autonomía y carga</h1>
         <p className="text-texto-suave">
-          El {f.nombre} tiene {segunVersion(f, (x) => x.maletero)} litros de maletero y mide {num(f.largo)} cm de largo. De los {FICHAS.length} eléctricos más vendidos que comparamos, {puesto === 1 ? "es el que más maletero tiene" : `es el n.º ${puesto} por maletero`}
+          El {f.nombre} tiene {segunVersion(f, (x) => x.maletero)} litros de maletero y mide {num(f.largo)} cm de largo. De los {FICHAS.length} eléctricos que comparamos, {puesto === 1 ? "es el que más maletero tiene" : `es el n.º ${puesto} por maletero`}
           . Aquí tienes sus datos y lo que significan para elegir cable, barras o alfombrillas.
         </p>
       </section>
@@ -97,9 +97,10 @@ export function FichaDelCoche({ f }: { f: FichaCoche }) {
             </tbody>
           </table>
         </div>
+        {!!f.otras && <p className="text-sm">Datos de {f.versiones.map((x) => x.nombre).join(" y ")}. Hay más versiones a la venta, con otra batería, potencia o equipamiento.</p>}
       </Seccion>
       <CargaDelModelo modelo={f.id} nombre={f.nombre} />
-      <Link href={rutaCargador(f.id)} className="w-fit font-medium text-verde-boton hover:underline">Qué cargador y qué cable necesita el {f.nombre} →</Link>
+      {esTop(f) && <Link href={rutaCargador(f.id)} className="w-fit font-medium text-verde-boton hover:underline">Qué cargador y qué cable necesita el {f.nombre} →</Link>}
       {PROBLEMAS_POR_ID.has(f.id) && <Link href={rutaProblemas(f.id)} className="w-fit font-medium text-verde-boton hover:underline">Problemas conocidos y llamadas a revisión del {f.nombre} →</Link>}
       <Seccion icono="❓" titulo={`Lo que más se pregunta del ${f.nombre}`} color="#7a3b8f">
         <dl className="grid gap-3 md:grid-cols-2">
@@ -114,7 +115,7 @@ export function FichaDelCoche({ f }: { f: FichaCoche }) {
       <nav aria-label="Comparar con otros coches" className="flex flex-col gap-3">
         <h2 className="text-2xl font-semibold">Compáralo</h2>
         <ul className="flex flex-wrap gap-2">
-          {[...duelos.map((d) => ({ ruta: `/coches/${slugDuelo(d)}`, texto: nombreDuelo(d) })), { ruta: "/coches", texto: "Los 20 coches en una tabla" }].map((x) => (
+          {[...duelos.map((d) => ({ ruta: `/coches/${slugDuelo(d)}`, texto: nombreDuelo(d) })), { ruta: "/coches", texto: `Los ${FICHAS.length} coches en una tabla` }].map((x) => (
             <li key={x.ruta}>
               <Link href={x.ruta} className="block rounded-full border border-borde bg-tarjeta px-4 py-2 text-sm font-semibold hover:border-verde-boton">{x.texto}</Link>
             </li>

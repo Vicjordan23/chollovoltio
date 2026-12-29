@@ -4,6 +4,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "chollovoltio-web",
   "main": "worker.mjs",
+  // Encoge el código: el plan gratis no deja pasar de 3 MiB comprimidos (29/12/2026).
+  "minify": true,
   // La dirección workers.dev da error en Cloudflare para este Worker; se sirve en chollovoltio.es.
   "workers_dev": false,
   "preview_urls": false,

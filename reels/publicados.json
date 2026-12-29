@@ -561,8 +561,9 @@
   },
   "video-apps-voltio": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2026-12-29 11:01 UTC"
+      "estado": "publicado",
+      "fecha": "2026-12-29 11:01 UTC",
+      "id": "1062668792759809"
     }
   }
 }

@@ -60,3 +60,12 @@
 - Decisión de vic: las fichas de producto dejan de llevar `noindex` y entran todas en el sitemap (`TODAS_ABIERTAS` en `datos/textos.ts`). La puerta de calidad de antes se llama ahora `fichaConTexto` y solo ordena las fotos de las guías.
 - `/favicon.ico` daba 404: ahora está en `public/`.
 - Medir hacia el 26/1: páginas indexadas y «Rastreada, actualmente sin indexar». Si bajan las guías, poner `TODAS_ABIERTAS` en `false`.
+
+## 29/12/2026 - Títulos y descripciones para Google (pedido de Vic)
+
+- Fichas: el título es el nombre del producto entero, sin precio (`lib/titulo-ficha.ts`). El precio sigue en la descripción.
+- `metaPagina` ya no deja títulos de más de 60 caracteres ni descripciones cortadas con «…». Títulos cortos a mano: `lib/titulos-seo.ts` (el H1 no cambia).
+- `datos/rutas-con-datos.json`: páginas que Google ya enseñaba el 29/12. Conservan su título de antes.
+- Cada ficha enlaza la página de su accesorio y modelo (`/modelo/<modelo>/<categoría>`).
+- Título y descripción propios en asiento, limpieza, seguridad y otros.
+- Medir hacia el 26/1/2027 en Search Console. Deshacer: revertir el PR.

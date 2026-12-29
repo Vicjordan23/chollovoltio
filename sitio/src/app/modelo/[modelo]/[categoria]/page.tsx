@@ -37,9 +37,10 @@ export async function generateMetadata({ params }: PageProps<"/modelo/[modelo]/[
   const r = resolver(modelo, categoria);
   if (!r) return {};
   const { hub, cat, lista } = r;
+  const nombre = cat.id === "maletero" ? "Accesorios de maletero" : cat.nombre;
   return metaPagina({
-    titulo: `${cat.nombre} para ${hub.nombre}: ${lista.length} opciones a medida`,
-    descripcion: `${lista.length} ${cat.nombre.toLowerCase()} compatibles con el ${hub.completo}, con su precio en Amazon.es revisado cada día y qué comprobar antes de comprar.`,
+    titulo: `${nombre} para ${hub.nombre}: ${lista.length} opciones a medida`,
+    descripcion: `${lista.length} ${nombre.toLowerCase()} compatibles con el ${hub.completo}, con su precio en Amazon.es revisado cada día y qué comprobar antes de comprar.`,
     ruta: `/modelo/${hub.modelo}/${cat.id}`,
   });
 }

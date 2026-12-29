@@ -20,8 +20,10 @@ import { CuentaAtrasPrecios } from "@/components/CuentaAtrasPrecios";
 import { AvisoUrgencia } from "@/components/AvisoUrgencia";
 import { EtiquetasModelo } from "@/components/EtiquetasModelo";
 import { SITIO } from "@/lib/sitio";
-import { acortar, metaPagina } from "@/lib/seo";
+import { acortar, congelada, metaPagina } from "@/lib/seo";
+import { frasesQueCaben, nombreLimpio, titulosDeFichas, type Pistas } from "@/lib/titulo-ficha";
 import { TiraChollos } from "@/components/TiraChollos";
+import { hayPaginaDeModelo } from "@/lib/enlaces";
 import { ListaGuias } from "@/components/ListaGuias";
 import { guiasDeProducto } from "@/lib/guias";
 import { comparativaPorId } from "@/lib/comparativas";
@@ -46,7 +48,7 @@ function relacionadosDe(c: CholloOficial): CholloOficial[] {
   return [...elegidos, ...resto.slice(0, 6 - elegidos.length)];
 }
 
-/** Títulos cortos repetidos entre fichas: esas añaden su modelo de fabricante (o su referencia) para no competir entre sí. */
+/** Título de las fichas que Google ya enseñaba (ver `congelada`). Títulos cortos repetidos entre fichas: esas añaden su modelo de fabricante (o su referencia) para no competir entre sí. */
 const VECES = CHOLLOS.reduce((m, c) => {
   const t = acortarSinPuntos(c.titulo, 48).toLowerCase();
   return m.set(t, (m.get(t) ?? 0) + 1);
@@ -57,6 +59,15 @@ function tituloUnico(c: CholloOficial): string {
   if ((VECES.get(corto.toLowerCase()) ?? 0) < 2) return corto;
   return `${acortarSinPuntos(c.titulo, 34)} (${c.id})`;
 }
+
+/** Título de las demás fichas: el nombre del producto entero, sin precio. */
+const PISTAS: Pistas = {
+  alfombrillas: [/alfombr|bandeja|moqueta|esterilla/i, "alfombrillas"],
+  fundas: [/funda|asiento/i, "fundas de asiento"],
+  pantalla: [/protector|pantalla|cristal/i, "protector de pantalla"],
+  parasoles: [/parasol|sombrilla/i, "parasol"],
+};
+const TITULOS = titulosDeFichas(CHOLLOS, PISTAS, ": precio y compatibilidad");
 
 // Solo existen las rutas generadas en el build; el resto da 404.
 export const dynamicParams = false;
@@ -83,6 +94,22 @@ export async function generateMetadata({ params }: PageProps<"/chollo/[slug]">):
   const final = precioFinal(c.precioTienda, c.tienda);
   const precio = formatoEuros(final);
   const ahorro = porcentajeAhorro(final, c.precioTienda);
+  const ruta = `/chollo/${c.slug}`;
+  if (!congelada(ruta)) {
+    return metaPagina({
+      titulo: TITULOS.get(c.id)!,
+      descripcion: frasesQueCaben([
+        `${nombreLimpio(c.titulo, 75)}: ${precio}${ahorro > 0 ? ` (-${ahorro} %)` : ""} en ${t.nombre}${t.codigo ? ` con el código ${t.codigo}` : ""}.`,
+        c.modelos ? `Para ${nombreLimpio(c.modelos, 60)}.` : "Vale para cualquier coche.",
+        TITULOS.get(c.id)!.includes(c.id) ? `Referencia ${c.id}.` : "",
+        ["Precio revisado cada día, datos del vendedor y alternativas parecidas.", "Precio revisado cada día."],
+      ]),
+      ruta,
+      imagen: c.foto,
+      noindex: !fichaIndexable(c),
+      producto: true,
+    });
+  }
   const titulo = `${tituloUnico(c)} por ${precio}`;
   const descripcion = acortar(
     `${acortar(c.titulo, 70)}: ${precio}${ahorro > 0 ? ` (-${ahorro} %)` : ""} con el precio final ya calculado${t.codigo ? ` usando el código ${t.codigo}` : ""} en ${t.nombre}. ${c.modelos ? `Para ${acortar(c.modelos, 45)}.` : "Vale para cualquier coche."}`,
@@ -142,6 +169,7 @@ export default async function FichaChollo({ params }: PageProps<"/chollo/[slug]"
     { nombre: acortar(c.titulo, 80), url: `${SITIO}/chollo/${c.slug}` },
   ]);
   const hubsCompatibles = Object.values(HUBS).filter((h) => compatibles.includes(h.modelo));
+  const hubsConCategoria = hubsCompatibles.filter((h) => hayPaginaDeModelo(h.modelo, c.categoria));
   const relacionados = relacionadosDe(c);
 
   return (
@@ -298,6 +326,21 @@ export default async function FichaChollo({ params }: PageProps<"/chollo/[slug]"
               </>
             )}
           </dd>
+          {hubsConCategoria.length > 0 && (
+            <>
+              <dt className="font-medium text-texto">Ver más</dt>
+              <dd>
+                {hubsConCategoria.map((h, i) => (
+                  <span key={h.modelo}>
+                    {i > 0 && ", "}
+                    <Link href={`/modelo/${h.modelo}/${c.categoria}`} className="text-verde-boton hover:underline">
+                      {nombreCategoria(c.categoria)} para {h.nombre}
+                    </Link>
+                  </span>
+                ))}
+              </dd>
+            </>
+          )}
           <dt className="font-medium text-texto">Precio revisado</dt>
           <dd>{formatoFecha(c.fecha)}</dd>
         </dl>

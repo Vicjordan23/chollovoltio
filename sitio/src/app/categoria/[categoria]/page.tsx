@@ -82,6 +82,10 @@ const TEXTOS_SEO: Partial<Record<IdCategoria, { titulo: string; descripcion: str
   mascotas: { titulo: "Funda de coche para perro y accesorios para viajar", descripcion: "Fundas tipo hamaca y protectores para llevar al perro en el coche" },
   neveras: { titulo: "Nevera para coche de 12 V: ofertas y precios", descripcion: "Neveras portátiles para coche, de compresor y termoeléctricas" },
   arrancadores: { titulo: "Arrancador de batería portátil para coche en oferta", descripcion: "Arrancadores de 12 V para despertar un eléctrico o arrancar otro coche" },
+  asiento: { titulo: "Organizador de asiento trasero para coche en oferta", descripcion: "Organizadores para el respaldo con bolsillos, hueco para tablet y protección contra patadas" },
+  limpieza: { titulo: "Limpieza de coche: kits, microfibras y cepillos", descripcion: "Kits, microfibras y cepillos para limpiar el coche por dentro y por fuera" },
+  seguridad: { titulo: "Martillo de emergencia para coche: ofertas y precios", descripcion: "Martillos rompecristales con cortacinturones para llevar a mano en el coche" },
+  otros: { titulo: "Más accesorios para coche eléctrico en oferta", descripcion: "Protectores, molduras, fundas y otros accesorios para cada modelo de eléctrico" },
   "accesorios-carga": { titulo: "Bolsa para cable de carga de coche eléctrico", descripcion: "Bolsas y organizadores para guardar el cable Tipo 2" },
 };
 

@@ -2,7 +2,7 @@ import Link from "@/components/Enlace";
 import { Seccion } from "@/components/Seccion";
 
 const HERRAMIENTAS = [
-  { ruta: "/coches", icono: "🚗", titulo: "¿Cabe en tu plaza? ¿Y el equipaje?", texto: "Maletero, medidas y autonomía real de más de 40 eléctricos." },
+  { ruta: "/coches", icono: "🚗", titulo: "¿Cabe en tu plaza? ¿Y el equipaje?", texto: "Maletero, medidas y autonomía real de más de 50 eléctricos." },
   { ruta: "/calculadora-carga-coche-electrico", icono: "🔌", titulo: "¿Cuánto tarda y cuánto cuesta cargar?", texto: "Elige tu modelo y tu enchufe. También te dice qué cable necesitas." },
   { ruta: "/comparativas", icono: "⚖️", titulo: "Todo comparado", texto: "Los tipos de accesorio, con pros, contras y precio." },
 ];

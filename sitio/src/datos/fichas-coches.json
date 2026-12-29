@@ -1,7 +1,7 @@
 {
  "fuente": "EV Database, consultada el 23/12/2026",
  "url": "https://ev-database.org/",
- "nota": "Datos de las versiones que se venden (o se vendían) en Europa a esa fecha. null = la fuente no lo da. Los 20 primeros, consultados el 23/12/2026; el resto, el 29/12/2026.",
+ "nota": "Datos de las versiones que se venden (o se vendían) en Europa a esa fecha. null = la fuente no lo da. Los 20 primeros, consultados el 23/12/2026; el resto, el 29/12/2026. Los 20 primeros, consultados el 23/12/2026; el resto, el 29/12/2026.",
  "coches": [
   {
    "id": "byd-dolphin-surf",
@@ -2240,6 +2240,343 @@
     }
    ],
    "acOpcional": 11
+  },
+  {
+   "id": "peugeot-e-3008",
+   "nombre": "Peugeot e-3008",
+   "largo": 454.2,
+   "ancho": 189.5,
+   "anchoEspejos": null,
+   "alto": 164.1,
+   "batalla": 273.9,
+   "plazas": 5,
+   "isofix": 3,
+   "railes": false,
+   "techoKg": 80,
+   "puerto": "aleta trasera izquierda",
+   "v2l": true,
+   "v2lAdaptador": true,
+   "garantia": [
+    8,
+    160000
+   ],
+   "versiones": [
+    {
+     "nombre": "97 kWh Long Range",
+     "ref": 2005,
+     "kwh": 96.9,
+     "real": 500,
+     "wltp": 708,
+     "frioAutopista": 360,
+     "mixtoFrio": 425,
+     "ac": 11,
+     "dc": 160,
+     "peso": 2241,
+     "remolque": 1200,
+     "bomba": null,
+     "acel": 8.7,
+     "maletero": 588,
+     "maleteroMax": 1663,
+     "frunk": 0,
+     "quimica": "NMC"
+    }
+   ],
+   "otras": 2
+  },
+  {
+   "id": "leapmotor-c10",
+   "nombre": "Leapmotor C10",
+   "largo": 473.9,
+   "ancho": 190.0,
+   "anchoEspejos": null,
+   "alto": 168.0,
+   "batalla": 282.5,
+   "plazas": 5,
+   "isofix": 2,
+   "railes": true,
+   "techoKg": 100,
+   "puerto": "aleta trasera izquierda",
+   "v2l": true,
+   "v2lAdaptador": true,
+   "garantia": [
+    8,
+    160000
+   ],
+   "versiones": [
+    {
+     "nombre": "RWD 81,9 kWh",
+     "ref": 3880,
+     "kwh": 81.9,
+     "real": 410,
+     "wltp": 510,
+     "frioAutopista": 290,
+     "mixtoFrio": 350,
+     "ac": 11,
+     "dc": 180,
+     "peso": 2130,
+     "remolque": 1500,
+     "bomba": "serie",
+     "acel": 6.8,
+     "maletero": 435,
+     "maleteroMax": 1600,
+     "frunk": 30,
+     "quimica": "LFP"
+    }
+   ],
+   "otras": 3
+  },
+  {
+   "id": "leapmotor-b03x",
+   "nombre": "Leapmotor B03X",
+   "largo": 427.0,
+   "ancho": 181.0,
+   "anchoEspejos": null,
+   "alto": 163.5,
+   "batalla": 260.5,
+   "plazas": 5,
+   "isofix": 2,
+   "railes": true,
+   "techoKg": 75,
+   "puerto": "aleta delantera izquierda",
+   "v2l": true,
+   "v2lAdaptador": true,
+   "garantia": [
+    8,
+    160000
+   ],
+   "versiones": [
+    {
+     "nombre": "53,0 kWh",
+     "ref": 3666,
+     "kwh": 52.0,
+     "real": 300,
+     "wltp": 382,
+     "frioAutopista": 210,
+     "mixtoFrio": 255,
+     "ac": 11,
+     "dc": 133,
+     "peso": 1625,
+     "remolque": 0,
+     "bomba": "serie",
+     "acel": 8.6,
+     "maletero": 407,
+     "maleteroMax": 1358,
+     "frunk": 0,
+     "quimica": "LFP"
+    }
+   ],
+   "otras": 1
+  },
+  {
+   "id": "bmw-ix1",
+   "nombre": "BMW iX1",
+   "largo": 450.0,
+   "ancho": 184.5,
+   "anchoEspejos": 210.4,
+   "alto": 161.6,
+   "batalla": 269.2,
+   "plazas": 5,
+   "isofix": 3,
+   "railes": true,
+   "techoKg": 75,
+   "puerto": "aleta trasera derecha",
+   "v2l": false,
+   "v2lAdaptador": false,
+   "garantia": [
+    8,
+    160000
+   ],
+   "versiones": [
+    {
+     "nombre": "eDrive20",
+     "ref": 3458,
+     "kwh": 65.2,
+     "real": 400,
+     "wltp": 517,
+     "frioAutopista": 285,
+     "mixtoFrio": 335,
+     "ac": 11,
+     "dc": 130,
+     "peso": 1940,
+     "remolque": 750,
+     "bomba": "serie",
+     "acel": 8.6,
+     "maletero": 490,
+     "maleteroMax": 1495,
+     "frunk": 0,
+     "quimica": "NMC811"
+    }
+   ],
+   "otras": 1
+  },
+  {
+   "id": "cupra-tavascan",
+   "nombre": "Cupra Tavascan",
+   "largo": 464.4,
+   "ancho": 186.1,
+   "anchoEspejos": 210.8,
+   "alto": 159.7,
+   "batalla": 276.6,
+   "plazas": 5,
+   "isofix": 3,
+   "railes": false,
+   "techoKg": 75,
+   "puerto": "aleta trasera derecha",
+   "v2l": true,
+   "v2lAdaptador": true,
+   "garantia": [
+    8,
+    160000
+   ],
+   "versiones": [
+    {
+     "nombre": "210 kW - 77 kWh Endurance",
+     "ref": 3609,
+     "kwh": 77.0,
+     "real": 450,
+     "wltp": 557,
+     "frioAutopista": 325,
+     "mixtoFrio": 380,
+     "ac": 11,
+     "dc": 135,
+     "peso": 2177,
+     "remolque": 1000,
+     "bomba": "opcional",
+     "acel": 6.8,
+     "maletero": 540,
+     "maleteroMax": null,
+     "frunk": 0,
+     "quimica": "NMC"
+    }
+   ],
+   "otras": 2
+  },
+  {
+   "id": "mg-s5",
+   "nombre": "MG S5 EV",
+   "largo": 447.6,
+   "ancho": 184.9,
+   "anchoEspejos": 209.4,
+   "alto": 162.1,
+   "batalla": 273.0,
+   "plazas": 5,
+   "isofix": 2,
+   "railes": true,
+   "techoKg": 75,
+   "puerto": "aleta trasera izquierda",
+   "v2l": true,
+   "v2lAdaptador": true,
+   "garantia": [
+    7,
+    150000
+   ],
+   "versiones": [
+    {
+     "nombre": "MG MGS5 EV 64 kWh",
+     "ref": 3147,
+     "kwh": 62.1,
+     "real": 365,
+     "wltp": 480,
+     "frioAutopista": 255,
+     "mixtoFrio": 305,
+     "ac": 6.6,
+     "dc": 139,
+     "peso": 1755,
+     "remolque": 750,
+     "bomba": "opcional",
+     "acel": 6.3,
+     "maletero": 453,
+     "maleteroMax": 1441,
+     "frunk": 0,
+     "quimica": "NMC"
+    }
+   ],
+   "otras": 1,
+   "acOpcional": 11
+  },
+  {
+   "id": "nissan-micra",
+   "nombre": "Nissan Micra",
+   "largo": 397.4,
+   "ancho": 183.0,
+   "anchoEspejos": 202.0,
+   "alto": 149.9,
+   "batalla": 254.1,
+   "plazas": 5,
+   "isofix": 3,
+   "railes": false,
+   "techoKg": 0,
+   "puerto": "aleta delantera izquierda",
+   "v2l": true,
+   "v2lAdaptador": true,
+   "garantia": [
+    8,
+    160000
+   ],
+   "versiones": [
+    {
+     "nombre": "Extended Range 52 kWh",
+     "ref": 3203,
+     "kwh": 52.0,
+     "real": 345,
+     "wltp": 429,
+     "frioAutopista": 240,
+     "mixtoFrio": 285,
+     "ac": 11,
+     "dc": 101,
+     "peso": 1527,
+     "remolque": 500,
+     "bomba": "serie",
+     "acel": 8.0,
+     "maletero": 326,
+     "maleteroMax": 1106,
+     "frunk": 0,
+     "quimica": "NMC"
+    }
+   ],
+   "otras": 1
+  },
+  {
+   "id": "nissan-leaf",
+   "nombre": "Nissan Leaf",
+   "largo": 435.0,
+   "ancho": 181.0,
+   "anchoEspejos": 209.8,
+   "alto": 155.0,
+   "batalla": 269.0,
+   "plazas": 5,
+   "isofix": null,
+   "railes": true,
+   "techoKg": 75,
+   "puerto": "aleta delantera derecha",
+   "v2l": true,
+   "v2lAdaptador": true,
+   "garantia": [
+    8,
+    160000
+   ],
+   "versiones": [
+    {
+     "nombre": "Extended Range 75 kWh",
+     "ref": 3366,
+     "kwh": 75.1,
+     "real": 455,
+     "wltp": 624,
+     "frioAutopista": 325,
+     "mixtoFrio": 380,
+     "ac": 11,
+     "dc": 150,
+     "peso": 1956,
+     "remolque": 975,
+     "bomba": "serie",
+     "acel": 7.6,
+     "maletero": 437,
+     "maleteroMax": 1052,
+     "frunk": null,
+     "quimica": "NMC"
+    }
+   ],
+   "otras": 1
   }
  ]
 }

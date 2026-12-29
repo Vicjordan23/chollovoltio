@@ -592,8 +592,9 @@
   },
   "video-corto-voltio": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2026-12-29 15:02 UTC"
+      "estado": "publicado",
+      "fecha": "2026-12-29 15:02 UTC",
+      "id": "1883259662857518"
     }
   }
 }

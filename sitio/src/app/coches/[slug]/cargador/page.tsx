@@ -9,14 +9,14 @@ import { Migas } from "@/components/Migas";
 import { Seccion } from "@/components/Seccion";
 import { TiraChollos } from "@/components/TiraChollos";
 import { esMono, kmPorNoche, preguntasCargador, productosDeCarga, respuestaCargador, rutaCargador } from "@/lib/cargador";
-import { FICHA_POR_ID, FICHAS, mayor, num } from "@/lib/fichas";
+import { FICHA_POR_ID, FICHAS_TOP, mayor, num } from "@/lib/fichas";
 import { GUIA_POR_SLUG } from "@/lib/guias";
 import { metaPagina } from "@/lib/seo";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return FICHAS.map((f) => ({ slug: f.id }));
+  return FICHAS_TOP.map((f) => ({ slug: f.id }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/coches/[slug]/cargador">): Promise<Metadata> {
@@ -81,7 +81,7 @@ export default async function PaginaCargador({ params }: PageProps<"/coches/[slu
       <nav aria-label="Cargador para otros coches" className="flex flex-col gap-3">
         <h2 className="text-2xl font-semibold">¿Tienes otro coche?</h2>
         <ul className="flex flex-wrap gap-2">
-          {FICHAS.filter((o) => o.id !== f.id).map((o) => (
+          {FICHAS_TOP.filter((o) => o.id !== f.id).map((o) => (
             <li key={o.id}>
               <Link href={rutaCargador(o.id)} className="block rounded-full border border-borde bg-tarjeta px-4 py-2 text-sm font-semibold hover:border-verde-boton">{o.nombre}</Link>
             </li>

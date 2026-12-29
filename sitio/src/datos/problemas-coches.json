@@ -2726,5 +2726,914 @@
         ]
       }
     ]
+  },
+  {
+    "id": "hyundai-ioniq-5",
+    "titulo": "Problemas del Hyundai Ioniq 5: ICCU y llamadas a revisión",
+    "descripcion": "Qué falla en el Hyundai Ioniq 5: la ICCU que deja de cargar la batería de 12 V, la llamada por celdas de 2023 y 2024 y cómo comprobar el tuyo.",
+    "respuesta": [
+      "El problema conocido del Ioniq 5 es la ICCU, la pieza que gestiona la carga y alimenta la batería de 12 V. Si se daña, el coche puede quedarse sin potencia. En Estados Unidos tiene llamada a revisión para los de 2022 a 2024, y se arregla con un programa nuevo y, si hace falta, cambiando la pieza.[^1]",
+      "En Alemania la garantía de esa pieza se ha ampliado a 15 años o 300.000 km. Para España no hemos encontrado un anuncio oficial: pregúntalo en tu concesionario.[^2]"
+    ],
+    "claves": [
+      "ICCU: avisos en el cuadro, un chasquido y pérdida de potencia poco a poco.[^3]",
+      "Celdas de la batería: llamada de julio de 2026 en Estados Unidos para algunos Ioniq 5 de 2023 y 2024.[^4]",
+      "En España, el bastidor manda: se mira en la DGT o en un taller Hyundai.[^7]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "ICCU dañada, deja de cargar la batería de 12 V[^1]",
+          "Noviembre de 2024",
+          "2022 a 2024",
+          "Programa nuevo, y cambio de la ICCU y su fusible si toca"
+        ],
+        [
+          "Celdas de la batería mal alineadas, con riesgo de incendio[^4]",
+          "Julio de 2026",
+          "Algunos de 2023 y 2024",
+          "Cambio de la batería; hasta entonces, cargar al 80 % y aparcar fuera"
+        ],
+        [
+          "El freno de estacionamiento puede soltarse[^5]",
+          "Mayo de 2022",
+          "2022",
+          "Programa nuevo"
+        ],
+        [
+          "Tornillo de una conexión de la batería mal apretado[^6]",
+          "Julio de 2025 y febrero de 2026",
+          "Algunos de 2025 y 2026",
+          "Revisión y reparación de la batería"
+        ]
+      ],
+      "nota": "Son llamadas de Estados Unidos. Los coches vendidos en Europa pueden tener las suyas, con otras fechas."
+    },
+    "secciones": [
+      {
+        "titulo": "La ICCU, explicada",
+        "bloques": [
+          "La ICCU hace dos cosas: carga la batería grande en un enchufe normal y mantiene viva la pequeña, la de 12 V. Cuando se estropea, la de 12 V se va vaciando mientras conduces y el coche baja de potencia.[^1]",
+          "Según la documentación de Hyundai en Estados Unidos, el conductor puede oír un chasquido, salen avisos en el cuadro y quedan entre 22 y 45 minutos para parar con calma. Los frenos, la dirección y los airbags siguen funcionando.[^3]",
+          "Hyundai repitió la llamada: la de noviembre de 2024 sustituye a la de marzo, y los coches ya arreglados con la primera tenían que volver a pasar.[^1] Si miras uno de segunda mano, pide el justificante de la última."
+        ]
+      },
+      {
+        "titulo": "Qué hacer si salta el aviso",
+        "bloques": [
+          [
+            "Para en un sitio seguro en cuanto puedas. No sigas «a ver si aguanta».",
+            "Haz una foto a los avisos del cuadro.",
+            "Llama a la asistencia: lo normal es que vaya en grúa.",
+            "Pide que miren la ICCU y su fusible, y si hay una campaña abierta para tu bastidor."
+          ]
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Entra en la DGT con certificado digital o Cl@ve: verás si tu coche tiene avisos pendientes. Si el coche no es tuyo, puedes consultar por el bastidor.[^7] Que no salga nada puede significar que ya se hizo, así que pide el justificante al vendedor. La otra vía es un taller oficial Hyundai, con el número de bastidor."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué es la ICCU del Ioniq 5?",
+        "respuesta": "La unidad que gestiona la carga en corriente alterna y alimenta la batería de 12 V. Si falla, el coche puede no cargar o perder potencia."
+      },
+      {
+        "pregunta": "¿Merece la pena un Ioniq 5 de segunda mano?",
+        "respuesta": "Puede, si te enseñan el justificante de las llamadas a revisión hechas. Mira el bastidor antes de pagar y pregunta por la garantía que le queda a la ICCU."
+      },
+      {
+        "pregunta": "¿El Ioniq 5 nuevo tiene el mismo problema?",
+        "respuesta": "La llamada de la ICCU en Estados Unidos es para los de 2022 a 2024. Eso no garantiza que uno nuevo no falle, pero no están en esa campaña."
+      },
+      {
+        "pregunta": "¿Cuesta algo arreglar una llamada a revisión?",
+        "respuesta": "No. Lo paga la marca, aunque el coche sea de segunda mano o ya no tenga garantía."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "NHTSA (Estados Unidos), campaña 24V868, 18/11/2024, sustituye a la 24V204",
+        "urls": [
+          "https://www.nhtsa.gov/recalls?nhtsaId=24V868"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "Coches-electricos.org, ampliación de la garantía de la ICCU, consultada el 29/12/2026",
+        "urls": [
+          "https://coches-electricos.org/noticias/hyundai-y-kia-amplian-la-garantia-de-la-iccu-hasta-15-anos/"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Consumer Reports, llamada a revisión de la ICCU (21/03/2024), consultada el 29/12/2026",
+        "urls": [
+          "https://www.consumerreports.org/cars/car-recalls-defects/hyundai-kia-and-genesis-evs-recalled-to-fix-loss-of-power-a7782626038"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "NHTSA (Estados Unidos), campaña 26V432, 03/07/2026",
+        "urls": [
+          "https://www.nhtsa.gov/recalls?nhtsaId=26V432"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "NHTSA (Estados Unidos), campaña 22V324, 11/05/2022",
+        "urls": [
+          "https://www.nhtsa.gov/recalls?nhtsaId=22V324"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "NHTSA (Estados Unidos), campañas 25V482 (24/07/2025) y 26V068 (06/02/2026)",
+        "urls": [
+          "https://www.nhtsa.gov/recalls?nhtsaId=25V482",
+          "https://www.nhtsa.gov/recalls?nhtsaId=26V068"
+        ]
+      },
+      {
+        "n": 7,
+        "texto": "DGT, llamadas a revisión de un vehículo, consultada el 29/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ],
+    "fecha": "29/12/2026"
+  },
+  {
+    "id": "kia-ev6",
+    "titulo": "Problemas del Kia EV6: ICCU y llamadas a revisión",
+    "descripcion": "Los fallos conocidos del Kia EV6: la ICCU, la llamada por celdas de batería de 2026 y qué mirar si compras uno de segunda mano, con sus fuentes.",
+    "respuesta": [
+      "El fallo más conocido del Kia EV6 es el de la ICCU, la unidad de carga. Si se daña, la batería de 12 V deja de cargarse y el coche pierde potencia. En Estados Unidos tiene llamada a revisión para los de 2022 a 2024.[^1]",
+      "Desde julio de 2026 hay otra, también allí, por celdas de la batería mal alineadas en algunos EV6 de esos mismos años.[^2]"
+    ],
+    "claves": [
+      "ICCU: programa nuevo y cambio de la pieza si está dañada.[^1]",
+      "Kia calcula que fallará en torno al 1 % de los coches de esa llamada.[^3]",
+      "En Alemania, 15 años o 300.000 km de garantía para la ICCU. En España, pregúntalo.[^4]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "ICCU dañada, deja de cargar la batería de 12 V[^1]",
+          "Noviembre de 2024",
+          "2022 a 2024",
+          "Programa nuevo, y cambio de la ICCU y su fusible si toca"
+        ],
+        [
+          "Celdas de la batería mal alineadas, con riesgo de incendio[^2]",
+          "Julio de 2026",
+          "Algunos de 2022 a 2024",
+          "Cambio de la batería; hasta entonces, cargar al 80 % y aparcar fuera"
+        ],
+        [
+          "El freno de estacionamiento puede soltarse[^5]",
+          "Mayo de 2022",
+          "2022",
+          "Programa nuevo"
+        ]
+      ],
+      "nota": "Son llamadas de Estados Unidos. Los coches vendidos en Europa pueden tener las suyas, con otras fechas."
+    },
+    "secciones": [
+      {
+        "titulo": "Cómo se nota que falla la ICCU",
+        "bloques": [
+          [
+            "Aviso de revisar el sistema eléctrico en el cuadro.",
+            "El coche baja de potencia poco a poco.",
+            "No carga en casa, aunque el cargador funcione con otro coche.",
+            "La batería de 12 V aparece descargada por la mañana."
+          ],
+          "Una batería de 12 V gastada da síntomas parecidos y es mucho más barata. Pide que comprueben las dos cosas antes de aceptar un presupuesto."
+        ]
+      },
+      {
+        "titulo": "El mismo sistema que el Ioniq 5",
+        "bloques": [
+          "El EV6 comparte plataforma con el Hyundai Ioniq 5, y también la ICCU.[^3] Por eso las dos marcas hicieron la llamada a la vez.",
+          "En 2026 se presentó en Estados Unidos una demanda colectiva que dice que las piezas de recambio pueden fallar igual que las primeras.[^3] Es una acusación de los demandantes, no algo probado."
+        ]
+      },
+      {
+        "titulo": "Si compras uno de segunda mano",
+        "bloques": [
+          [
+            "Pide el justificante de la última llamada de la ICCU, no solo de la primera.",
+            "Pruébalo cargando en un enchufe normal o en un poste, no solo en uno rápido.",
+            "Pregunta cuánta garantía le queda y si cubre la unidad de carga."
+          ]
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Entra en la DGT con certificado digital o Cl@ve: verás si tu coche tiene avisos pendientes. Si el coche no es tuyo, puedes consultar por el bastidor.[^6] Que no salga nada puede significar que ya se hizo, así que pide el justificante al vendedor. La otra vía es un taller oficial Kia, con el número de bastidor."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Es fiable el Kia EV6?",
+        "respuesta": "Tiene un punto débil conocido, la ICCU. Kia calcula que falla en torno al 1 % de los coches llamados a revisión en Estados Unidos. Con las campañas hechas, el riesgo baja."
+      },
+      {
+        "pregunta": "¿Puedo seguir conduciendo si sale el aviso de la ICCU?",
+        "respuesta": "No conviene. El coche irá perdiendo potencia hasta pararse. Busca un sitio seguro y pide asistencia."
+      },
+      {
+        "pregunta": "¿Tengo que cargar mi EV6 solo al 80 %?",
+        "respuesta": "Es lo que se pide en Estados Unidos a los coches de la llamada de julio de 2026 hasta que se reparen. Si no sabes si el tuyo está afectado, mira el bastidor."
+      },
+      {
+        "pregunta": "¿Cuesta algo arreglar una llamada a revisión?",
+        "respuesta": "No. Lo paga la marca, aunque el coche sea de segunda mano o ya no tenga garantía."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "NHTSA (Estados Unidos), campaña 24V867, 18/11/2024, sustituye a la 24V200",
+        "urls": [
+          "https://www.nhtsa.gov/recalls?nhtsaId=24V867"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "NHTSA (Estados Unidos), campaña 26V431, 03/07/2026",
+        "urls": [
+          "https://www.nhtsa.gov/recalls?nhtsaId=26V431"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Auto Connected Car News, mayo de 2026, consultada el 29/12/2026",
+        "urls": [
+          "https://www.autoconnectedcar.com/2026/05/kia-ev6-kv9-hyundai-ioniq-genesis-battery-iccu-bricking-recalls-fixes/"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "Coches-electricos.org, ampliación de la garantía de la ICCU, consultada el 29/12/2026",
+        "urls": [
+          "https://coches-electricos.org/noticias/hyundai-y-kia-amplian-la-garantia-de-la-iccu-hasta-15-anos/"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "NHTSA (Estados Unidos), campaña 22V322, 11/05/2022",
+        "urls": [
+          "https://www.nhtsa.gov/recalls?nhtsaId=22V322"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "DGT, llamadas a revisión de un vehículo, consultada el 29/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ],
+    "fecha": "29/12/2026"
+  },
+  {
+    "id": "mg4",
+    "titulo": "Problemas del MG4: frenos, óxido y llamadas a revisión",
+    "descripcion": "Qué falla en el MG4 eléctrico: los discos de freno en la inspección alemana, quejas por óxido, la llamada por el cierre y qué mirar si compras uno.",
+    "respuesta": [
+      "El punto flojo del MG4 son los frenos. En el informe TÜV 2026, que recoge las inspecciones de Alemania, el 16 % de los MG4 de dos a tres años tuvo defectos importantes, y el motivo principal son los discos oxidados por usarlos poco.[^1]",
+      "No es un fallo de la batería ni del motor. Y tiene remedio barato: frenar fuerte de vez en cuando para limpiar los discos."
+    ],
+    "claves": [
+      "Informe TÜV 2026: penúltimo de su grupo, solo por delante del Tesla Model Y.[^1]",
+      "Una llamada a revisión en Reino Unido por el cierre de puertas, que se arregla por programa.[^2]",
+      "Dueños de varios países cuentan óxido en los bajos.[^3]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Discos de freno oxidados[^1]",
+          "Informe de 2026",
+          "Coches de 2 a 3 años",
+          "Frenar fuerte de vez en cuando; cambiar los discos si están marcados"
+        ],
+        [
+          "Las puertas pueden bloquearse con el coche en marcha[^2]",
+          "Enero de 2023",
+          "1.960 coches de Reino Unido, de junio a octubre de 2022",
+          "Programa nuevo"
+        ],
+        [
+          "Óxido en los bajos, según dueños[^3]",
+          "2026",
+          "Sin cifra oficial",
+          "Mirar los bajos en un elevador y proteger"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Los frenos: por qué se oxidan",
+        "bloques": [
+          "Un eléctrico frena casi siempre con el motor, así que los discos trabajan poco y se oxidan. Les pasa a muchos, pero en el MG4 sale más que en la media.[^1] El mismo informe señala también fallos en las luces.[^1]",
+          "Para evitarlo, haz esto una vez por semana:",
+          [
+            "En una carretera sin nadie detrás, baja la regeneración al mínimo.",
+            "Frena con ganas desde unos 80 km/h, dos o tres veces.",
+            "Después de lavar el coche o de llover, da una vuelta frenando antes de aparcarlo varios días."
+          ]
+        ]
+      },
+      {
+        "titulo": "La llamada por el cierre de puertas",
+        "bloques": [
+          "En los coches afectados, al parar podían quedar bloqueadas las puertas con el coche todavía en marcha, sin poder abrir desde dentro ni desde fuera.[^2] Es la llamada R/2022/355 de Reino Unido, y se corrige con un programa nuevo.[^2]"
+        ]
+      },
+      {
+        "titulo": "El óxido en los bajos",
+        "bloques": [
+          "Testcoches recoge quejas de propietarios de MG4, ZS EV y MG5 con óxido en los bajos, en el subchasis y en los anclajes de la suspensión, a veces con pocos meses.[^3] Son testimonios, sobre todo de foros del Reino Unido, donde echan sal en las carreteras. No hay llamada oficial por esto.",
+          "Si vives cerca del mar o en zona de nieve, pide ver los bajos antes de comprar uno usado."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Entra en la DGT con certificado digital o Cl@ve: verás si tu coche tiene avisos pendientes. Si el coche no es tuyo, puedes consultar por el bastidor.[^4] Que no salga nada puede significar que ya se hizo, así que pide el justificante al vendedor. La otra vía es un taller oficial MG, con el número de bastidor."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Es fiable el MG4?",
+        "respuesta": "En la inspección alemana sale mal por los frenos, no por la batería ni el motor. Es un fallo que se previene usándolos y que se arregla cambiando los discos."
+      },
+      {
+        "pregunta": "¿Pasará la ITV mi MG4?",
+        "respuesta": "Si los discos están muy oxidados o marcados, puede dar problemas. Frena con ganas varias veces los días antes y pide que los miren."
+      },
+      {
+        "pregunta": "¿Qué miro en un MG4 de segunda mano?",
+        "respuesta": "Los discos de freno, los bajos en un elevador, que funcione todo el cierre y que no tenga avisos pendientes en la DGT."
+      },
+      {
+        "pregunta": "¿Cuesta algo arreglar una llamada a revisión?",
+        "respuesta": "No. Lo paga la marca, aunque el coche sea de segunda mano o ya no tenga garantía."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Motor16, el MG4 en el informe TÜV 2026, consultada el 29/12/2026",
+        "urls": [
+          "https://www.motor16.com/las-ultimas-noticias/mg4-fiabilidad-tuv-2026"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "The Car Expert, llamadas oficiales del MG4 en Reino Unido, consultada el 29/12/2026",
+        "urls": [
+          "https://www.thecarexpert.co.uk/mg-4-ev-2022/"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Testcoches, óxido en los eléctricos de MG, consultada el 29/12/2026",
+        "urls": [
+          "https://testcoches.es/noticias/mg-tiene-un-problema-de-oxido-en-sus-electricos-y-la-garantia-de-siete-anos-no-lo-cubre/"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "DGT, llamadas a revisión de un vehículo, consultada el 29/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ],
+    "fecha": "29/12/2026"
+  },
+  {
+    "id": "peugeot-e-208",
+    "titulo": "Problemas del Peugeot e-208: el cargador interno",
+    "descripcion": "El fallo del cargador interno del Peugeot e-208 hasta noviembre de 2022, quién lo paga, la llamada a revisión de 2022 y qué mirar si compras uno.",
+    "respuesta": [
+      "Lo que más falla en el e-208 es el cargador interno de 11 kW, el que usa cuando cargas en casa. Afecta a coches fabricados hasta el 1 de noviembre de 2022: no cargan o se cortan a medias, a veces sin ningún aviso.[^1]",
+      "Peugeot paga el arreglo entero en coches de menos de cuatro años, sin límite de kilómetros, según publicó L'argus en 2025.[^1]"
+    ],
+    "claves": [
+      "Si carga bien en un punto rápido y mal en casa, sospecha del cargador interno.",
+      "También hubo una llamada a revisión en 2022 por cortes de corriente.[^2]",
+      "El e-2008, el Opel Corsa-e y el DS 3 llevan lo mismo.[^1]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "El cargador interno no carga o se corta[^1]",
+          "Desde julio de 2024",
+          "Fabricados hasta el 1/11/2022",
+          "Cambio del cargador interno"
+        ],
+        [
+          "Puede cortar la corriente en marcha[^2]",
+          "Abril de 2022",
+          "Del 3/7/2019 al 27/9/2020",
+          "Programa nuevo; a veces, cargador o convertidor"
+        ]
+      ],
+      "nota": "Datos de Francia. Pregunta a Peugeot España qué se aplica a tu coche."
+    },
+    "secciones": [
+      {
+        "titulo": "El cargador interno: cómo saber si es eso",
+        "bloques": [
+          "El cargador interno convierte la corriente de casa en la que necesita la batería. En carga rápida no se usa, y por eso da una pista clara:",
+          [
+            "Prueba en otro enchufe y con otro cable, para descartar lo barato.",
+            "Prueba en un punto de carga rápida. Si ahí carga bien, casi seguro que es el cargador interno.",
+            "Haz fotos y apunta fechas. Te servirán para reclamar."
+          ],
+          "Peugeot intentó arreglarlo primero con un programa nuevo y no funcionó, así que acabó cambiando la pieza por la de otro fabricante.[^1] Si te ofrecen solo actualizar, pregunta por el cambio."
+        ]
+      },
+      {
+        "titulo": "La llamada de 2022",
+        "bloques": [
+          "Un sistema de seguridad demasiado sensible podía cortar la corriente sin motivo. El coche perdía fuerza en marcha y costaba volver a arrancarlo durante unos minutos.[^2] En Francia fueron 4.763 e-208 y e-2008.[^2] Muchos se arreglaron en 20 minutos con un programa nuevo; otros necesitaron piezas.[^2]"
+        ]
+      },
+      {
+        "titulo": "Si compras uno de segunda mano",
+        "bloques": [
+          [
+            "Mira la fecha de fabricación. A partir de noviembre de 2022 ya llevan la pieza corregida.[^1]",
+            "Pide ver cómo carga en un poste normal, no solo en uno rápido.",
+            "Pregunta si ya le cambiaron el cargador y pide la factura."
+          ]
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Entra en la DGT con certificado digital o Cl@ve: verás si tu coche tiene avisos pendientes. Si el coche no es tuyo, puedes consultar por el bastidor.[^3] Que no salga nada puede significar que ya se hizo, así que pide el justificante al vendedor. La otra vía es un taller oficial Peugeot, con el número de bastidor."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Por qué mi e-208 no carga en casa y sí en un punto rápido?",
+        "respuesta": "Porque la carga rápida no pasa por el cargador interno. Si la de casa falla con varios enchufes y cables, lo más probable es que sea esa pieza."
+      },
+      {
+        "pregunta": "¿Lo paga Peugeot?",
+        "respuesta": "En Francia, al 100 % en coches de menos de cuatro años, según L'argus. En España, reclámalo en tu concesionario aportando la fecha de fabricación y las pruebas."
+      },
+      {
+        "pregunta": "¿Le pasa también al e-2008?",
+        "respuesta": "Sí. Llevan el mismo sistema, y están en las mismas campañas."
+      },
+      {
+        "pregunta": "¿Cuesta algo arreglar una llamada a revisión?",
+        "respuesta": "No. Lo paga la marca, aunque el coche sea de segunda mano o ya no tenga garantía."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "L'argus, fallo del cargador interno (03/04/2025), consultada el 29/12/2026",
+        "urls": [
+          "https://www.largus.fr/actualite-automobile/peugeot-e-208-et-e-2008-la-defaillance-du-chargeur-embarque-pris-en-charge-par-stellantis-30039741.html"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "L'argus, llamada a revisión de 5.761 coches (20/04/2022), consultada el 29/12/2026",
+        "urls": [
+          "https://www.largus.fr/actualite-automobile/peugeot-e-208-e-2008-ds-3-e-tense-un-rappel-de-5-761-exemplaires-20000286.html"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "DGT, llamadas a revisión de un vehículo, consultada el 29/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ],
+    "fecha": "29/12/2026"
+  },
+  {
+    "id": "dacia-spring",
+    "titulo": "Problemas del Dacia Spring: suspensión, cinturón y carga",
+    "descripcion": "Qué falla en el Dacia Spring según la inspección alemana, qué llamadas a revisión tiene y qué revisar antes de comprar uno de segunda mano.",
+    "respuesta": [
+      "El punto débil del Dacia Spring es la suspensión. El informe TÜV 2026 encontró fallos en los anclajes de los ejes 20,5 veces más a menudo que en la media, ya en la primera inspección, a los tres años.[^1]",
+      "En cambio, da pocas averías en carretera: en las estadísticas de asistencia del club alemán ADAC no sale ningún punto conflictivo.[^1]"
+    ],
+    "claves": [
+      "Suspensión, luces y frenos: lo que más cae en la inspección.[^1]",
+      "Llamada de 2022 por el cinturón trasero derecho.[^2]",
+      "Una estrella de cinco en las pruebas de choque de Euro NCAP.[^1]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "Anclajes de los ejes gastados[^1]",
+          "Informe de 2026",
+          "Desde los 3 años",
+          "Revisar en un taller y cambiar lo gastado"
+        ],
+        [
+          "El cinturón trasero derecho puede no sujetar bien[^2]",
+          "Noviembre de 2022",
+          "Vendidos del 26/4 al 4/10/2022",
+          "Revisión en Dacia"
+        ],
+        [
+          "La unidad de carga puede fallar[^3]",
+          "2023",
+          "1.730 coches fabricados de julio a octubre de 2022",
+          "Revisión y programa nuevo"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Lo que sale mal en la inspección",
+        "bloques": [
+          "El informe TÜV recoge las inspecciones obligatorias de Alemania, parecidas a nuestra ITV. En el Spring destacan para mal los anclajes de los ejes, las luces de cruce, las traseras y los frenos de pie y de mano.[^1] Salen bien la dirección, la transmisión y, algo raro en un eléctrico, los discos de freno.[^1]",
+          "Si oyes golpes al pasar un badén o el volante vibra, llévalo a mirar antes de la ITV."
+        ]
+      },
+      {
+        "titulo": "Las llamadas a revisión",
+        "bloques": [
+          "Francia publicó una en noviembre de 2022: el enrollador del cinturón trasero derecho puede fallar y sujetar menos en un choque.[^2]",
+          "En 2023 se contó otra en Rumanía, de 1.730 coches, por la unidad de carga. Se revisa y, si hace falta, se le pone un programa nuevo.[^3]"
+        ]
+      },
+      {
+        "titulo": "Seguridad y uso",
+        "bloques": [
+          "El Spring sacó una estrella de cinco en Euro NCAP.[^1] Y la versión antigua de 45 CV tarda 19,1 segundos en llegar a 100 km/h, algo a tener en cuenta si vas a incorporarte a autovías.[^1] Es un coche para ciudad y trayectos cortos."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Entra en la DGT con certificado digital o Cl@ve: verás si tu coche tiene avisos pendientes. Si el coche no es tuyo, puedes consultar por el bastidor.[^4] Que no salga nada puede significar que ya se hizo, así que pide el justificante al vendedor. La otra vía es un taller oficial Dacia, con el número de bastidor."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Es fiable el Dacia Spring?",
+        "respuesta": "Se avería poco en carretera, pero en la inspección alemana sale mal la suspensión desde los tres años. Conviene revisarla antes de cada ITV."
+      },
+      {
+        "pregunta": "¿Qué miro en un Spring de segunda mano?",
+        "respuesta": "Que no haga ruidos la suspensión, que las luces y el freno de mano vayan bien, que cargue en un enchufe normal y que tenga hechas las llamadas a revisión."
+      },
+      {
+        "pregunta": "¿Es seguro el Dacia Spring?",
+        "respuesta": "Sacó una estrella de cinco en Euro NCAP, de las notas más bajas. Para ciudad cumple, pero en carretera hay opciones más seguras."
+      },
+      {
+        "pregunta": "¿Cuesta algo arreglar una llamada a revisión?",
+        "respuesta": "No. Lo paga la marca, aunque el coche sea de segunda mano o ya no tenga garantía."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Stimme.de con la agencia dpa, el Dacia Spring en el informe TÜV 2026, consultada el 29/12/2026",
+        "urls": [
+          "https://www.stimme.de/leben/autostimme/auto_verkehr/erschwinglich-mit-haken-der-dacia-spring-beim-tuev-art-5143278"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "RappelConso (Francia), ficha a12/01662/22, recogida por Contrôle Technique Fiabilité, consultada el 29/12/2026",
+        "urls": [
+          "https://controle-technique-fiabilite.com/rappels/dacia-spring"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Notebookcheck, 1.730 Dacia Spring a revisión, consultada el 29/12/2026",
+        "urls": [
+          "https://www.notebookcheck.net/Over-1-700-Dacia-Spring-recalled-due-to-charger-issues.716300.0.html"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "DGT, llamadas a revisión de un vehículo, consultada el 29/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ],
+    "fecha": "29/12/2026"
+  },
+  {
+    "id": "volkswagen-id-3",
+    "titulo": "Problemas del Volkswagen ID.3: batería y revisiones",
+    "descripcion": "Las dos llamadas a revisión de 2026 por la batería del Volkswagen ID.3, qué fechas de fabricación entran, el límite del 80 % y cómo mirar el tuyo.",
+    "respuesta": [
+      "Lo importante en un ID.3 es la batería. En 2026 ha tenido dos llamadas a revisión: una en marzo, por módulos fuera de medida, y otra en octubre, porque puede calentarse demasiado con mucha carga y provocar un incendio.[^1][^2]",
+      "En la de octubre entran coches fabricados entre el 13 de julio de 2022 y el 6 de junio de 2025, pero no todos. Lo decide el número de bastidor.[^1]"
+    ],
+    "claves": [
+      "Campaña 93MF, de octubre: carga limitada al 80 % hasta que se arregle.[^3][^4]",
+      "Campaña 93MI, de marzo: revisión, programa nuevo y cambio de módulos si toca.[^2]",
+      "Un coche puede estar en las dos, en una o en ninguna.[^4]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "La batería puede sobrecalentarse con mucha carga (93MF)[^1]",
+          "Octubre de 2026",
+          "Fabricados del 13/7/2022 al 6/6/2025",
+          "Límite del 80 % y arreglo posterior"
+        ],
+        [
+          "Módulos de batería fuera de medida (93MI)[^2]",
+          "Marzo de 2026",
+          "Fabricados hasta agosto de 2024",
+          "Programa nuevo, revisión y cambio de módulos si toca"
+        ]
+      ],
+      "nota": "Las dos campañas cubren también otros modelos ID. de Volkswagen."
+    },
+    "secciones": [
+      {
+        "titulo": "Qué hacer si el tuyo está afectado",
+        "bloques": [
+          [
+            "Carga hasta el 80 % como mucho, aunque el coche te deje más.",
+            "Pide cita en el taller oficial con el bastidor y el código de la campaña, 93MF o 93MI.",
+            "Guarda la orden de trabajo cerrada. La necesitarás si lo vendes."
+          ],
+          "El límite del 80 % es provisional, no es el arreglo. Volkswagen de Dinamarca espera la solución para el primer trimestre de 2027.[^5]"
+        ]
+      },
+      {
+        "titulo": "¿Cuántos coches son?",
+        "bloques": [
+          "La llamada de marzo afecta a unos 94.000 coches en todo el mundo, contando otros modelos ID. y el Cupra Born.[^2] Las de octubre suman unos 72.700.[^4] No hemos encontrado la cifra de España."
+        ]
+      },
+      {
+        "titulo": "Si compras uno de segunda mano",
+        "bloques": [
+          "No lo descartes solo por la fecha. Pide el bastidor, compruébalo y, si tiene una campaña abierta, que el vendedor la cierre antes de pagar. Un certificado de salud de la batería no vale para esto: dice cuánta capacidad le queda, no si la llamada está hecha."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Entra en la DGT con certificado digital o Cl@ve: verás si tu coche tiene avisos pendientes. Si el coche no es tuyo, puedes consultar por el bastidor.[^6] Que no salga nada puede significar que ya se hizo, así que pide el justificante al vendedor. La otra vía es un taller oficial Volkswagen, con el número de bastidor."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Mi ID.3 se puede incendiar?",
+        "respuesta": "Volkswagen avisa de ese riesgo en los coches de la campaña, y por eso pide el límite del 80 %. Mira el bastidor y, si está dentro, respétalo hasta que lo arreglen."
+      },
+      {
+        "pregunta": "¿Cuánta autonomía pierdo cargando al 80 %?",
+        "respuesta": "Una quinta parte. Si con el 100 % haces 400 km, con el 80 % harás unos 320."
+      },
+      {
+        "pregunta": "¿El ID.3 Neo está afectado?",
+        "respuesta": "La campaña de octubre es para coches fabricados hasta el 6 de junio de 2025. Si el tuyo es posterior, no entra en ella. Aun así, el bastidor es lo que lo confirma."
+      },
+      {
+        "pregunta": "¿Cuesta algo arreglar una llamada a revisión?",
+        "respuesta": "No. Lo paga la marca, aunque el coche sea de segunda mano o ya no tenga garantía."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Safety Gate UE, alerta SR/03126/26 (campaña 93MF), consultada el 29/12/2026",
+        "urls": [
+          "https://ec.europa.eu/safety-gate-alerts/api/download/notification/detail/pdf/10119519/en"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "VAU-MAX, llamada a revisión de marzo de 2026 (25/03/2026), consultada el 29/12/2026",
+        "urls": [
+          "https://www.vau-max.de/magazin/news/vw-rueckruf-elektroautos-brandgefahr-id-modelle-2026.10944"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "Volkswagen Reino Unido, campañas de la batería de alta tensión, consultada el 26/12/2026",
+        "urls": [
+          "https://www.volkswagen.co.uk/en/owners-and-services/my-car/battery-recall-campaign.html"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "BD Kanzlei, despacho de abogados alemán, comparativa de las dos campañas, consultada el 29/12/2026",
+        "urls": [
+          "https://www.bd-kanzlei.de/verkehrsrecht/e-auto/brandgefahr/vw-id-cupra/"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "Dr. Stoll & Kollegen, despacho de abogados alemán (10/11/2026), consultada el 29/12/2026",
+        "urls": [
+          "https://www.dr-stoll-kollegen.de/news-urteile/e-mobilitaet/eu-safety-gate-warnt-vor-brandgefahr-bei-vw-id-cupra-born-und-id-buzz"
+        ]
+      },
+      {
+        "n": 6,
+        "texto": "DGT, llamadas a revisión de un vehículo, consultada el 29/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ],
+    "fecha": "29/12/2026"
+  },
+  {
+    "id": "cupra-born",
+    "titulo": "Problemas del Cupra Born: las revisiones de la batería",
+    "descripcion": "El Cupra Born tiene dos llamadas a revisión en 2026 por la batería: qué fechas de fabricación entran, qué hace el taller y qué pedir si lo compras.",
+    "respuesta": [
+      "El Cupra Born ha tenido en 2026 dos llamadas a revisión por la batería. La de octubre, con código 93W4, es para coches fabricados del 12 de septiembre de 2022 al 16 de mayo de 2024: con mucha carga, la batería puede calentarse demasiado.[^1]",
+      "No entran todos los de esas fechas. Se sabe con el número de bastidor."
+    ],
+    "claves": [
+      "Campaña 93W4: 4.691 Born en todo el mundo.[^2]",
+      "Campaña 93S4, de marzo: casi 19.500 coches de Cupra.[^3]",
+      "Hasta el arreglo, carga limitada al 80 %.[^1]"
+    ],
+    "tabla": {
+      "cabeceras": [
+        "Fallo",
+        "Fecha",
+        "Qué coches",
+        "Solución"
+      ],
+      "filas": [
+        [
+          "La batería puede sobrecalentarse con mucha carga (93W4)[^1]",
+          "Octubre de 2026",
+          "Fabricados del 12/9/2022 al 16/5/2024",
+          "Límite del 80 % y, si toca, cambio de módulos o de batería[^2]"
+        ],
+        [
+          "Módulos de batería fuera de medida (93S4)[^3]",
+          "Marzo de 2026",
+          "Fabricados del 7/2/2022 al 21/4/2024[^4]",
+          "Programa nuevo, revisión y cambio de módulos si toca"
+        ]
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "En qué se diferencian las dos campañas",
+        "bloques": [
+          "La de marzo busca módulos que no cumplen las medidas. Puedes notar menos autonomía o un aviso en el cuadro, y en el peor caso podría haber un incendio.[^3]",
+          "La de octubre es por el calor con la batería muy cargada, y por eso trae el límite del 80 %.[^1] Haber pasado la primera no te libra de la segunda."
+        ]
+      },
+      {
+        "titulo": "Qué pedir en el taller",
+        "bloques": [
+          [
+            "Que miren tu bastidor para los dos códigos: 93S4 y 93W4.",
+            "Que te digan si han cambiado módulos o solo han actualizado el programa.",
+            "Un papel con la campaña cerrada, el bastidor y la fecha."
+          ]
+        ]
+      },
+      {
+        "titulo": "El mismo problema en Volkswagen",
+        "bloques": [
+          "El Born comparte plataforma con el ID.3, y Volkswagen tiene sus propias campañas por lo mismo, con otros códigos.[^3] Si buscas información del Born, fíjate en que hable del 93W4 y no solo de los códigos de Volkswagen."
+        ]
+      },
+      {
+        "titulo": "Cómo comprobar tu coche en España",
+        "bloques": [
+          "Entra en la DGT con certificado digital o Cl@ve: verás si tu coche tiene avisos pendientes. Si el coche no es tuyo, puedes consultar por el bastidor.[^5] Que no salga nada puede significar que ya se hizo, así que pide el justificante al vendedor. La otra vía es un taller oficial Cupra, con el número de bastidor."
+        ]
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué Cupra Born están afectados?",
+        "respuesta": "Algunos de los fabricados entre febrero de 2022 y mayo de 2024. La fecha orienta, pero solo el bastidor lo confirma."
+      },
+      {
+        "pregunta": "¿Puedo cargarlo al 100 %?",
+        "respuesta": "Si está en la campaña 93W4 y aún no se ha arreglado, no: hasta el 80 %. Si no está afectado, sigue lo que diga el manual."
+      },
+      {
+        "pregunta": "¿Me cambian la batería entera?",
+        "respuesta": "Solo si hace falta. Lo normal es revisar, actualizar el programa y, si sale algún módulo malo, cambiar ese módulo."
+      },
+      {
+        "pregunta": "¿Cuesta algo arreglar una llamada a revisión?",
+        "respuesta": "No. Lo paga la marca, aunque el coche sea de segunda mano o ya no tenga garantía."
+      }
+    ],
+    "fuentes": [
+      {
+        "n": 1,
+        "texto": "Coche Acertado, alertas europeas de batería de Volkswagen ID. y Cupra Born (06/12/2026), consultada el 29/12/2026",
+        "urls": [
+          "https://cocheacertado.com/volkswagen-id-cupra-born-alerta-bateria/"
+        ]
+      },
+      {
+        "n": 2,
+        "texto": "Dr. Stoll & Kollegen, despacho de abogados alemán (10/11/2026), consultada el 29/12/2026",
+        "urls": [
+          "https://www.dr-stoll-kollegen.de/news-urteile/e-mobilitaet/eu-safety-gate-warnt-vor-brandgefahr-bei-vw-id-cupra-born-und-id-buzz"
+        ]
+      },
+      {
+        "n": 3,
+        "texto": "VAU-MAX, llamada a revisión de marzo de 2026 (25/03/2026), consultada el 29/12/2026",
+        "urls": [
+          "https://www.vau-max.de/magazin/news/vw-rueckruf-elektroautos-brandgefahr-id-modelle-2026.10944"
+        ]
+      },
+      {
+        "n": 4,
+        "texto": "BD Kanzlei, despacho de abogados alemán, comparativa de las dos campañas, consultada el 29/12/2026",
+        "urls": [
+          "https://www.bd-kanzlei.de/verkehrsrecht/e-auto/brandgefahr/vw-id-cupra/"
+        ]
+      },
+      {
+        "n": 5,
+        "texto": "DGT, llamadas a revisión de un vehículo, consultada el 29/12/2026",
+        "urls": [
+          "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html",
+          "https://sede.dgt.gob.es/en/vehiculos/informacion-de-vehiculos/llamadas-a-revision-de-un-vehiculo/index.html"
+        ]
+      }
+    ],
+    "fecha": "29/12/2026"
   }
 ]

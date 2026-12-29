@@ -6,10 +6,13 @@ import { COCHES_CARGA } from "../src/lib/carga.ts";
 const leer = (f) => JSON.parse(readFileSync(new URL(`../src/datos/${f}`, import.meta.url), "utf8"));
 const { coches } = leer("fichas-coches.json");
 const top = leer("coches-top.json").modelos.map((m) => m.id);
+const ids = new Set(coches.map((c) => c.id));
 const duelos = [...readFileSync(new URL("../src/lib/duelos.ts", import.meta.url), "utf8").matchAll(/\{ a: "([^"]+)", b: "([^"]+)"/g)].map((m) => [m[1], m[2]]);
 
 test("hay ficha de cada coche del top y sus datos son creíbles", () => {
-  assert.deepEqual(coches.map((c) => c.id).sort(), [...top].sort());
+  const ids = coches.map((c) => c.id);
+  for (const id of top) assert.ok(ids.includes(id), id);
+  assert.equal(new Set(ids).size, ids.length);
   for (const c of coches) {
     assert.ok(c.largo > 340 && c.largo < 500 && c.ancho > 160 && c.ancho < 200 && c.alto > 140 && c.alto < 180, c.id);
     for (const v of c.versiones) {
@@ -30,6 +33,6 @@ test("la batería y la potencia coinciden con las de la calculadora de carga", (
 
 test("las comparativas son de coches con ficha y no se repiten", () => {
   assert.ok(duelos.length >= 15);
-  for (const [a, b] of duelos) assert.ok(a !== b && top.includes(a) && top.includes(b), `${a} ${b}`);
+  for (const [a, b] of duelos) assert.ok(a !== b && ids.has(a) && ids.has(b), `${a} ${b}`);
   assert.equal(new Set(duelos.map((d) => [...d].sort().join())).size, duelos.length);
 });

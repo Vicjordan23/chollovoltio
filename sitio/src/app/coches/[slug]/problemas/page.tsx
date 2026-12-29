@@ -8,7 +8,7 @@ import { TextoNotas } from "@/components/TextoNotas";
 import { TiraChollos } from "@/components/TiraChollos";
 import { chollosSoloDeModelo, primeros } from "@/datos/chollos";
 import { rutaCargador } from "@/lib/cargador";
-import { FICHA_POR_ID } from "@/lib/fichas";
+import { esTop, FICHA_POR_ID } from "@/lib/fichas";
 import { FECHA_PROBLEMAS, PROBLEMAS, PROBLEMAS_POR_ID, rutaProblemas } from "@/lib/problemas";
 import { metaPagina } from "@/lib/seo";
 
@@ -98,7 +98,7 @@ export default async function PaginaProblemas({ params }: PageProps<"/coches/[sl
         <h2 className="text-2xl font-semibold">Te puede servir</h2>
         <ul className="list-disc space-y-1 pl-5">
           <li><Link href={`/coches/${f.id}`} className={ENLACE}>Ficha del {f.nombre}: maletero, medidas y autonomía</Link></li>
-          <li><Link href={rutaCargador(f.id)} className={ENLACE}>Qué cargador y qué cable necesita el {f.nombre}</Link></li>
+          {esTop(f) && <li><Link href={rutaCargador(f.id)} className={ENLACE}>Qué cargador y qué cable necesita el {f.nombre}</Link></li>}
           {PROBLEMAS.filter((o) => o.id !== p.id).map((o) => (
             <li key={o.id}><Link href={rutaProblemas(o.id)} className={ENLACE}>Problemas del {FICHA_POR_ID.get(o.id)!.nombre}</Link></li>
           ))}
@@ -107,7 +107,7 @@ export default async function PaginaProblemas({ params }: PageProps<"/coches/[sl
       <AvisoTelegram pos="coches" />
 
       <section className="flex ancho-texto flex-col gap-2 text-sm text-texto-suave">
-        <h2 className="font-semibold">Fuentes, consultadas el {FECHA_PROBLEMAS}</h2>
+        <h2 className="font-semibold">Fuentes, consultadas el {p.fecha ?? FECHA_PROBLEMAS}</h2>
         <ol className="space-y-1">
           {p.fuentes.map((x) => (
             <li key={x.n} id={`fuente-${x.n}`} className="scroll-mt-24">

@@ -7,6 +7,8 @@ export interface ProblemasCoche {
   titulo: string;
   descripcion: string;
   respuesta: string[];
+  /** Cuándo se consultaron sus fuentes, si no fue en FECHA_PROBLEMAS. */
+  fecha?: string;
   claves: string[];
   tabla: { cabeceras: string[]; filas: string[][]; nota?: string };
   secciones: { titulo: string; bloques: (string | string[])[] }[];

@@ -107,15 +107,27 @@ jobs:
       - name: Publicar en TikTok
         if: ${{ !cancelled() }}
         run: python3 publicar_tiktok.py   # elige el canal por TIKTOK_CANAL
-      # 29/12/2026: los reels «video-…» de hoy, también en YouTube y Threads (Buffer). Empieza solo cuando la cuenta esté conectada en Buffer.
-      - name: Publicar en YouTube y Threads
+      # 29/12/2026: los reels «video-…» de hoy, también en Threads (Buffer). Empieza solo cuando la cuenta esté conectada en Buffer.
+      - name: Publicar en Threads
         if: ${{ !cancelled() }}
         continue-on-error: true
         timeout-minutes: 4
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_MARCA: voltio
-          BUFFER_REDES: youtube threads
+          BUFFER_REDES: threads
           THREADS_TEMA: Coche eléctrico
+          GUARDAR_GIT: "1"
+        run: python3 publicar_redes_buffer.py
+      # 29/12/2026: vic conectó los YouTube cruzados en Buffer, así que aquí se sube el de la otra web (brico).
+      - name: Publicar en el YouTube de brico
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_MARCA: brico
+          BUFFER_ORIGEN: Vicjordan23/chollobrico
+          BUFFER_REDES: youtube
           GUARDAR_GIT: "1"
         run: python3 publicar_redes_buffer.py

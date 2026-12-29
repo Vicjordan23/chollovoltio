@@ -1,5 +1,5 @@
 import { CHOLLOS, chollosDeVersion, finalDe, ordenar, primeros, type CholloOficial } from "@/datos/chollos";
-import { fichaIndexable } from "@/datos/textos";
+import { fichaConTexto } from "@/datos/textos";
 import { GUIAS, type BloqueGuia, type Guia } from "./guias";
 
 /** Mínimo de productos para pintar un bloque: una fila de 1 o 2 productos no aporta. */
@@ -20,10 +20,10 @@ export function listaDelBloque(b: BloqueGuia): CholloOficial[] {
   return lista;
 }
 
-/** Prefiere fichas indexables (con texto propio); si hay pocas, usa todas. */
+/** Prefiere fichas con texto propio; si hay pocas, usa todas. */
 export function seleccion(b: BloqueGuia): CholloOficial[] {
   const lista = listaDelBloque(b);
-  const preferidas = lista.filter(fichaIndexable);
+  const preferidas = lista.filter(fichaConTexto);
   return primeros(ordenar(preferidas.length >= MIN_BLOQUE ? preferidas : lista, b.orden ?? "destacados"), POR_BLOQUE);
 }
 

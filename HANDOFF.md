@@ -54,3 +54,9 @@
 ## 28/12/2026 - Datos falsos en «Los mejores…» (repaso de los agentes de Muse)
 - Balizas: «Datos hasta 59/2021» salía de leer «RD 159/2021» como una fecha; ahora solo valen años desde 2030. Cables: la lista ya no mezcla wallbox, bolsas ni soportes, y no dice «el más largo de la lista». Alfombrillas: fuera cajas y organizadores.
 - Deshacer: revertir el PR.
+
+## 29/12/2026 - Todas las fichas abiertas a Google y /favicon.ico
+
+- Decisión de vic: las fichas de producto dejan de llevar `noindex` y entran todas en el sitemap (`TODAS_ABIERTAS` en `datos/textos.ts`). La puerta de calidad de antes se llama ahora `fichaConTexto` y solo ordena las fotos de las guías.
+- `/favicon.ico` daba 404: ahora está en `public/`.
+- Medir hacia el 26/1: páginas indexadas y «Rastreada, actualmente sin indexar». Si bajan las guías, poner `TODAS_ABIERTAS` en `false`.

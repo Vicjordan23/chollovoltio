@@ -630,7 +630,8 @@
     "facebook": {
       "estado": "publicado",
       "fecha": "2026-12-29 20:01 UTC",
-      "id": "1880554513066640"
+      "id": "1880554513066640",
+      "comentario": "ok"
     }
   }
 }

@@ -69,3 +69,8 @@
 - Cada ficha enlaza la página de su accesorio y modelo (`/modelo/<modelo>/<categoría>`).
 - Título y descripción propios en asiento, limpieza, seguridad y otros.
 - Medir hacia el 26/1/2027 en Search Console. Deshacer: revertir el PR.
+
+## 30/12/2026 - Pinterest (pedido de Vic)
+- `pines.py` + workflow «Pins de Pinterest» (3 al día, igual que en Chollobrico): láminas de solo texto con fichas de coches, comparativas, carga, problemas y consejos. Sin fotos de Amazon ni precios.
+- Textos: `sitio/src/lib/pines.ts` → `/pines.json`. Canales: `/pinterest/{coches,comparativas,carga,problemas,consejos}.xml` (`sitio/pinterest.mjs`, lee la rama `pines`). `hechos.json`, en esa rama, guarda qué ha salido ya: no borrarla.
+- Vic reclama la web en Pinterest y conecta cada canal a su tablero. Deshacer: apagar el workflow y quitar los canales en Pinterest.

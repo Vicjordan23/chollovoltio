@@ -3,6 +3,7 @@
 // El HTML y los datos de navegación se revalidan siempre; los archivos de /_next/static siguen cacheados (nombre con hash).
 import opennext from "./.open-next/worker.js";
 import { conCopia } from "./cache-paginas.mjs";
+import { canalPinterest } from "./pinterest.mjs";
 
 // En el recuento propio, la red de la que llega la visita (para apartar centros de datos). Nunca la que mande el navegador.
 function conRed(peticion) {
@@ -29,6 +30,8 @@ const sinCacheVieja = {
   async fetch(original, env, ctx) {
     const unica = direccionUnica(original);
     if (unica) return unica;
+    const canal = await canalPinterest(original);
+    if (canal) return canal;
     const peticion = conRed(original);
     const res = await conCopia(peticion, env.VERSION?.id, ctx, () => opennext.fetch(peticion, env, ctx));
     if (!/s-maxage|stale-while-revalidate/.test(res.headers.get("cache-control") ?? "")) return res;

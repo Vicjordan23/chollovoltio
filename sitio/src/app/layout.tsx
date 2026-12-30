@@ -40,6 +40,8 @@ export const metadata: Metadata = {
   openGraph: { siteName: "Chollo Voltio", locale: "es_ES", type: "website", images: [OG_POR_DEFECTO] },
   twitter: { card: "summary_large_image", images: [OG_POR_DEFECTO] },
   robots: INDEXAR ? undefined : { index: false, follow: false },
+  // Pinterest: demuestra que la web es de vic (30/12/2026). No quitar o se pierden los pins automáticos.
+  verification: { other: { "p:domain_verify": "246539218ba71e85f0ce356007c1724c" } },
 };
 
 

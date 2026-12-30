@@ -10,9 +10,10 @@
       "id": "6b34f2aeefeef029ca053530"
     },
     "video-cafes-voltio": {
-      "estado": "revisar",
+      "estado": "enviado",
       "fecha": "2026-12-30",
-      "intentos": 1
+      "intentos": 1,
+      "id": "6b351d470ddb17bb3ee9df76"
     }
   }
 }

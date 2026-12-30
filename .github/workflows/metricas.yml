@@ -27,6 +27,7 @@ jobs:
       - name: Leer cifras de YouTube, X y Pinterest
         continue-on-error: true
         env:
+          PINTEREST_USUARIO: chollovoltio
           YOUTUBE_CLIENTE: ${{ secrets.YOUTUBE_CLIENTE }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_X }}

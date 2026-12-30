@@ -29,6 +29,7 @@ jobs:
         env:
           YOUTUBE_CLIENTE: ${{ secrets.YOUTUBE_CLIENTE }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_X }}
         run: python metricas_redes.py
       - name: Guardar
         run: |

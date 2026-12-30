@@ -37,7 +37,7 @@ GANCHO_EJEMPLO = {"tesla": "Tu Tesla es un horno al sol", "recetas": "Se te pega
 SITIOS = {
     "tesla": {
         "marca": "tesla", "url": "https://chollesla.es", "campana": "real-", "canal": "t.me/chollesla",
-        "tag_telegram": "teslaaccesorios-21", "color": "#E31937",
+        "tag_telegram": "teslatelegram-21", "color": "#E31937",
         "voces": ["Fenrir", "Orus", "Charon", "Puck", "Algenib", "Iapetus"], "edge": ["es-ES-AlvaroNeural"],
         "locutor": "Creador joven de vídeos de coches eléctricos hablando a cámara a un amigo",
         "ganchos": [("¿Aún no lo llevas en tu Tesla?", "PARA TU TESLA"), ("¿Tienes un Tesla? Mira esto.", "MIRA ESTO"),
@@ -46,7 +46,7 @@ SITIOS = {
     },
     "recetas": {
         "marca": "recetas", "url": "https://recetasdeairfryer.com", "campana": "video-", "canal": "t.me/recetasdeairfryer_es",
-        "tag_telegram": "freidorastelegram-21", "color": "#B5451B",
+        "tag_telegram": "freidoras002-21", "color": "#B5451B",
         "voces": ["Kore", "Aoede", "Leda", "Zephyr", "Despina", "Callirrhoe"], "edge": ["es-ES-ElviraNeural", "es-ES-XimenaNeural"],
         "locutor": "Presentadora de cocina cercana y alegre, hablando a cámara a una amiga",
         "ganchos": [("¿Cocinas con freidora de aire? Mira esto.", "MIRA ESTO"), ("¿Has visto lo que ha bajado hoy?", "HA BAJADO"),

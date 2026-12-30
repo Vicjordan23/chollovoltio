@@ -2,8 +2,8 @@
 """Comprueba que todo enlace de Amazon de Chollo Voltio lleva la etiqueta de afiliado de su canal.
 
 Etiquetas de la marca (todas en la misma cuenta de Amazon Afiliados):
-    chollovoltioweb-21   la web chollovoltio.es (botones «Ver en Amazon», cesta, salida /ir/)
-    chollovoltiotg-21    el canal de Telegram @CholloVoltio
+    chollovoltioweb-21   la web chollovoltio.es (botones «Ver en Amazon», cesta, salida /ir/), Telegram y redes
+    chollovoltiotg-21    la que llevaba Telegram antes de juntarlas; solo en mensajes ya publicados
     chollovoltio-21      la búsqueda del catálogo (AMAZON_TAG de GitHub); no sale en enlaces públicos nuevos
 
 Dos modos:
@@ -22,9 +22,10 @@ import urllib.request
 from pathlib import Path
 
 TAG_WEB = "chollovoltioweb-21"  # = sitio/src/core/afiliado.ts
-TAG_TELEGRAM = "chollovoltiotg-21"  # = publicar.py
+TAG_TELEGRAM = TAG_WEB  # = publicar.py; una sola etiqueta para toda la marca
+TAG_TELEGRAM_ANTES = "chollovoltiotg-21"  # mensajes ya publicados
 TAG_BUSQUEDA = "chollovoltio-21"  # = variable AMAZON_TAG de GitHub
-TAGS_MARCA = {TAG_WEB, TAG_TELEGRAM, TAG_BUSQUEDA}
+TAGS_MARCA = {TAG_WEB, TAG_TELEGRAM_ANTES, TAG_BUSQUEDA}
 AQUI = Path(__file__).resolve().parent
 
 # Etiquetas de Amazon (todas acaban en -21 en Amazon.es)
@@ -83,7 +84,7 @@ def revisar_texto(nombre, texto, validas):
 
 PAGINAS = [("https://chollovoltio.es/", {TAG_WEB}), ("https://chollovoltio.es/mejores", {TAG_WEB}),
            # los mensajes de Telegram anteriores al 16/12 llevan chollovoltio-21 y siguen valiendo
-           ("https://t.me/s/CholloVoltio", {TAG_TELEGRAM, TAG_BUSQUEDA})]
+           ("https://t.me/s/CholloVoltio", {TAG_TELEGRAM, TAG_TELEGRAM_ANTES, TAG_BUSQUEDA})]
 
 
 def revisar_vivo():

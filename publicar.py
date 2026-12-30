@@ -133,7 +133,7 @@ def enviar(token, chat, p, texto, boton):
                                            "link_preview_options": {"is_disabled": True}}, {})
 
 
-TAG_TELEGRAM = "chollovoltiotg-21"  # etiqueta de este canal en Amazon Afiliados (comprobar_tags.py la vigila)
+TAG_TELEGRAM = "chollovoltioweb-21"  # la misma de la web: una sola etiqueta para toda la marca (comprobar_tags.py la vigila)
 
 
 def main():

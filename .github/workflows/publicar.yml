@@ -108,14 +108,14 @@ jobs:
         if: ${{ !cancelled() }}
         run: python3 publicar_tiktok.py   # elige el canal por TIKTOK_CANAL
       # 29/12/2026: los reels «video-…» de hoy, también en Threads (Buffer). Empieza solo cuando la cuenta esté conectada en Buffer.
-      - name: Publicar en Threads
+      - name: Publicar en Threads y en X
         if: ${{ !cancelled() }}
         continue-on-error: true
         timeout-minutes: 4
         env:
-          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_X || secrets.BUFFER_API_KEY }}   # cuenta de Buffer aparte para X
           BUFFER_MARCA: voltio
-          BUFFER_REDES: threads
+          BUFFER_REDES: threads twitter
           THREADS_TEMA: Coche eléctrico
           GUARDAR_GIT: "1"
         run: python3 publicar_redes_buffer.py

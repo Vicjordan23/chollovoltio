@@ -690,8 +690,9 @@
   },
   "video-muse-voltio-2026-12-30": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2026-12-30 19:01 UTC"
+      "estado": "publicado",
+      "fecha": "2026-12-30 19:01 UTC",
+      "id": "1223866716647257"
     }
   }
 }

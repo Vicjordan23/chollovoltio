@@ -16,9 +16,10 @@
       "id": "6b351d470ddb17bb3ee9df76"
     },
     "video-muse-voltio-2026-12-30": {
-      "estado": "revisar",
+      "estado": "enviado",
       "fecha": "2026-12-30",
-      "intentos": 1
+      "intentos": 1,
+      "id": "6b3555a3bb0f54f22d75659b"
     }
   }
 }

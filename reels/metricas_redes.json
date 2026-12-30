@@ -1,27 +1,35 @@
 {
- "generado": "2026-12-30T13:07:20Z",
+ "generado": "2026-12-30T22:55:28Z",
  "dias": 7,
  "youtube": {
   "usuario": "chollovoltio",
   "seguidores": 1,
-  "publicaciones": 1,
+  "publicaciones": 2,
   "vistas_total": 0,
-  "recientes": 1,
-  "vistas": 379,
-  "me_gusta": 5,
-  "ultimo": "2026-12-30T11:07:25Z",
-  "leido": "2026-12-30T13:07:20Z",
+  "recientes": 3,
+  "vistas": 2971,
+  "me_gusta": 17,
+  "ultimo": "2026-12-30T19:04:34Z",
+  "leido": "2026-12-30T22:55:28Z",
   "error": null
  },
  "x": {
   "usuario": "chollovoltio",
   "seguidores": 0,
-  "recientes": 1,
-  "vistas": 0,
+  "recientes": 3,
+  "vistas": 8,
   "me_gusta": 0,
-  "ultimo": "2026-12-30T12:01:57Z",
-  "leido": "2026-12-30T13:07:20Z",
+  "ultimo": "2026-12-30T19:04:10Z",
+  "leido": "2026-12-30T22:55:28Z",
   "error": null
  },
- "pinterest": null
+ "pinterest": {
+  "usuario": "chollovoltio",
+  "seguidores": 0,
+  "publicaciones": 5,
+  "leidos": 5,
+  "guardados": 0,
+  "leido": "2026-12-30T22:55:28Z",
+  "error": null
+ }
 }

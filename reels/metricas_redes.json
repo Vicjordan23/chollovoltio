@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T11:12:50Z",
+ "generado": "2026-12-30T12:09:38Z",
  "dias": 7,
  "youtube": {
   "usuario": "chollovoltio",
@@ -7,12 +7,21 @@
   "publicaciones": 1,
   "vistas_total": 0,
   "recientes": 1,
-  "vistas": 0,
-  "me_gusta": 0,
+  "vistas": 28,
+  "me_gusta": 1,
   "ultimo": "2026-12-30T11:07:25Z",
-  "leido": "2026-12-30T11:12:50Z",
+  "leido": "2026-12-30T12:09:38Z",
   "error": null
  },
- "x": null,
+ "x": {
+  "usuario": "chollovoltio",
+  "seguidores": 0,
+  "recientes": 1,
+  "vistas": 0,
+  "me_gusta": 0,
+  "ultimo": "2026-12-30T12:01:57Z",
+  "leido": "2026-12-30T12:09:38Z",
+  "error": null
+ },
  "pinterest": null
 }

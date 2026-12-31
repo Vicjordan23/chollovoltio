@@ -758,8 +758,9 @@
       "comentario": "ok"
     },
     "telegram": {
-      "estado": "revisar",
-      "fecha": "2026-12-31 19:02 UTC"
+      "estado": "publicado",
+      "fecha": "2026-12-31 19:02 UTC",
+      "id": "566"
     }
   }
 }

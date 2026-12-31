@@ -738,6 +738,10 @@
       "fecha": "2026-12-31 15:01 UTC",
       "id": "1523257529753746",
       "comentario": "ok"
+    },
+    "telegram": {
+      "estado": "revisar",
+      "fecha": "2026-12-31 15:02 UTC"
     }
   }
 }

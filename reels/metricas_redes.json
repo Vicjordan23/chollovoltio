@@ -1,35 +1,35 @@
 {
- "generado": "2027-01-01T13:55:52Z",
+ "generado": "2027-01-01T22:52:31Z",
  "dias": 7,
  "youtube": {
   "usuario": "chollovoltio",
-  "seguidores": 6,
-  "publicaciones": 6,
-  "vistas_total": 4220,
-  "recientes": 6,
-  "vistas": 4450,
-  "me_gusta": 29,
-  "ultimo": "2027-01-01T10:33:19Z",
-  "leido": "2027-01-01T13:55:52Z",
+  "seguidores": 8,
+  "publicaciones": 9,
+  "vistas_total": 4400,
+  "recientes": 9,
+  "vistas": 5728,
+  "me_gusta": 42,
+  "ultimo": "2027-01-01T21:11:44Z",
+  "leido": "2027-01-01T22:52:31Z",
   "error": null
  },
  "x": {
   "usuario": "chollovoltio",
   "seguidores": 0,
-  "recientes": 6,
+  "recientes": 9,
   "vistas": 8,
   "me_gusta": 0,
-  "ultimo": "2027-01-01T10:32:51Z",
-  "leido": "2027-01-01T13:55:52Z",
+  "ultimo": "2027-01-01T21:11:19Z",
+  "leido": "2027-01-01T22:52:31Z",
   "error": null
  },
  "pinterest": {
   "usuario": "chollovoltio",
   "seguidores": 0,
-  "publicaciones": 5,
-  "leidos": 5,
+  "publicaciones": 13,
+  "leidos": 11,
   "guardados": 0,
-  "leido": "2026-12-31T22:50:33Z",
-  "error": "widgets.pinterest.com respondió 429"
+  "leido": "2027-01-01T22:52:31Z",
+  "error": null
  }
 }

@@ -1,21 +1,21 @@
 {
- "generado": "2027-01-01T13:55:22Z",
+ "generado": "2027-01-01T22:52:18Z",
  "dias": 7,
  "facebook": {
   "pagina": "Chollo Voltio",
-  "seguidores": 4,
-  "me_gusta": 4,
-  "reels": 28,
-  "reels_leidos": 28,
-  "vistas": 6240
+  "seguidores": 10,
+  "me_gusta": 10,
+  "reels": 30,
+  "reels_leidos": 30,
+  "vistas": 15184
  },
  "instagram": {
   "usuario": "voltiochollo",
   "seguidores": 0,
-  "publicaciones": 52,
-  "reels": 28,
-  "reels_leidos": 28,
-  "vistas": 6293
+  "publicaciones": 56,
+  "reels": 30,
+  "reels_leidos": 30,
+  "vistas": 6469
  },
  "error": null,
  "avisos": null

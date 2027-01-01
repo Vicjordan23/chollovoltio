@@ -10,7 +10,12 @@ const nextConfig: NextConfig = {
       statusCode: 301,
     }));
     // EVDANCE se retiró entera (24/11/2026) y sus fichas seguían recibiendo visitas desde Google.
-    return [...sustituidos, { source: "/chollo/evdance-:resto", destination: "/categoria/carga", statusCode: 301 }];
+    // Seal se quedó con menos de 3 alfombrillas al pasar las cajas a «consola» (1/1/2027). Quitar si vuelve a tener 3.
+    return [
+      ...sustituidos,
+      { source: "/chollo/evdance-:resto", destination: "/categoria/carga", statusCode: 301 },
+      { source: "/modelo/byd-seal/alfombrillas", destination: "/modelo/byd-seal", statusCode: 302 },
+    ];
   },
   // Fotos reales de producto: solo de los hosts que acepta urlFoto() en @chollesla/core,
   // pedidas ya reducidas al CDN de cada tienda (src/lib/cargador-fotos.ts).

@@ -181,7 +181,7 @@ const GUIAS_DE_SIEMPRE: Guia[] = [
       "Busca bolsa de transporte y que el vendedor declare la certificación CE.",
     ],
     bloques: [
-      { titulo: "Cables y cargadores Tipo 2", categoria: "carga", orden: "barato" },
+      { titulo: "Cables y cargadores Tipo 2", categoria: "carga", buscar: "^(?!.*(bolsa|v2l|soporte)).*(cable|cargador|wallbox)", orden: "barato" },
       { titulo: "Para llevarlo ordenado en el maletero", categoria: "maletero", buscar: "organizador|bolsa" },
     ],
     preguntas: [

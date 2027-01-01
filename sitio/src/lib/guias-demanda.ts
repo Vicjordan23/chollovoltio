@@ -368,7 +368,7 @@ export const GUIAS_DEMANDA: Guia[] = [
       "Placas solares: si las tienes, busca un modelo que use el excedente con tu inversor.",
     ],
     bloques: [
-      { titulo: "Cargadores de pared", categoria: "carga", buscar: "wallbox|de pared|cargador de coche|estaci[oó]n de carga" },
+      { titulo: "Cargadores de pared", categoria: "carga", buscar: "^(?!.*(port[aá]til|schuko|bolsa)).*(wallbox|de pared|cargador de coche|estaci[oó]n de carga)" },
       { titulo: "Cables Tipo 2 para wallbox con toma", categoria: "carga", buscar: "cable.{0,30}tipo 2" },
     ],
     fuentes: [

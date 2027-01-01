@@ -1,0 +1,301 @@
+[
+ {
+  "id": "byd-atto-3",
+  "fecha": "27/12/2026",
+  "titulo": "BYD Atto 3: filtro de habitáculo, pantalla, ISOFIX y V2L",
+  "descripcion": "Filtro de habitáculo Bosch, pantalla según acabado, ISOFIX, V2L, barras de techo y batería de 12 V del BYD Atto 3, con el dato de la fuente.",
+  "respuesta": [
+   "El filtro de habitáculo del BYD Atto 3 es el Bosch 1 987 435 200.",
+   "La pantalla central es de 12,8 pulgadas en el Comfort y de 15,6 pulgadas en el Design.",
+   "Trae ISOFIX e i-Size en el acompañante delantero y en los asientos traseros exteriores, y función V2L de serie en ambos acabados."
+  ],
+  "piezas": [
+   {
+    "pieza": "barras de techo",
+    "medida": "Kit de fijación Thule 186148 para raíles integrados, máximo 75 kg del kit",
+    "version": "Comfort y Design",
+    "nota": "Solo para coches con raíles integrados. Mira en el configurador de Thule qué barras van con este kit.",
+    "fuente": "https://www.thule.com/-/s/approved/std.lang.all/74/02/1357402.pdf?rev=2.4"
+   },
+   {
+    "pieza": "isofix",
+    "medida": "ISOFIX e i-Size en acompañante delantero y asientos traseros exteriores, de serie",
+    "version": "Comfort y Design (ficha 2025)",
+    "fuente": "https://www.byd.com/material/byd-site/es-es/pdfs/atto-3/ATTO3-2025-BPS-ES-V1-web.pdf"
+   },
+   {
+    "pieza": "v2l",
+    "medida": "Carga bidireccional de serie",
+    "version": "Comfort y Design (ficha 2025)",
+    "nota": "La ficha oficial no dice la potencia.",
+    "fuente": "https://www.byd.com/material/byd-site/es-es/pdfs/atto-3/ATTO3-2025-BPS-ES-V1-web.pdf"
+   },
+   {
+    "pieza": "filtro de habitáculo",
+    "medida": "Bosch 1 987 435 200",
+    "version": "Atto 3",
+    "fuente": "https://www.boschaftermarket.com/xrm/media/images/parts/filters_1/pdf_32/es_1/aplicaciones_hev_ev_filtros_para_habitculo.pdf"
+   },
+   {
+    "pieza": "pantalla",
+    "medida": "12,8 pulgadas (32,5 cm) rotativa",
+    "version": "Comfort",
+    "fuente": "https://www.byd.com/es-es/news-list/el-byd-atto-3--ahora-mas-atractivo--nuevo-diseno--mas-equipamien"
+   },
+   {
+    "pieza": "pantalla",
+    "medida": "15,6 pulgadas (39,6 cm)",
+    "version": "Design",
+    "fuente": "https://www.byd.com/es-es/news-list/el-byd-atto-3--ahora-mas-atractivo--nuevo-diseno--mas-equipamien"
+   },
+   {
+    "pieza": "batería 12 V",
+    "medida": "LFP (litio ferro-fosfato) en la actualización del modelo; antes plomo ácido",
+    "version": "Atto 3 actualizado",
+    "nota": "Depende de la fecha de fabricación: mira la etiqueta de la batería antes de cambiarla.",
+    "fuente": "https://www.byd.com/es-es/news-list/el-byd-atto-3--ahora-mas-atractivo--nuevo-diseno--mas-equipamien"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "Puede remolcar hasta 750 kg",
+    "version": "Atto 3 actualizado",
+    "nota": "Es el peso que puede arrastrar. La referencia de la bola, en el concesionario.",
+    "fuente": "https://www.byd.com/es-es/news-list/el-byd-atto-3--ahora-mas-atractivo--nuevo-diseno--mas-equipamien"
+   }
+  ],
+  "sinDato": [
+   "neumáticos",
+   "presión",
+   "escobilla conductor",
+   "escobilla acompañante",
+   "escobilla trasera",
+   "pila de la llave",
+   "rueda de repuesto o kit",
+   "carga en el techo"
+  ],
+  "preguntas": [
+   {
+    "pregunta": "¿Qué filtro de habitáculo lleva el BYD Atto 3?",
+    "respuesta": "El Bosch 1 987 435 200."
+   },
+   {
+    "pregunta": "¿El BYD Atto 3 tiene V2L?",
+    "respuesta": "Sí, la función de carga bidireccional viene de serie en Comfort y Design; la ficha oficial no da su potencia."
+   },
+   {
+    "pregunta": "¿Puedo poner barras de techo en el BYD Atto 3?",
+    "respuesta": "Thule lista el kit de fijación 186148 para raíles integrados, con máximo de 75 kg del kit; confirma la combinación completa antes de comprar."
+   }
+  ]
+ },
+ {
+  "id": "byd-dolphin-surf",
+  "fecha": "27/12/2026",
+  "titulo": "BYD Dolphin Surf: neumáticos, presión y pila de la llave",
+  "descripcion": "Neumáticos, presión, pila de la llave, pantalla, V2L e ISOFIX del BYD Dolphin Surf, con medidas verificadas en el manual y en BYD España.",
+  "respuesta": [
+   "El BYD Dolphin Surf monta neumáticos 175/65R15 88V con llanta de 15 pulgadas y 185/55R16 87V con llanta de 16 pulgadas. La presión recomendada es de 2,5 bar con llanta de 15 pulgadas y de 2,7 bar con llanta de 16 pulgadas. La pila de la llave es una CR2032 de 3 voltios y el coche lleva kit de reparación de neumáticos en lugar de rueda de repuesto."
+  ],
+  "piezas": [
+   {
+    "pieza": "neumáticos",
+    "medida": "175/65R15 88V",
+    "version": "Llanta de 15 pulgadas (Active 2025)",
+    "nota": "Desde el modelo de 2026, el Active sale con llanta de 16 pulgadas.",
+    "fuente": "https://www.manua.ls/byd/dolphin-surf-2025/manual?p=183"
+   },
+   {
+    "pieza": "neumáticos",
+    "medida": "185/55R16 87V",
+    "version": "Llanta de 16 pulgadas (Boost y Comfort; Active Model Year 2026)",
+    "fuente": "https://www.manua.ls/byd/dolphin-surf-2025/manual?p=183"
+   },
+   {
+    "pieza": "presión",
+    "medida": "2,5 bar (250 kPa)",
+    "version": "Llanta de 15 pulgadas",
+    "fuente": "https://www.manua.ls/byd/dolphin-surf-2025/manual?p=183"
+   },
+   {
+    "pieza": "presión",
+    "medida": "2,7 bar (270 kPa)",
+    "version": "Llanta de 16 pulgadas",
+    "fuente": "https://www.manua.ls/byd/dolphin-surf-2025/manual?p=183"
+   },
+   {
+    "pieza": "batería 12 V",
+    "medida": "Litio (LFP), fabricada por BYD",
+    "version": "Todas",
+    "nota": "El manual no da los amperios hora ni la referencia.",
+    "fuente": "https://www.manual.do/byd/dolphin-surf-2025/manual?p=87"
+   },
+   {
+    "pieza": "pila de la llave",
+    "medida": "CR2032, 3 V",
+    "version": "Todas",
+    "fuente": "https://www.manual.gt/byd/dolphin-surf-2025/manual?p=41"
+   },
+   {
+    "pieza": "rueda de repuesto o kit",
+    "medida": "Kit de reparación, sin rueda de repuesto",
+    "version": "Todas",
+    "fuente": "https://www.manual.ec/byd/dolphin-surf-2025/manual?p=176"
+   },
+   {
+    "pieza": "isofix",
+    "medida": "3 puntos ISOFIX: dos traseros y uno en el asiento delantero del acompañante",
+    "version": "Todas",
+    "fuente": "https://www.byd.com/es-es/news-list/claves-dolphin-surf-coche-electrico-para-todos"
+   },
+   {
+    "pieza": "pantalla",
+    "medida": "10,1 pulgadas (25,6 cm), táctil con rotación eléctrica",
+    "version": "Desde Active",
+    "fuente": "https://www.byd.com/es-es/news-list/claves-dolphin-surf-coche-electrico-para-todos"
+   },
+   {
+    "pieza": "v2l",
+    "medida": "Hasta 3,3 kW",
+    "version": "Todas",
+    "fuente": "https://www.byd.com/es-es/news-list/claves-dolphin-surf-coche-electrico-para-todos"
+   }
+  ],
+  "sinDato": [
+   "escobilla conductor",
+   "escobilla acompañante",
+   "escobilla trasera",
+   "filtro de habitáculo",
+   "bola de remolque",
+   "barras de techo",
+   "carga en el techo"
+  ],
+  "preguntas": [
+   {
+    "pregunta": "¿Qué neumáticos lleva el BYD Dolphin Surf?",
+    "respuesta": "175/65R15 88V con llanta de 15 pulgadas y 185/55R16 87V con llanta de 16 pulgadas."
+   },
+   {
+    "pregunta": "¿Qué presión deben llevar las ruedas?",
+    "respuesta": "2,5 bar con llanta de 15 pulgadas y 2,7 bar con llanta de 16 pulgadas."
+   },
+   {
+    "pregunta": "¿Qué pila usa la llave del Dolphin Surf?",
+    "respuesta": "Una CR2032 de 3 V."
+   }
+  ]
+ },
+ {
+  "id": "volvo-ex30",
+  "fecha": "27/12/2026",
+  "titulo": "Volvo EX30: neumáticos, presión, batería de 12 V y medidas",
+  "descripcion": "Medidas del Volvo EX30: neumáticos 225/55 R18 a 245/40 R20, presión, batería de 12 V, pila CR2450, kit antipinchazos, remolque y techo.",
+  "respuesta": [
+   "El Volvo EX30 monta neumáticos 225/55 R18, 245/45 R19 o 245/40 R20 según la llanta. La presión es de 260 kPa (2,6 bar) delante y detrás con 1 a 3 personas, y de 290 kPa (2,9 bar) a carga máxima. En el techo puede cargar hasta 75 kg, y puede remolcar 1.400 kg en el P5 o 1.600 kg en el Long Range y el P8 AWD."
+  ],
+  "piezas": [
+   {
+    "pieza": "neumáticos",
+    "medida": "225/55 R18",
+    "version": "Llanta de 18 pulgadas",
+    "nota": "Medida autorizada en el manual de Volvo.",
+    "fuente": "https://www.volvocars.com/es/support/car/ex30/article/0ed816eed33d98cac0a8cc377bc12bc7-05cdee1559530f84c0a8b0971c0c5835-8664b2fa77a7e089c0a8296870d1a409/"
+   },
+   {
+    "pieza": "neumáticos",
+    "medida": "245/45 R19",
+    "version": "Llanta de 19 pulgadas",
+    "nota": "Medida autorizada en el manual de Volvo.",
+    "fuente": "https://www.volvocars.com/es/support/car/ex30/article/0ed816eed33d98cac0a8cc377bc12bc7-05cdee1559530f84c0a8b0971c0c5835-8664b2fa77a7e089c0a8296870d1a409/"
+   },
+   {
+    "pieza": "neumáticos",
+    "medida": "245/40 R20",
+    "version": "Llanta de 20 pulgadas",
+    "nota": "Medida autorizada en el manual de Volvo.",
+    "fuente": "https://www.volvocars.com/es/support/car/ex30/article/0ed816eed33d98cac0a8cc377bc12bc7-05cdee1559530f84c0a8b0971c0c5835-8664b2fa77a7e089c0a8296870d1a409/"
+   },
+   {
+    "pieza": "presión",
+    "medida": "260 kPa (2,6 bar) delante y detrás con 1-3 personas; 290 kPa (2,9 bar) a carga máxima y en ECO",
+    "version": "225/55 R18, 245/45 R19 y 245/40 R20",
+    "nota": "La recomendada de fábrica está en la etiqueta del montante de la puerta del conductor",
+    "fuente": "https://www.volvocars.com/es/support/car/ex30/article/0ed816eed33d98cac0a8cc377bc12bc7-05cdee1559530f84c0a8b0971c0c5835-8664b2fa77a7e089c0a8296870d1a409/"
+   },
+   {
+    "pieza": "batería 12 V",
+    "medida": "AGM H4, 12 V, 207 × 175 × 190 mm, 50 Ah, 540 A de arranque en frío",
+    "version": "EX30 (manual ES 2026)",
+    "nota": "Dimensiones largo × ancho × alto",
+    "fuente": "https://www.volvocars.com/static/support-content/pdfs/es_es-ES_ex30_2026_UM_e08c2c9fe6b334541381b9d903c88175.pdf"
+   },
+   {
+    "pieza": "pila de la llave",
+    "medida": "CR2450",
+    "version": "Llave sin botón",
+    "nota": "La tarjeta NFC y la llave digital no usan esta pila",
+    "fuente": "https://www.volvocars.com/static/support-content/pdfs/es_es-ES_ex30_2026_UM_e08c2c9fe6b334541381b9d903c88175.pdf"
+   },
+   {
+    "pieza": "rueda de repuesto o kit",
+    "medida": "Kit de reparación de neumáticos temporal",
+    "version": "EX30",
+    "nota": "El manual no aclara si alguna versión lleva rueda.",
+    "fuente": "https://www.volvocars.com/es/support/car/ex30/article/47d2c97fd33effd3c0a8cc3718c999b7-e1bca1d8d4c08964c0a8cc377228769b-8664b2fa77a7e089c0a8296870d1a409/"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "Puede remolcar hasta 1.400 kg",
+    "version": "P5 Eléctrico",
+    "nota": "Es el peso que puede arrastrar, no la medida de la bola.",
+    "fuente": "https://www.volvocars.com/es/cars/ex30-electric/specifications/"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "Puede remolcar hasta 1.600 kg",
+    "version": "P5 Long Range Eléctrico y P8 AWD Eléctrico",
+    "nota": "Es el peso que puede arrastrar, no la medida de la bola.",
+    "fuente": "https://www.volvocars.com/es/cars/ex30-electric/specifications/"
+   },
+   {
+    "pieza": "carga en el techo",
+    "medida": "75 kg",
+    "version": "P5, P5 Long Range y P8 AWD",
+    "fuente": "https://www.volvocars.com/es/cars/ex30-electric/specifications/"
+   },
+   {
+    "pieza": "pantalla",
+    "medida": "12,3 pulgadas",
+    "version": "EX30",
+    "nota": "Pantalla central única",
+    "fuente": "https://www.volvocars.com/es/cars/ex30-electric/features/"
+   },
+   {
+    "pieza": "isofix",
+    "medida": "Puntos de anclaje ISOFIX en los asientos traseros exteriores",
+    "version": "EX30",
+    "fuente": "https://www.volvocars.com/static/support-content/pdfs/es_es-ES_ex30_2026_UM_e08c2c9fe6b334541381b9d903c88175.pdf"
+   }
+  ],
+  "sinDato": [
+   "escobilla conductor",
+   "escobilla acompañante",
+   "escobilla trasera",
+   "filtro de habitáculo",
+   "barras de techo"
+  ],
+  "preguntas": [
+   {
+    "pregunta": "¿Qué pila lleva la llave del Volvo EX30?",
+    "respuesta": "La llave sin botón usa una pila de botón plana CR2450."
+   },
+   {
+    "pregunta": "¿Trae rueda de repuesto el Volvo EX30?",
+    "respuesta": "El manual indica que está equipado con un kit de reparación de neumáticos temporal para pinchazos leves."
+   },
+   {
+    "pregunta": "¿Qué batería de 12 V lleva el Volvo EX30?",
+    "respuesta": "Una AGM H4 de 12 V y 50 Ah, de 207 × 175 × 190 mm."
+   }
+  ]
+ }
+]

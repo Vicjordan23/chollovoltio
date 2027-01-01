@@ -69,6 +69,8 @@ const REGLAS = [
   ["llaves", /funda.{0,20}llave|carcasa.{0,20}llave|cubierta.{0,20}llave|llave.{0,30}(funda|carcasa|silicona|tpu)/],
   ["pantalla", /protector(a|es)? (de |para )?(la )?pantalla|protectora de pantalla|protector pantalla|cluster protector|cockpit protector|cristal templado|screen protector/],
   ["maletero", /^(?!.*(alfombrillas (de )?coche y maletero|alfombrillas y maletero|juego de alfombrillas|alfombrillas tpe premium)).*(alfombrilla[s]? (protectora )?(para |de )?(coche )?maletero|alfombrilla maletero|bandeja de maletero|cubeta maletero|protector maletero)/],
+  // Cajas y organizadores que nombran su alfombrilla antideslizante: no son alfombrillas del suelo.
+  ["consola", /^(?!.*alfombrillas).*(cajas? de almacenamiento|organizador.{0,15}consola|organizadora de reposabrazos)/],
   ["alfombrillas", /alfombr|tapete|tapis de sol/],
   ["fundas", /funda.{0,25}asiento|fundas? de asientos|cubre ?asientos?/],
   ["consola", /consola|reposabrazos|almacenamiento|organiza|bandeja|bajo asiento/],
@@ -115,6 +117,38 @@ export function categoriaDe(p) {
   return REGLAS.find(([, r]) => r.test(t))?.[0] ?? "otros";
 }
 
+/**
+ * «modelos» de la web. Dos casos en los que el grupo del catálogo se queda corto: un cable Tipo 2 a Tipo 2 vale para
+ * cualquier coche, y los adaptadores V2L de BYD sirven a los BYD que nombra el título (Dolphin no es Dolphin Surf).
+ */
+export function modelosDelProducto(p) {
+  if (p.general) return "";
+  const t = sinAcentos(p.titulo);
+  if (/cable de carga.{0,40}tipo ?2/.test(t) && /tipo ?2 a tipo ?2/.test(t)) return "";
+  if (/v2l/.test(t) && p.grupo.startsWith("BYD ")) {
+    const otros = [["BYD Seal", /\bseal\b/], ["BYD Atto 3", /\batto ?3\b/]].filter(([n, re]) => n !== p.grupo && re.test(t)).map(([n]) => n);
+    return [p.grupo, ...otros].join(", ");
+  }
+  return p.grupo;
+}
+
+/** Lo que distingue a dos productos con el mismo título corto: el número de unidades o el color y acabado. */
+const DISTINTIVO = /(pack (?:de )?\d+(?: unidades)?|anti-reflejos|\bclaro\b|transparente|carbono|azul brillante|plateado brillante|noche artica|negro mate|negro y azul|negro y naranja|\bnegro\b|\bblanco\b|\bgris oscuro\b|\bgris\b|\bmarron\b|\bnaranja\b|\bmagnetico\b|modelo de clip)/g;
+export function distinguir(oficiales) {
+  const grupos = Map.groupBy(oficiales, (c) => c.titulo);
+  for (const [titulo, lista] of grupos) {
+    if (lista.length < 2) continue;
+    const final = lista.map((c) => {
+      const cola = c.tituloCompleto.slice(titulo.length);
+      const m = [...sinAcentos(cola).matchAll(DISTINTIVO)].at(-1);
+      return m && sinAcentos(cola).length === cola.length ? cola.slice(m.index, m.index + m[0].length).toLowerCase() : "";
+    });
+    // Solo si cada uno queda con un nombre distinto; uno puede ir sin coletilla.
+    if (new Set(final).size === lista.length) lista.forEach((c, i) => final[i] && (c.titulo = `${titulo} (${final[i]})`));
+  }
+  return oficiales;
+}
+
 const limpio = (t) => t.replace(/\s+/g, " ").trim();
 
 export function convertir(catalogo) {
@@ -134,7 +168,7 @@ export function convertir(catalogo) {
       titulo,
       tituloCompleto: limpio(p.titulo),
       descripcion: limpio(p.puntos?.[0] ?? "").slice(0, 400),
-      modelos: p.general ? "" : p.grupo,
+      modelos: modelosDelProducto(p),
       enlace: `https://www.amazon.es/dp/${p.asin}`,
       foto: p.foto,
       fotos: p.fotos ?? [p.foto],
@@ -146,6 +180,7 @@ export function convertir(catalogo) {
       puntos: (p.puntos ?? []).map(limpio).filter(Boolean).slice(0, 5),
     };
   });
+  distinguir(oficiales);
   const ofertas = catalogo
     .filter(esChollo)
     .map((p) => ({ asin: p.asin, ahora: p.p, antes: p.antes, pct: Math.round(((p.antes - p.p) * 100) / p.antes), ref: "antes", flash: false, fin: "" }))

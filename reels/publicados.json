@@ -809,8 +809,9 @@
   },
   "video-tarifa-voltio": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2027-01-01 15:01 UTC"
+      "estado": "publicado",
+      "fecha": "2027-01-01 15:01 UTC",
+      "id": "1943086247127284"
     }
   }
 }

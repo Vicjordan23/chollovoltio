@@ -813,6 +813,10 @@
       "fecha": "2027-01-01 15:01 UTC",
       "id": "1943086247127284",
       "comentario": "ok"
+    },
+    "telegram": {
+      "estado": "revisar",
+      "fecha": "2027-01-01 15:02 UTC"
     }
   }
 }

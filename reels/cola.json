@@ -807,5 +807,26 @@
       "hablado": "Si tu móvil tarda una eternidad en cargar viajando, mira esto.",
       "pantalla": "MÓVIL LENTO CARGANDO EN CARRETERA"
     }
+  },
+  {
+    "id": "video-muse-voltio-2027-01-01",
+    "desde": "2027-01-01 20:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollovoltio/main/reels/video-muse-voltio-2027-01-01.mp4",
+    "facebook": "Primer día del año y el cable sigue igual de corto 😅\n\nPropósito: aparcar más cerca. O comprar un cable.\n\n🌐 Cargadores y accesorios para tu eléctrico: https://chollovoltio.es/comparativas/cables-tipo-2?utm_source=facebook&utm_medium=reel&utm_campaign=video-muse-voltio-2027-01-01\n📢 Telegram: https://t.me/CholloVoltio\n\nMándaselo a quien aparca siempre a un metro de más.\n\nAnimación 3D y voces creadas con IA.\n#nilo #cabledecarga #cocheelectrico #humor",
+    "instagram": "Primer día del año y el cable sigue igual de corto 😅\n\nPropósito: aparcar más cerca. O comprar un cable.\n\n🌐 Cargadores y accesorios para tu eléctrico: chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien aparca siempre a un metro de más.\n\nAnimación 3D y voces creadas con IA.\n#nilo #cabledecarga #cocheelectrico #humor",
+    "tiktok": "Primer día del año y el cable sigue igual de corto 😅\n\nPropósito: aparcar más cerca. O comprar un cable.\n\n🌐 Cargadores y accesorios para tu eléctrico: chollovoltio.es (enlace en la bio)\n📢 Telegram: @CholloVoltio\n\nMándaselo a quien aparca siempre a un metro de más.\n\nAnimación 3D y voces creadas con IA.\n#nilo #cabledecarga #cocheelectrico #humor",
+    "telegram": {
+      "texto": "Primer día del año y el cable sigue igual de corto 😅\n\nPropósito: aparcar más cerca. O comprar un cable.\n\nMándaselo a quien aparca siempre a un metro de más.\n\nAnimación 3D y voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2FCholloVoltio&text=Primer%20d%C3%ADa%20del%20a%C3%B1o%20y%20el%20cable%20sigue%20igual%20de%20corto%20%F0%9F%98%85"
+        ],
+        [
+          "🌐 Ver Voltio",
+          "https://chollovoltio.es/comparativas/cables-tipo-2?utm_source=telegram&utm_medium=reel&utm_campaign=video-muse-voltio-2027-01-01"
+        ]
+      ]
+    }
   }
 ]

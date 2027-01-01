@@ -93,7 +93,7 @@
    "plazas": 5,
    "isofix": 2,
    "railes": true,
-   "techoKg": 80,
+   "techoKg": 100,
    "puerto": "aleta delantera derecha",
    "v2l": true,
    "v2lAdaptador": true,

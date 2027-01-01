@@ -38,6 +38,11 @@
       "fecha": "2027-01-01",
       "intentos": 1,
       "id": "6b3780cfbb0f54f22d5da56a"
+    },
+    "video-tarifa-voltio": {
+      "estado": "revisar",
+      "fecha": "2027-01-01",
+      "intentos": 1
     }
   }
 }

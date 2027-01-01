@@ -844,8 +844,9 @@
   },
   "dia-2027-01-01-2-B0CP7NV936": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2027-01-01 20:02 UTC"
+      "estado": "publicado",
+      "fecha": "2027-01-01 20:02 UTC",
+      "id": "2651221742054324"
     }
   }
 }

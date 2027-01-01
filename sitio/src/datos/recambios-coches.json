@@ -297,5 +297,188 @@
     "respuesta": "Una AGM H4 de 12 V y 50 Ah, de 207 × 175 × 190 mm."
    }
   ]
+ },
+ {
+  "id": "kia-ev3",
+  "fecha": "01/01/2027",
+  "titulo": "Kia EV3: neumáticos, presión, batería y remolque",
+  "descripcion": "Medidas del Kia EV3: neumáticos 215/60 R17 o 215/50 R19, presión 2,5 bar, batería de 12 V de 60 Ah y hasta 1.000 kg de remolque.",
+  "respuesta": [
+   "El EV3 monta 215/60 R17 con llanta de 17 pulgadas o 215/50 R19 con llanta de 19, siempre a 2,5 bar delante y detrás."
+  ],
+  "piezas": [
+   {
+    "pieza": "neumáticos",
+    "medida": "215/60 R17 96H",
+    "version": "llanta de 17 pulgadas",
+    "fuente": "https://ownersmanual.kia.com/full_webhelp/SV1/2026/es_ES/topics/t00915.html"
+   },
+   {
+    "pieza": "neumáticos",
+    "medida": "215/50 R19 97",
+    "version": "llanta de 19 pulgadas",
+    "fuente": "https://ownersmanual.kia.com/full_webhelp/SV1/2026/es_ES/topics/t00915.html"
+   },
+   {
+    "pieza": "presión",
+    "medida": "2,5 bar delante y detrás (250 kPa)",
+    "version": "llantas de 17 y 19 pulgadas",
+    "fuente": "https://ownersmanual.kia.com/full_webhelp/SV1/2026/es_ES/topics/t00915.html"
+   },
+   {
+    "pieza": "batería 12 V",
+    "medida": "60 Ah",
+    "version": "Standard Range y Long Range",
+    "fuente": "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/ev3/catalogo-EV3_espanol.pdf"
+   },
+   {
+    "pieza": "rueda de repuesto o kit",
+    "medida": "Kit de movilidad",
+    "version": "Air, Earth y GT-line",
+    "fuente": "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/ev3/catalogo-EV3_espanol.pdf"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "500 kg con freno y 500 kg sin freno; carga vertical máxima 100 kg",
+    "version": "Remolque de tipo estándar (mira cuál lleva tu versión en el manual)",
+    "fuente": "https://ownersmanual.kia.com/full_webhelp/SV1/2025/es_ES/topics/t00481.html"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "1.000 kg con freno y 750 kg sin freno; carga vertical máxima 100 kg",
+    "version": "Remolque de tipo ampliado (mira cuál lleva tu versión en el manual)",
+    "fuente": "https://ownersmanual.kia.com/full_webhelp/SV1/2025/es_ES/topics/t00481.html"
+   },
+   {
+    "pieza": "barras de techo",
+    "medida": "Barras originales de aluminio, referencia EV211ADE00AL",
+    "version": "Todas las versiones",
+    "fuente": "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/ev3/2025/03-12-2025/Kia_EV3_CAST_2026.pdf"
+   },
+   {
+    "pieza": "carga en el techo",
+    "medida": "100 kg en marcha",
+    "version": "Todas las versiones",
+    "fuente": "https://ownersmanual.kia.com/full_webhelp/SV1/2026/es_ES/topics/t00372.html",
+    "nota": "Cuentan la carga y los accesorios, barras incluidas."
+   },
+   {
+    "pieza": "v2l",
+    "medida": "Sí, función Vehicle-to-Load",
+    "version": "Todas las versiones",
+    "nota": "Convierte el coche en fuente de energía para aparatos externos.",
+    "fuente": "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/ev3/catalogo-EV3_espanol.pdf"
+   }
+  ],
+  "sinDato": [
+   "escobilla conductor",
+   "escobilla acompañante",
+   "escobilla trasera",
+   "filtro de habitáculo",
+   "pila de la llave",
+   "pantalla"
+  ],
+  "preguntas": [
+   {
+    "pregunta": "¿Qué neumáticos monta el Kia EV3?",
+    "respuesta": "215/60 R17 si tu llanta es de 17 pulgadas y 215/50 R19 si es de 19. Mira la medida grabada en el flanco antes de pedir."
+   },
+   {
+    "pregunta": "¿A qué presión van las ruedas del EV3?",
+    "respuesta": "A 2,5 bar delante y detrás, con las dos llantas. Son 250 kPa si tu manómetro marca en esas unidades."
+   },
+   {
+    "pregunta": "¿Cuánto puede remolcar el Kia EV3?",
+    "respuesta": "Tipo estándar: 500 kg con freno y 500 kg sin freno. Tipo ampliado: 1.000 kg con freno y 750 kg sin freno. La carga vertical sobre la bola no puede pasar de 100 kg."
+   },
+   {
+    "pregunta": "¿Qué lleva el EV3 para un pinchazo?",
+    "respuesta": "El catálogo de Kia España marca kit de movilidad en Air, Earth y GT-line. Tras usarlo toca reponer el sellante y reparar el neumático cuanto antes."
+   },
+   {
+    "pregunta": "¿Cuánto peso puedo cargar en el techo del EV3?",
+    "respuesta": "100 kg en marcha entre carga y accesorios. Las barras originales de aluminio son la referencia EV211ADE00AL."
+   }
+  ]
+ },
+ {
+  "id": "skoda-elroq",
+  "fecha": "01/01/2027",
+  "titulo": "Skoda Elroq: neumáticos, remolque, ISOFIX y pantalla",
+  "descripcion": "Neumáticos de 20 pulgadas, capacidad de remolque, ISOFIX, pantalla y rueda de repuesto del Skoda Elroq, con datos del fabricante.",
+  "respuesta": [
+   "El Elroq Sportline con llanta de 20 pulgadas lleva 235/50 R20 delante y 255/45 R20 detrás.",
+   "No trae rueda de repuesto y su pantalla central es de 13 pulgadas."
+  ],
+  "piezas": [
+   {
+    "pieza": "neumáticos",
+    "medida": "235/50 R20 100T delante y 255/45 R20 101T detrás",
+    "version": "Sportline, llanta de 20 pulgadas",
+    "nota": "Llantas 8J x 20.",
+    "fuente": "https://www.skoda.es/_doc/ce4960c4-0ee5-49b4-9ad6-6ecfcf303d2f"
+   },
+   {
+    "pieza": "rueda de repuesto o kit",
+    "medida": "Sin rueda de repuesto",
+    "version": "Selection 60, 85, 85x y RS",
+    "fuente": "https://www.skoda.es/_doc/ce4960c4-0ee5-49b4-9ad6-6ecfcf303d2f"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "Remolque con freno de hasta 1.200 kg en una pendiente del 8 % y 1.000 kg en una pendiente del 12 %",
+    "version": "Elroq, salvo RS",
+    "nota": "Preparación de serie; desbloqueo eléctrico opcional.",
+    "fuente": "https://comunicacion.skoda.es/wp-content/themes/skoda/download.php?f=https://vw-wpmultisiteb.s3.eu-west-1.amazonaws.com/wp-content/uploads/sites/2/2025/06/16101351/Dossier-de-prensa-nuevo-Skoda-Elroq.pdf&n=dossier-de-prensa-nuevo-%c5%a1koda-elroq"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "Remolque con freno de hasta 1.400 kg en una pendiente del 8 % y 1.200 kg en una pendiente del 12 %",
+    "version": "Elroq RS",
+    "fuente": "https://comunicacion.skoda.es/2025/06/16/el-nuevo-elroq-rs-la-version-mas-deportiva-del-suv-compacto-electrico-de-skoda/"
+   },
+   {
+    "pieza": "barras de techo",
+    "medida": "Barras longitudinales de serie",
+    "version": "Selection (brillantes) y Sportline (negras)",
+    "fuente": "https://www.skoda.es/_doc/ce4960c4-0ee5-49b4-9ad6-6ecfcf303d2f"
+   },
+   {
+    "pieza": "isofix",
+    "medida": "Asientos traseros exteriores y asiento del acompañante",
+    "version": "Todas las versiones",
+    "fuente": "https://www.skoda.es/modelos/elroq/elroq/skoda-elroq-interior"
+   },
+   {
+    "pieza": "pantalla",
+    "medida": "13 pulgadas",
+    "version": "Todas las versiones",
+    "nota": "Pantalla táctil de infoentretenimiento.",
+    "fuente": "https://www.skoda.es/modelos/elroq/elroq/skoda-elroq-interior"
+   }
+  ],
+  "sinDato": [
+   "presión",
+   "batería 12 V",
+   "escobilla conductor",
+   "escobilla acompañante",
+   "escobilla trasera",
+   "filtro de habitáculo",
+   "pila de la llave"
+  ],
+  "preguntas": [
+   {
+    "pregunta": "¿Qué neumáticos lleva el Elroq con llanta de 20 pulgadas?",
+    "respuesta": "235/50 R20 100T delante y 255/45 R20 101T detrás en el Sportline."
+   },
+   {
+    "pregunta": "¿Trae rueda de repuesto?",
+    "respuesta": "No trae rueda de repuesto."
+   },
+   {
+    "pregunta": "¿Cuánto puede remolcar?",
+    "respuesta": "Hasta 1.200 kg con freno en pendiente del 8 %, y el RS hasta 1.400 kg."
+   }
+  ]
  }
 ]

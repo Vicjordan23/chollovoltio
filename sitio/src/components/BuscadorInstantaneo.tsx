@@ -1,6 +1,5 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 /** Entrada del índice /indice-busqueda.json: slug, título, texto extra, precio final (céntimos), foto, tienda. */
@@ -21,7 +20,6 @@ export function BuscadorInstantaneo({ valor = "", className = "" }: { valor?: st
   const [abierto, setAbierto] = useState(false);
   const [activo, setActivo] = useState(-1);
   const caja = useRef<HTMLFormElement>(null);
-  const router = useRouter();
 
   useEffect(() => {
     const fuera = (e: MouseEvent) => !caja.current?.contains(e.target as Node) && setAbierto(false);
@@ -46,7 +44,7 @@ export function BuscadorInstantaneo({ valor = "", className = "" }: { valor?: st
 
   const ir = (slug: string) => {
     setAbierto(false);
-    router.push(`/chollo/${slug}`);
+    window.location.assign(`/chollo/${slug}`);
   };
 
   return (

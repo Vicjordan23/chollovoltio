@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { conCopia } from "../cache-paginas.mjs";
+import { conCopia, respuestaSondeo } from "../cache-paginas.mjs";
+import { archivoDe, rutasFijas } from "../paginas-fijas.mjs";
 
 function entorno() {
   const guardado = new Map();
@@ -13,7 +14,7 @@ function entorno() {
   const pide = async (ruta, { version = "v1", cabeceras = {}, respuesta = {}, metodo = "GET" } = {}) => {
     const res = await conCopia(new Request(`https://web.es${ruta}`, { method: metodo, headers: cabeceras }), version, { waitUntil: (p) => espera.push(p) }, async () => {
       veces++;
-      return new Response(`pagina ${veces}`, { status: respuesta.status ?? 200, headers: { "content-type": "text/html; charset=utf-8", "x-nextjs-prerender": "1", vary: "RSC, Next-Url", ...respuesta.headers } });
+      return new Response(respuesta.cuerpo ?? `pagina ${veces}`, { status: respuesta.status ?? 200, headers: { "content-type": "text/html; charset=utf-8", "x-nextjs-prerender": "1", vary: "RSC, Next-Url", ...respuesta.headers } });
     }, cache);
     await Promise.all(espera);
     return res;
@@ -55,4 +56,32 @@ test("no se copian datos de navegación, panel, api, errores, cookies ni página
     await e.pide(ruta, opciones);
     assert.equal(e.veces(), 2, `${ruta} ${JSON.stringify(opciones)}`);
   }
+});
+
+test("las listas de la base de datos se copian una hora y una vacía no se guarda", async () => {
+  const e = entorno();
+  await e.pide("/api/populares");
+  const res = await e.pide("/api/populares");
+  assert.equal(await res.text(), "pagina 1");
+  assert.equal(res.headers.get("cache-control"), "public, max-age=3600");
+  const vacia = { respuesta: { cuerpo: '{"productos":[]}' } };
+  const f = entorno();
+  await f.pide("/api/populares", vacia);
+  assert.equal((await f.pide("/api/populares", vacia)).headers.get("cache-control"), "no-store");
+  assert.equal(f.veces(), 2);
+});
+
+test("los robots que buscan fallos de WordPress o PHP no gastan CPU y las páginas de verdad pasan", () => {
+  const r = (ruta) => respuestaSondeo(new Request(`https://web.es${ruta}`))?.status;
+  for (const ruta of ["/wp-login.php", "/.env", "/wp-admin/", "/a/b.php", "/.git/config", "/xmlrpc.php"]) assert.equal(r(ruta), 404, ruta);
+  for (const ruta of ["/", "/guias/wp-algo", "/chollo/cable-php-5-m", "/sitemap.xml", "/.well-known/security.txt", "/api/visita", "/pinterest/carga.xml"]) assert.equal(r(ruta), undefined, ruta);
+});
+
+test("son páginas fijas las generadas enteras que ninguna redirección tapa", () => {
+  const fija = { initialRevalidateSeconds: false, dataRoute: "/x.rsc" };
+  const rutas = rutasFijas(
+    { routes: { "/": fija, "/guias": fija, "/vieja": fija, "/_not-found": fija, "/cambia": { ...fija, initialRevalidateSeconds: 60 }, "/sitemap.xml": { initialRevalidateSeconds: false, dataRoute: null } } },
+    [{ internal: true, regex: "^/.*$" }, { regex: "^/vieja$" }],
+  );
+  assert.deepEqual(rutas.map((r) => archivoDe(r.ruta, r.esPagina)), ["index.html", "guias.html", "sitemap.xml"]);
 });

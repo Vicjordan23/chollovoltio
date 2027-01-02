@@ -36,13 +36,24 @@ function callado(): boolean {
   }
 }
 
+/** Hora a la que empezó la visita: cada página se carga entera, así que el rato leyendo se suma entre páginas. */
+function empezo(): number {
+  try {
+    const hora = Number(sessionStorage.getItem("visita-empezo")) || Date.now();
+    sessionStorage.setItem("visita-empezo", String(hora));
+    return hora;
+  } catch {
+    return Date.now();
+  }
+}
+
 export function AvisoSalida() {
   const [visible, setVisible] = useState(false);
   const enFicha = usePathname().startsWith("/chollo/");
 
   useEffect(() => {
     if (callado()) return;
-    const inicio = performance.now();
+    const inicio = empezo();
     let maximo = 0;
     const quitar = () => {
       document.documentElement.removeEventListener("mouseleave", alSalir);
@@ -56,12 +67,12 @@ export function AvisoSalida() {
       setVisible(true);
     };
     const alSalir = (e: MouseEvent) => {
-      if (e.clientY <= 0 && performance.now() - inicio > ESPERA_RATON) mostrar();
+      if (e.clientY <= 0 && Date.now() - inicio > ESPERA_RATON) mostrar();
     };
     const alMover = () => {
       const y = window.scrollY;
       if (y > maximo) maximo = y;
-      else if (maximo > LEIDO && maximo - y > VUELTA && performance.now() - inicio > ESPERA_MOVIL) mostrar();
+      else if (maximo > LEIDO && maximo - y > VUELTA && Date.now() - inicio > ESPERA_MOVIL) mostrar();
     };
     if (matchMedia("(hover: hover) and (pointer: fine)").matches) document.documentElement.addEventListener("mouseleave", alSalir);
     else window.addEventListener("scroll", alMover, { passive: true });

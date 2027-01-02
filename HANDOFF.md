@@ -74,3 +74,11 @@
 - `pines.py` + workflow «Pins de Pinterest» (3 al día, igual que en Chollobrico): láminas de solo texto con fichas de coches, comparativas, carga, problemas y consejos. Sin fotos de Amazon ni precios.
 - Textos: `sitio/src/lib/pines.ts` → `/pines.json`. Canales: `/pinterest/{coches,comparativas,carga,problemas,consejos}.xml` (`sitio/pinterest.mjs`, lee la rama `pines`). `hechos.json`, en esa rama, guarda qué ha salido ya: no borrarla.
 - Vic reclama la web en Pinterest y conecta cada canal a su tablero. Deshacer: apagar el workflow y quitar los canales en Pinterest.
+
+## 02/01/2027 - Páginas como archivos fijos: casi cero consumo en Cloudflare
+- `paginas-fijas.mjs` (igual en Chollesla, Chollo Voltio y Chollobrico) se ejecuta al final de `cf:build` y copia cada página generada a los archivos fijos. Cloudflare los sirve gratis, sin límite y sin CPU. Solo pasan por el Worker `/api`, `/ir`, `/buscar`, `/pinterest`, las redirecciones y las páginas que no existen.
+- `components/Enlace.tsx` es ahora un enlace normal. No importar `next/link`: pediría cada página dos veces.
+- `/api/populares` y `/api/destacado` se copian una hora. Las direcciones típicas de robots (`.php`, `/wp-…`, `/.env`) se contestan con 404 sin gastar CPU.
+- La redirección de www la hace ahora el Worker `chollos-www` (`scripts/www` del repo teslachollos).
+- Se publica desde GitHub («Publicar las webs», repo teslachollos), cada hora si hay cambios o a mano.
+- Deshacer: quitar `&& node paginas-fijas.mjs` de `cf:build` y lanzar «Publicar las webs».

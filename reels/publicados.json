@@ -900,6 +900,10 @@
       "fecha": "2027-01-02 15:02 UTC",
       "id": "2557595724731858",
       "comentario": "ok"
+    },
+    "telegram": {
+      "estado": "revisar",
+      "fecha": "2027-01-02 15:03 UTC"
     }
   }
 }

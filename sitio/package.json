@@ -9,9 +9,9 @@
     "start": "next start",
     "lint": "eslint --ignore-pattern \".open-next/**\" --ignore-pattern \".wrangler/**\"",
     "typecheck": "node scripts/importar.mjs && next typegen && tsc --noEmit",
-    "cf:build": "node scripts/importar.mjs && opennextjs-cloudflare build",
-    "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-    "cf:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "cf:build": "node scripts/importar.mjs && opennextjs-cloudflare build && node paginas-fijas.mjs",
+    "cf:deploy": "npm run cf:build && opennextjs-cloudflare deploy",
+    "cf:preview": "npm run cf:build && opennextjs-cloudflare preview",
     "test": "node --test scripts/*.test.mjs",
     "calendario": "node scripts/calendario.mjs"
   },

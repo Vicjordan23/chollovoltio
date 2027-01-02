@@ -1,0 +1,204 @@
+{
+ "titulo": "ENDABUY® Soporte de Télefono Móvil | 5,70 €",
+ "estilo": "viral",
+ "marca": "voltio",
+ "fecha": "2027-01-02",
+ "sin_telegram": true,
+ "producto": {
+  "asin": "B0G2S82TBF",
+  "nombre": "ENDABUY® Soporte de Télefono Móvil",
+  "corto": "ENDABUY® Soporte de Télefono Móvil",
+  "precio": "5,70 €",
+  "fecha_precio": "02/01/2027",
+  "ficha_web": "https://chollovoltio.es/chollo/endabuy-soporte-de-telefono-movil-para-coche-gancho-metalico",
+  "campana": "voltio-flash-endabuy-soporte-de-telefono-movil",
+  "cierre_titulo": "Lo tienes en",
+  "etiqueta_extra": "#Soportemóvil",
+  "frase": "¿Dónde pones el móvil cuando conduces?"
+ },
+ "resumen": "¿Dónde pones el móvil cuando conduces?\n👉 ENDABUY® Soporte de Télefono Móvil: 5,70 € (-52 %)",
+ "fotos_origen": "Fotos de la ficha de Amazon.es B0G2S82TBF.",
+ "datos": [
+  {
+   "dato": "Precio 5,70 € en Amazon.es",
+   "fuentes": [
+    "https://www.amazon.es/dp/B0G2S82TBF (02/01/2027)"
+   ]
+  }
+ ],
+ "voces": {
+  "narra": {
+   "gemini": "Fenrir",
+   "ritmo": 1.0,
+   "rate": "+12%",
+   "edge": "es-ES-AlvaroNeural",
+   "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"
+  }
+ },
+ "musica": [
+  {
+   "estilo": "electronica"
+  },
+  {
+   "linea": "precio",
+   "desde": "Hoy",
+   "estilo": "epica"
+  }
+ ],
+ "cola": 0.5,
+ "lineas": [
+  {
+   "id": "gancho",
+   "voz": "narra",
+   "pausa": 0.1,
+   "texto": "¿Dónde pones el móvil cuando conduces?",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "¿DÓNDE PONES\nEL MÓVIL?",
+      "estilo": "gancho",
+      "chip": "-52 % HOY",
+      "fijo": true,
+      "y": 0.235
+     }
+    }
+   ]
+  },
+  {
+   "id": "l0",
+   "voz": "narra",
+   "texto": "endabuy soporte para movil coche ofrece una excelente protección y estabilidad que evita eficazmente la caída de tu.",
+   "planos": [
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "izq",
+     "efecto": "destello",
+     "sonido": "golpe"
+    },
+    {
+     "foto": "a04",
+     "caja": [
+      0,
+      0,
+      500,
+      375
+     ],
+     "aspecto": 1.33,
+     "mov": "der",
+     "desde": "y#1"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "voz": "narra",
+   "texto": "Este soporte teléfono coche puede girar 360 grados.",
+   "planos": [
+    {
+     "foto": "a03",
+     "caja": [
+      0,
+      0,
+      500,
+      386
+     ],
+     "aspecto": 1.3,
+     "mov": "der"
+    },
+    {
+     "foto": "a05",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "sube",
+     "desde": "puede#1"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "voz": "narra",
+   "texto": "Hoy, un {52 %|cincuenta y dos por ciento} más barato: {5,70 €|cinco euros con setenta}.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "aleja",
+     "rotulo": {
+      "txt": "5,70 €",
+      "estilo": "rebaja",
+      "antes": "11,95 €",
+      "pct": "-52 %",
+      "y": 0.24
+     },
+     "sonido": "caja_registradora"
+    },
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "5,70 €",
+      "estilo": "rebaja",
+      "antes": "11,95 €",
+      "pct": "-52 %",
+      "y": 0.24,
+      "fijo": true
+     },
+     "desde": "barato#1"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "voz": "narra",
+   "texto": "Lo tienes en {chollovoltio.es|chollo voltio punto es}. Mándaselo a quien tenga un eléctrico.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      400,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "modo": "cierre"
+    }
+   ]
+  }
+ ]
+}

@@ -883,8 +883,9 @@
   },
   "dia-2027-01-02-1-ESPACIO": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2027-01-02 13:01 UTC"
+      "estado": "publicado",
+      "fecha": "2027-01-02 13:01 UTC",
+      "id": "1798658295310093"
     }
   }
 }

@@ -646,5 +646,85 @@
     "respuesta": "No. Su masa remolcable es de 0 kg y la carga en el techo también es de 0 kg."
    }
   ]
+ },
+ {
+  "id": "volkswagen-id-4",
+  "fecha": "02/01/2027",
+  "titulo": "Volkswagen ID.4: neumáticos, remolque, Isofix y pantalla",
+  "descripcion": "Neumáticos, capacidad de remolque, Isofix, pantalla, barras de techo y V2L del Volkswagen ID.4, con datos del fabricante.",
+  "respuesta": [
+   "Con llanta de 18 pulgadas lleva neumáticos 235/60 R18.",
+   "El gancho de remolque admite 750 kg sin freno y 1.000 kg con freno; el GTX llega a 1.400 kg con freno."
+  ],
+  "piezas": [
+   {
+    "pieza": "neumáticos",
+    "medida": "235/60 R18",
+    "version": "Pure / Pure Performance, llanta Falun de 18 pulgadas",
+    "fuente": "https://volkswagenzaragoza.com/wp-content/uploads/2022/09/id-4.pdf"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "750 kg sin freno y 1.000 kg con freno, plegable",
+    "version": "ID.4",
+    "fuente": "https://www.volkswagen.es/idhub/content/dam/onehub_pkw/importers/es/modelos/catalogos/catalogo_id4.pdf"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "hasta 1.400 kg con freno en pendiente del 8 %",
+    "version": "ID.4 GTX",
+    "fuente": "https://uploads.vw-mms.de/system/production/files/vwn/017/395/file/2da6a3b82f4551774b9c9eba5f60dcd8429dd663/ES_El_nuevo_ID_4_GTX_de_Volkswagen.pdf?1623751553"
+   },
+   {
+    "pieza": "barras de techo",
+    "medida": "barras longitudinales de serie",
+    "version": "ID.4 Pure 55 kWh",
+    "fuente": "https://www.volkswagen.es/comunicacion/nueva-version-de-acceso-volkswagen-id-3-pure-desde-21-300-euros/"
+   },
+   {
+    "pieza": "isofix",
+    "medida": "2 asientos en el banco trasero y asiento delantero del acompañante",
+    "version": "Pure",
+    "fuente": "https://volkswagenzaragoza.com/wp-content/uploads/2022/09/id-4.pdf"
+   },
+   {
+    "pieza": "pantalla",
+    "medida": "12,9 pulgadas",
+    "version": "Pro Más 210 kW 77 kWh",
+    "nota": "Pantalla táctil.",
+    "fuente": "https://exclusive.vwgroupretail.es/coches/nuevos/volkswagen/id-4/electrico/210kw-286cv-77kwh-auto-pro-mas-black/2027/1000461402/descargar/ficha-de-datos/"
+   },
+   {
+    "pieza": "v2l",
+    "medida": "PowerSocket con toma doméstica de 230 V",
+    "version": "Pro Más 210 kW 77 kWh",
+    "nota": "Adaptador de descarga de la batería de alto voltaje.",
+    "fuente": "https://exclusive.vwgroupretail.es/coches/nuevos/volkswagen/id-4/electrico/210kw-286cv-77kwh-auto-pro-mas-black/2027/1000461402/descargar/ficha-de-datos/"
+   }
+  ],
+  "sinDato": [
+   "presión",
+   "batería 12 V",
+   "escobilla conductor",
+   "escobilla acompañante",
+   "escobilla trasera",
+   "filtro de habitáculo",
+   "pila de la llave",
+   "rueda de repuesto o kit"
+  ],
+  "preguntas": [
+   {
+    "pregunta": "¿Qué neumáticos lleva el ID.4 con llanta de 18 pulgadas?",
+    "respuesta": "235/60 R18 en el Pure y el Pure Performance."
+   },
+   {
+    "pregunta": "¿Cuánto puede remolcar?",
+    "respuesta": "750 kg sin freno y 1.000 kg con freno; el GTX, hasta 1.400 kg con freno."
+   },
+   {
+    "pregunta": "¿Dónde lleva Isofix?",
+    "respuesta": "Para 2 asientos en el banco trasero y en el asiento delantero del acompañante."
+   }
+  ]
  }
 ]

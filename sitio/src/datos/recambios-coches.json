@@ -480,5 +480,90 @@
     "respuesta": "Hasta 1.200 kg con freno en pendiente del 8 %, y el RS hasta 1.400 kg."
    }
   ]
+ },
+ {
+  "id": "renault-5-e-tech",
+  "fecha": "02/01/2027",
+  "titulo": "Renault 5 E-Tech: kit, pantalla, remolcado y V2L",
+  "descripcion": "Renault 5 E-Tech: kit de reparación, pantalla de 10 pulgadas, kit de remolcado desmontable y V2L de 3,7 kW.",
+  "respuesta": [
+   "El Renault 5 E-Tech lleva kit de reparación y pantalla central de 10 pulgadas. Renault España ofrece kit de remolcado desmontable de 13 pines y, con el adaptador V2L, hasta 3,7 kW."
+  ],
+  "piezas": [
+   {
+    "pieza": "rueda de repuesto o kit",
+    "medida": "Kit de reparación de neumáticos",
+    "version": "Todas las versiones",
+    "nota": "La ficha española lo lista de serie; la frase no afirma nada sobre rueda de repuesto.",
+    "fuente": "https://www.renault.es/electricos/r5-e-tech-electrico/ficha-tecnica.html"
+   },
+   {
+    "pieza": "pantalla",
+    "medida": "Pantalla central de 10 pulgadas",
+    "version": "Todas las versiones",
+    "nota": "Con radio DAB y 4 altavoces según la ficha.",
+    "fuente": "https://www.renault.es/electricos/r5-e-tech-electrico/ficha-tecnica.html"
+   },
+   {
+    "pieza": "isofix",
+    "medida": "ISOFIX en asientos traseros",
+    "version": "Todas las versiones",
+    "fuente": "https://www.renault.es/electricos/r5-e-tech-electrico/ficha-tecnica.html"
+   },
+   {
+    "pieza": "filtro de habitáculo",
+    "medida": "Filtro de polen",
+    "version": "Todas las versiones",
+    "nota": "La ficha lo lista de serie; pide el de polen para este modelo.",
+    "fuente": "https://www.renault.es/electricos/r5-e-tech-electrico/ficha-tecnica.html"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "Kit de remolcado desmontable sin herramientas, 13 pines",
+    "version": "Todas las versiones",
+    "nota": "Accesorio opcional de Renault España; sin capacidad indicada en la fuente abierta.",
+    "fuente": "https://www.renault.es/electricos/r5-e-tech-electrico/configurador.html"
+   },
+   {
+    "pieza": "v2l",
+    "medida": "Adaptador V2L, hasta 3,7 kW",
+    "version": "Todas las versiones",
+    "nota": "Accesorio opcional; alimenta aparatos desde la batería del coche.",
+    "fuente": "https://www.renault.es/electricos/r5-e-tech-electrico/configurador.html"
+   }
+  ],
+  "sinDato": [
+   "neumáticos",
+   "presión",
+   "batería 12 V",
+   "escobilla conductor",
+   "escobilla acompañante",
+   "escobilla trasera",
+   "pila de la llave",
+   "barras de techo",
+   "capacidad de remolque"
+  ],
+  "preguntas": [
+   {
+    "pregunta": "¿Qué lleva el Renault 5 E-Tech para un pinchazo?",
+    "respuesta": "La ficha española lista kit de reparación de neumáticos de serie. Tras usarlo toca reponer el sellante y reparar el neumático cuanto antes."
+   },
+   {
+    "pregunta": "¿Qué kit de remolcado ofrece Renault para el 5 E-Tech?",
+    "respuesta": "Un kit de sistema de remolcado desmontable sin herramientas de 13 pines, como accesorio opcional de Renault España."
+   },
+   {
+    "pregunta": "¿Cuánta potencia da el V2L del Renault 5?",
+    "respuesta": "Hasta 3,7 kW con el adaptador V2L opcional, como una toma doméstica convencional."
+   },
+   {
+    "pregunta": "¿Qué pantalla lleva el Renault 5 E-Tech?",
+    "respuesta": "Pantalla central de 10 pulgadas, con radio DAB y 4 altavoces según la ficha de Renault España."
+   },
+   {
+    "pregunta": "¿El Renault 5 E-Tech lleva ISOFIX y filtro de polen?",
+    "respuesta": "Sí. La ficha de Renault España lista ISOFIX en los asientos traseros y filtro de polen de serie."
+   }
+  ]
  }
 ]

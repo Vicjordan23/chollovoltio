@@ -82,3 +82,4 @@
 - La redirección de www la hace ahora el Worker `chollos-www` (`scripts/www` del repo teslachollos).
 - Se publica desde GitHub («Publicar las webs», repo teslachollos), cada hora si hay cambios o a mano.
 - Deshacer: quitar `&& node paginas-fijas.mjs` de `cf:build` y lanzar «Publicar las webs».
+- 02/01/2027: el buscador instantáneo abre la ficha con una carga normal (antes la pedía dos veces).

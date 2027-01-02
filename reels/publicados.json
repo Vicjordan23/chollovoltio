@@ -914,8 +914,9 @@
   },
   "video-muse-voltio-2027-01-02": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2027-01-02 19:01 UTC"
+      "estado": "publicado",
+      "fecha": "2027-01-02 19:01 UTC",
+      "id": "1670854980631953"
     }
   }
 }

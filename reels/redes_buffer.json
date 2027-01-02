@@ -64,9 +64,10 @@
       "id": "6b38d243392b2fb2d33714ec"
     },
     "video-dicho-voltio": {
-      "estado": "revisar",
+      "estado": "enviado",
       "fecha": "2027-01-02",
-      "intentos": 1
+      "intentos": 1,
+      "id": "6b3911c75491fab350c6d871"
     }
   }
 }

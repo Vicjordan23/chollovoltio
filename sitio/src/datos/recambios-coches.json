@@ -565,5 +565,86 @@
     "respuesta": "Sí. La ficha de Renault España lista ISOFIX en los asientos traseros y filtro de polen de serie."
    }
   ]
+ },
+ {
+  "id": "leapmotor-t03",
+  "fecha": "02/01/2027",
+  "titulo": "Leapmotor T03: neumáticos, bomba de inflado y pila de la llave",
+  "descripcion": "Neumáticos 165/65 R15, bomba de inflado, ISOFIX, pantalla de 10,1 pulgadas y pila CR2032 de la llave del Leapmotor T03 europeo.",
+  "respuesta": [
+   "El Leapmotor T03 europeo monta neumáticos 165/65 R15 en los dos ejes, con llantas de aleación de 15 pulgadas. Lleva bomba de inflado, interfaz ISOFIX para asientos infantiles y pantalla central de 10,1 pulgadas. La pila de la llave es una CR2032. No puede remolcar y la carga en el techo es de 0 kg."
+  ],
+  "piezas": [
+   {
+    "pieza": "neumáticos",
+    "medida": "165/65 R15 delante y detrás",
+    "version": "T03 europeo 37,3 kWh, llanta de 15 pulgadas",
+    "nota": "Misma medida en los dos ejes",
+    "fuente": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/t03-documents/5750-25_leapmotor_brochure_t03_es_junio_af.pdf?sfvrsn=4f09a81f_2&sf_site_temp=true&sf_site=2eb2cf99-4308-475d-8276-23e21666ca20"
+   },
+   {
+    "pieza": "rueda de repuesto o kit",
+    "medida": "Bomba de inflado de serie",
+    "version": "T03 europeo 37,3 kWh",
+    "nota": "El catálogo español la lista en el equipamiento de confort",
+    "fuente": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/t03-documents/5750-25_leapmotor_brochure_t03_es_junio_af.pdf?sfvrsn=4f09a81f_2&sf_site_temp=true&sf_site=2eb2cf99-4308-475d-8276-23e21666ca20"
+   },
+   {
+    "pieza": "isofix",
+    "medida": "Interfaz ISOFIX para asientos infantiles",
+    "version": "T03 europeo 37,3 kWh",
+    "fuente": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/t03-documents/5750-25_leapmotor_brochure_t03_es_junio_af.pdf?sfvrsn=4f09a81f_2&sf_site_temp=true&sf_site=2eb2cf99-4308-475d-8276-23e21666ca20"
+   },
+   {
+    "pieza": "pantalla",
+    "medida": "Central de 10,1 pulgadas; cuadro de instrumentos de 8 pulgadas",
+    "version": "T03 europeo 37,3 kWh",
+    "fuente": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/t03-documents/5750-25_leapmotor_brochure_t03_es_junio_af.pdf?sfvrsn=4f09a81f_2&sf_site_temp=true&sf_site=2eb2cf99-4308-475d-8276-23e21666ca20"
+   },
+   {
+    "pieza": "pila de la llave",
+    "medida": "CR2032",
+    "version": "Llave a control remoto del T03",
+    "nota": "Manual del usuario en copia de terceros; el lado + va bocabajo",
+    "fuente": "https://www.manualslib.es/manual/987445/Leapmotor-T03-2022.html?page=182"
+   },
+   {
+    "pieza": "bola de remolque",
+    "medida": "0 kg de masa remolcable; no puede remolcar",
+    "version": "T03 70 kW, homologación europea e13*2018/858*00811",
+    "nota": "Dato de la ficha de homologación suiza ASTRA",
+    "fuente": "https://www.reception-par-type.ch/en/vehicle/leapmotor-t03-t03d-0010c874007-1le702"
+   },
+   {
+    "pieza": "carga en el techo",
+    "medida": "0 kg",
+    "version": "T03 70 kW, homologación europea e13*2018/858*00811",
+    "nota": "Techo panorámico; dato de la ficha de homologación suiza ASTRA",
+    "fuente": "https://www.reception-par-type.ch/en/vehicle/leapmotor-t03-t03d-0010c874007-1le702"
+   }
+  ],
+  "sinDato": [
+   "presión",
+   "batería 12 V",
+   "escobilla conductor",
+   "escobilla acompañante",
+   "escobilla trasera",
+   "filtro de habitáculo",
+   "barras de techo"
+  ],
+  "preguntas": [
+   {
+    "pregunta": "¿Qué neumáticos lleva el Leapmotor T03?",
+    "respuesta": "165/65 R15 delante y detrás, con llantas de aleación de 15 pulgadas."
+   },
+   {
+    "pregunta": "¿Qué pila lleva la llave del Leapmotor T03?",
+    "respuesta": "Una CR2032, con el lado + bocabajo al colocarla."
+   },
+   {
+    "pregunta": "¿Puede remolcar el Leapmotor T03?",
+    "respuesta": "No. Su masa remolcable es de 0 kg y la carga en el techo también es de 0 kg."
+   }
+  ]
  }
 ]
